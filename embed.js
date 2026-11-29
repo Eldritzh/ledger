@@ -8,7 +8,7 @@
 
    Pages: hub · story · commands · pacts · circles · codex · partners · charity (or causes) · sounds · bestiary · congregation ·
           order (or esorder) · remembrance · rift · investigator (or talents, lineages, occupations) · covenant · fishing · fair ·
-          winners (or events) · patchnotes · about · deep (the Delve, Descend, raids, the Stars, the Wanted) · angling (fishing guide)
+          winners (or events) · patchnotes · about · deep (the Bestiary's Into the Deep tab) · angling (Night Fishing's Guide tab)
    Options on the div:
      data-eldr-game="hunt-showdown"   pacts: open on this game (default: the game on the wheel now)
      data-eldr-refresh="5"            minutes between quiet re-checks while the page is open (0 = off)
@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.20.0';   // 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.20.0';   // 1.20.0 (29 Nov): the guides as tabs, Into the Deep on the Bestiary (deep.md) and the Guide on Night Fishing (angling.md); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -1189,6 +1189,9 @@
         el('div', { class: 'eldr-stat' }, [el('b', { text: num(foeCount) }), el('span', { text: 'Enemies of the deep' })]),
         el('div', { class: 'eldr-stat' }, [el('b', { text: num(horrors.length) }), el('span', { text: 'Legendary horrors' })])
       ]));
+      // 1.20.0: two tabs, the creatures and the Into the Deep guide
+      if (!st.tab) st.tab = 'creatures';
+      var head0 = out; out = [];
       var search = el('input', { class: 'eldr-search', type: 'search', placeholder: 'Find a creature…', 'aria-label': 'Find a creature', value: st.q || '' });
       out.push(search);
       var searchables = [];   // {node, hay, parent?}
@@ -1295,6 +1298,16 @@
       }
       search.addEventListener('input', function () { st.q = search.value; filter(); });
       if (st.q) filter();
+      var cbox = el('div', null, out), gbox = el('div');
+      function draw() {
+        cbox.style.display = st.tab === 'guide' ? 'none' : '';
+        gbox.style.display = st.tab === 'guide' ? '' : 'none';
+        if (st.tab === 'guide' && !gbox.childNodes.length) guideInto(gbox, 'deep.md');
+      }
+      out = head0;
+      out.push(tabs(st, [['creatures', 'The creatures'], ['guide', 'Into the Deep: how it all plays']], draw));
+      out.push(cbox, gbox);
+      draw();
       out.push(foot(ctx.site && ctx.site.files && ctx.site.files['bestiary.json']));
       return out;
     });
@@ -2701,12 +2714,14 @@
         '<strong>The Wreckage:</strong> now and then the wreck of the <em>Alert</em> drifts in for a short while. Chat is told, and every cast while it is here hauls up something extra.',
         'Sell the catch to the Merchant from Leng, or tip it into Tsathoggua: <code>!fish sell</code>, <code>!fish feed</code>.',
         '<strong>Angler ranks:</strong> your Fishing skill waits at each rank\u2019s cap until you earn the next: <em>Wharf Rat</em> (up to 75), <em>Harbour Hand</em> (150, land Wharf Eels or Grave Mudskippers on two days), <em>Deep Caster</em> (225, buy the Almanac with <code>!fish train</code>, then fish on three days) and <em>Dagon\u2019s Chosen</em> (300, fish up Captain Obed Marsh\u2019s Logbook). You keep catching while you wait. <code>!fishing</code> shows the next step.',
-        '<strong>Ultra-rares:</strong> a handful of things so rare a regular meets one once in a hundred streams or more, in the waters and in the Delve. Each is yours for good. They are named here once somebody finds them.'
+        '<strong>Ultra-rares:</strong> a handful of things so rare a regular meets one once in a hundred streams or more, in the waters and in the Delve. Each is yours for good. They are named here once somebody finds them.',
+        'Everything else, from every bait and where it comes from to how your Fishing grows fastest: the <strong>Guide</strong> tab below.'
       ].map(function (h) { return el('li', { html: h }); }))]));
       out.push(lookup(ctx));
       var box = el('div');
       function draw() {
         box.innerHTML = '';
+        if (st.tab === 'guide') { guideInto(box, 'angling.md'); return; }   // 1.20.0: the Angler's Guide
         if (st.tab === 'journal') {
           if (!fish.length) { box.appendChild(empty('Nothing has been pulled up yet. Be the first: !fish.')); return; }
           RARITY.forEach(function (r) {
@@ -2769,7 +2784,7 @@
             el('p', { class: 'eldr-muted eldr-small', text: 'Shallowest first. “Found” is how many of a water’s fish somebody has caught so far.' }), t2]));
         }
       }
-      out.push(tabs(st, [['waters', 'Waters'], ['journal', 'The journal'], ['ultras', 'Ultra-rares'], ['anglers', 'Anglers']], draw));
+      out.push(tabs(st, [['waters', 'Waters'], ['journal', 'The journal'], ['ultras', 'Ultra-rares'], ['anglers', 'Anglers'], ['guide', 'Guide']], draw));
       draw();
       out.push(box, foot(d.updated, el('div', { text: 'Type !fishing in chat to see your own journal.' })));
       return out;
@@ -3081,6 +3096,23 @@
   }
 
   // ================================================================== PATCH NOTES and ABOUT (markdown pages, 11 Nov)
+  // 1.20.0: a guide (deep.md, angling.md) drawn into a tab: its intro, then a card per ## section
+  function guideInto(box, file) {
+    var tok = box.__tok = {};
+    box.innerHTML = '';
+    box.appendChild(el('div', { class: 'eldr-loading', text: 'Opening the guide…' }));
+    loadOpt(file, true).then(function (md) {
+      if (box.__tok !== tok) return;
+      box.innerHTML = '';
+      var doc = parseMd(md || '');
+      if (!doc.sections.length) { box.appendChild(empty('The guide has not been written down yet.')); return; }
+      var intro = doc.intro.filter(function (b) { return b.type === 'p'; }).map(function (b) { return b.text; }).join(' ');
+      if (intro) box.appendChild(el('p', { class: 'eldr-muted', style: { margin: '4px 0 14px' }, html: inline(intro) }));
+      doc.sections.forEach(function (sec) {
+        box.appendChild(el('section', { class: 'eldr-card', id: 'eldr-' + slug(sec.title) }, [el('h2', { html: inline(sec.title) })].concat(sec.blocks.map(mdBlock))));
+      });
+    });
+  }
   function mdBlock(b) { return b.type === 'p' ? el('p', { html: inline(b.text) }) : blockNode(b); }
   function mdPage(file, title, tag, each) {
     return function (ctx) {
@@ -3105,9 +3137,9 @@
     if (i === 0) sec.querySelector('h2').appendChild(el('span', { class: 'eldr-badge green', style: { marginLeft: '10px', verticalAlign: 'middle' }, text: 'Latest' }));
   });
   var about = mdPage('about.md', 'About the Ledger', 'Embrace the Tentacle');
-  // 1.20.0 (29 Nov): the guides, built by tools/build_guides.py from the game's own data
-  var deep = mdPage('deep.md', 'Into the Deep', 'The Delve, Descend, raids, the Stars and the Wanted');
-  var angling = mdPage('angling.md', "The Angler's Guide", 'Night Fishing, explained');
+  // 1.20.0 (29 Nov): the guides (tools/build_guides.py) are tabs of the Bestiary and Night Fishing; these names open them
+  function deep(ctx) { if (!ctx.state.tab) ctx.state.tab = 'guide'; return bestiary(ctx); }
+  function angling(ctx) { if (!ctx.state.tab) ctx.state.tab = 'guide'; return fishing(ctx); }
 
   var PAGES = { hub: hub, rift: rift, story: story, commands: commands, pacts: pacts, circles: circles, codex: codex, partners: partners, charity: charity, causes: charity, sounds: sounds, bestiary: bestiary, congregation: congregation, order: order, esorder: order, remembrance: remembrance,
     investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: deep, delve: deep, angling: angling, anglers: angling };
