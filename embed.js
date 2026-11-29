@@ -8,7 +8,7 @@
 
    Pages: hub · story · commands · pacts · circles · codex · partners · charity (or causes) · sounds · bestiary · congregation ·
           order (or esorder) · remembrance · rift · investigator (or talents, lineages, occupations) · covenant · fishing · fair ·
-          winners (or events) · patchnotes · about
+          winners (or events) · patchnotes · about · deep (the Delve, Descend, raids, the Stars, the Wanted) · angling (fishing guide)
    Options on the div:
      data-eldr-game="hunt-showdown"   pacts: open on this game (default: the game on the wheel now)
      data-eldr-refresh="5"            minutes between quiet re-checks while the page is open (0 = off)
@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.19.0';   // 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.20.0';   // 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -505,7 +505,10 @@
     out = out.replace(/`([^`]+)`/g, function (_, c) { return '<code>' + c + '</code>'; });
     out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
     out = out.replace(/(^|[^*\w])\*([^*\n]+)\*(?!\w)/g, '$1<em>$2</em>');
-    out = out.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+    out = out.replace(/\[([^\]]+)\]\(((?:https?:\/\/|\/)[^)\s]+)\)/g, function (_, t, u) {   // 1.20.0: our own pages open in the same tab
+      var own = u.charAt(0) === '/' || /^https?:\/\/([a-z0-9-]+\.)?eldritzh\.com(\/|$)/i.test(u);
+      return '<a href="' + u + '"' + (own ? '' : ' target="_blank" rel="noopener"') + '>' + t + '</a>';
+    });
     out = out.replace(/Eldritch Pacts?/g, function (m) { return '<span class="ep">' + m + '</span>'; });
     return out;
   }
@@ -3084,7 +3087,9 @@
       return load(file, true).then(function (md) {
         var doc = parseMd(md);
         var intro = doc.intro.filter(function (b) { return b.type === 'p'; }).map(function (b) { return b.text.replace(/^\*|\*$/g, ''); }).join(' ');
-        var out = [head(ctx.opts, doc.title || title, tag, intro)];
+        var hd = head(ctx.opts, doc.title || title, tag, intro), ip = hd && hd.querySelector('.eldr-intro');
+        if (ip) ip.innerHTML = inline(intro);   // 1.20.0: the intro may hold **bold** and links
+        var out = [hd];
         if (!doc.sections.length) out.push(empty('Nothing has been written here yet.'));
         doc.sections.forEach(function (s, i) {
           var sec = el('section', { class: 'eldr-card', id: 'eldr-' + slug(s.title) }, [el('h2', { html: inline(s.title) })].concat(s.blocks.map(mdBlock)));
@@ -3100,9 +3105,12 @@
     if (i === 0) sec.querySelector('h2').appendChild(el('span', { class: 'eldr-badge green', style: { marginLeft: '10px', verticalAlign: 'middle' }, text: 'Latest' }));
   });
   var about = mdPage('about.md', 'About the Ledger', 'Embrace the Tentacle');
+  // 1.20.0 (29 Nov): the guides, built by tools/build_guides.py from the game's own data
+  var deep = mdPage('deep.md', 'Into the Deep', 'The Delve, Descend, raids, the Stars and the Wanted');
+  var angling = mdPage('angling.md', "The Angler's Guide", 'Night Fishing, explained');
 
   var PAGES = { hub: hub, rift: rift, story: story, commands: commands, pacts: pacts, circles: circles, codex: codex, partners: partners, charity: charity, causes: charity, sounds: sounds, bestiary: bestiary, congregation: congregation, order: order, esorder: order, remembrance: remembrance,
-    investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about };
+    investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: deep, delve: deep, angling: angling, anglers: angling };
 
   // ------------------------------------------------------------------ mount
   function render(root, quiet) {
