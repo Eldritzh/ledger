@@ -11,6 +11,9 @@
 - **The Angler's Guide.** How Night Fishing works: all the waters with the skill and bait each one asks for, every bait and where to find it, how your Fishing grows fastest, the four angler ranks and what earns them, and what a catch is worth.
 - Both are in the menu. Some things are still left for you to find, so the fish, the ultra-rares and a few surprises aren't on either page.
 
+### Chat
+- **Fix:** the start-of-stream "Tonight" line no longer shows a season greeting (such as the Sunwait) twice.
+
 ## Patch 0.19: Town Crier
 
 *28 November 2026.* The patch notes now reach the Discord too, and Clipomania's yearly champions get a role of their own.
