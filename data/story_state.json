@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:46:21.1943530Z",
+  "updated": "2026-11-29T16:59:18.9896829Z",
   "unlocked": [
     "toad",
     "margins",
@@ -15,10 +15,10 @@
     "fed": 1667743,
     "tsath_fills": 18,
     "messages": 1400,
-    "banishes": 80,
+    "banishes": 81,
     "delve_bottoms": 7,
     "sunwait_candles": 3,
-    "deaths": 24,
+    "deaths": 25,
     "gilded_merchants": 1,
     "chants": 0,
     "rituals": 0,
@@ -35,8 +35,8 @@
     "count:streams_attended": 39,
     "stream:messages": 0,
     "sum:circle_top": 0,
-    "stream:banishes": 0,
-    "@moon": 6,
+    "stream:banishes": 1,
+    "@moon": 18,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -77,11 +77,11 @@
       "wait": ""
     },
     "deaths": {
-      "pct": 24.0,
+      "pct": 25.0,
       "parts": [
         {
           "label": "The Keeper must fall 100 times",
-          "have": 24,
+          "have": 25,
           "need": 100
         }
       ],
@@ -209,7 +209,7 @@
       "wait": ""
     },
     "moon": {
-      "pct": 6.2,
+      "pct": 18.8,
       "parts": [
         {
           "label": "Souls signed tonight",
@@ -218,7 +218,7 @@
         },
         {
           "label": "Beings banished tonight",
-          "have": 0,
+          "have": 1,
           "need": 4
         }
       ],
@@ -329,11 +329,11 @@
       "wait": ""
     },
     "graves": {
-      "pct": 4.8,
+      "pct": 5.0,
       "parts": [
         {
           "label": "The Keeper must fall 500 times",
-          "have": 24,
+          "have": 25,
           "need": 500
         }
       ],
@@ -409,7 +409,7 @@
         },
         {
           "label": "Banishments",
-          "have": 80,
+          "have": 81,
           "need": 500
         },
         {
