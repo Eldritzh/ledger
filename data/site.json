@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T23:39:14Z",
+  "updated": "2026-11-29T11:51:41Z",
   "version": "1.7.0",
   "reason": "routine",
   "files": {
@@ -16,16 +16,16 @@
     "congregation.json": "2026-11-27T22:01:02Z",
     "order.json": "2026-11-27T22:10:10Z",
     "remembrance.json": "2026-11-05T19:10:46Z",
-    "investigator.json": "2026-11-27T22:10:10Z",
+    "investigator.json": "2026-11-29T11:51:41Z",
     "fishing.json": "2026-11-27T22:10:10Z",
     "patchnotes.md": "2026-11-27T23:39:14Z",
     "about.md": "2026-11-12T10:57:17Z",
     "nav.json": "2026-11-26T18:46:50Z",
-    "covenant.json": "2026-11-27T22:10:10Z",
-    "people.json": "2026-11-27T23:29:14Z",
+    "covenant.json": "2026-11-29T11:51:41Z",
+    "people.json": "2026-11-29T11:51:41Z",
     "fx.json": "2026-11-21T19:34:25Z",
     "winners.json": "2026-11-27T19:00:41Z",
-    "events.json": "2026-11-27T23:14:14Z",
+    "events.json": "2026-11-29T11:51:41Z",
     "fair.json": "2026-11-26T18:26:51Z",
     "live.json": "2026-11-27T23:14:14Z"
   },
