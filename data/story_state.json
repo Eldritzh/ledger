@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T17:17:07.0475185Z",
+  "updated": "2026-11-29T17:42:46.8002822Z",
   "unlocked": [
     "toad",
     "margins",
@@ -11,7 +11,7 @@
     "leng"
   ],
   "counters": {
-    "checkins": 118,
+    "checkins": 119,
     "fed": 1667743,
     "tsath_fills": 18,
     "messages": 1425,
@@ -27,7 +27,7 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 1,
+    "stream:checkins": 2,
     "sum:merchant_buys": 3,
     "@leng": 100,
     "sum:goblins_grabbed": 18,
@@ -36,7 +36,7 @@
     "stream:messages": 25,
     "sum:circle_top": 0,
     "stream:banishes": 1,
-    "@moon": 18,
+    "@moon": 25,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -55,11 +55,11 @@
   },
   "progress": {
     "ink": {
-      "pct": 78.7,
+      "pct": 79.3,
       "parts": [
         {
           "label": "Sign the Ledger 150 times (check-ins)",
-          "have": 118,
+          "have": 119,
           "need": 150
         }
       ],
@@ -154,11 +154,11 @@
       "wait": ""
     },
     "pews": {
-      "pct": 6.7,
+      "pct": 13.3,
       "parts": [
         {
           "label": "Fifteen souls sign the Ledger in a single stream",
-          "have": 1,
+          "have": 2,
           "need": 15
         }
       ],
@@ -209,11 +209,11 @@
       "wait": ""
     },
     "moon": {
-      "pct": 18.8,
+      "pct": 25.0,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 1,
+          "have": 2,
           "need": 8
         },
         {
@@ -404,7 +404,7 @@
       "parts": [
         {
           "label": "Signatures",
-          "have": 118,
+          "have": 119,
           "need": 2500
         },
         {
