@@ -2,6 +2,15 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.20: Field Guides
+
+*29 November 2026.* Two new pages on the Ledger explain how things work down there and out on the water.
+
+### The site
+- **Into the Deep.** One page for everything below the stream: how the Delve, Descend, raids, the Stars Are Right and the Miskatonic's Wanted play, the odds and payouts of a descent and a raid, and every Delve tool, piece of gear, relic, lure family, curio set and coffer, with what it does and where it comes from.
+- **The Angler's Guide.** How Night Fishing works: all the waters with the skill and bait each one asks for, every bait and where to find it, how your Fishing grows fastest, the four angler ranks and what earns them, and what a catch is worth.
+- Both are in the menu. Some things are still left for you to find, so the fish, the ultra-rares and a few surprises aren't on either page.
+
 ## Patch 0.19: Town Crier
 
 *28 November 2026.* The patch notes now reach the Discord too, and Clipomania's yearly champions get a role of their own.

@@ -27,7 +27,7 @@ Sometimes the stream raises money for a cause instead of for itself. The card at
 Sounds you can play on stream by typing their name in chat, like `!steven`. Each sound has its own price, cooldown and audience: some are for everyone, some for subscribers and members, some for the special folks (others can still unlock those for a Pact). Cheering bits, a Super Chat or KICKs with `!name` in the message plays it too, and happy hour makes Madness prices cheaper. One sound plays at a time.
 
 ## Page: bestiary
-Everything that lives in the dark beneath the stream. **Beings** break through onto the stream itself: type a Being's name in chat to banish it for Madness and Ichor. **The families** are what you meet when you `!descend`, raid or `!delve`: every enemy, the depth it lurks at, the lord at the bottom and the materials it drops for the Gibbering Forge. **Legendary horrors** turn up rarely in the deep and the abyss, or as raid bosses.
+Everything that lives in the dark beneath the stream. **Beings** break through onto the stream itself: type a Being's name in chat to banish it for Madness and Ichor. **The families** are what you meet when you `!descend`, raid or `!delve`: every enemy, the depth it lurks at, the lord at the bottom and the materials it drops for the Gibbering Forge. **Legendary horrors** turn up rarely in the deep and the abyss, or as raid bosses. How the Delve, Descend and raids play: [Into the Deep](/pages/the-deep).
 
 ## Page: congregation
 The state of the congregation right now: which cult rules this month, how full Tsathoggua is and who feeds him most, the nemeses hunting the dark, and the Clipomania champions. Updated from the stream as it happens.
@@ -42,7 +42,7 @@ Everything you do earns XP: turning up on stream, playing the games, supporting,
 All the XP everyone earns wakes Eldritzh, level by level. Every Awakening level gives the congregation one point, and chat votes on what it buys: a talent that then counts for everyone, for good.
 
 ## Page: fishing
-Cast a line with `!fish` or the *Go Fishing* reward. There are waters from Innsmouth Harbour to the Sea of Stars, each with its own fish and one legendary. `!water` tells you where your skill grows fastest, `!fish craft` makes bait from what the Delve brings up, and every derby hands its top three a coffer. Nothing is written in the journal below until somebody catches it.
+Cast a line with `!fish` or the *Go Fishing* reward. There are waters from Innsmouth Harbour to the Sea of Stars, each with its own fish and one legendary. `!water` tells you where your skill grows fastest, `!fish craft` makes bait from what the Delve brings up, and every derby hands its top three a coffer. Nothing is written in the journal below until somebody catches it. How it all works, waters, bait and ranks: [the Angler's Guide](/pages/anglers-guide).
 
 ## Page: rift
 Rift Shards are effects you keep for later: get one now and fire it on stream when you like. Shards also come out of coffers, level rewards and the Benison.
