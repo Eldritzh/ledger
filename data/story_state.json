@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:59:18.9896829Z",
+  "updated": "2026-11-29T17:17:07.0475185Z",
   "unlocked": [
     "toad",
     "margins",
@@ -14,11 +14,11 @@
     "checkins": 118,
     "fed": 1667743,
     "tsath_fills": 18,
-    "messages": 1400,
+    "messages": 1425,
     "banishes": 81,
     "delve_bottoms": 7,
     "sunwait_candles": 3,
-    "deaths": 25,
+    "deaths": 26,
     "gilded_merchants": 1,
     "chants": 0,
     "rituals": 0,
@@ -33,7 +33,7 @@
     "sum:goblins_grabbed": 18,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 39,
-    "stream:messages": 0,
+    "stream:messages": 25,
     "sum:circle_top": 0,
     "stream:banishes": 1,
     "@moon": 18,
@@ -77,11 +77,11 @@
       "wait": ""
     },
     "deaths": {
-      "pct": 25.0,
+      "pct": 26.0,
       "parts": [
         {
           "label": "The Keeper must fall 100 times",
-          "have": 25,
+          "have": 26,
           "need": 100
         }
       ],
@@ -329,11 +329,11 @@
       "wait": ""
     },
     "graves": {
-      "pct": 5.0,
+      "pct": 5.2,
       "parts": [
         {
           "label": "The Keeper must fall 500 times",
-          "have": 25,
+          "have": 26,
           "need": 500
         }
       ],
