@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.20.1';   // 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.21.0';   // 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -138,6 +138,8 @@
     '.eldr-site strong{color:#f0ead6;font-weight:600}',
     '.eldr-site em{font-style:italic}',
     '.eldr-site .ep{color:var(--teal);font-weight:600}',
+    '.eldr-site p.pn-dev{margin:12px 0 16px;padding:10px 14px;border-left:2px solid var(--teal);background:rgba(47,179,168,.07);border-radius:0 6px 6px 0;color:#9fd8d0}',
+    '.eldr-site p.pn-dev strong,.eldr-site p.pn-dev b{color:var(--teal)}',
     '.eldr-site .eldr-note{margin:14px 0 4px;padding:12px 14px;border-left:2px solid var(--green);background:rgba(82,183,136,.06);border-radius:0 6px 6px 0;font-size:14px}',
     '.eldr-site .eldr-muted{color:var(--muted)}',
     '.eldr-site .eldr-small{font-size:13px}',
@@ -3103,6 +3105,10 @@
   }
   var patchnotes = mdPage('patchnotes.md', 'Patch Notes', 'What changed in the dark', function (sec, s, i) {
     if (i === 0) sec.querySelector('h2').appendChild(el('span', { class: 'eldr-badge green', style: { marginLeft: '10px', verticalAlign: 'middle' }, text: 'Latest' }));
+    // 1.21.0 (2 Dec): the developers' notes in the blue-green, set apart from what changed
+    Array.prototype.forEach.call(sec.querySelectorAll('p'), function (p) {
+      if (/^\s*developers[’']\s*notes/i.test(p.textContent || '')) p.classList.add('pn-dev');
+    });
   });
   var about = mdPage('about.md', 'About the Ledger', 'Embrace the Tentacle');
   // 1.20.0 (29 Nov): the guides, built by tools/build_guides.py from the game's own data
