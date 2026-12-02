@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.22.1';   // 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.22.2';   // 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -781,7 +781,7 @@
     return load('codex.json').then(function (d) {
       var st = ctx.state;
       var out = [head(ctx.opts, 'The Codex', 'Revelations of the Tentacle Union',
-        'Achievements earned on stream, across Twitch, YouTube and Kick. Link your accounts with !link so they count together. !codex hide keeps you off this page.')];
+        'Achievements earned on stream, across Twitch and YouTube. Link your accounts with !link so they count together. !codex hide keeps you off this page.')];
       var boards = (d.leaderboards || []).filter(function (b) { return (b.allTime && b.allTime.length) || (b.month && b.month.length); });
       if (boards.length) {
         if (!st.board) st.board = boards[0].stat;
@@ -1118,7 +1118,7 @@
       if (engineOff) out.push(el('p', { class: 'eldr-note', text: 'The sound engine is silenced right now. Open a group to see what plays when it is back.' }));
       var notes = [];
       if (d.happyHour) notes.push('Happy hour makes Madness prices cheaper (Pacts are never discounted).');
-      if (list.some(function (s) { return s.bits > 0; })) notes.push('Cheer bits, send a Super Chat or KICKs with the sound\'s name in the message (like <code>!steven</code>) to play it with money' + (d.moneyAnyTier ? ', whoever you are.' : '.'));
+      if (list.some(function (s) { return s.bits > 0; })) notes.push('Cheer bits or send a Super Chat with the sound\'s name in the message (like <code>!steven</code>) to play it with money' + (d.moneyAnyTier ? ', whoever you are.' : '.'));
       if (list.some(function (s) { return s.others; })) notes.push('<strong>Unlock</strong> means anyone outside that audience can still play it, for that price.');
       if (d.userCooldown > 0) notes.push('You can play one sound every ' + secsText(d.userCooldown) + '.');
       if (notes.length) out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: 'How it works' }), el('ul', null, notes.map(function (n) { return el('li', { html: n }); })), el('p', { class: 'eldr-muted eldr-small', html: '<code>!sounds</code> in chat lists the sounds open to you with your price. <code>!sound info &lt;name&gt;</code> tells you everything about one.' })]));
@@ -1510,7 +1510,7 @@
     var top = [head(ctx.opts, 'Rift Shards', 'Hold the tear in your hand',
       'Shards are effects you keep for later: get one now, fire it on stream whenever you like with !fx and its name.')];
     var how = el('section', { class: 'eldr-card' }, [el('h2', { text: 'How it works' }), el('ul', null, [
-      '<strong>Get sealed shards</strong>: buy one with <code>!shard</code> (a Pact), or gain them from bits, subs, gifted subs, memberships, Super Chats, KICKs, Ko-fi and the shop (one per ~2.50 €), hype trains, the Merchant and some achievements.',
+      '<strong>Get sealed shards</strong>: buy one with <code>!shard</code> (a Pact), or gain them from bits, subs, gifted subs, memberships, Super Chats, Ko-fi and the shop (one per ~2.50 €), hype trains, the Merchant and some achievements.',
       '<strong>Open them</strong> when you like: <code>!shard open</code> in chat, <code>/shard open</code> in Discord, or right here under <strong>Your shards</strong>. Each one shows which effect it holds.',
       '<strong>Fire one</strong> on stream with <code>!fx &lt;name&gt;</code>: an opened shard pays instead of a Pact. Cooldowns, Elder Sign seals and the line still apply; if chat seals it, you get the shard back.'
     ].map(function (h) { return el('li', { html: h }); }))]);
@@ -3242,7 +3242,7 @@
       } })]);
   }
   function fwWait(code, until) {
-    fwBar('Link this membership to your character once: type <code>!forge ' + esc(code) + '</code> in Twitch chat (any time), or on Kick or YouTube while the stream is on. ' +
+    fwBar('Link this membership to your character once: type <code>!forge ' + esc(code) + '</code> in Twitch chat (any time), or in YouTube chat while the stream is on. ' +
       'Already linked in Discord? <code>/forge site ' + esc(code) + '</code> there works too. This page notices by itself. The code works for 15 minutes.');
     var t = setInterval(function () {
       if (until && Date.now() / 1000 > until) { clearInterval(t); fwBar('The code ran out. Reload the page for a new one.'); return; }
