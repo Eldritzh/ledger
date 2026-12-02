@@ -2,6 +2,21 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.33: The Armoury
+
+*2 December 2026.* Pick what Dave plays with: a random loadout, a themed one, or your own.
+
+### Loadout requests
+- **`!loadout`** draws a random loadout for the game Dave is playing: a weapon for each slot, tools and consumables. **`!loadout theme`** draws a themed one (*Pirate*, *Silent but Deadly*, *Demolition Man* …). **`!loadout <your loadout>`** asks for exactly what you type.
+- A request costs **1 Pact**, and is **free** for Twitch Tier 2 and 3 subs, YouTube members at level 2 and up, and eldritzh.com VIP and Legendary Tentacles.
+- The loadout being played is on stream with who asked and who's next. `!loadouts` shows the line, `!loadout cancel` takes your waiting request back with a refund.
+- When your loadout is played, its Pact goes into the Pact pool. If Dave can't play it, you get it back.
+
+**Developers' notes:** loadout requests used to share the play-with-viewers queue. Now they have their own line, and staff can mark one played or refunded, skip it, or bring up the next with one command. The Hunt: Showdown armoury is a starter list we'll keep filling, on stream and off.
+
+### Achievements
+- A new ladder for having your loadouts played, from *Armed by Request* to *Quartermaster of the Damned* (a title).
+
 ## Patch 0.32: The Inner Circle
 
 *2 December 2026.* Higher-tier subscribers and members are greeted when they arrive, and they join the viewer queue free again.

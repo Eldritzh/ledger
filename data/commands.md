@@ -209,6 +209,19 @@ The wheel has gold **JACKPOT** slices. Land on one and something good happens to
 | `!banrefund <id>` | Take your ban back (free until its first match) |
 | `!bans` | What's banned right now |
 
+## ⚔ Loadout Requests *(new)*
+Pick what Dave plays with. Ask for a **random** loadout drawn from the game's armoury (one weapon per slot, four tools, four consumables), a **themed** one (*Pirate*, *Silent but Deadly* …), or type your own. One request at a time; the one being played shows on stream with who's next.
+
+| Command | What it does |
+|---|---|
+| `!loadout` | A random loadout for the game Dave is playing (1 Pact) |
+| `!loadout theme` | A random themed loadout (1 Pact) |
+| `!loadout <your loadout>` | Your own pick, typed (1 Pact) |
+| `!loadout cancel` | Take your waiting request back, refunded (not once it's being played) |
+| `!loadouts` | Who's in line |
+
+**Tier 2 and 3 subs, YouTube members at level 2+, and VIP / Legendary members of eldritzh.com ask free.** The Pacts go into the Pact pool when your loadout is played; a loadout that isn't played is refunded.
+
 ## 🎯 Trackers *(new)*
 Goals on stream for the game Dave is playing: *Headshots 3/10*, *Kills 7/15*, a *Gunathon* weapon by weapon. Each game has its own, and some show up at the start of every stream. When a goal is fulfilled it lights up on stream and feeds the Pact pool.
 | Command | What it does |
