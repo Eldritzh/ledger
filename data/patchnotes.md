@@ -2,6 +2,21 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.25: Word Gets Around
+
+*2 December 2026.* Most of what happens on stream can be followed, and joined, from the Discord.
+
+### Discord
+- **New boards** in #gibbering-forge: the Miskatonic's Wanted (the poster, its bounty, who posted it and what's next), and while the stream is live, *Tonight on stream* with the Workings, the Litany, happy hours and the hype train.
+- **The Wanted:** `/wanted poster`, `/wanted next`, and `/wanted pay` to put Madness on the bounty from here.
+- **Summoning circles:** `/circles board` and `/circles offer` to put Madness on a circle.
+- **Prophecies and votes:** `/prophecy view`, `/prophecy bet`, `/vote view`, `/vote cast`.
+- `/happyhour` shows the happy hours running and until when; `/stirring` shows a hype train, or when the gate opens again.
+- Payments, offerings, bets and votes from Discord go through the next time the stream's bot runs. Nothing is taken if you ran out of Madness or it closed by then.
+
+### The Litany
+- **One more swap** a stream for Twitch subs, YouTube members, members of eldritzh.com, and anyone who has linked their Discord (`/forge link`). `!litany` says how many you have left.
+
 ## Patch 0.24: Notice Boards
 
 *2 December 2026.* The Discord gets boards that keep themselves up to date, and two small things for anglers and readers of these notes.
