@@ -87,6 +87,7 @@ A run into the dark that lasts: push deeper five depths at a time, carry your ha
 | `!delve around` | At depth 50 every ladder has a **Gatekeeper**. Beat it for a Gatekeeper's Sigil (for Gatekeeper gear) and a lot of XP, or pay 1 oil to sneak past it with nothing |
 | `!delve branch` | Take a **Crack in the World** when one opens (Deep 30–60, Deep 40–80, Abyss 1–30): 30 depths of the **Underworld**, the **Sunken Halls of Y'ha-nthlei** or the **Plateau of Leng**, with their own enemies, materials, curios and a boss at the end (haul ×1.5). Bring the branch's tool: a Bone Lantern (or ghasts ambush you), Gill-Draughts (or you drown a little every push), a Woven Rope of Leng. `!delve branches` shows the ones you know; `!delve underworld 500` starts straight in one you've found. Leng only opens through a Dreamland quest that reaches it |
 | `!dreamquest atal ulthar seek 500` | Send a dreamer into the **Dreamlands** (yourself, Atal, Kuranes, Pickman or Randolph Carter) to Gather, Seek or Deliver. It takes hours of real time; halfway, a choice waits in the Discord forge channel. `!dreamquest` shows where they are, `!dreamquest help` and `!dreamquest regions` the rest |
+| `!dreamquest atal ulthar seek 500 ivory` | Add `ivory` to a dream with a **Key of the Ivory Gate** (from Kuranes' feasts and great dreams of Celephaïs): it can't end badly and takes half the time; the key comes back if you wake early |
 | `!cast hand @user` | Cast a spell on someone in the Delve. `!spells` lists them: the Hand takes a wound (never the last), Dim the Lantern steals oil, the Yellow Sign darkens their next push, Tsathoggua's Slumber heals one of their wounds, the Veil spares their next lost fight. Costs Pacts and Void Dust. If they're not in the Delve, nothing is spent |
 | `!cast @user` | A wild cast: a random spell for 1 Pact. It might help them. It might hit you |
 
@@ -108,6 +109,7 @@ Richard Upton Pickman, in a tattered Hawaiian shirt, fetches forge materials for
 | `!pickman trade` | Give him spare curios for Favour |
 | `!pickman curios` / `!pickman gallery` | Your curio sets / the paintings he made of you |
 | `!pickman shirt` | At Friend of the Ghouls, he lends you his spare shirt (once). It does nothing in a fight. It does make your dreams bring home a little more |
+| `!pickman rush` | With a **Ghoul's Bone Key** (from his jobs, most often the Deep Tunnels): the job he's on comes home now |
 
 **Favour** (Stranger, Regular, Patron, Friend of the Ghouls, Pickman's Muse) makes him eat less, work faster and take bigger orders. It grows slowly: finished jobs, feeding him, spare curios and subs. Collect all six of **Pickman's Lost Sketches** for a title.
 
@@ -267,6 +269,7 @@ During a happy hour it's a **gold rush**: goblins everywhere, and every catch pa
 | `!wanted` | The WANTED poster up now, how dangerous it is (Threat I to VII) and how far its bounty is |
 | `!wanted pay 500` | Put Madness on the bounty (up to 5,000 a day each, so it takes all of us). `!wanted 500` works too |
 | `!wanted next` | The next three posters |
+| `!wanted key` / `!wanted key turn` | With a **Rusted Key of the Miskatonic Library** (the fiercest hunter of a Wanted horror always gets one, the others sometimes): read the restricted stacks for 400 XP, or take down a poster nobody has paid into yet |
 
 Miskatonic University posts one horror at a time, from the cultists and Ghouls of the Shallows down to Azathoth himself. Fill the bounty together (bits and subs add to it too) and Dave calls the hunt when the moment is right: then **every chat message is a blow** from you, one every 5 seconds however much you type, so no need to spam. Bring it in and everyone who fought gets XP, Madness and the horror's spoils for the forge; the fiercest gets a Ward and the rare spoil. Paid but missed the hunt? You still get half the XP. If it gets away, the bounty stands and the hunt goes on another time.
 
@@ -436,6 +439,7 @@ On Twitch, prophecies also appear as a **Twitch prediction** (bet Sanity there) 
 |---|---|
 | `!fish` | Cast a line (100 Madness, or the **Go Fishing** channel point reward). The catch bites a few seconds later. `!fish <water>` to try another water. The **Sky-Sea of Serannian** is sealed: open on Galley Nights, any other time a cast there turns a Silver Key |
 | `!fish reel` | Reel in right away instead of waiting for the bite. On Twitch you can also click your own bobber on the stream (Heat extension, with your identity shared) |
+| `!fish chest` | With a **Brass Key from the Wreckage** (from the drifting wreckage and some coffers): open a drowned sea-chest: always deep bait, often a curio, some Madness |
 | `!fishing` | Your Fishing skill, your journal and your best catches |
 | `!water` | The waters open to you; `!water <name>` to move there (deeper waters need skill and better bait) |
 | `!bait` | Your tackle box; `!bait <name>` puts bait on the line (`!bait trinket` for the one that never runs out) |

@@ -2,6 +2,19 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.31: Four Keys
+
+*2 December 2026.* Four new keys, each opening one door in a place that had none.
+
+### Keys
+- **Rusted Key of the Miskatonic Library**: the fiercest hunter of a Wanted horror always gets one, and the other hunters sometimes do. `!wanted key` reads the restricted stacks for XP. `!wanted key turn` takes down a poster nobody has paid into yet.
+- **Ghoul's Bone Key**: Pickman sometimes brings one back from a job, and more often from the Deep Tunnels. He doesn't eat it. `!pickman rush` brings the job he's on home right away.
+- **Brass Key from the Wreckage**: it comes up now and then with the Flotsam of the Alert, and in Sunken Coffers and Reliquaries of Leng. `!fish chest` opens a drowned sea-chest with deep bait every time, often a curio, and some Madness.
+- **Key of the Ivory Gate**: Kuranes sometimes gives one to a guest at his feast, and great dreams of Celephaïs can bring one back. Add `ivory` to a dream (`!dreamquest atal ulthar seek 500 ivory`): it can't end badly, and it takes half the time. Wake before the Gate of Deeper Slumber and you get the key back.
+
+### Achievements
+- A new ladder for turning keys, from *A Key, a Lock* to *Keeper of Many Doors* (a title).
+
 ## Patch 0.30.1: Signposts
 
 *2 December 2026.* The Fair page tells the whole story, and the call for patrons is easier to see.
