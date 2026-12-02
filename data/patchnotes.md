@@ -2,6 +2,14 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.34: Shortcuts in the Menu
+
+*2 December 2026.* The pages people look for most are now one step from the top of every page on eldritzh.com.
+
+### The site
+- **The Ledger** in the shop's menu has a small dropdown: **Partners**, **Charity** and **The Investigator**, plus a link to every page. On a computer, hover over The Ledger (or click the little arrow next to it); clicking The Ledger itself still opens the full list of pages.
+- On phones the three pages sit right under The Ledger in the menu.
+
 ## Patch 0.33: The Armoury
 
 *2 December 2026.* Pick what Dave plays with: a random loadout, a themed one, or your own.
