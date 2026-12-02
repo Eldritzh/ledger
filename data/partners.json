@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-02T20:18:43Z",
+  "updated": "2026-12-02T20:28:46Z",
   "partners": [
+    {
+      "id": "goodfuncorp",
+      "name": "HUNGER",
+      "label": "Partner",
+      "type": "ad",
+      "rank": 0,
+      "start": "",
+      "end": "",
+      "blurb": "HUNGER Partner, buy the game following the link!",
+      "link": "https://store.steampowered.com/app/1752080/HUNGER/",
+      "logo": "logos/goodfuncorp-f17359c4.png",
+      "codes": [],
+      "commands": [
+        "!hunger",
+        "!goodfuncorp"
+      ],
+      "banner": "",
+      "circles": []
+    },
     {
       "id": "g-portal",
       "name": "G-Portal",
@@ -16,26 +35,6 @@
       "commands": [
         "!gportal",
         "!g-portal"
-      ],
-      "banner": "",
-      "circles": []
-    },
-    {
-      "id": "wehype---copy",
-      "name": "Wehype",
-      "label": "Affiliate",
-      "type": "ad",
-      "rank": 1,
-      "start": "",
-      "end": "",
-      "blurb": "Buy games and DLCs at great prices while supporting the stream!",
-      "link": "https://wehype.app/eldritzh/store",
-      "logo": "logos/wehype---copy-01e2609d.png",
-      "codes": [],
-      "commands": [
-        "!wehype",
-        "!store",
-        "!games"
       ],
       "banner": "",
       "circles": []
