@@ -1,6 +1,6 @@
 # The Eldritch Ledger: Chat Commands
 
-*Madness is earned by chatting, checking in, banishing Beings and supporting the stream. Pacts and Eldritch Pacts are rarer, and worth more. Most commands work on Twitch, YouTube and Kick.*
+*Madness is earned by chatting, checking in, banishing Beings and supporting the stream. Pacts and Eldritch Pacts are rarer, and worth more. Most commands work on Twitch and YouTube.*
 
 ## 📜 Your Ledger
 | Command | What it does |
@@ -36,7 +36,7 @@
 | `!codex` | Your achievements |
 | `!forget` | Take yourself off every public page on eldritzh.com: the Codex, the leaderboards and your own look-up entry. Nothing changes in the game, and `!forget undo` brings you back (`!codex hide` / `!codex show` do the same) |
 | `!title` | Show or pick a title you've earned (`!title <name>`, `!title off`). Slaying a nemesis adds its *Slayer of …* title here too |
-| `!link` | Link your Twitch, Kick and YouTube accounts into one ledger. `!unlink` splits them again |
+| `!link` | Link your Twitch and YouTube accounts into one ledger. `!unlink` splits them again |
 | `!forge <code>` | Link your Discord account (get the code with `/forge link` in Discord) |
 
 Your first message each stream signs the ledger automatically. You get a check-in reward, a chance at an **omen** (a boon or a curse), and milestone rewards at check-in #10, #25, #50, #100 and #200.
@@ -252,7 +252,7 @@ Want Dave to play a certain game? Feed its **summoning circle**. When a circle i
 | `!circle history` | The circles kept and broken so far |
 | `!circle propose <game>` | Propose a new circle for 1 Pact (you get it back if it's turned down) |
 
-Real money counts most: put `circle3` in the message of a cheer, Super Chat, KICKs, Ko-fi or Fourthwall tip of at least 1 EUR (70 bits / 70 KICKs) and it feeds circle 3. The first time Dave plays a bound circle's game in a stream, a **Summoning Hour** happy hour begins. When a circle is fulfilled, its biggest summoner gets a Pact and picks the first Pact Wheel challenge.
+Real money counts most: put `circle3` in the message of a cheer, Super Chat, Ko-fi or Fourthwall tip of at least 1 EUR (70 bits) and it feeds circle 3. The first time Dave plays a bound circle's game in a stream, a **Summoning Hour** happy hour begins. When a circle is fulfilled, its biggest summoner gets a Pact and picks the first Pact Wheel challenge.
 
 ## ⏳ Yog-Sothoth's Hourglass *(new)*
 | Command | What it does |
@@ -347,7 +347,7 @@ Some nights are different. On a **Moon Night** (around every full moon) the omen
 | `!sound info <name>` | Who can play it, its price and its cooldown |
 | `!sounds` | The sounds you can play and what they cost you |
 
-Some sounds are cheaper (or free) for subs, members and the special folk. Happy hours make them cheaper too. Put `!steven` in a cheer, Super Chat or KICKs message and the sound plays with your money instead (no cooldown). On Twitch you can also play one with Sanity. One sound plays at a time.
+Some sounds are cheaper (or free) for subs, members and the special folk. Happy hours make them cheaper too. Put `!steven` in a cheer or Super Chat message and the sound plays with your money instead (no cooldown). On Twitch you can also play one with Sanity. One sound plays at a time.
 
 ## 🎟 Queue & Giveaways
 | Command | What it does |
@@ -368,13 +368,14 @@ Some sounds are cheaper (or free) for subs, members and the special folk. Happy 
 | `!bloodprice` | Pay a Pact to lift your curses |
 | `!pass @user` | Try to pass your curse to someone else (once per stream) |
 | `!chant` | Join a chant. Enough voices lift every curse in chat |
+| `!greeting` | Tier 3 subs, top YouTube members and Legendary Tentacles: write your own arrival greeting (`!greeting <your words>`, `{user}` = your name) or pick one (`!greeting list`, `!greeting pick <n>`). `!greeting random` goes back to a new one each stream |
 
 ## 🌀 Effects, Support & Patrons
 | Command | What it does |
 |---|---|
 | `!fx <name>` | Fire an effect on stream: uses a Rift Shard you hold for it, otherwise a Pact. If the dark is busy, it waits its turn |
 | `!fx <name> pact` | Pay with a Pact even if you hold that shard |
-| *Cheer / tip / Super Chat / KICKs* | Name an effect in the message (`Cheer500 !fx eye`, `fx eye`, `#eye`) and it comes through once the amount reaches its price (300 bits for most, 1000 for the Eldritch ones), or cheer an effect's own number (666 bits: The Watching Eye) |
+| *Cheer / tip / Super Chat* | Name an effect in the message (`Cheer500 !fx eye`, `fx eye`, `#eye`) and it comes through once the amount reaches its price (300 bits for most, 1000 for the Eldritch ones), or cheer an effect's own number (666 bits: The Watching Eye) |
 | `!fx roll` | Rift Roulette: one Pact for a random effect (it can bite back) |
 | `!fx <name> rite` | Wake an Eldritch effect together: 2 viewers (sight and sound) or 3 (all three) pay one Pact each. Others join with `!fx <name>` while the circle is open |
 | `!shard` | Buy a sealed Rift Shard for a Pact (`!shard 3` buys three). `!shard open` shows what it holds |
@@ -384,7 +385,7 @@ Some sounds are cheaper (or free) for subs, members and the special folk. Happy 
 | `!shards` | The shards you hold. In Discord: `/shards`, `/shard open`, `/shard give` |
 | Discord `/shard key` | A private link to the Rift page on eldritzh.com, where you see your shards and open your sealed ones. It can't give, buy or fire anything. `/shard key revoke:True` kills it |
 | `!seal` | Spend an Elder Sign to stop an Eldritch effect before it lands |
-| `!claim <code>` | Bind a Ko-fi or Fourthwall offering to your account (any account you've linked with `!link` works). A bare `!claim` binds every offering waiting under your names. Put `@twitchname`, `kick:name`, `yt:name` or `discord:name` (after `/forge link`) in your Ko-fi note to skip the code |
+| `!claim <code>` | Bind a Ko-fi or Fourthwall offering to your account (any account you've linked with `!link` works). A bare `!claim` binds every offering waiting under your names. Put `@twitchname`, `yt:name` or `discord:name` (after `/forge link`) in your Ko-fi note to skip the code |
 | `!partners` | The stream's current partners and their commands |
 | `!charity` | The cause we're raising for right now: how much is in, the goal and where to give |
 | `!stirring` | How close the stars are to a hype train |

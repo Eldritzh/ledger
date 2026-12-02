@@ -2,6 +2,28 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.35: Long Warnings
+
+*2 December 2026.* New talents and Covenant talents, a greeting of your own for the top tier, and stream events that notice when Dave is live on YouTube.
+
+### The Investigator
+- **Four new talents.** *Diligent Hands* (Scholar): a done Working pays you more. *Toughness* (Survivor): one more wound to spare in every Delve. *Trimmed Wick* (Survivor): your Delve lamp holds more oil. *Shard-Haggler* (Esoterica): a Rift Shard you buy with `!shard` sometimes comes with a second one.
+
+### The Covenant
+- **Ten new Covenant talents** for chat to vote in. *The Long Warning* gives everyone more time to `!seal` an effect before it lands, *The Shard-Market* and *Shared Lamps* share the new talents with everyone, and seven more bring the newer talents to the whole congregation: sealing Gates, money against Elites, bait, coffers, ultra-rares, and standing and fortune at the Onyx Fair.
+
+### Subscribers and members
+- **A greeting of your own.** Tier 3 subs, YouTube members at the top level and Legendary Tentacles can write the line that greets them when they arrive (`!greeting <your words>`), or pick one they like (`!greeting list`, `!greeting pick <n>`). `!greeting random` goes back to a new one each stream.
+
+### Live on any platform
+- Seasons, summoning circles, the Remembrance, treasure goblins, Galley Night and the forge now know the stream is on when Dave is live on YouTube too, not only on Twitch.
+- **Galley Night** sails on every live Galley Night again. It used to wait for nights when the Merchant from Leng was due.
+
+**Developers' notes:** each of these systems kept its own idea of "live", mostly from Twitch's stream triggers. They now also ask the one record that follows every platform. The galley was reading the Merchant's plan for the night instead of whether the stream was on.
+
+### The site
+- eldritzh.com now speaks only of the platforms Dave streams on, Twitch and YouTube: the pages, the Commands page, the patch notes and the Codex.
+
 ## Patch 0.34: Shortcuts in the Menu
 
 *2 December 2026.* The pages people look for most are now one step from the top of every page on eldritzh.com.
@@ -276,11 +298,11 @@
 
 ### Chat
 - **Every system speaks through the Herald.** The Pact Wheel, the Hourglass, Nemesis, Tsathoggua, the Rites, Wagers, the Summonings, Clipomania, the Goblins, duels, the Beings, the seasons and the rest now share the Herald's chat budget, like fishing and the Delve already did. Answers to your commands still come straight away; when chat is busy, game results fold into one line and progress moves to the on-stream popups.
-- **Only where we're live.** Announcements and other lines for everyone now go only to the platforms Dave is live on, so Kick or YouTube chat no longer gets lines from a stream that isn't there. Answers to your commands always come back to the platform you typed on.
+- **Only where we're live.** Announcements and other lines for everyone now go only to the platforms Dave is live on, so YouTube chat no longer gets lines from a stream that isn't there. Answers to your commands always come back to the platform you typed on.
 - **Sponsored streams.** On a stream made with a sponsor, other partners' lines and our own ad-like reminders (shop, codes, links) wait until it's over. Everything else, your commands, games and thanks, works as usual, and a charity we're raising for keeps going.
 - `!stabby`, `!execution` and the other counters count one moment once: after a count, the counter ignores the same word for a few seconds, so two people typing it for the same stab don't count it twice.
 - Counters like `!stabby` show only their newest count when several are used close together, not one stale number next to the new one.
-- The stream-start "Tonight" line now carries each announcement once. It used to repeat the Merchant and the Sunwait candle once for every platform, and again when YouTube or Kick went live a little after Twitch.
+- The stream-start "Tonight" line now carries each announcement once. It used to repeat the Merchant and the Sunwait candle once for every platform, and again when YouTube went live a little after Twitch.
 - `!litany` and other Codex commands (`!level`, `!codex`, `!talent` …) no longer go unanswered when you type them while chat is busy, and achievement progress no longer gets lost the same way. The same fix went into every other system, so a busy moment can't mix up two commands anywhere.
 - Outside sponsored streams, partner lines, charity and the timed messages work as before.
 
@@ -290,11 +312,11 @@ Until now only a dozen systems went through the Herald; the rest posted straight
 
 ### Ko-fi and the shop
 - **One donor, every account.** If you've linked your accounts with `!link`, you can `!claim` a Ko-fi or Fourthwall offering from any of them, not just the one whose name matches. A bare `!claim` binds every offering waiting under your names, so you don't need the code if you gave under your own name.
-- Write `kick:yourname`, `yt:yourname` or `discord:yourname` in your Ko-fi note to have it paid on that account straight away, if the Codex knows it. For Discord that's the account you tied with `/forge link`.
+- Write `yt:yourname` or `discord:yourname` in your Ko-fi note to have it paid on that account straight away, if the Codex knows it. For Discord that's the account you tied with `/forge link`.
 - Gifts on different linked accounts now count together towards your next Pact and Eldritch Pact, and the bonus for a first membership is once per person.
 - `!link status` shows your Discord (once you've used `/forge link`) and when your accounts carry Ko-fi or Fourthwall offerings.
 
-**Developers' notes:** Ko-fi and Fourthwall kept their own list of who is who, separate from the Codex's `!link`, and the forge kept a third one for Discord. A regular who tipped once from Twitch and once from Kick filled two separate Pact counters. Now all three live in the same record.
+**Developers' notes:** Ko-fi and Fourthwall kept their own list of who is who, separate from the Codex's `!link`, and the forge kept a third one for Discord. A regular who tipped once from Twitch and once from YouTube filled two separate Pact counters. Now all three live in the same record.
 
 ### The Delve
 - **Ropes are cheaper:** forging one takes 2 common materials instead of 4.
@@ -319,13 +341,13 @@ Until now only a dozen systems went through the Herald; the rest posted straight
 
 ## Patch 0.14: Tribute
 
-*26 November 2026.* Every gift to the stream now goes through one door: power-ups and KICKs finally count, every gift gets one thank-you instead of two, and money everywhere joins the fight.
+*26 November 2026.* Every gift to the stream now goes through one door: power-ups finally count, every gift gets one thank-you instead of two, and money everywhere joins the fight.
 
 ### Support
 - **Power-ups count.** Gigantify an Emote, Message Effects, On-screen Celebrations and the channel's own power-ups now pay like a cheer of the same bits: Madness, Pacts, Rift Shards and fishing bait.
-- **One thank-you per gift.** A cheer, sub, gift, Super Chat, member or Kick sub now gets a single line in chat that says thank you and what you earned, instead of a thank-you followed by a payout line. Anonymous cheers and gifts are thanked too.
+- **One thank-you per gift.** A cheer, sub, gift, Super Chat or member now gets a single line in chat that says thank you and what you earned, instead of a thank-you followed by a payout line. Anonymous cheers and gifts are thanked too.
 - **Ko-fi and the shop pay in full.** Ko-fi subscriptions, shop orders and commissions, and Fourthwall donations, gifts, orders and subscriptions now earn their Madness, Pacts and shards, like a Ko-fi tip always did. Claim them with `!claim` as before.
-- **Every gift joins the fight.** Super Chats, KICKs, Ko-fi and Fourthwall now drain Dave's Sanity, hurt the Stars, add glory to your cult and fill the Miskatonic's Wanted, the way bits and subs do. Cheers, subs and gifts reach all of these properly too.
+- **Every gift joins the fight.** Super Chats, Ko-fi and Fourthwall now drain Dave's Sanity, hurt the Stars, add glory to your cult and fill the Miskatonic's Wanted, the way bits and subs do. Cheers, subs and gifts reach all of these properly too.
 
 **Developers' notes:** Before this, cheers and subs reached the alerts and payouts but quietly never reached the Sanity meter, the Stars or your cult, and Ko-fi subscriptions and every Fourthwall event paid nothing at all. Now every gift passes one place on its way in, so it can't miss a system again, and a gift that arrives twice only counts once.
 
@@ -383,8 +405,7 @@ Until now only a dozen systems went through the Herald; the rest posted straight
 - **Pay in Madness:** some wares can be bought with Madness instead of tickets, `!fair trade <#> madness`.
 
 ### Support
-- **Wake a rift effect with bits, a tip, a Super Chat or KICKs.** Name it in your message (`Cheer500 !fx eye`, `fx eye` or `#eye`) and it comes through once the amount reaches its price, or cheer an effect's own number (666 bits wakes The Watching Eye). If the rift is busy, it waits its turn.
-- **KICKs count** like a tip: Madness, Pacts, Rift Shards and a strike on an Elite.
+- **Wake a rift effect with bits, a tip or a Super Chat.** Name it in your message (`Cheer500 !fx eye`, `fx eye` or `#eye`) and it comes through once the amount reaches its price, or cheer an effect's own number (666 bits wakes The Watching Eye). If the rift is busy, it waits its turn.
 - **A lure for every sub.** Subs, resubs and whoever receives a gifted sub get a fishing lure.
 - **Your clips pay.** Every clip posted in the clips channel pays its maker once it has been out for two days: 500 Madness and 50 XP, plus 5 Madness and 1 XP for every view (up to 500 views). Clipomania's monthly prizes stay as they are.
 
@@ -417,7 +438,7 @@ Until now only a dozen systems went through the Herald; the rest posted straight
 
 ### Beings
 - **The Gate.** Very rarely (about one Being in fifty, never twice in a stream) the rift doesn't tear, it *opens*. Yog-Sothoth's Gate lets 3 to 5 Beings through, one after another, and the last one is always an Elite. Banish them all and the Gate is sealed: everyone who helped gets 500 Madness and 2 Ichor. Let one escape and it collapses, and its backlash strikes one to three people who were chatting. A Ward takes the hit for you. Thanks to Ducky for the idea.
-- **Your support fights Elites.** Bits, subs, gift subs, YouTube members and Super Chats, Kick subs and gifts, and donations strike an Elite or Rare Elite on screen, harder the bigger they are. It counts as your blows, so you're paid with the other fighters when it falls.
+- **Your support fights Elites.** Bits, subs, gift subs, YouTube members and Super Chats, and donations strike an Elite or Rare Elite on screen, harder the bigger they are. It counts as your blows, so you're paid with the other fighters when it falls.
 - New achievements for sealing Gates, and a hidden one for being caught in the backlash.
 
 ### Coffers
@@ -472,7 +493,7 @@ Until now only a dozen systems went through the Herald; the rest posted straight
 - **The Onyx Fair of Inquanok.** For the first week of every month, the onyx city at the foot of Kadath opens its fair. Earn Onyx Tickets by turning up, being first, staying a while, supporting the stream, raids, a whole Litany and helping a Working. Spend them at the booth on flares, lanterns, the Veiled Priest calling your name or a night-gaunt over the stream: `!fair buy <prize>`, or on the new Fair page here. One prize plays at a time and your tickets only come off when it plays. And let the Veiled Priest read your fortune: two questions, and your answers choose a boon for a while (`!fortune`). Tickets keep from one fair to the next.
 - **The Onyx Fair in Discord.** `/fair` shows your tickets, `/fair booth` the prizes, `/fair buy` sets one off on stream and `/fair fortune` asks the Veiled Priest. Discord hears when the fair opens, on its last day and when it leaves, and the whole server hears about every ultra-rare and every new angler rank. `/fish train` is there too.
 - **Members of eldritzh.com at the Fair.** One more Onyx Ticket each time you turn up, the booth opens a day early for you, and a prize of your own: *A Lantern in Your Name*, a great lantern that rises over the stream with your name on it. Everything else at the fair stays open to everyone. Link your Discord to the forge (`/forge link`) so the stream knows you're a member.
-- **Link your account any time.** `!forge CODE` in Twitch chat now works whenever you like, not only while the stream runs. Kick and YouTube still work while Eldritzh is around. Already linked in Discord? The members' page code also works there: `/forge site CODE`.
+- **Link your account any time.** `!forge CODE` in Twitch chat now works whenever you like, not only while the stream runs. YouTube still works while Eldritzh is around. Already linked in Discord? The members' page code also works there: `/forge site CODE`.
 - **A bar across the top of eldritzh.com** shows what's on: the season or omen, the Onyx Fair (a violet onyx mark and little flares), Happy Hour (gold coins) and the Stars Are Right (a star) while they run, plus banners when a stream is for a charity or brought by a sponsor.
 - **Winners & Special Events**, a new page: what runs now and what's coming, how each event works, and who won lately: giveaways, fishing derbies, Clipomania, the Remembrance, the crowns, the first finders of the ultra-rares and the Old Ones that fell.
 - **The hype-train countdown.** The Workings board on stream counts down to when a hype train can start again, and blows a horn when the gate opens.

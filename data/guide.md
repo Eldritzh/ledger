@@ -3,7 +3,7 @@
 This file explains the stream's systems on eldritzh.com. Each `##` heading below matches a section on the commands page (emoji and punctuation don't matter) and shows there as **What is this?**. Headings that start with `Page:` are the intro of a whole page. Edit freely: the site follows on the next push. Anything between `<!-- MOD START -->` and `<!-- MOD END -->` is staff-only and never goes public.
 
 ## Page: commands
-Everything you can type in chat, on Twitch, YouTube and Kick. Your currencies and progress are shared across all three once you `!link` your accounts. Open **What is this?** under any section for how that part of the stream works.
+Everything you can type in chat, on Twitch and YouTube. Your currencies and progress are shared across both once you `!link` your accounts. Open **What is this?** under any section for how that part of the stream works.
 
 ## Page: story
 The Eldritch Ledger is the congregation's shared story. Every page is sealed until the whole chat reaches its goal together: check-ins, banished Beings, Madness fed to Tsathoggua, chants, even Dave's deaths. Some pages want several things at once, some must be earned in a single night, some only open on a Moon Night, during the Sunwait or after midnight, and a few wait for an earlier page or a vote of the congregation. Nothing here is bought; it is written by everyone playing along. Type `!story goals` in chat to see which pages are closest.
@@ -24,7 +24,7 @@ The stream's paid partners. Their links and codes support the channel, and their
 Sometimes the stream raises money for a cause instead of for itself. The card at the top shows how far we are; the button takes you to the cause's own page, so your gift goes straight to them. `!charity` in chat says the same. Below are the causes we raised for before, with what the congregation gave. Only totals are shown here, never who gave.
 
 ## Page: sounds
-Sounds you can play on stream by typing their name in chat, like `!steven`. Each sound has its own price, cooldown and audience: some are for everyone, some for subscribers and members, some for the special folks (others can still unlock those for a Pact). Cheering bits, a Super Chat or KICKs with `!name` in the message plays it too, and happy hour makes Madness prices cheaper. One sound plays at a time.
+Sounds you can play on stream by typing their name in chat, like `!steven`. Each sound has its own price, cooldown and audience: some are for everyone, some for subscribers and members, some for the special folks (others can still unlock those for a Pact). Cheering bits or a Super Chat with `!name` in the message plays it too, and happy hour makes Madness prices cheaper. One sound plays at a time.
 
 ## Page: bestiary
 Everything that lives in the dark beneath the stream. **Beings** break through onto the stream itself: type a Being's name in chat to banish it for Madness and Ichor. **The families** are what you meet when you `!descend`, raid or `!delve`: every enemy, the depth it lurks at, the lord at the bottom and the materials it drops for the Gibbering Forge. **Legendary horrors** turn up rarely in the deep and the abyss, or as raid bosses. How the Delve, Descend and raids play: [Into the Deep](/pages/the-deep).
@@ -54,7 +54,7 @@ The Onyx Fair of Inquanok comes to town the first week of every month. Turning u
 What's new on the stream, in Discord and on this site. Newest first.
 
 ## Your Ledger
-Your account on the stream. You earn **Madness** by chatting, checking in, banishing Beings and playing the games; it is the everyday currency. **Pacts** are rarer and buy the big things (wheel spins, boons, unlocks). **Eldritch Pacts** are the rarest: five Pacts bind into one with `!ascend`. Your first message each stream checks you in automatically. `!link` joins your Twitch, Kick and YouTube accounts into one ledger, and `!forge` links Discord for crafting, Discord XP and your Discord rank. **Coffers** (a Bundle of Wrack, a Sunken Coffer, the rare Reliquary of Leng) are sealed loot from level-ups and derbies: `!coffer` shows yours, `!coffer open` breaks one open.
+Your account on the stream. You earn **Madness** by chatting, checking in, banishing Beings and playing the games; it is the everyday currency. **Pacts** are rarer and buy the big things (wheel spins, boons, unlocks). **Eldritch Pacts** are the rarest: five Pacts bind into one with `!ascend`. Your first message each stream checks you in automatically. `!link` joins your Twitch and YouTube accounts into one ledger, and `!forge` links Discord for crafting, Discord XP and your Discord rank. **Coffers** (a Bundle of Wrack, a Sunken Coffer, the rare Reliquary of Leng) are sealed loot from level-ups and derbies: `!coffer` shows yours, `!coffer open` breaks one open.
 
 ## Games of Madness
 Ways to risk Madness for more. `!tempt` is a straight gamble. `!rite` challenges another viewer to a duel: both stake the same amount and the winner takes it. `!descend` sends you alone into the dark against a random enemy; deeper is deadlier and pays more. A **boon** (1 Pact) gives you an edge in a duel or descent, and now and then fate hands someone a legendary weapon. Raids (`!oath`) are the whole chat against one horror together.

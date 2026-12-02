@@ -13,7 +13,7 @@ All of it runs on the same things: **Madness** you stake, **Pacts** for boons, a
 | **The Stars Are Right** | the whole chat | about fifteen minutes | nothing | Madness, Ichor, Eldritch Pacts and Wards |
 | **The Wanted** | the whole chat | a bounty filled over time, then one hunt | what you put on the bounty | XP, Madness, spoils, a Ward |
 
-Everything here works in stream chat on Twitch, YouTube and Kick. The Delve and Descend also work in the Discord **#descent** channel, even while the stream is offline: it's the same run and the same satchel.
+Everything here works in stream chat on Twitch and YouTube. The Delve and Descend also work in the Discord **#descent** channel, even while the stream is offline: it's the same run and the same satchel.
 
 ## The Delve
 A run into the dark that lasts. Start with a stake, then **push** deeper five depths at a time and **surface** before the dark gets you. Each push is three rooms. The deeper you are, the harder the fights and the richer the chests.
