@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:02:27Z",
+  "updated": "2026-12-02T20:18:43Z",
   "partners": [
     {
       "id": "g-portal",
@@ -16,6 +16,26 @@
       "commands": [
         "!gportal",
         "!g-portal"
+      ],
+      "banner": "",
+      "circles": []
+    },
+    {
+      "id": "wehype---copy",
+      "name": "Wehype",
+      "label": "Affiliate",
+      "type": "ad",
+      "rank": 1,
+      "start": "",
+      "end": "",
+      "blurb": "Buy games and DLCs at great prices while supporting the stream!",
+      "link": "https://wehype.app/eldritzh/store",
+      "logo": "logos/wehype---copy-01e2609d.png",
+      "codes": [],
+      "commands": [
+        "!wehype",
+        "!store",
+        "!games"
       ],
       "banner": "",
       "circles": []
