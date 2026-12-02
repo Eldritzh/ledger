@@ -2,6 +2,17 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.22: The Keeper Signs
+
+*2 December 2026.* Eldritzh now plays by the same ledger as everyone else.
+
+### Arrivals
+- Eldritzh still never takes first, second or third, so those places stay yours.
+- His own check-in is kept quietly: no arrival line in chat for him.
+
+### Everything else
+- Eldritzh now earns and counts like any viewer: chat Madness, achievements, the Esoteric Order, pool shares, Clipomania, the forge and the Ledger's boards.
+
 ## Patch 0.21: Open Doors
 
 *2 December 2026.* The phone menu opens again, and the Onyx Fair and the patch notes reach Discord and the site properly.
