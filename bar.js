@@ -48,6 +48,7 @@
    drawer the three pages sit as a short indented list right under "The Ledger". Labels and addresses come from
    data/nav.json (the same as the page row). data-eldr-ledger-menu="0" turns it off; data-eldr-ledger-menu=
    "partners,charity,investigator,fishing" picks other pages (any page id in nav.json, in that order).
+   1.5.1 (2 Dec): the arrow sits inside the link, on the same line as "The Ledger" (it wrapped under it on eldritzh.com).
    ===================================================================================== */
 (function () {
   'use strict';
@@ -55,7 +56,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.5.0';
+  var VERSION = '1.5.1';
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788';
@@ -466,7 +467,7 @@
     hub: { label: 'The Ledger', url: '/pages/ledger', text: '' }
   };
   var LM_MARK = { partners: '✦', charity: '♥', investigator: '⚲' };
-  var lmNav = null, lmPop = null, lmFor = null, lmCloseT = null, lmLoading = false;
+  var lmNav = null, lmPop = null, lmFor = null, lmCloseT = null, lmLoading = false, lmAt = 0;
   function lmPages() {
     var opt = String(OPT('ledger-menu', '1'));
     var want = (opt === '1' ? 'partners,charity,investigator' : opt).toLowerCase().split(',')
@@ -485,7 +486,8 @@
     if (document.getElementById('eldr-lm-style')) return;
     var st = document.createElement('style'); st.id = 'eldr-lm-style';
     st.textContent = [
-      '.eldr-lm-caret{all:initial;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;margin-left:2px;vertical-align:middle;cursor:pointer;border-radius:4px;color:' + GREEN + ';transition:transform .2s ease,background .2s ease}',
+      'a.eldr-lm-host{white-space:nowrap !important;display:inline-flex !important;align-items:center !important;flex-direction:row !important}',
+      '.eldr-lm-caret{all:initial;display:inline-flex;align-items:center;justify-content:center;flex:none;width:16px;height:16px;margin-left:6px;vertical-align:middle;cursor:pointer;border-radius:4px;color:' + GREEN + ';transition:transform .2s ease,background .2s ease}',
       '.eldr-lm-caret:hover,.eldr-lm-caret:focus-visible{background:rgba(82,183,136,.12);outline:none}',
       '.eldr-lm-caret svg{width:10px;height:10px;display:block;filter:drop-shadow(0 0 4px rgba(82,183,136,.6))}',
       '.eldr-lm-caret[aria-expanded="true"]{transform:rotate(180deg)}',
@@ -542,6 +544,7 @@
   function lmOpen(entry) {
     clearTimeout(lmCloseT);
     if (!lmPop || !lmPop.isConnected) { lmPop = lmBuildPop(); document.body.appendChild(lmPop); }
+    if (!lmPop.classList.contains('eldr-lm-open') || lmFor !== entry) lmAt = Date.now();
     if (lmFor && lmFor !== entry) lmFor.caret.setAttribute('aria-expanded', 'false');
     lmFor = entry;
     entry.caret.setAttribute('aria-expanded', 'true');
@@ -571,21 +574,18 @@
       else after.parentNode.insertBefore(sub, after.nextSibling);
       return;
     }
-    var caret = el('button', { class: 'eldr-lm-caret', type: 'button', 'aria-haspopup': 'true', 'aria-expanded': 'false', 'aria-controls': 'eldr-lm',
+    var caret = el('span', { class: 'eldr-lm-caret', role: 'button', tabindex: '0', 'aria-haspopup': 'true', 'aria-expanded': 'false', 'aria-controls': 'eldr-lm',
       'aria-label': 'More Ledger pages', title: 'More Ledger pages' });
     caret.innerHTML = '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.2 5 6.8 8.5 3.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
     var entry = { link: a, caret: caret };
-    caret.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); if (lmFor === entry && lmPop && lmPop.classList.contains('eldr-lm-open')) lmClose(); else { lmOpen(entry); var f = lmPop.querySelector('a'); if (f && e.detail === 0) f.focus(); } });
-    caret.addEventListener('keydown', function (e) { if (e.key === 'ArrowDown') { e.preventDefault(); lmOpen(entry); var f = lmPop.querySelector('a'); if (f) f.focus(); } else if (e.key === 'Escape') lmClose(); });
+    caret.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); if (lmFor === entry && lmPop && lmPop.classList.contains('eldr-lm-open')) { if (Date.now() - lmAt > 600) lmClose(); } else { lmOpen(entry); var f = lmPop.querySelector('a'); if (f && e.detail === 0) f.focus(); } });
+    caret.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowDown') { e.stopPropagation(); e.preventDefault(); lmOpen(entry); var f = lmPop.querySelector('a'); if (f) f.focus(); } else if (e.key === 'Escape') lmClose(); });
     // hover opens it on a mouse, not on touch (a tap on the link should just go to the Ledger)
     var hover = function (e) { if (e.pointerType && e.pointerType !== 'mouse') return; lmOpen(entry); };
     [a, caret].forEach(function (n) { n.addEventListener('pointerenter', hover); n.addEventListener('pointerleave', function (e) { if (!e.pointerType || e.pointerType === 'mouse') lmLater(); }); });
-    a.insertAdjacentElement('afterend', caret);
-    // a menu that spaces its links with a flex gap would push the arrow away from "The Ledger": pull it back in
-    try {
-      var pcs = getComputedStyle(caret.parentNode), gap = parseFloat(pcs.columnGap || pcs.gap) || 0;
-      if (/flex|grid/.test(pcs.display) && gap > 4) caret.style.setProperty('margin-left', (2 - gap) + 'px', 'important');
-    } catch (e) {}
+    // 1.5.1: the arrow sits inside the link, on the same line as its text (a sibling could wrap under it in the shop's menu)
+    a.classList.add('eldr-lm-host');
+    a.appendChild(caret);
   }
   function markLedgerMenu() {
     if (OPT('ledger-menu', '1') === '0') return;
