@@ -2,6 +2,14 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.32: The Inner Circle
+
+*2 December 2026.* Higher-tier subscribers and members are greeted when they arrive, and they join the viewer queue free again.
+
+### Subscribers and members
+- **A greeting of your own:** Tier 2 and Tier 3 subs on Twitch, YouTube members at level 2 and up, and eldritzh.com VIP and Legendary Tentacles are greeted when they first speak each stream, at the front of their arrival line. The top tier can also come in with a sound of their own: ask Dave for yours.
+- **The viewer queue is free** for Twitch Tier 2 and 3 subs, YouTube members at level 2 and up, and eldritzh.com VIP and Legendary Tentacles. Everyone else pays as before.
+
 ## Patch 0.31: Four Keys
 
 *2 December 2026.* Four new keys, each opening one door in a place that had none.

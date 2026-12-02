@@ -339,7 +339,7 @@ Some sounds are cheaper (or free) for subs, members and the special folk. Happy 
 ## 🎟 Queue & Giveaways
 | Command | What it does |
 |---|---|
-| `!join` | Join the viewer queue (Madness). `!join pact` pays with a Pact |
+| `!join` | Join the viewer queue (Madness). `!join pact` pays with a Pact. Free for Tier 2 and 3 subs, YouTube members from level 2 and eldritzh.com VIP and Legendary Tentacles |
 | `!leave` | Leave the queue (you get refunded) |
 | `!spot` | Your place in the queue |
 | `!ticket` | Enter the giveaway (`!ticket 5`, `!ticket max` or `!ticket pact`) |
