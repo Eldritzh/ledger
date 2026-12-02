@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.22.0';   // 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.22.1';   // 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -141,6 +141,8 @@
     '.eldr-site p.pn-dev{margin:12px 0 16px;padding:10px 14px;border-left:2px solid var(--teal);background:rgba(47,179,168,.07);border-radius:0 6px 6px 0;color:#9fd8d0}',
     '.eldr-site p.pn-dev strong,.eldr-site p.pn-dev b{color:var(--teal)}',
     '.eldr-site .eldr-note{margin:14px 0 4px;padding:12px 14px;border-left:2px solid var(--green);background:rgba(82,183,136,.06);border-radius:0 6px 6px 0;font-size:14px}',
+    '.eldr-site .eldr-note.eldr-ask{border:1px solid rgba(82,183,136,.6);border-radius:6px;background:rgba(82,183,136,.12);color:var(--green);font-weight:600;letter-spacing:.04em}',
+    '.eldr-site .eldr-note.eldr-ask a{color:var(--green);text-decoration:underline}',
     '.eldr-site .eldr-muted{color:var(--muted)}',
     '.eldr-site .eldr-small{font-size:13px}',
     '.eldr-site .eldr-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 28px}',
@@ -914,7 +916,7 @@
           el('span', { text: 'We’re raising for ' + causes.map(function (c) { return c.name; }).join(' and ') + '. ' }),
           cp ? el('a', { href: cp, text: 'See how far we are →' }) : el('span', { class: 'eldr-muted', html: 'Type <code>!charity</code> in chat.' })]));
       }
-      var inquiry = el('p', { class: 'eldr-note eldr-small', style: { textAlign: 'center', marginTop: '24px' } }, [
+      var inquiry = el('p', { class: 'eldr-note eldr-small eldr-ask', style: { textAlign: 'center', marginTop: '24px' } }, [
         'Want to be seen here? Contact Eldritzh at ', el('a', { href: 'mailto:dave@eldritzh.com', text: 'dave@eldritzh.com' }),
         ' or ', discordLink(ctx, 'on Discord'), '.']);
       if (!list.length) { out.push(empty('No patrons have signed the Ledger yet.'), inquiry); return out.concat(foot(d.updated)); }
@@ -2812,11 +2814,13 @@
         'Staying: ' + num(e.stay || 1) + ' after ' + num(e.stayMins || 30) + ' minutes of chatting.',
         'Supporting: a ticket for every ' + num(e.bitsPer || 500) + ' bits, sub or gifted sub (at most ' + num(e.supCap || 10) + ' a stream). A raid: ' + num(e.raid || 3) + '.',
         'A whole Litany: ' + num(e.litany || 1) + '. Helping a Working: ' + num(e.working || 1) + '.',
+        'Off stream too, while the fair is in town: ' + num(e.discordDaily || 1) + ' a day for chatting in the ' + (discordUrl(ctx) ? '<a href="' + esc(discordUrl(ctx)) + '" target="_blank" rel="noopener">Discord</a>' : 'Discord') + ', and ' + num(e.siteDaily || 1) + ' a day for signing in here (the members\u2019 page or this one). Your linked accounts count as one.',
         (e.memberTurnUp || e.memberEarlyDays) ? '<a href="/supporters">Members of eldritzh.com</a>: ' + [e.memberTurnUp ? num(e.memberTurnUp) + ' more for turning up' : '',
           e.memberEarlyDays ? 'the booth opens ' + (e.memberEarlyDays === 1 ? 'a day' : num(e.memberEarlyDays) + ' days') + ' early' : '',
           prizes.some(function (z) { return z.members; }) ? 'a prize of their own' : ''].filter(Boolean).join(', ') + '.' : '',
         'Tickets keep from one fair to the next. <code>!fair</code> shows yours, <code>!fair buy &lt;prize&gt;</code> buys in chat, <code>!fair wares</code> and <code>!fair trade &lt;#&gt;</code> deal with the Merchant, <code>!fortune</code> asks the Priest.',
-        'Hold an <strong>Onyx Key</strong> (behind doors that weren\u2019t there, on the galleys of Celephaïs)? <code>!fair key</code> opens the booth for you before the fair, or buys a second fortune during it.'
+        'In the Discord: <code>/fair tickets</code>, <code>/fair booth</code>, <code>/fair buy</code>, <code>/fair fortune</code> (while live), <code>/fair wares</code> and <code>/fair trade</code> (Onyx Tickets, or Madness where a ware has a price). The fair\u2019s board in #gibbering-forge shows the booth and today\u2019s stall. Link your Discord first: <code>/forge link</code>.',
+        'Hold an <strong>Onyx Key</strong> (behind doors that weren\u2019t there, on the galleys of Celephaïs, in great dreams of Serannian, or on the Merchant\u2019s shelf for Friends of Inquanok)? <code>!fair key</code> opens the booth for you before the fair, or buys a second fortune during it.'
       ].filter(Boolean).map(function (h) { return el('li', { html: h }); }))]));
 
       var root = el('div');
@@ -2906,7 +2910,8 @@
       }
       // 20 Nov: the Merchant from Leng's stall: today's wares (fair.json, or the fresher list from /web/fair/me when signed in)
       var GROUP_NAME = { fishing: 'Fishing', delve: 'Delve', relic: 'Relics', shard: 'Rift Shards', pact: 'Pacts', shelf: 'Rare goods' };
-      var FAIR_ONLY = { onyx: 1 };   // 20 Nov: wares nobody else sells (the Onyx Lure)
+      // wares nobody else sells: the Onyx Lure (20 Nov), the shelf's own (25 Nov), and 2 Dec's stall and shelf goods
+      var FAIR_ONLY = { onyx: 1, glow: 1, lampoil: 1, whetstone: 1, pnakotic: 1, folio: 1, balm: 1, quill: 1, gaunt: 1, memory: 1, onyxshard: 1 };
       function stall() {
         var wares = signedIn() && st.fair.stall && st.fair.stall.length ? st.fair.stall : (d.stall || []);
         if (!wares.length) return null;
@@ -2934,7 +2939,7 @@
             bm ? el('div', { class: 'eldr-row', style: { gap: '8px', justifyContent: 'flex-start' } }, [b, bm]) : b]));
         });
         return el('section', { class: 'eldr-card' }, [el('h2', { text: 'The Merchant from Leng\u2019s stall' }),
-          el('p', { class: 'eldr-small eldr-muted', text: 'He lays out a different rug every day of the fair (at midnight): bait, Delve tools, relics, shards and Pacts, and now and then something rarer. Paid in Onyx Tickets, straight into your satchel or your purse. Look out for the Onyx Lure: carved in Inquanok and sold nowhere else, it fishes the abyss, lasts 20 casts and draws rarer fish in every water.'
+          el('p', { class: 'eldr-small eldr-muted', text: 'He lays out a different rug every day of the fair (at midnight): bait, Delve tools, relics, shards and Pacts, and now and then something rarer. Paid in Onyx Tickets, straight into your satchel or your purse. Some of it is sold nowhere else (marked Only at the fair): on the rug the Onyx Lure (the abyss, 20 casts, rarer fish), Inquanok Glow-Worms (finer fish), Onyx Lamp-Oil (the lantern to the brim) and the Onyx Whetstone (mends all your Delve gear); on the shelf the Pnakotic Fragments and Folios, the Inquanok Balm, the Shantak Quill, the Night-Gaunt Waystone (die in the Delve and keep it all), the Kadath Memory-Stone (keep a death\u2019s XP) and the Onyx-Sealed Rift Shard.'
             + (per ? ' Everyone shares his stock; each of us trades with him at most ' + per + ' times a day' + (signedIn() ? ' (you: ' + traded + ').' : '.') : '')
             + (wares.some(function (w) { return w.group === 'shelf'; }) ? ' The rare goods change every six hours' + (d.shelfTurns || (signedIn() && st.fair.shelfTurns) ? ' (next in ' + (signedIn() && st.fair.shelfTurns || d.shelfTurns) + ')' : '') + '; each of us takes one of each.' : '')
             + (wares.some(function (w) { return w.madness; }) ? ' Some can be paid in Madness instead: the Madness button here, /fair trade in Discord, or !fair trade <#> madness in chat.' : '') }), grid]);
