@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.21.2';   // 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.22.0';   // 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -1537,9 +1537,13 @@
     top.push(riftMine(ctx, api));
     return Promise.all([fetch(api.replace(/\/+$/, '') + '/web/rift', { cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.json(); }), fxP])
       .then(function (res) {
-        var d = res[0], fx = res[1] || {}, dormant = {};
+        var d = res[0], fx = res[1] || {}, dormant = {}, games = {};
         if (!d || !d.ok) throw new Error('no data');
-        (fx.effects || []).forEach(function (e) { if (e.off || fx.enabled === false) dormant[e.id] = true; });
+        (fx.effects || []).forEach(function (e) {
+          if (e.off || fx.enabled === false) dormant[e.id] = 'dormant';
+          else if (e.games && e.here === false) dormant[e.id] = 'not in this game';   // 2 Dec: effects by game
+          if (e.games && e.games.length) games[e.id] = e.games;
+        });
         var out = top.slice(), st = ctx.state;
         if (d.sealed && d.sealed.total) {
           out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: 'Still sealed' }),
@@ -1563,7 +1567,8 @@
           var tb = el('tbody');
           rows.forEach(function (e) {
             var tr = el('tr', null, [
-              el('td', { 'data-l': 'Shard' }, [el('strong', { text: e.label }), dormant[e.id] ? offTag('dormant') : null, el('div', { class: 'eldr-muted eldr-small' }, el('code', { text: '!fx ' + e.id }))]),
+              el('td', { 'data-l': 'Shard' }, [el('strong', { text: e.label }), dormant[e.id] ? offTag(dormant[e.id]) : null, el('div', { class: 'eldr-muted eldr-small' }, el('code', { text: '!fx ' + e.id })),
+                games[e.id] ? el('div', { class: 'eldr-muted eldr-small', text: 'Only in ' + games[e.id].join(' and ') }) : null]),
               el('td', { 'data-l': 'Tier' }, [e.tier === 'eldritch' ? 'Eldritch' : 'Pact', e.drawable ? null : el('div', { class: 'eldr-small eldr-muted', text: 'not drawn' })]),
               el('td', { 'data-l': 'Held', text: num(e.held) }),
               el('td', { 'data-l': 'Holders', text: (e.holders || []).map(function (h) { return h.name + (h.qty > 1 ? ' ×' + h.qty : ''); }).join(', ') || '—' })]);

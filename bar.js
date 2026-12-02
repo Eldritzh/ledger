@@ -35,6 +35,13 @@
    Instagram, X and Facebook by hand (!web live tiktok on) or following the stream (web_liveWith). Twitch is left to
    the shop's own live badge; data-eldr-live-twitch="1" tags it too. data-eldr-live="0" turns the tags off.
    Try it: ?eldrlive=youtube,tiktok on any page address shows those as live.
+   1.4.0 (2 Dec): the live panel. While the stream is live anywhere (Twitch, YouTube or Kick; the hand-set ones only
+   add buttons), a wide gold-on-black panel sits under the bar: what is being played, how long it has run, and a button
+   for every platform live right now (Kick kept), the stream's title, and Chat commands (/pages/commands;
+   data-eldr-live-commands="<link>" or "0"). The Twitch player is open from the start on wider screens (muted; phones
+   get it on a tap; data-eldr-live-player="click" = always on a tap). × hides it until the next stream. Each button goes to the shop's own social link for that
+   platform, else data/live.json "urls", else the channel. data-eldr-live-panel="0" turns the panel off,
+   data-eldr-live-player="0" drops "Watch here". ?eldrlive=twitch,kick shows it with those live (and a game).
    ===================================================================================== */
 (function () {
   'use strict';
@@ -42,7 +49,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.3.0';
+  var VERSION = '1.4.0';
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788';
@@ -489,7 +496,125 @@
       if (data.live.hasOwnProperty(k) && t > 0 && now - t < max) out[k] = t;
     }
     liveNow = out;
+    liveData = forced ? { game: 'Hunt: Showdown 1896', title: 'Into the bayou with the Tentacle Union' } : (data || {});
     markLive();
+    livePanel();
+  }
+
+  // 1.4.0: the live panel
+  var liveData = {}, panel = null, panelSig = '', playerOpen = null;   // null = as data-eldr-live-player says (open from the start)
+  var CHANNEL = { twitch: 'https://www.twitch.tv/eldritzh', youtube: 'https://www.youtube.com/@eldritzh/live', kick: 'https://kick.com/eldritzh' };
+  var PNAME = { twitch: 'Twitch', youtube: 'YouTube', kick: 'Kick', tiktok: 'TikTok', instagram: 'Instagram', x: 'X', facebook: 'Facebook' };
+  function platUrl(id) {
+    var links = document.querySelectorAll('a[href]');
+    for (var i = 0; i < links.length; i++) {
+      if ((panel && panel.contains(links[i])) || (root && root.contains(links[i]))) continue;
+      var pl = platOf(links[i]); if (pl && pl.id === id) return links[i].href;
+    }
+    return safeUrl((liveData.urls || {})[id]) || CHANNEL[id] || '';
+  }
+  function since(t) {
+    var m = Math.max(0, Math.floor((Date.now() / 1000 - t) / 60)), h = Math.floor(m / 60);
+    return h ? h + 'h ' + (m % 60) + 'm' : m + 'm';
+  }
+  function panelStyles() {
+    if (document.getElementById('eldr-lp-style')) return;
+    var st = document.createElement('style'); st.id = 'eldr-lp-style';
+    st.textContent = [
+      '.eldr-lp{all:initial;display:block;box-sizing:border-box;position:relative;z-index:1;margin:10px auto 14px;max-width:1180px;width:calc(100% - 24px);',
+      '  font:400 14px/1.45 Montserrat,system-ui,sans-serif;color:#e8e2cf;border:1px solid rgba(212,175,55,.55);border-radius:14px;overflow:hidden;',
+      '  background:radial-gradient(120% 160% at 0% 0%,rgba(82,183,136,.16),transparent 55%),radial-gradient(90% 140% at 100% 100%,rgba(212,175,55,.14),transparent 60%),#0a0c0e;',
+      '  box-shadow:0 0 0 1px rgba(0,0,0,.6),0 10px 34px rgba(0,0,0,.55),0 0 28px rgba(212,175,55,.16)}',
+      '.eldr-lp *{box-sizing:border-box}',
+      '.eldr-lp-in{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;padding:16px 20px}',
+      '.eldr-lp-eye{flex:0 0 auto;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(212,175,55,.6);',
+      '  background:radial-gradient(circle,#1b1a12 0%,#0a0c0e 70%);box-shadow:0 0 18px rgba(212,175,55,.28) inset}',
+      '.eldr-lp-eye i{display:block;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle,#ff4d4d 0 28%,#7a0f0f 30% 60%,transparent 62%)}',
+      '.eldr-lp-txt{flex:1 1 260px;min-width:0}',
+      '.eldr-lp-tag{display:inline-flex;align-items:center;gap:6px;font:700 10.5px/1 Montserrat,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff5a5a}',
+      '.eldr-lp-tag b{display:block;width:7px;height:7px;border-radius:50%;background:#ff3b3b;box-shadow:0 0 8px #ff3b3b}',
+      '.eldr-lp-h{display:block;margin:5px 0 3px;font:700 clamp(19px,2.6vw,27px)/1.15 Cinzel,serif;letter-spacing:.05em;color:#D4AF37;text-shadow:0 0 16px rgba(212,175,55,.35)}',
+      '.eldr-lp-sub{display:block;color:#b9b29c;font-size:13.5px}',
+      '.eldr-lp-title{display:block;margin:0 0 3px;color:#e8e2cf;font-size:14.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
+      '.eldr-lp-sub strong{color:#f0ead6;font-weight:600}',
+      '.eldr-lp-go{display:flex;flex-wrap:wrap;gap:8px;align-items:center}',
+      '.eldr-lp-btn{all:initial;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:9px;font:700 13px/1 Montserrat,system-ui,sans-serif;',
+      '  letter-spacing:.03em;background:var(--c);color:var(--ink);box-shadow:0 0 0 1px rgba(0,0,0,.35),0 4px 14px var(--a);transition:transform .15s,box-shadow .15s;white-space:nowrap}',
+      '.eldr-lp-btn:hover,.eldr-lp-btn:focus-visible{transform:translateY(-1px);box-shadow:0 0 0 2px #D4AF37,0 6px 18px var(--a);outline:none}',
+      '.eldr-lp-btn i{display:block;width:6px;height:6px;border-radius:50%;background:var(--ink)}',
+      '.eldr-lp-here{all:initial;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;padding:8px 13px;border-radius:9px;border:1px solid rgba(212,175,55,.6);',
+      '  color:#D4AF37;font:600 12.5px/1 Montserrat,system-ui,sans-serif;letter-spacing:.04em}',
+      '.eldr-lp-here:hover,.eldr-lp-here:focus-visible{background:rgba(212,175,55,.12);outline:none}',
+      '.eldr-lp-x{all:initial;cursor:pointer;position:absolute;top:6px;right:9px;color:#8b8573;font:400 20px/1 Montserrat,system-ui,sans-serif;padding:2px 5px}',
+      '.eldr-lp-x:hover,.eldr-lp-x:focus-visible{color:#D4AF37;outline:none}',
+      '.eldr-lp-player{display:block;border-top:1px solid rgba(212,175,55,.3);background:#000}',
+      '.eldr-lp-player iframe{display:block;width:100%;aspect-ratio:16/9;max-height:62vh;border:0}',
+      '@keyframes eldr-lp-dot{0%,100%{opacity:1}50%{opacity:.25}}',
+      '@keyframes eldr-lp-eye{0%,100%{transform:scale(1)}50%{transform:scale(.82)}}',
+      '@media (prefers-reduced-motion:no-preference){.eldr-lp-tag b{animation:eldr-lp-dot 1.2s ease-in-out infinite}.eldr-lp-eye i{animation:eldr-lp-eye 3.2s ease-in-out infinite}}',
+      '@media (max-width:640px){.eldr-lp-in{padding:14px 14px 15px;gap:10px 14px}.eldr-lp-eye{width:42px;height:42px}.eldr-lp-go{width:100%}.eldr-lp-btn{flex:1 1 auto;justify-content:center}}'
+    ].join('\n');
+    document.head.appendChild(st);
+  }
+  function livePanel() {
+    var main = ['twitch', 'youtube', 'kick'].filter(function (k) { return liveNow[k]; });
+    var start = main.length ? Math.min.apply(null, main.map(function (k) { return liveNow[k]; })) : 0;
+    var hidden = start && store('eldr_lp_hide') === String(start);
+    if (OPT('live-panel', '1') === '0' || !main.length || hidden) {
+      if (panel && panel.parentNode) panel.parentNode.removeChild(panel);
+      panel = null; panelSig = ''; playerOpen = null; return;
+    }
+    var plats = LIVE_PLATS.filter(function (p) { return liveNow[p.id]; });
+    var twitchHere = liveNow.twitch && OPT('live-player', '1') !== '0';
+    if (playerOpen === null) playerOpen = !!twitchHere && OPT('live-player', '1') !== 'click' && window.innerWidth >= 700;   // phones: on a tap
+    var sig = plats.map(function (p) { return p.id; }).join(',') + '|' + (liveData.game || '') + '|' + (liveData.title || '') + '|' + since(start) + '|' + playerOpen;
+    if (panel && panel.isConnected && sig === panelSig) return;
+    panelSig = sig;
+    panelStyles();
+    var game = String(liveData.game || '').trim();
+    var btns = plats.map(function (p) {
+      var u = platUrl(p.id); if (!u) return null;
+      return el('a', { class: 'eldr-lp-btn', href: u, target: '_blank', rel: 'noopener', style: { '--c': p.c, '--ink': p.ink, '--a': hexA(p.c, 0.35) } },
+        [el('i'), 'Watch on ' + (PNAME[p.id] || p.id)]);
+    });
+    var player = null;
+    if (playerOpen && twitchHere) {
+      var ch = (platUrl('twitch').match(/twitch\.tv\/([A-Za-z0-9_]+)/) || [])[1] || 'eldritzh';
+      player = el('div', { class: 'eldr-lp-player' }, el('iframe', { src: 'https://player.twitch.tv/?channel=' + encodeURIComponent(ch) + '&parent=' + encodeURIComponent(location.hostname) + '&muted=true',
+        allowfullscreen: true, title: 'Eldritzh on Twitch', loading: 'lazy' }));
+    }
+    var box = el('section', { class: 'eldr-lp', id: 'eldr-lp', 'aria-label': 'Eldritzh is live' }, [
+      el('div', { class: 'eldr-lp-in' }, [
+        el('div', { class: 'eldr-lp-eye', 'aria-hidden': 'true' }, el('i')),
+        el('div', { class: 'eldr-lp-txt' }, [
+          el('span', { class: 'eldr-lp-tag' }, [el('b'), 'Live now']),
+          el('span', { class: 'eldr-lp-h', text: 'Eldritzh is live' }),
+          liveData.title ? el('span', { class: 'eldr-lp-title', text: String(liveData.title) }) : null,
+          el('span', { class: 'eldr-lp-sub' }, game ? ['Playing ', el('strong', { text: game }), ' \u00b7 live for ' + since(start)] : ['Live for ' + since(start)])
+        ]),
+        el('div', { class: 'eldr-lp-go' }, btns.concat([OPT('live-commands', '/pages/commands') !== '0' ? el('a', { class: 'eldr-lp-here', href: OPT('live-commands', '/pages/commands'), text: 'Chat commands' }) : null, twitchHere ? el('button', { class: 'eldr-lp-here', type: 'button', 'aria-expanded': String(playerOpen),
+          text: playerOpen ? 'Close the player' : 'Watch here', onclick: function () { playerOpen = !playerOpen; livePanel(); } }) : null]))
+      ]),
+      player,
+      el('button', { class: 'eldr-lp-x', type: 'button', 'aria-label': 'Hide until the next stream', title: 'Hide until the next stream', text: '\u00d7',
+        onclick: function () { store('eldr_lp_hide', String(start)); livePanel(); } })
+    ]);
+    // the player keeps playing when only the clock changed
+    if (panel && panel.isConnected && playerOpen && panel.querySelector('iframe') && player) {
+      var keep = panel.querySelector('.eldr-lp-player'); box.replaceChild(keep, box.querySelector('.eldr-lp-player'));
+    }
+    if (panel && panel.isConnected) panel.parentNode.replaceChild(box, panel);
+    else {
+      // under the shop's header (Fourthwall: the header's own section), else under the bar, else first on the page
+      var bar = document.getElementById('eldr-tb'), host = OPT('live-panel-mount', '') && document.querySelector(OPT('live-panel-mount', ''));
+      var hd = document.getElementById('fw-section-header'), pgEl = document.querySelector('.page');
+      while (hd && hd.parentNode && pgEl && hd.parentNode !== pgEl && pgEl.contains(hd.parentNode)) hd = hd.parentNode;
+      if (host) host.appendChild(box);
+      else if (hd && hd.parentNode) hd.parentNode.insertBefore(box, hd.nextSibling);
+      else if (bar && bar.parentNode) bar.parentNode.insertBefore(box, bar.nextSibling);
+      else { var pg = document.querySelector('.page'); if (pg) pg.insertBefore(box, pg.firstChild); else document.body.insertBefore(box, document.body.firstChild); }
+    }
+    panel = box;
   }
   function markLive() {
     if (OPT('live', '1') === '0') return;
@@ -497,7 +622,7 @@
     var links = document.querySelectorAll('a[href]');
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
-      if ((root && root.contains(a)) || (a.closest && a.closest('.eldr-site'))) continue;
+      if ((root && root.contains(a)) || (a.closest && a.closest('.eldr-site, .eldr-lp'))) continue;
       var pl = platOf(a);
       var on = !!(pl && liveNow[pl.id] && (pl.id !== 'twitch' || tagTwitch));
       var has = a.classList.contains('eldr-live');
@@ -532,12 +657,13 @@
     var t = null;
     var g = null;
     if (window.MutationObserver) new MutationObserver(function () {
-      if (!g) g = setTimeout(function () { g = null; markGlow(); markLive(); }, 200);   // menus drawn or swapped later (the phone drawer)
+      if (!g) g = setTimeout(function () { g = null; markGlow(); markLive(); if (panel && !panel.isConnected) { panel = null; panelSig = ''; livePanel(); } }, 200);   // menus drawn or swapped later (the phone drawer)
       if (t || !lastData || (root && root.isConnected)) return;
       t = setTimeout(function () { t = null; if (root && !root.isConnected) { lastSig = ''; root = null; render(lastData[0], lastData[1]); } }, 150);
     }).observe(document.body, { childList: true, subtree: true });
     setInterval(refresh, 5 * 60 * 1000);   // also turns the day over at midnight
     setInterval(refreshLive, 90 * 1000);   // 1.3.0: the LIVE tags follow within a minute or two
+    setInterval(function () { if (!document.hidden) livePanel(); }, 60 * 1000);   // 1.4.0: the panel's clock
     document.addEventListener('visibilitychange', function () { if (!document.hidden) { refresh(); refreshLive(); } });
   }
   window.__eldrBar = { refresh: refresh, version: VERSION, base: BASE };
