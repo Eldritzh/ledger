@@ -2,6 +2,19 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.24: Notice Boards
+
+*2 December 2026.* The Discord gets boards that keep themselves up to date, and two small things for anglers and readers of these notes.
+
+### Discord
+- **Event boards** in #gibbering-forge: one message for each event that keeps itself up to date. The Onyx Fair's shows the booth, the Merchant from Leng's wares with how many are left, and the rare-goods shelf, and changes as people buy and when the rug changes at midnight. Galley Night, Yule and the other seasons each get one a couple of weeks before they come, with their dates in your own time and a countdown. A board goes away once its event is over.
+
+### Night Fishing
+- Your creel warns you at 28 of 30, so you can sell or feed it before a catch goes back.
+
+### The site
+- The developers' notes on this page now stand out in our blue-green.
+
 ## Patch 0.23: First Words
 
 *2 December 2026.* Everyone gets a character from the first word, raiders get a proper welcome, and Discord play no longer waits for the stream.
