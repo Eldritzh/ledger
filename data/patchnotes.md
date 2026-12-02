@@ -2,6 +2,53 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.30: The Tally Card
+
+*2 December 2026.* A small tally card on stream, a fresh set of goals every stream, and challenges from chat.
+
+### Trackers
+- **A new stat card** in the corner: each goal with its count, a second number where it fits (rifle headshots next to rifle kills), and boss kills and extracts underneath. It pops up when something happens, then fades.
+- **A fresh deal every stream:** besides the usual goals, a few more are drawn at random from the game's list, at random amounts. Goals with progress on them carry over.
+- **Challenges:** `!tracker challenge <name> <n>` dares Dave to do that many more, counted from that moment. For example `!tracker challenge headshots 5`. It costs 2,500 Madness and shows on the card under its row with your name. Meeting it pays nothing (it's a challenge), but there are achievements for setting them and for seeing them met. Up to three run at once, one per tracker, and they end with the stream. `!tracker challenges` lists them.
+
+### Achievements
+- New in *Game Omens*: ladders for challenges set (*the Challenger*) and challenges met (*the Exacting*), and one hidden one.
+
+## Patch 0.29: Deeper Habits
+
+*2 December 2026.* Thirteen new perks for delvers, and a pick comes a little more often.
+
+### The Delve
+- **A perk every 4 Delver Ranks** instead of every 5: 12 picks by rank 50, from 25 perks, so you still have to choose. If you already have the ranks, the extra picks are waiting for you.
+- **New perks:**
+  - Rank 5: **Torchbearer** (a Torch sometimes isn't used up), **Deft Fingers** (a Lockpick sometimes survives the chest).
+  - Rank 10: **Lantern-Keeper** (Lantern Oil comes back faster), **Angler's Kin** (surfacing alive sometimes brings a bait home).
+  - Rank 15: **Grave Robber** (fallen packs hold more Madness), **Shrine-Kneeler** (shrines heal an extra wound).
+  - Rank 20: **Bonebreaker** (better odds against the Gatekeeper, the Lords and a branch's boss), **Deep Lungs** (Gill-Draughts last longer).
+  - Rank 25: **Tsathoggua's Indifference** (the toad takes less of your XP).
+  - Rank 30: **Sure-Footed** (a lost fight sometimes costs no wound).
+  - Rank 40: **Hoarder** (a death keeps a quarter of the haul, even without a Waystone Shard).
+  - Rank 45: **Long Memory** (a death costs half as much XP).
+  - Rank 50: **Kadath-Walker** (bosses drop a second boss material).
+- `!delve perk` in chat now lists only the perks you can pick right now. `!delve perk about <name>` says what one does without picking it. The full list is on *Into the Deep*.
+
+## Patch 0.28: The Merchant Unpacks
+
+*2 December 2026.* The Merchant from Leng brings six new goods to the Onyx Fair, sold nowhere else.
+
+### The Onyx Fair of Inquanok
+- **On the stall**, among the daily wares:
+  - **Inquanok Glow-Worms**: bait for the strange waters (tier 2) that lasts 15 casts, and the fish that take it come up finer. Choice and Prime catches are far likelier. `!bait glow`
+  - **Onyx Lamp-Oil**: fills your Delve lantern to the brim at once. `!delve use lampoil`
+  - **Onyx Whetstone**: mends every worn piece of your Delve gear to full, no materials. `!delve repair whetstone`
+- **On the rare-goods shelf:**
+  - **Night-Gaunt Waystone**: if you die in the Delve, a night-gaunt carries everything back up: the whole haul and every find. It's used by itself, before a Waystone Shard (`!delve keep gaunt` holds it back).
+  - **Kadath Memory-Stone**: the next time you die in the Delve, you keep all the run's XP. Used by itself (`!delve keep memory` holds it back).
+  - **Onyx-Sealed Rift Shard**: opens with `!shard open` like any sealed shard, but Eldritch effects are far likelier inside. For Familiar Faces of the fair and up, tickets only.
+- Dave can now take single wares off the Merchant's rug and put them back, so what's for sale can change with the rest of the stream.
+
+**Developers' notes:** the Onyx Lure showed that goods you can only get at the fair give the week something to save tickets for. Each of the new ones does something nothing else does: the Waystone Shard keeps half, the night-gaunt keeps it all. The onyx shard is tickets only, so it doesn't open a new way to buy shards with Madness.
+
 ## Patch 0.27: Where the Rift Reaches
 
 *2 December 2026.* The site shows when the stream is live, what's switched off, and which Rift effects work in the game being played.

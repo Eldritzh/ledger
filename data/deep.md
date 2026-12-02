@@ -49,22 +49,35 @@ Bring a lure (`!delve shallow 500 lure:grave`) and you meet mostly that family, 
 - Now and then a **Crack in the World** opens in the Deep or the Abyss: `!delve branch` takes it into thirty depths of the **Underworld**, the **Sunken Halls of Y'ha-nthlei** or the **Plateau of Leng**, with their own enemies, materials, curios and a boss at the end (the haul counts half again). Each wants its own tool, below. Leng only opens through a Dreamland quest that reaches it.
 
 ### Delver Rank
-Every run earns Delve XP: more per push the deeper the ladder, and a big share for the depth you reach when you surface alive (if you fall, the dark keeps half of it). Subscribers and members earn a little more, and a happy hour multiplies it. Each rank gives a little more luck in every fight, and every five ranks you pick a **perk** (`!delve perk`); `!delve respec` gives them all back for an Eldritch Pact. Beware the toad: while nobody has fed **Tsathoggua** this stream, he licks a tenth of the XP off every surfacing.
+Every run earns Delve XP: more per push the deeper the ladder, and a big share for the depth you reach when you surface alive (if you fall, the dark keeps half of it). Subscribers and members earn a little more, and a happy hour multiplies it. Each rank gives a little more luck in every fight, and every four ranks you pick a **perk** (`!delve perk`, `!delve perk about <name>` says what one does); `!delve respec` gives them all back for an Eldritch Pact. Beware the toad: while nobody has fed **Tsathoggua** this stream, he licks a tenth of the XP off every surfacing.
 
 | Perk | From Delver Rank | What it does |
 |---|---|---|
+| **Deft Fingers** | 5 | 20% chance a Lockpick survives the chest |
 | **Lamplighter** | 5 | +1 max Lantern Oil |
 | **Light Step** | 5 | traps cost no wound 25% of the time |
 | **Scavenger** | 5 | +1 common material when you surface alive |
+| **Torchbearer** | 5 | 20% chance a Torch isn't used up |
+| **Angler's Kin** | 10 | surfacing alive, 15% chance of a bait for the waters |
 | **Cache Sense** | 10 | you find fallen packs twice as far ahead |
 | **Field Medic** | 10 | Salves heal 1 extra wound 25% of the time |
+| **Lantern-Keeper** | 10 | Lantern Oil comes back a third faster |
 | **Ropewise** | 10 | 20% chance a dead end doesn't use up the Rope |
 | **Cult Initiate** | 15 | +5% haul when you surface, while you belong to a cult |
+| **Grave Robber** | 15 | fallen packs you find hold 25% more Madness |
+| **Shrine-Kneeler** | 15 | shrines heal 1 extra wound |
 | **Waywise** | 15 | waystone starts cost 1 less oil (min 1) |
+| **Bonebreaker** | 20 | +3 odds against bosses (the Gatekeeper, Lords, a branch's end) |
 | **Curio Hunter** | 20 | curio drops x1.5 |
+| **Deep Lungs** | 20 | Gill-Draughts last 2 pushes longer |
 | **Tinkerer** | 20 | gear loses durability 25% less often |
 | **Hardy** | 25 | a 4th wound slot |
+| **Tsathoggua's Indifference** | 25 | Tsathoggua's XP tax on you is halved |
+| **Sure-Footed** | 30 | 15% chance a lost fight costs no wound |
 | **Last Breath** | 35 | once per run, a death becomes a forced surface at half haul |
+| **Hoarder** | 40 | a death keeps 25% of the haul, even without a Waystone Shard |
+| **Long Memory** | 45 | a death costs half as much XP |
+| **Kadath-Walker** | 50 | bosses at the Bottom and a branch's end drop one more boss material |
 
 ### Delve Dares
 Every Monday three **Dares** are drawn: an easy one, a middling one and a hard one, like *surface with twice your stake* or *win five fights in one run*. Meet one when a run ends and it pays once that week. `!delve dares` shows them.
@@ -128,7 +141,11 @@ Forged in Discord (`/forge craft`, category Delve), bought from the Merchant fro
 | **Smoke** | The next lost fight costs no wound. Used by itself. | forge: 2 Void Dust + 3 any common |
 | **Lockpick** | Opens one locked chest. Used by itself. | forge: 2 any common + 1 Void Dust |
 | **Oil Flask** | +4 Lantern Oil. `!delve use oil`. | forge: 1 any rare |
+| **Onyx Lamp-Oil** | Black oil pressed in Inquanok. Fills your lantern to the brim at once, whatever it holds. `!delve use lampoil`. | the Merchant's stall at the Onyx Fair |
 | **Waystone Shard** | If you die, you keep half the haul. Used by itself. | forge: 1 any boss material + 2 any rare |
+| **Night-Gaunt Waystone** | A waystone a night-gaunt carried down from Kadath. If you die, a night-gaunt carries everything you found back up: the whole haul and every find. Used by itself, before a Waystone Shard (`!delve keep gaunt` holds it back). | the Merchant's rare-goods shelf at the Onyx Fair |
+| **Kadath Memory-Stone** | A grey stone from the slopes of Kadath that remembers for you. The next time you die in the Delve you keep all the run's XP. Used by itself (`!delve keep memory` holds it back). | the Merchant's rare-goods shelf at the Onyx Fair |
+| **Onyx Whetstone** | A whetstone cut from the onyx of Inquanok. Mends every worn piece of your Delve gear to full at once, no materials: `!delve repair whetstone`. | the Merchant's stall at the Onyx Fair |
 | **Inquanok Balm** | An onyx-green salve from the fair at Inquanok. Heals every wound at once between pushes. `!delve use balm`. | the Merchant's rare-goods shelf at the Onyx Fair |
 | **Shantak Quill** | A flight feather of the horse-headed Shantak-birds of Leng, good for three flights. In the Delve it is used by itself on a boss (the Gatekeeper, a Lord, a branch's boss): +12 odds. While a Great Old One is down from the stars: `!delve use quill` strikes it for 60 might. Each use, the bird's screech gutters your lantern (-3 oil). | the Merchant's rare-goods shelf at the Onyx Fair |
 | **Bone Lantern** | Carried into the Underworld (a branch off the Deep). Ghasts fear its light; without one they ambush you (-10% in every fight). Used up on entry. | forge: 4 Grave Dust + 1 Gnawed Femur + 1 Oil Flask |
