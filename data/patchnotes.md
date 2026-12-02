@@ -2,6 +2,19 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.27: Where the Rift Reaches
+
+*2 December 2026.* The site shows when the stream is live, what's switched off, and which Rift effects work in the game being played.
+
+### The site
+- **Live now:** while the stream is live, a panel on every page of eldritzh.com shows the stream's title, what's being played and for how long, a follow button for every platform live right now, and the chat commands. The Twitch player plays in the panel (on phones, tap **Watch here**). × hides it until the next stream.
+- **Switched off is red:** a command Dave switches off now shows in red on the Commands page by itself, like the sounds and Rift effects already did.
+
+### The Rift
+- Some effects only work in certain games. The hands of the void (the effects that press keys or move the mouse) only work in Hunt for now. Elsewhere `!fx` says so and takes nothing, and the Rift page marks them red: *not in this game*.
+
+**Developers' notes:** a mouse spin is fun in Hunt and ruins a menu-heavy game. Visuals and sounds still work everywhere.
+
 ## Patch 0.26: Fair Trade
 
 *2 December 2026.* Two fixes from today.
