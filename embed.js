@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.20.0';   // 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.20.1';   // 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -2792,7 +2792,7 @@
       var api = ctx.site && ctx.site.staffApi ? String(ctx.site.staffApi).replace(/\/+$/, '') : '';
       var KEY_GONE = 'Your key has expired or was revoked. Get a new one with /shard key in Discord.';
       var out = [head(ctx.opts, 'The Onyx Fair', 'At the foot of Kadath, the onyx city opens its gates',
-        'Once a month the fair comes to Inquanok. Earn Onyx Tickets on stream, spend them at the booth on flares and stranger things that play on stream, and let the Veiled Priest read your fortune.')];
+        'Once a month the fair comes to Inquanok. Earn Onyx Tickets on stream, and one a day each for chatting in the Discord and signing in here; spend them at the booth on flares and stranger things that play on stream, and let the Veiled Priest read your fortune.')];
       var start = d.start ? new Date(d.start * 1000) : null, end = d.end ? new Date(d.end * 1000 - 1000) : null;
       var whenTxt = d.on ? ('In town until ' + (end ? end.toLocaleDateString('en-GB', { day: 'numeric', month: 'long' }) : 'the week is out') + '.')
         : (d.next ? 'The gates are shut. The fair comes back on day ' + d.next + ' of next month.' : 'The gates are shut for now.');
