@@ -2,6 +2,22 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.23: First Words
+
+*2 December 2026.* Everyone gets a character from the first word, raiders get a proper welcome, and Discord play no longer waits for the stream.
+
+### The Investigator
+- **A character from your first word.** Your first message gives you a random occupation and lineage. Your first change of each is still free: `!occupation`, `!lineage`, or the site. Everyone who didn't have one yet has one now.
+- New faces are welcomed in one short line now and then, with their characters and how to change them.
+
+**Developers' notes:** most first-time chatters never tried anything. Starting with a character gives them something to look at and change.
+
+### Raids
+- **The Raider's Welcome.** Came in with a raid? Your chat earns double XP for 10 minutes.
+
+### Discord
+- The Delve, fishing and the rest in Discord no longer refuse you just because the stream hasn't run since you linked. The forge keeps your balance itself and settles up with the stream when it next runs.
+
 ## Patch 0.22: The Keeper Signs
 
 *2 December 2026.* Eldritzh now plays by the same ledger as everyone else.
