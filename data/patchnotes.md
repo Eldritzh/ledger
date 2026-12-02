@@ -2,6 +2,19 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.26: Fair Trade
+
+*2 December 2026.* Two fixes from today.
+
+### The Onyx Fair of Inquanok
+- **Fix:** wares with a Madness price can be bought with Madness when you're short of Onyx Tickets. Before, the Merchant only looked at your tickets. On the site there's a **Pay in Madness** button, and `/fair trade` in Discord lets you choose.
+- **Fix:** on the site, the rare goods aren't greyed out once you've used your daily trades at the stall. They never counted against them.
+
+### Elite Beings
+- A Heat click on an Elite or a Rare Elite now counts once every 5 seconds per viewer, like a chat blow. Clicking faster doesn't add more.
+
+**Developers' notes:** one viewer brought an Elite down alone by clicking as fast as they could. An Elite is meant to be fought together.
+
 ## Patch 0.25: Word Gets Around
 
 *2 December 2026.* Most of what happens on stream can be followed, and joined, from the Discord.
