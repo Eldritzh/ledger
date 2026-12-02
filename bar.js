@@ -37,7 +37,7 @@
    Try it: ?eldrlive=youtube,tiktok on any page address shows those as live.
    1.4.0 (2 Dec): the live panel. While the stream is live anywhere (Twitch, YouTube or Kick; the hand-set ones only
    add buttons), a wide gold-on-black panel sits under the bar: what is being played, how long it has run, and a button
-   for every platform live right now (Kick kept), the stream's title, and Chat commands (/pages/commands;
+   for every platform live right now (Follow on Twitch / Kick, Subscribe on YouTube; Kick kept), the stream's title, and Chat commands (/pages/commands;
    data-eldr-live-commands="<link>" or "0"). The Twitch player is open from the start on wider screens (muted; phones
    get it on a tap; data-eldr-live-player="click" = always on a tap). × hides it until the next stream. Each button goes to the shop's own social link for that
    platform, else data/live.json "urls", else the channel. data-eldr-live-panel="0" turns the panel off,
@@ -503,13 +503,14 @@
 
   // 1.4.0: the live panel
   var liveData = {}, panel = null, panelSig = '', playerOpen = null;   // null = as data-eldr-live-player says (open from the start)
-  var CHANNEL = { twitch: 'https://www.twitch.tv/eldritzh', youtube: 'https://www.youtube.com/@eldritzh/live', kick: 'https://kick.com/eldritzh' };
+  var CHANNEL = { twitch: 'https://www.twitch.tv/eldritzh', youtube: 'https://www.youtube.com/@eldritzh?sub_confirmation=1', kick: 'https://kick.com/eldritzh' };
   var PNAME = { twitch: 'Twitch', youtube: 'YouTube', kick: 'Kick', tiktok: 'TikTok', instagram: 'Instagram', x: 'X', facebook: 'Facebook' };
   function platUrl(id) {
     var links = document.querySelectorAll('a[href]');
     for (var i = 0; i < links.length; i++) {
       if ((panel && panel.contains(links[i])) || (root && root.contains(links[i]))) continue;
-      var pl = platOf(links[i]); if (pl && pl.id === id) return links[i].href;
+      var pl = platOf(links[i]);
+      if (pl && pl.id === id) return id === 'youtube' && /youtube\.com\/(@|channel\/|c\/)[^\/?#]+\/?$/.test(links[i].href) ? links[i].href.replace(/\/?$/, '?sub_confirmation=1') : links[i].href;
     }
     return safeUrl((liveData.urls || {})[id]) || CHANNEL[id] || '';
   }
@@ -575,7 +576,7 @@
     var btns = plats.map(function (p) {
       var u = platUrl(p.id); if (!u) return null;
       return el('a', { class: 'eldr-lp-btn', href: u, target: '_blank', rel: 'noopener', style: { '--c': p.c, '--ink': p.ink, '--a': hexA(p.c, 0.35) } },
-        [el('i'), 'Watch on ' + (PNAME[p.id] || p.id)]);
+        [el('i'), (p.id === 'youtube' ? 'Subscribe on ' : 'Follow on ') + (PNAME[p.id] || p.id)]);   // Dave, 2 Dec: follow, not watch
     });
     var player = null;
     if (playerOpen && twitchHere) {
