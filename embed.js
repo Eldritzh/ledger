@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.21.1';   // 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.21.2';   // 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -2909,10 +2909,15 @@
         var per = (signedIn() && st.fair.stallPerDay) || d.stallPerDay || 0, traded = signedIn() ? (st.fair.stallTraded || 0) : 0;
         var grid = el('div', { class: 'eldr-grid' });
         wares.forEach(function (w) {
-          var can = open && signedIn() && w.left > 0 && free >= w.tickets && (!per || traded < per);
+          // 1.21.2 (2 Dec): the rare goods aren't held back by the day's trades; a Madness price gets its own button
+          var dayOk = w.group === 'shelf' || !per || traded < per;
+          var can = open && signedIn() && w.left > 0 && free >= w.tickets && dayOk;
           var b = signedIn() && open ? el('button', { type: 'button', class: 'eldr-chip' + (can ? ' tt-save' : ''), disabled: can ? null : '',
-            text: w.left <= 0 ? 'Sold out' : per && traded >= per ? 'Come back tomorrow' : can ? 'Trade for ' + w.tickets : w.tickets + ' tickets' }) : null;
+            text: w.left <= 0 ? 'Sold out' : !dayOk ? 'Come back tomorrow' : can ? 'Trade for ' + w.tickets : w.tickets + ' tickets' }) : null;
           if (b) b.addEventListener('click', function () { post('/web/fair/trade', { ware: w.id }, b); });
+          var canM = open && signedIn() && w.left > 0 && w.madness > 0 && dayOk;
+          var bm = canM ? el('button', { type: 'button', class: 'eldr-chip tt-save', text: 'Pay ' + num(w.madness) + ' Madness' }) : null;
+          if (bm) bm.addEventListener('click', function () { post('/web/fair/trade', { ware: w.id, pay: 'madness' }, bm); });
           grid.appendChild(el('article', { class: 'ci' }, [
             el('div', { class: 'eldr-row' }, [el('h3', { text: (w.qty > 1 ? w.qty + '× ' : '') + w.name }),
               w.rare ? el('span', { class: 'eldr-badge green', text: 'Rare find' }) : FAIR_ONLY[w.id] ? el('span', { class: 'eldr-badge green', text: 'Only at the fair' })
@@ -2920,13 +2925,14 @@
               el('span', { class: 'eldr-badge gold', text: w.tickets + ' 🎟' + (w.madness ? ' · ' + num(w.madness) + ' Madness' : '') })]),
             el('p', { class: 'eldr-small', text: w.text || '' }),
             w.standing ? el('p', { class: 'eldr-small eldr-muted', text: 'Only for those who are ' + standingName(w.standing) + ' or more.' }) : null,
-            el('p', { class: 'eldr-small eldr-muted', text: w.left <= 0 ? 'Sold out for today.' : w.left === 1 ? 'The last one.' : num(w.left) + ' on his rug.' }), b]));
+            el('p', { class: 'eldr-small eldr-muted', text: w.left <= 0 ? 'Sold out for today.' : w.left === 1 ? 'The last one.' : num(w.left) + ' on his rug.' }),
+            bm ? el('div', { class: 'eldr-row', style: { gap: '8px', justifyContent: 'flex-start' } }, [b, bm]) : b]));
         });
         return el('section', { class: 'eldr-card' }, [el('h2', { text: 'The Merchant from Leng\u2019s stall' }),
           el('p', { class: 'eldr-small eldr-muted', text: 'He lays out a different rug every day of the fair (at midnight): bait, Delve tools, relics, shards and Pacts, and now and then something rarer. Paid in Onyx Tickets, straight into your satchel or your purse. Look out for the Onyx Lure: carved in Inquanok and sold nowhere else, it fishes the abyss, lasts 20 casts and draws rarer fish in every water.'
             + (per ? ' Everyone shares his stock; each of us trades with him at most ' + per + ' times a day' + (signedIn() ? ' (you: ' + traded + ').' : '.') : '')
             + (wares.some(function (w) { return w.group === 'shelf'; }) ? ' The rare goods change every six hours' + (d.shelfTurns || (signedIn() && st.fair.shelfTurns) ? ' (next in ' + (signedIn() && st.fair.shelfTurns || d.shelfTurns) + ')' : '') + '; each of us takes one of each.' : '')
-            + (wares.some(function (w) { return w.madness; }) ? ' Some can be paid in Madness in chat: !fair trade <#> madness.' : '') }), grid]);
+            + (wares.some(function (w) { return w.madness; }) ? ' Some can be paid in Madness instead: the Madness button here, /fair trade in Discord, or !fair trade <#> madness in chat.' : '') }), grid]);
       }
       // 25 Nov: standing with the fair: the tiers, what they bring, where you stand, and the five who stand highest
       function standingName(n) { var t = ((d.standing || {}).tiers || [])[n]; return t ? t.name : 'trusted'; }
