@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.21.0';   // 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.21.1';   // 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -2780,7 +2780,7 @@
 
 
   // ================================================================== THE ONYX FAIR (fair.json + /web/fair/*, 19 Nov)
-  // Once a month the onyx city of Inquanok holds its fair. Everyone earns Onyx Tickets on stream; signed in with the
+  // Once a month the onyx city of Inquanok holds its fair. Everyone earns Onyx Tickets on stream (2 Dec: and one a day each for Discord chat and a signed-in visit); signed in with the
   // /shard key you see yours, buy at the booth (the prize plays on stream in turn, tickets come off when it plays) and ask
   // the Veiled Priest your fortune. Nothing from here puts a line in chat except the fortune's boon.
   var FAIR_Q = [
@@ -2990,7 +2990,7 @@
   // (the seasons, the Onyx Fair, happy hour, the Stars), winners.json (giveaways, fishing derbies, this stream's
   // Workings) and the other feeds for Clipomania, the crowns, the Remembrance, the Old Ones and the ultra-rares.
   var EVENT_INFO = {
-    fair: 'Once a month the onyx city at the foot of Kadath opens its fair: Onyx Tickets for turning up, staying, supporting and raids, flares and stranger things at the booth, the Merchant from Leng’s stall (bait, Delve tools, relics, Pacts, sometimes an Eldritch Pact), and the Veiled Priest’s fortunes.',
+    fair: 'Once a month the onyx city at the foot of Kadath opens its fair: Onyx Tickets for turning up, staying, supporting and raids (and one a day each for chatting in the Discord and signing in here), flares and stranger things at the booth, the Merchant from Leng’s stall (bait, Delve tools, relics, Pacts, sometimes an Eldritch Pact), and the Veiled Priest’s fortunes.',
     timed: 'Running on stream right now, for a while only.',
     season: 'A season of the stream’s calendar: it changes what happens on stream while it runs.',
     omen: 'A Lingering Omen: a blessing or curse on the whole congregation, for a few days.'
