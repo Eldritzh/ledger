@@ -44,4 +44,6 @@ It runs by itself. `data/events.json` comes from Streamer.bot's season engine (`
 
 Under it, a banner for each **charity** (with its progress), each **campaign with an end date** and each running **sponsored giveaway**, from `data/partners.json`. Always-on partners without dates stay on the Partners page. Force one on or off with `!partner set <id> banner=on|off|auto`. Ads always carry their label (Ad / Partner); visitors can hide a banner with ×.
 
+**The Ledger dropdown (1.5.0, 2 Dec):** "The Ledger" in the shop's menu gets a small dropdown with Partners, Charity and the Investigator, plus "Every page". On a computer an arrow sits next to the link (hover the link or the arrow, or click the arrow; clicking "The Ledger" still opens the hub); in the phone drawer the three pages sit as an indented list under it. Labels and addresses come from `data/nav.json`. `data-eldr-ledger-menu="0"` turns it off, `data-eldr-ledger-menu="partners,charity,investigator,fishing"` picks other pages (page ids from `nav.json`, in that order).
+
 Options on the script tag: `data-eldr-events="0"`, `data-eldr-banners="0"`, `data-eldr-next="0"` (no "Next: …" teaser), `data-eldr-mount="#id"` (draw inside that element). Try a date: add `?eldrbar=2026-12-13` to a page address.

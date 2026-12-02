@@ -42,6 +42,12 @@
    get it on a tap; data-eldr-live-player="click" = always on a tap). × hides it until the next stream. Each button goes to the shop's own social link for that
    platform, else data/live.json "urls", else the channel. data-eldr-live-panel="0" turns the panel off,
    data-eldr-live-player="0" drops "Watch here". ?eldrlive=twitch,kick shows it with those live (and a game).
+   1.5.0 (2 Dec): a small dropdown on "The Ledger" in the shop's menu: Partners, Charity and the Investigator, plus
+   "Every page" (the hub). On a computer a little arrow sits next to the link; hovering the link or the arrow opens it
+   (clicking "The Ledger" itself still goes to the hub), and the arrow opens it by click or keyboard too. In the phone
+   drawer the three pages sit as a short indented list right under "The Ledger". Labels and addresses come from
+   data/nav.json (the same as the page row). data-eldr-ledger-menu="0" turns it off; data-eldr-ledger-menu=
+   "partners,charity,investigator,fishing" picks other pages (any page id in nav.json, in that order).
    ===================================================================================== */
 (function () {
   'use strict';
@@ -49,7 +55,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.4.0';
+  var VERSION = '1.5.0';
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788';
@@ -452,6 +458,155 @@
     }
   }
 
+  // 1.5.0: a small dropdown on "The Ledger" in the shop's menu with the pages people look for most
+  var LM_DEFAULT = {
+    partners: { label: 'Partners', url: '/pages/partners', text: "The stream's partners, their links and codes" },
+    charity: { label: 'Charity', url: '/pages/charity', text: "The cause we're raising for now" },
+    investigator: { label: 'The Investigator', url: '/pages/investigator', text: 'Look yourself up: levels, titles, talents' },
+    hub: { label: 'The Ledger', url: '/pages/ledger', text: '' }
+  };
+  var LM_MARK = { partners: '✦', charity: '♥', investigator: '⚲' };
+  var lmNav = null, lmPop = null, lmFor = null, lmCloseT = null, lmLoading = false;
+  function lmPages() {
+    var opt = String(OPT('ledger-menu', '1'));
+    var want = (opt === '1' ? 'partners,charity,investigator' : opt).toLowerCase().split(',')
+      .map(function (s) { return s.trim(); }).filter(Boolean);
+    var byId = {};
+    if (lmNav && Array.isArray(lmNav.pages)) lmNav.pages.forEach(function (p) { if (p && p.page) byId[String(p.page).toLowerCase()] = p; });
+    var pick = function (id) {
+      var n = byId[id] || {}, d = LM_DEFAULT[id] || {};
+      var url = String(n.url || d.url || '');
+      if (!/^(\/[^\/]|https?:\/\/)/i.test(url)) return null;   // own pages or full addresses only
+      return { id: id, label: n.label || d.label || id, url: url, text: d.text || n.text || '' };
+    };
+    return { items: want.map(pick).filter(Boolean), hub: pick('hub') };
+  }
+  function lmStyles() {
+    if (document.getElementById('eldr-lm-style')) return;
+    var st = document.createElement('style'); st.id = 'eldr-lm-style';
+    st.textContent = [
+      '.eldr-lm-caret{all:initial;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;margin-left:2px;vertical-align:middle;cursor:pointer;border-radius:4px;color:' + GREEN + ';transition:transform .2s ease,background .2s ease}',
+      '.eldr-lm-caret:hover,.eldr-lm-caret:focus-visible{background:rgba(82,183,136,.12);outline:none}',
+      '.eldr-lm-caret svg{width:10px;height:10px;display:block;filter:drop-shadow(0 0 4px rgba(82,183,136,.6))}',
+      '.eldr-lm-caret[aria-expanded="true"]{transform:rotate(180deg)}',
+      '.eldr-lm{all:initial;position:fixed;z-index:2147483000;min-width:240px;max-width:300px;box-sizing:border-box;padding:6px;border-radius:10px;',
+      '  background:linear-gradient(180deg,#0d1210,#07080a);border:1px solid rgba(82,183,136,.35);',
+      '  box-shadow:0 14px 34px rgba(0,0,0,.65),0 0 18px rgba(82,183,136,.12);font:400 13px/1.35 Montserrat,system-ui,sans-serif;color:#d9d6cc;',
+      '  opacity:0;transform:translateY(-4px);pointer-events:none;transition:opacity .15s ease,transform .15s ease}',
+      '.eldr-lm.eldr-lm-open{opacity:1;transform:none;pointer-events:auto}',
+      '.eldr-lm::before{content:"";position:absolute;top:-6px;left:var(--eldr-lm-x,24px);width:10px;height:10px;transform:rotate(45deg);background:#0d1210;border-left:1px solid rgba(82,183,136,.35);border-top:1px solid rgba(82,183,136,.35)}',
+      '.eldr-lm a,.eldr-lm-sub a{all:unset;box-sizing:border-box;display:flex;gap:10px;align-items:flex-start;cursor:pointer;text-decoration:none}',
+      '.eldr-lm a{padding:8px 10px;border-radius:7px;color:#d9d6cc}',
+      '.eldr-lm a:hover,.eldr-lm a:focus-visible{background:rgba(82,183,136,.1);outline:none}',
+      '.eldr-lm a:hover b,.eldr-lm a:focus-visible b{color:' + GREEN + '}',
+      '.eldr-lm i{font-style:normal;width:16px;flex:none;text-align:center;color:' + GOLD + ';font-size:13px;line-height:18px}',
+      '.eldr-lm b{display:block;font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#ece8dc;transition:color .15s ease}',
+      '.eldr-lm small{display:block;margin-top:2px;font-size:11.5px;color:#9a968b;letter-spacing:0;text-transform:none}',
+      '.eldr-lm hr{all:initial;display:block;height:1px;margin:4px 8px;background:#1f2328}',
+      '.eldr-lm a.eldr-lm-all{padding:7px 10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9a968b;justify-content:space-between}',
+      '.eldr-lm a.eldr-lm-all:hover,.eldr-lm a.eldr-lm-all:focus-visible{color:' + GREEN + '}',
+      // the phone drawer: the same pages as a short indented list under "The Ledger"
+      '.eldr-lm-sub{display:flex;flex-direction:column;gap:2px;margin:2px 0 8px 14px;padding-left:10px;border-left:1px solid rgba(82,183,136,.35)}',
+      '.eldr-lm-sub a{display:flex !important;align-items:center !important;gap:8px !important;padding:6px 4px !important;font:600 12px/1.3 Montserrat,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:inherit;opacity:.85}',
+      '.eldr-lm-sub a:hover,.eldr-lm-sub a:focus-visible{opacity:1;color:' + GREEN + '}',
+      '.eldr-lm-sub i{font-style:normal;color:' + GOLD + ';width:14px;text-align:center}',
+      '@media (prefers-reduced-motion:reduce){.eldr-lm,.eldr-lm-caret{transition:none}}'
+    ].join('\n');
+    document.head.appendChild(st);
+  }
+  function lmInDrawer(a) {
+    if (!a.closest) return false;
+    return !!a.closest('[class*="drawer"],[class*="Drawer"],[class*="mobile-menu"],[class*="MobileMenu"],[role="dialog"],aside');
+  }
+  function lmBuildPop() {
+    var pg = lmPages();
+    var box = el('div', { class: 'eldr-lm', id: 'eldr-lm', role: 'menu', 'aria-label': 'The Ledger',
+      onmouseenter: function () { clearTimeout(lmCloseT); }, onmouseleave: lmLater,
+      onkeydown: function (e) { if (e.key === 'Escape') { var f = lmFor; lmClose(); if (f) f.caret.focus(); } },
+      onfocusout: function (e) { if (!box.contains(e.relatedTarget) && (!lmFor || e.relatedTarget !== lmFor.caret)) lmLater(); } },
+      pg.items.map(function (p) {
+        return el('a', { href: p.url, role: 'menuitem' }, [el('i', { 'aria-hidden': 'true', text: LM_MARK[p.id] || '•' }),
+          el('span', null, [el('b', { text: p.label }), p.text ? el('small', { text: p.text }) : null])]);
+      }));
+    if (pg.hub) { box.appendChild(el('hr')); box.appendChild(el('a', { class: 'eldr-lm-all', href: pg.hub.url, role: 'menuitem' }, ['Every page', el('span', { 'aria-hidden': 'true', text: '→' })])); }
+    return box;
+  }
+  function lmPlace() {
+    if (!lmPop || !lmFor) return;
+    var r = lmFor.link.getBoundingClientRect(), w = lmPop.offsetWidth || 260, vw = document.documentElement.clientWidth;
+    var left = Math.max(8, Math.min(r.left - 8, vw - w - 8));
+    lmPop.style.top = Math.round(r.bottom + 10) + 'px';
+    lmPop.style.left = Math.round(left) + 'px';
+    lmPop.style.setProperty('--eldr-lm-x', Math.round(Math.max(12, Math.min(w - 22, r.left + Math.min(r.width, 60) / 2 - left))) + 'px');
+  }
+  function lmOpen(entry) {
+    clearTimeout(lmCloseT);
+    if (!lmPop || !lmPop.isConnected) { lmPop = lmBuildPop(); document.body.appendChild(lmPop); }
+    if (lmFor && lmFor !== entry) lmFor.caret.setAttribute('aria-expanded', 'false');
+    lmFor = entry;
+    entry.caret.setAttribute('aria-expanded', 'true');
+    lmPlace();
+    lmPop.classList.add('eldr-lm-open');
+  }
+  function lmClose() {
+    clearTimeout(lmCloseT);
+    if (lmPop) lmPop.classList.remove('eldr-lm-open');
+    if (lmFor) lmFor.caret.setAttribute('aria-expanded', 'false');
+    lmFor = null;
+  }
+  function lmLater() { clearTimeout(lmCloseT); lmCloseT = setTimeout(lmClose, 220); }
+  function lmAttach(a) {
+    if (a.getAttribute('data-eldr-lm')) return;
+    a.setAttribute('data-eldr-lm', '1');
+    lmStyles();
+    var pg = lmPages();
+    if (!pg.items.length) return;
+    if (lmInDrawer(a)) {
+      // phone drawer: always open, right under the link (after its list item when there is one)
+      var sub = el('div', { class: 'eldr-lm-sub', 'data-eldr-lm-sub': '1' }, pg.items.map(function (p) {
+        return el('a', { href: p.url }, [el('i', { 'aria-hidden': 'true', text: LM_MARK[p.id] || '•' }), p.label]);
+      }));
+      var after = (a.parentNode && a.parentNode.tagName === 'LI') ? a.parentNode : a;
+      if (after.tagName === 'LI') { var li = el('li', { class: 'eldr-lm-subli', style: { 'list-style': 'none' } }, sub); after.parentNode.insertBefore(li, after.nextSibling); }
+      else after.parentNode.insertBefore(sub, after.nextSibling);
+      return;
+    }
+    var caret = el('button', { class: 'eldr-lm-caret', type: 'button', 'aria-haspopup': 'true', 'aria-expanded': 'false', 'aria-controls': 'eldr-lm',
+      'aria-label': 'More Ledger pages', title: 'More Ledger pages' });
+    caret.innerHTML = '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.2 5 6.8 8.5 3.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    var entry = { link: a, caret: caret };
+    caret.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); if (lmFor === entry && lmPop && lmPop.classList.contains('eldr-lm-open')) lmClose(); else { lmOpen(entry); var f = lmPop.querySelector('a'); if (f && e.detail === 0) f.focus(); } });
+    caret.addEventListener('keydown', function (e) { if (e.key === 'ArrowDown') { e.preventDefault(); lmOpen(entry); var f = lmPop.querySelector('a'); if (f) f.focus(); } else if (e.key === 'Escape') lmClose(); });
+    // hover opens it on a mouse, not on touch (a tap on the link should just go to the Ledger)
+    var hover = function (e) { if (e.pointerType && e.pointerType !== 'mouse') return; lmOpen(entry); };
+    [a, caret].forEach(function (n) { n.addEventListener('pointerenter', hover); n.addEventListener('pointerleave', function (e) { if (!e.pointerType || e.pointerType === 'mouse') lmLater(); }); });
+    a.insertAdjacentElement('afterend', caret);
+    // a menu that spaces its links with a flex gap would push the arrow away from "The Ledger": pull it back in
+    try {
+      var pcs = getComputedStyle(caret.parentNode), gap = parseFloat(pcs.columnGap || pcs.gap) || 0;
+      if (/flex|grid/.test(pcs.display) && gap > 4) caret.style.setProperty('margin-left', (2 - gap) + 'px', 'important');
+    } catch (e) {}
+  }
+  function markLedgerMenu() {
+    if (OPT('ledger-menu', '1') === '0') return;
+    var links = document.querySelectorAll('header a[href], nav a[href], [class*="header"] a[href], [class*="menu"] a[href], [class*="drawer"] a[href], [class*="nav"] a[href]');
+    var found = [];
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i];
+      if (a.getAttribute('data-eldr-lm') || (root && root.contains(a)) || (a.closest && a.closest('.eldr-site, .eldr-lp, .eldr-lm, .eldr-lm-sub'))) continue;
+      var href = (a.getAttribute('href') || '').toLowerCase(), txt = (a.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase();
+      if (((href.indexOf('/pages/ledger') >= 0) || txt === 'the ledger' || txt === 'the eldritch ledger') && txt.length < 40) found.push(a);
+    }
+    if (!found.length) return;
+    var go = function () { found.forEach(lmAttach); };
+    if (lmNav || lmLoading) { if (lmNav) go(); return; }
+    lmLoading = true;
+    load('nav.json').then(function (d) { lmNav = d || {}; lmLoading = false; go(); });
+  }
+  document.addEventListener('pointerdown', function (e) { if (lmFor && lmPop && !lmPop.contains(e.target) && e.target !== lmFor.caret && !lmFor.caret.contains(e.target)) lmClose(); }, true);
+  window.addEventListener('scroll', function () { if (lmFor) lmPlace(); }, { passive: true });
+  window.addEventListener('resize', function () { if (lmFor) lmClose(); });
+
   // 1.3.0: LIVE tags on the social links
   var LIVE_PLATS = [
     { id: 'twitch', re: /(^|\.)twitch\.tv$/, c: '#9146FF', ink: '#fff' },
@@ -653,12 +808,13 @@
     refresh();
     refreshLive();
     markGlow();
+    markLedgerMenu();
     watchOverlays();
     // Fourthwall swaps the page on its own navigation: put the bar back from the last data when it goes missing
     var t = null;
     var g = null;
     if (window.MutationObserver) new MutationObserver(function () {
-      if (!g) g = setTimeout(function () { g = null; markGlow(); markLive(); if (panel && !panel.isConnected) { panel = null; panelSig = ''; livePanel(); } }, 200);   // menus drawn or swapped later (the phone drawer)
+      if (!g) g = setTimeout(function () { g = null; markGlow(); markLedgerMenu(); markLive(); if (panel && !panel.isConnected) { panel = null; panelSig = ''; livePanel(); } }, 200);   // menus drawn or swapped later (the phone drawer)
       if (t || !lastData || (root && root.isConnected)) return;
       t = setTimeout(function () { t = null; if (root && !root.isConnected) { lastSig = ''; root = null; render(lastData[0], lastData[1]); } }, 150);
     }).observe(document.body, { childList: true, subtree: true });
