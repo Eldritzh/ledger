@@ -2,6 +2,22 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.21: Open Doors
+
+*2 December 2026.* The phone menu opens again, and the Onyx Fair and the patch notes reach Discord and the site properly.
+
+### The site
+- **Fix:** the menu on phones opens again. Tapping it showed nothing since 29 November.
+
+**Developers' notes:** the see-through glass behind the shop's header also trapped the phone menu inside a header one pixel tall, so it opened out of sight. The glass is now drawn on its own layer, and a check stops it coming back.
+
+### The Onyx Fair of Inquanok
+- While the fair is in town, chatting in the Discord earns **1 Onyx Ticket a day**, and so does signing in on eldritzh.com. Live or not, once a day each.
+- Tickets earned this way count for your standing at the fair, like any other.
+- Staff can now hand out tickets from Discord with `/fair give`, as well as with `!fair give` on stream. They land on you whichever of your linked accounts they pick.
+
+**Developers' notes:** tickets only came from things that happen while the stream is live, so anyone who only played in the Discord or on the site sat at 0.
+
 ## Patch 0.20: Field Guides
 
 *29 November 2026.* Two new pages on the Ledger explain how things work down there and out on the water.
@@ -13,6 +29,9 @@
 
 ### Chat
 - **Fix:** the start-of-stream "Tonight" line no longer shows a season greeting (such as the Sunwait) twice.
+
+### Discord
+- **Fix:** `/fish craft` lists the baits again as you type, each with what it takes. Before, the box stayed empty.
 
 ## Patch 0.19: Town Crier
 
