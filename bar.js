@@ -37,8 +37,9 @@
    Try it: ?eldrlive=youtube,tiktok on any page address shows those as live.
    1.4.0 (2 Dec): the live panel. While the stream is live anywhere (Twitch, YouTube or Kick; the hand-set ones only
    add buttons), a wide gold-on-black panel sits under the bar: what is being played, how long it has run, and a button
-   for every platform live right now (Kick kept). "Watch here" opens the Twitch player in the panel (only on a click,
-   nothing loads before). × hides it until the next stream. Each button goes to the shop's own social link for that
+   for every platform live right now (Kick kept), the stream's title, and Chat commands (/pages/commands;
+   data-eldr-live-commands="<link>" or "0"). The Twitch player is open from the start on wider screens (muted; phones
+   get it on a tap; data-eldr-live-player="click" = always on a tap). × hides it until the next stream. Each button goes to the shop's own social link for that
    platform, else data/live.json "urls", else the channel. data-eldr-live-panel="0" turns the panel off,
    data-eldr-live-player="0" drops "Watch here". ?eldrlive=twitch,kick shows it with those live (and a game).
    ===================================================================================== */
@@ -495,13 +496,13 @@
       if (data.live.hasOwnProperty(k) && t > 0 && now - t < max) out[k] = t;
     }
     liveNow = out;
-    liveData = forced ? { game: 'Hunt: Showdown 1896' } : (data || {});
+    liveData = forced ? { game: 'Hunt: Showdown 1896', title: 'Into the bayou with the Tentacle Union' } : (data || {});
     markLive();
     livePanel();
   }
 
   // 1.4.0: the live panel
-  var liveData = {}, panel = null, panelSig = '', playerOpen = false;
+  var liveData = {}, panel = null, panelSig = '', playerOpen = null;   // null = as data-eldr-live-player says (open from the start)
   var CHANNEL = { twitch: 'https://www.twitch.tv/eldritzh', youtube: 'https://www.youtube.com/@eldritzh/live', kick: 'https://kick.com/eldritzh' };
   var PNAME = { twitch: 'Twitch', youtube: 'YouTube', kick: 'Kick', tiktok: 'TikTok', instagram: 'Instagram', x: 'X', facebook: 'Facebook' };
   function platUrl(id) {
@@ -534,13 +535,14 @@
       '.eldr-lp-tag b{display:block;width:7px;height:7px;border-radius:50%;background:#ff3b3b;box-shadow:0 0 8px #ff3b3b}',
       '.eldr-lp-h{display:block;margin:5px 0 3px;font:700 clamp(19px,2.6vw,27px)/1.15 Cinzel,serif;letter-spacing:.05em;color:#D4AF37;text-shadow:0 0 16px rgba(212,175,55,.35)}',
       '.eldr-lp-sub{display:block;color:#b9b29c;font-size:13.5px}',
+      '.eldr-lp-title{display:block;margin:0 0 3px;color:#e8e2cf;font-size:14.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
       '.eldr-lp-sub strong{color:#f0ead6;font-weight:600}',
       '.eldr-lp-go{display:flex;flex-wrap:wrap;gap:8px;align-items:center}',
       '.eldr-lp-btn{all:initial;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:9px;font:700 13px/1 Montserrat,system-ui,sans-serif;',
       '  letter-spacing:.03em;background:var(--c);color:var(--ink);box-shadow:0 0 0 1px rgba(0,0,0,.35),0 4px 14px var(--a);transition:transform .15s,box-shadow .15s;white-space:nowrap}',
       '.eldr-lp-btn:hover,.eldr-lp-btn:focus-visible{transform:translateY(-1px);box-shadow:0 0 0 2px #D4AF37,0 6px 18px var(--a);outline:none}',
       '.eldr-lp-btn i{display:block;width:6px;height:6px;border-radius:50%;background:var(--ink)}',
-      '.eldr-lp-here{all:initial;cursor:pointer;display:inline-flex;align-items:center;padding:8px 13px;border-radius:9px;border:1px solid rgba(212,175,55,.6);',
+      '.eldr-lp-here{all:initial;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;padding:8px 13px;border-radius:9px;border:1px solid rgba(212,175,55,.6);',
       '  color:#D4AF37;font:600 12.5px/1 Montserrat,system-ui,sans-serif;letter-spacing:.04em}',
       '.eldr-lp-here:hover,.eldr-lp-here:focus-visible{background:rgba(212,175,55,.12);outline:none}',
       '.eldr-lp-x{all:initial;cursor:pointer;position:absolute;top:6px;right:9px;color:#8b8573;font:400 20px/1 Montserrat,system-ui,sans-serif;padding:2px 5px}',
@@ -560,10 +562,12 @@
     var hidden = start && store('eldr_lp_hide') === String(start);
     if (OPT('live-panel', '1') === '0' || !main.length || hidden) {
       if (panel && panel.parentNode) panel.parentNode.removeChild(panel);
-      panel = null; panelSig = ''; playerOpen = false; return;
+      panel = null; panelSig = ''; playerOpen = null; return;
     }
     var plats = LIVE_PLATS.filter(function (p) { return liveNow[p.id]; });
-    var sig = plats.map(function (p) { return p.id; }).join(',') + '|' + (liveData.game || '') + '|' + since(start) + '|' + playerOpen;
+    var twitchHere = liveNow.twitch && OPT('live-player', '1') !== '0';
+    if (playerOpen === null) playerOpen = !!twitchHere && OPT('live-player', '1') !== 'click' && window.innerWidth >= 700;   // phones: on a tap
+    var sig = plats.map(function (p) { return p.id; }).join(',') + '|' + (liveData.game || '') + '|' + (liveData.title || '') + '|' + since(start) + '|' + playerOpen;
     if (panel && panel.isConnected && sig === panelSig) return;
     panelSig = sig;
     panelStyles();
@@ -573,7 +577,6 @@
       return el('a', { class: 'eldr-lp-btn', href: u, target: '_blank', rel: 'noopener', style: { '--c': p.c, '--ink': p.ink, '--a': hexA(p.c, 0.35) } },
         [el('i'), 'Watch on ' + (PNAME[p.id] || p.id)]);
     });
-    var twitchHere = liveNow.twitch && OPT('live-player', '1') !== '0';
     var player = null;
     if (playerOpen && twitchHere) {
       var ch = (platUrl('twitch').match(/twitch\.tv\/([A-Za-z0-9_]+)/) || [])[1] || 'eldritzh';
@@ -585,10 +588,11 @@
         el('div', { class: 'eldr-lp-eye', 'aria-hidden': 'true' }, el('i')),
         el('div', { class: 'eldr-lp-txt' }, [
           el('span', { class: 'eldr-lp-tag' }, [el('b'), 'Live now']),
-          el('span', { class: 'eldr-lp-h', text: 'The rift is open' }),
-          el('span', { class: 'eldr-lp-sub' }, game ? ['Eldritzh is playing ', el('strong', { text: game }), ' \u00b7 live for ' + since(start)] : ['Eldritzh is live \u00b7 for ' + since(start)])
+          el('span', { class: 'eldr-lp-h', text: 'Eldritzh is live' }),
+          liveData.title ? el('span', { class: 'eldr-lp-title', text: String(liveData.title) }) : null,
+          el('span', { class: 'eldr-lp-sub' }, game ? ['Playing ', el('strong', { text: game }), ' \u00b7 live for ' + since(start)] : ['Live for ' + since(start)])
         ]),
-        el('div', { class: 'eldr-lp-go' }, btns.concat([twitchHere ? el('button', { class: 'eldr-lp-here', type: 'button', 'aria-expanded': String(playerOpen),
+        el('div', { class: 'eldr-lp-go' }, btns.concat([OPT('live-commands', '/pages/commands') !== '0' ? el('a', { class: 'eldr-lp-here', href: OPT('live-commands', '/pages/commands'), text: 'Chat commands' }) : null, twitchHere ? el('button', { class: 'eldr-lp-here', type: 'button', 'aria-expanded': String(playerOpen),
           text: playerOpen ? 'Close the player' : 'Watch here', onclick: function () { playerOpen = !playerOpen; livePanel(); } }) : null]))
       ]),
       player,
