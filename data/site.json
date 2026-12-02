@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:06:54Z",
+  "updated": "2026-12-02T11:21:52Z",
   "version": "1.8.0",
   "reason": "routine",
   "files": {
@@ -7,7 +7,7 @@
     "story_state.json": "2026-12-02T11:06:54Z",
     "pacts.json": "2026-11-29T16:22:02Z",
     "circles.json": "2026-11-29T20:13:28Z",
-    "codex.json": "2026-12-02T11:06:54Z",
+    "codex.json": "2026-12-02T11:21:52Z",
     "partners.json": "2026-12-02T11:06:54Z",
     "commands.md": "2026-12-02T11:06:54Z",
     "guide.md": "2026-11-29T12:46:46Z",
@@ -26,7 +26,7 @@
     "fx.json": "2026-11-21T19:34:25Z",
     "winners.json": "2026-11-29T17:57:13Z",
     "events.json": "2026-12-02T11:06:54Z",
-    "fair.json": "2026-12-02T11:06:54Z",
+    "fair.json": "2026-12-02T11:21:52Z",
     "live.json": "2026-11-29T20:13:43Z",
     "deep.md": "2026-11-29T12:46:46Z",
     "angling.md": "2026-11-29T12:46:46Z"
