@@ -2,6 +2,14 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.30.1: Signposts
+
+*2 December 2026.* The Fair page tells the whole story, and the call for patrons is easier to see.
+
+### The site
+- **The Onyx Fair page** now lists every way to a ticket, including one a day for chatting in the Discord and one for signing in here, the fair's Discord commands (`/fair tickets`, `/fair wares`, `/fair trade` …), where Onyx Keys turn up, and every good sold only at the fair, marked *Only at the fair* on the Merchant's rug and shelf.
+- **Partners** and **the stream's credits:** the "Want to be seen here?" line is now in the blue-green, so it stands out.
+
 ## Patch 0.30: The Tally Card
 
 *2 December 2026.* A small tally card on stream, a fresh set of goals every stream, and challenges from chat.
