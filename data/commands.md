@@ -31,7 +31,7 @@
 | `/circles`, `/prophecy`, `/vote` (Discord) | Summoning circles (`/circles board`, `/circles offer <#> <Madness>`), the open prophecy (`/prophecy view`, `/prophecy bet <#> <Madness>`) and the running vote (`/vote view`, `/vote cast <#>`) from Discord |
 | `/happyhour`, `/stirring` (Discord) | The happy hours running now, and the hype train (or when the gate opens again) |
 | `/fair` (Discord) | The Onyx Fair from Discord: `/fair tickets`, `/fair booth`, `/fair buy`, `/fair fortune` (the two answers as choices), `/fair wares`, `/fair trade`. `/fish train` too |
-| `!fortune` | While the Onyx Fair is in town: the Veiled Priest asks two questions (answer `!fortune a` or `b`, or `!fortune a b` at once) and grants a boon for a while. Once a stream |
+| {off} `!fortune` | While the Onyx Fair is in town: the Veiled Priest asks two questions (answer `!fortune a` or `b`, or `!fortune a b` at once) and grants a boon for a while. Once a stream |
 | `!covenant` | Eldritzh's Awakening and the Covenant: talents for everyone, chosen by chat vote (one per Awakening level) |
 | `!codex` | Your achievements |
 | `!forget` | Take yourself off every public page on eldritzh.com: the Codex, the leaderboards and your own look-up entry. Nothing changes in the game, and `!forget undo` brings you back (`!codex hide` / `!codex show` do the same) |
@@ -460,12 +460,12 @@ Over a hundred fish in 25 waters, some straight from Booty Bay, Skyrim, the Lost
 | `!followage` / `!accountage` | How long you've followed, how old your account is |
 | `!clip` | Clip the last moments of the stream and get the link |
 | `!yt` | Dave's newest YouTube video |
-| `!time` | What time it is where Dave is |
-| `!translate <text>` | Translate a message into English |
-| `!8ball <question>` | Ask the eight-ball |
-| `!flipcoin` | Flip a coin |
-| `!russianroulette` | One chamber in six. Feeling lucky? |
-| `!sacrifice` | Give yourself for the greater good |
+| {off} `!time` | What time it is where Dave is |
+| {off} `!translate <text>` | Translate a message into English |
+| {off} `!8ball <question>` | Ask the eight-ball |
+| {off} `!flipcoin` | Flip a coin |
+| {off} `!russianroulette` | One chamber in six. Feeling lucky? |
+| {off} `!sacrifice` | Give yourself for the greater good |
 
 ## ⚒ The Gibbering Forge (Discord)
 In **#gibbering-forge**: `/forge satchel`, `/forge recipes`, `/forge craft <recipe>`, `/forge salvage <item>`, `/forge link`, and `/pickman`. Crafted Wards, Elder Signs and Candles arrive in your stream relics within a minute.
