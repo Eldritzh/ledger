@@ -9,6 +9,9 @@
 ### Discord
 - **Event boards** in #gibbering-forge: one message for each event that keeps itself up to date. The Onyx Fair's shows the booth, the Merchant from Leng's wares with how many are left, and the rare-goods shelf, and changes as people buy and when the rug changes at midnight. Galley Night, Yule and the other seasons each get one a couple of weeks before they come, with their dates in your own time and a countdown. A board goes away once its event is over.
 
+### The Onyx Fair of Inquanok
+- Everywhere the fair explains itself now says it: besides the stream, chatting in the Discord earns 1 Onyx Ticket a day, and so does signing in on eldritzh.com, while the fair is in town. `!fair` on stream says so too.
+
 ### Night Fishing
 - Your creel warns you at 28 of 30, so you can sell or feed it before a catch goes back.
 
