@@ -49,6 +49,10 @@
    data/nav.json (the same as the page row). data-eldr-ledger-menu="0" turns it off; data-eldr-ledger-menu=
    "partners,charity,investigator,fishing" picks other pages (any page id in nav.json, in that order).
    1.5.1 (2 Dec): the arrow sits inside the link, on the same line as "The Ledger" (it wrapped under it on eldritzh.com).
+   1.7.0 (3 Dec): Twitch chat beside the live panel's player (under it on narrow screens; "Hide chat" / "Show chat",
+   remembered on this browser). data-eldr-live-chat="0" drops it, "click" starts it hidden. And Twitch links get the
+   LIVE tag too (the shop's own badge only sits in its header, so the button row and footer stayed plain); links inside
+   the shop's header are left to its badge. data-eldr-live-twitch="0" turns the Twitch tags off again.
    ===================================================================================== */
 (function () {
   'use strict';
@@ -56,7 +60,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.6.0';   // 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
+  var VERSION = '1.7.0';   // 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788';
@@ -672,7 +676,7 @@
   }
 
   // 1.4.0: the live panel
-  var liveData = {}, panel = null, panelSig = '', playerOpen = null;   // null = as data-eldr-live-player says (open from the start)
+  var liveData = {}, panel = null, panelSig = '', playerOpen = null, chatOpen = null;   // 1.7.0: chatOpen null = as data-eldr-live-chat and the last choice say   // null = as data-eldr-live-player says (open from the start)
   var CHANNEL = { twitch: 'https://www.twitch.tv/eldritzh', youtube: 'https://www.youtube.com/@eldritzh?sub_confirmation=1', kick: 'https://kick.com/eldritzh' };
   var PNAME = { twitch: 'Twitch', youtube: 'YouTube', kick: 'Kick', tiktok: 'TikTok', instagram: 'Instagram', x: 'X', facebook: 'Facebook' };
   function platUrl(id) {
@@ -718,8 +722,12 @@
       '.eldr-lp-here:hover,.eldr-lp-here:focus-visible{background:rgba(212,175,55,.12);outline:none}',
       '.eldr-lp-x{all:initial;cursor:pointer;position:absolute;top:6px;right:9px;color:#8b8573;font:400 20px/1 Montserrat,system-ui,sans-serif;padding:2px 5px}',
       '.eldr-lp-x:hover,.eldr-lp-x:focus-visible{color:#D4AF37;outline:none}',
-      '.eldr-lp-player{display:block;border-top:1px solid rgba(212,175,55,.3);background:#000}',
-      '.eldr-lp-player iframe{display:block;width:100%;aspect-ratio:16/9;max-height:62vh;border:0}',
+      '.eldr-lp-player{display:flex;align-items:stretch;border-top:1px solid rgba(212,175,55,.3);background:#000}',
+      '.eldr-lp-video{flex:1 1 auto;min-width:0}',
+      '.eldr-lp-player iframe.eldr-lp-tv{display:block;width:100%;aspect-ratio:16/9;max-height:62vh;border:0}',
+      '.eldr-lp-chat{flex:0 0 340px;display:flex;border-left:1px solid rgba(212,175,55,.3);background:#0e0e10}',
+      '.eldr-lp-chat iframe{display:block;width:100%;height:100%;min-height:300px;border:0}',
+      '@media (max-width:899px){.eldr-lp-player{flex-direction:column}.eldr-lp-chat{flex:0 0 auto;height:380px;border-left:0;border-top:1px solid rgba(212,175,55,.3)}}',
       '@keyframes eldr-lp-dot{0%,100%{opacity:1}50%{opacity:.25}}',
       '@keyframes eldr-lp-eye{0%,100%{transform:scale(1)}50%{transform:scale(.82)}}',
       '@media (prefers-reduced-motion:no-preference){.eldr-lp-tag b{animation:eldr-lp-dot 1.2s ease-in-out infinite}.eldr-lp-eye i{animation:eldr-lp-eye 3.2s ease-in-out infinite}}',
@@ -738,7 +746,9 @@
     var plats = LIVE_PLATS.filter(function (p) { return liveNow[p.id]; });
     var twitchHere = liveNow.twitch && OPT('live-player', '1') !== '0';
     if (playerOpen === null) playerOpen = !!twitchHere && OPT('live-player', '1') !== 'click' && window.innerWidth >= 700;   // phones: on a tap
-    var sig = plats.map(function (p) { return p.id; }).join(',') + '|' + (liveData.game || '') + '|' + (liveData.title || '') + '|' + since(start) + '|' + playerOpen;
+    var chatOpt = OPT('live-chat', '1'), chatHere = twitchHere && chatOpt !== '0';
+    if (chatOpen === null) { var cs = store('eldr_lp_chat'); chatOpen = cs === '1' ? true : cs === '0' ? false : chatOpt !== 'click'; }
+    var sig = plats.map(function (p) { return p.id; }).join(',') + '|' + (liveData.game || '') + '|' + (liveData.title || '') + '|' + since(start) + '|' + playerOpen + '|' + (chatHere && chatOpen);
     if (panel && panel.isConnected && sig === panelSig) return;
     panelSig = sig;
     panelStyles();
@@ -751,8 +761,13 @@
     var player = null;
     if (playerOpen && twitchHere) {
       var ch = (platUrl('twitch').match(/twitch\.tv\/([A-Za-z0-9_]+)/) || [])[1] || 'eldritzh';
-      player = el('div', { class: 'eldr-lp-player' }, el('iframe', { src: 'https://player.twitch.tv/?channel=' + encodeURIComponent(ch) + '&parent=' + encodeURIComponent(location.hostname) + '&muted=true',
-        allowfullscreen: true, title: 'Eldritzh on Twitch', loading: 'lazy' }));
+      player = el('div', { class: 'eldr-lp-player' }, [
+        el('div', { class: 'eldr-lp-video' }, el('iframe', { class: 'eldr-lp-tv', src: 'https://player.twitch.tv/?channel=' + encodeURIComponent(ch) + '&parent=' + encodeURIComponent(location.hostname) + '&muted=true',
+          allowfullscreen: true, title: 'Eldritzh on Twitch', loading: 'lazy' })),
+        // 1.7.0: the chat beside it (Twitch's own embed: read by anyone, typing for people signed in to Twitch in this browser)
+        chatHere && chatOpen ? el('div', { class: 'eldr-lp-chat' }, el('iframe', { src: 'https://www.twitch.tv/embed/' + encodeURIComponent(ch) + '/chat?darkpopout&parent=' + encodeURIComponent(location.hostname),
+          title: 'Twitch chat', loading: 'lazy' })) : null
+      ]);
     }
     var box = el('section', { class: 'eldr-lp', id: 'eldr-lp', 'aria-label': 'Eldritzh is live' }, [
       el('div', { class: 'eldr-lp-in' }, [
@@ -764,15 +779,20 @@
           el('span', { class: 'eldr-lp-sub' }, game ? ['Playing ', el('strong', { text: game }), ' \u00b7 live for ' + since(start)] : ['Live for ' + since(start)])
         ]),
         el('div', { class: 'eldr-lp-go' }, btns.concat([OPT('live-commands', '/pages/commands') !== '0' ? el('a', { class: 'eldr-lp-here', href: OPT('live-commands', '/pages/commands'), text: 'Chat commands' }) : null, twitchHere ? el('button', { class: 'eldr-lp-here', type: 'button', 'aria-expanded': String(playerOpen),
-          text: playerOpen ? 'Close the player' : 'Watch here', onclick: function () { playerOpen = !playerOpen; livePanel(); } }) : null]))
+          text: playerOpen ? 'Close the player' : 'Watch here', onclick: function () { playerOpen = !playerOpen; livePanel(); } }) : null,
+          chatHere && playerOpen ? el('button', { class: 'eldr-lp-here', type: 'button', 'aria-expanded': String(chatOpen), text: chatOpen ? 'Hide chat' : 'Show chat',
+            onclick: function () { chatOpen = !chatOpen; store('eldr_lp_chat', chatOpen ? '1' : '0'); livePanel(); } }) : null]))
       ]),
       player,
       el('button', { class: 'eldr-lp-x', type: 'button', 'aria-label': 'Hide until the next stream', title: 'Hide until the next stream', text: '\u00d7',
         onclick: function () { store('eldr_lp_hide', String(start)); livePanel(); } })
     ]);
     // the player keeps playing when only the clock changed
-    if (panel && panel.isConnected && playerOpen && panel.querySelector('iframe') && player) {
-      var keep = panel.querySelector('.eldr-lp-player'); box.replaceChild(keep, box.querySelector('.eldr-lp-player'));
+    if (panel && panel.isConnected && player) {
+      ['.eldr-lp-video', '.eldr-lp-chat'].forEach(function (q) {
+        var old = panel.querySelector(q), neu = box.querySelector(q);
+        if (old && neu) neu.parentNode.replaceChild(old, neu);
+      });
     }
     if (panel && panel.isConnected) panel.parentNode.replaceChild(box, panel);
     else {
@@ -789,13 +809,14 @@
   }
   function markLive() {
     if (OPT('live', '1') === '0') return;
-    var tagTwitch = OPT('live-twitch', '0') === '1';
+    var tagTwitch = OPT('live-twitch', '1') !== '0';   // 1.7.0: on (the shop's badge only sits in its header)
+    var shopHead = document.getElementById('fw-section-header') || document.querySelector('header');
     var links = document.querySelectorAll('a[href]');
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
       if ((root && root.contains(a)) || (a.closest && a.closest('.eldr-site, .eldr-lp'))) continue;
       var pl = platOf(a);
-      var on = !!(pl && liveNow[pl.id] && (pl.id !== 'twitch' || tagTwitch));
+      var on = !!(pl && liveNow[pl.id] && (pl.id !== 'twitch' || (tagTwitch && !(shopHead && shopHead.contains(a)))));
       var has = a.classList.contains('eldr-live');
       if (on && !has) {
         liveStyles();
