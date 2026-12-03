@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:45:38.0595621Z",
+  "updated": "2026-12-03T20:00:52.6303079Z",
   "unlocked": [
     "toad",
     "margins",
@@ -11,10 +11,10 @@
     "leng"
   ],
   "counters": {
-    "checkins": 120,
-    "fed": 1667743,
-    "tsath_fills": 18,
-    "messages": 1450,
+    "checkins": 124,
+    "fed": 1674440,
+    "tsath_fills": 19,
+    "messages": 1475,
     "banishes": 87,
     "delve_bottoms": 9,
     "sunwait_candles": 4,
@@ -28,16 +28,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 0,
+    "stream:checkins": 4,
     "sum:merchant_buys": 3,
     "@leng": 100,
     "sum:goblins_grabbed": 18,
     "sum:hg_challenges_held": 0,
-    "count:streams_attended": 39,
-    "stream:messages": 0,
+    "count:streams_attended": 40,
+    "stream:messages": 25,
     "sum:circle_top": 0,
     "stream:banishes": 0,
-    "@moon": 0,
+    "@moon": 25,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -56,11 +56,11 @@
   },
   "progress": {
     "ink": {
-      "pct": 80.0,
+      "pct": 82.7,
       "parts": [
         {
           "label": "Sign the Ledger 150 times (check-ins)",
-          "have": 120,
+          "have": 124,
           "need": 150
         }
       ],
@@ -155,11 +155,11 @@
       "wait": ""
     },
     "pews": {
-      "pct": 0.0,
+      "pct": 26.7,
       "parts": [
         {
           "label": "Fifteen souls sign the Ledger in a single stream",
-          "have": 0,
+          "have": 4,
           "need": 15
         }
       ],
@@ -188,11 +188,11 @@
       "wait": ""
     },
     "census": {
-      "pct": 39.0,
+      "pct": 40.0,
       "parts": [
         {
           "label": "One hundred different souls sign the Ledger",
-          "have": 39,
+          "have": 40,
           "need": 100
         }
       ],
@@ -210,11 +210,11 @@
       "wait": ""
     },
     "moon": {
-      "pct": 0.0,
+      "pct": 25.0,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 0,
+          "have": 4,
           "need": 8
         },
         {
@@ -275,11 +275,11 @@
       "wait": ""
     },
     "dreams": {
-      "pct": 72.0,
+      "pct": 76.0,
       "parts": [
         {
           "label": "Fill Tsathoggua to sleeping 25 times",
-          "have": 18,
+          "have": 19,
           "need": 25
         }
       ],
@@ -401,11 +401,11 @@
       "wait": ""
     },
     "hand": {
-      "pct": 10.4,
+      "pct": 10.6,
       "parts": [
         {
           "label": "Signatures",
-          "have": 120,
+          "have": 124,
           "need": 2500
         },
         {
@@ -420,7 +420,7 @@
         },
         {
           "label": "Souls",
-          "have": 39,
+          "have": 40,
           "need": 200
         }
       ],

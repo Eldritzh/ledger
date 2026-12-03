@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-03T19:45:40Z",
+  "updated": "2026-12-03T20:02:39Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -267,8 +267,18 @@
       "rank": 3,
       "rankName": "Dreamer",
       "circle": 1,
+      "days": 10,
+      "rep": 1793,
+      "astray": false
+    },
+    {
+      "name": "datduckhs",
+      "platform": "twitch",
+      "rank": 3,
+      "rankName": "Dreamer",
+      "circle": 1,
       "days": 9,
-      "rep": 1675,
+      "rep": 1844,
       "astray": false
     },
     {
@@ -292,23 +302,13 @@
       "astray": false
     },
     {
-      "name": "datduckhs",
-      "platform": "twitch",
-      "rank": 3,
-      "rankName": "Dreamer",
-      "circle": 1,
-      "days": 8,
-      "rep": 1644,
-      "astray": false
-    },
-    {
       "name": "First_NaPaLm",
       "platform": "twitch",
       "rank": 3,
       "rankName": "Dreamer",
       "circle": 1,
-      "days": 8,
-      "rep": 1268,
+      "days": 9,
+      "rep": 1368,
       "astray": false
     },
     {
@@ -564,6 +564,26 @@
     {
       "name": "Eldritzh",
       "platform": "kick",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 1,
+      "rep": 100,
+      "astray": false
+    },
+    {
+      "name": "eldritzh",
+      "platform": "youtube",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 1,
+      "rep": 100,
+      "astray": false
+    },
+    {
+      "name": "tvzombie01",
+      "platform": "twitch",
       "rank": 1,
       "rankName": "Seeker",
       "circle": 1,

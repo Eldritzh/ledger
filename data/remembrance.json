@@ -1,10 +1,10 @@
 {
   "type": "remembrance",
   "version": 1,
-  "updated": "2026-11-05T19:10:16Z",
-  "month": "",
-  "monthName": "The first Remembrance",
-  "devoted": 0,
+  "updated": "2026-12-03T20:01:47Z",
+  "month": "2026-11",
+  "monthName": "November 2026",
+  "devoted": 9,
   "rules": {
     "minDays": 3,
     "recentDays": 21,
@@ -13,8 +13,46 @@
     "allMadness": 250,
     "maxEntries": 10
   },
-  "heralds": [],
-  "winners": [],
+  "heralds": [
+    {
+      "name": "PithyPlinth",
+      "platform": "twitch",
+      "days": 9,
+      "gift": "A Page Torn Loose"
+    },
+    {
+      "name": "s1tv",
+      "platform": "twitch",
+      "days": 9,
+      "gift": "The Toad's Feast"
+    },
+    {
+      "name": "datduckhs",
+      "platform": "twitch",
+      "days": 9,
+      "gift": "A Page Torn Loose"
+    }
+  ],
+  "winners": [
+    {
+      "name": "Abbiesolutely",
+      "platform": "twitch",
+      "gift": "Favoured of N'kai",
+      "rare": false
+    },
+    {
+      "name": "yrael15",
+      "platform": "twitch",
+      "gift": "Candle-Lit",
+      "rare": false
+    },
+    {
+      "name": "burnov",
+      "platform": "twitch",
+      "gift": "Candle-Lit",
+      "rare": false
+    }
+  ],
   "gifts": [
     {
       "id": "favoured",
