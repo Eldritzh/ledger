@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.22.2';   // 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.25.0';   // 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -280,6 +280,8 @@
     '.eldr-site .eldr-keyrow input.eldr-keyin{flex:1 1 220px;margin:0;max-width:420px}',
     '.eldr-site .eldr-keymsg{color:#e08a7f;font-size:14px;margin:8px 0 0}',
     '.eldr-site .eldr-keymsg:empty{display:none}',
+    '.eldr-site .pp-block{margin:18px 0 0}',
+    '.eldr-site .pp-block .eldr-row{align-items:center;gap:10px}',
     '.eldr-site section.eldr-staff{border-top-color:#a8433a;background:linear-gradient(180deg,rgba(122,42,36,.16),var(--panel) 120px)}',
     '.eldr-site section.eldr-staff h2{color:#e08a7f}',
     /* 11 Nov: the menu, the hub, dots for ranks, the look-up card */
@@ -909,7 +911,7 @@
       var list = (d.partners || []).filter(function (p) { return !isCause(p); }).map(function (p, i) { return { p: p, i: i }; })
         .sort(function (a, b) { return ptRank(a.p) - ptRank(b.p) || a.i - b.i; }).map(function (x) { return x.p; });
       var out = [head(ctx.opts, 'Patrons of the Ledger', 'Brands that signed the book',
-        'Paid partnerships of the stream. Using their links and codes supports the channel.')];
+        'The brands and partners behind the stream. Using their links and codes supports the channel.')];
       if (causes.length) {
         var cp = pageLink(ctx, 'charity');
         out.push(el('section', { class: 'eldr-card ch-point' }, [
@@ -944,6 +946,7 @@
               el('span', { class: 'eldr-badge', text: 'Ad' })
             ])
           ]),
+          p.campaign && p.campaign.name ? el('div', null, el('span', { class: 'eldr-badge red', text: p.campaign.name + (p.campaign.end ? ' · until ' + day(p.campaign.end) : '') })) : null,   // 3 Dec: a running deal
           p.blurb ? el('p', { text: p.blurb, style: { margin: 0 } }) : null,
           (p.codes || []).length ? el('div', { class: 'cd' }, p.codes.map(function (c) {
             return el('span', null, [el('code', { text: c.code }), c.text ? ' ' + c.text : '', c.expires ? el('span', { class: 'eldr-muted eldr-small', text: ' until ' + day(c.expires) }) : null]);
@@ -955,6 +958,121 @@
       out.push(grid, inquiry, foot(d.updated));
       return out;
     });
+  }
+
+  // ================================================================== 3 Dec: THE PARTNER PORTAL (a /partnerkey key, checked by the forge)
+  // The key comes in the link's #eldr-pkey=… (never sent to a server), is kept for this visit only (sessionStorage) and
+  // goes to the forge's public port in a header. The forge answers with that partner's numbers and nothing else.
+  var PKEY = 'eldr_partner_key';
+  function pkeyGet() { try { return sessionStorage.getItem(PKEY); } catch (e) { return null; } }
+  function pkeySet(v) { try { if (v) sessionStorage.setItem(PKEY, v); else sessionStorage.removeItem(PKEY); } catch (e) {} }
+  function pkeyFromUrl() {
+    var h = location.hash || '', m = h.match(/(?:^#|&)eldr-pkey=(eldp_[A-Za-z0-9_\-]+)/);
+    if (!m) return;
+    pkeySet(m[1]);
+    h = h.replace(m[0], '').replace(/^#&/, '#'); if (h === '#') h = '';
+    try { history.replaceState(null, '', location.pathname + location.search + h); } catch (e) {}
+  }
+  function csvCell(v) { v = v == null ? '' : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+  function csvButton(name, head, rows) {
+    return el('button', { class: 'eldr-chip', type: 'button', text: 'Download CSV', onclick: function () {
+      var txt = [head].concat(rows).map(function (r) { return r.map(csvCell).join(','); }).join('\r\n');
+      var a = el('a', { href: URL.createObjectURL(new Blob(['﻿' + txt], { type: 'text/csv;charset=utf-8' })), download: name });
+      document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+    } });
+  }
+  function ptTable(title, file, head, rows, note) {
+    if (!rows.length) return null;
+    var t = el('table', { class: 'stack' });
+    t.appendChild(el('thead', null, el('tr', null, head.map(function (h) { return el('th', { text: h }); }))));
+    t.appendChild(el('tbody', null, rows.map(function (r) { return el('tr', null, r.map(function (c) { return el('td', { text: c == null ? '' : String(c) }); })); })));
+    return el('div', { class: 'pp-block' }, [
+      el('div', { class: 'eldr-row' }, [el('h3', { text: title }), csvButton(file, head, rows)]),
+      note ? el('p', { class: 'eldr-muted eldr-small', text: note }) : null,
+      el('div', { style: { overflowX: 'auto' } }, t)]);
+  }
+  function hrs(sec) { return (Number(sec || 0) / 3600).toFixed(1); }
+  function mins(sec) { return Math.round(Number(sec || 0) / 60); }
+  function avg(a, b) { return b > 0 ? Math.round(a / b) : ''; }
+  function unixDay(u) { return u ? new Date(u * 1000).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Stockholm' }) : ''; }
+  function portalEntry(e) {
+    var id = e.id || 'partner', out = [];
+    var meta = [e.label, e.start || e.end ? (e.start ? day(e.start) : '…') + ' – ' + (e.end ? day(e.end) : 'ongoing') : 'ongoing'];
+    if (e.partners) meta.push(e.partners);
+    if (e.ended) meta.push('ended');
+    out.push(el('div', { class: 'eldr-row' }, [el('h2', { text: e.name }), el('span', { class: 'eldr-badge gold', text: e.type === 'deal' ? 'Deal' : (e.type === 'charity' ? 'Cause' : 'Partner') })]));
+    out.push(el('p', { class: 'eldr-muted eldr-small', text: meta.filter(Boolean).join(' · ') }));
+    if (e.charity) {
+      var c = e.charity;
+      out.push(el('p', null, [el('b', { text: c.raised || '0' }), c.goal ? ' raised of ' + c.goal + (c.pct >= 0 ? ' (' + c.pct + '%)' : '') : ' raised',
+        ' · ' + num(c.donations) + ' donations from ' + num(c.donors) + ' donors' + (c.matched ? ' · ' + c.matched + ' matched' : '')]));
+    }
+    if (e.commitment && e.commitment.hours) {
+      var k = e.commitment;
+      out.push(el('p', { class: 'eldr-small', text: 'Commitment: ' + k.hours + ' h' + (k.streams ? ' over ' + k.streams + ' streams of at least ' + k.streamMin + ' min' : '') + (k.game ? ' in ' + k.game : '') + (k.repeat === 'monthly' ? ', every month' : '') + '.' }));
+    }
+    var months = Object.keys(e.months || {}).sort().reverse();
+    var mHead = ['Month', 'Chat lines', 'Impressions', 'Avg viewers per line', 'Pinned', 'Overlay shows', 'Overlay min', 'Avg viewers on overlay', 'Command uses', 'On-brand hours', 'Streams', 'Circle hours', 'Giveaways', 'Giveaway entrants'];
+    var mRows = months.map(function (m) { var s = e.months[m] || {};
+      return [m, s.posts || 0, s.impressions || 0, avg(s.impressions, s.postViewerSamples), s.pins || 0, s.overlayShows || 0, mins(s.overlaySeconds), avg(s.overlayViewers, s.overlayViewerSamples),
+              s.commandUses || 0, hrs(s.airSec), s.streams || 0, hrs(s.circleSec), s.giveaways || 0, s.gwEntrants || 0]; });
+    if (e.type === 'charity' || months.some(function (m) { return (e.months[m] || {}).chDonations; })) {   // a cause: what was raised each month
+      mHead = mHead.concat(['Donations', 'Donors', 'Raised', 'Biggest gift', 'Matched']);
+      mRows = mRows.map(function (r, i) { var s = e.months[months[i]] || {}; return r.concat([s.chDonations || 0, s.chDonors || 0, s.raised || '', s.biggest || '', s.matched || '']); });
+    }
+    out.push(ptTable('By month', id + '-months.csv', mHead, mRows, 'Impressions: each chat line counted once per viewer watching on Twitch at that moment.'));
+    var cHead = ['Campaign', 'Start', 'End', 'Chat lines', 'Impressions', 'Overlay shows', 'Command uses', 'On-brand hours', 'Streams', 'Giveaway entrants'];
+    var cRows = (e.campaigns || []).map(function (c) { return [c.name, c.start, c.end, c.posts || 0, c.impressions || 0, c.overlayShows || 0, c.commandUses || 0, hrs(c.airSec), c.streams || 0, c.gwEntrants || 0]; }).reverse();
+    out.push(ptTable('Campaigns', id + '-campaigns.csv', cHead, cRows));
+    var sHead = ['Stream start', 'Length (min)', 'Games', 'On-brand min', 'Counted', 'Chat lines', 'Impressions', 'Avg viewers per line', 'Pinned', 'Overlay shows', 'Overlay min', 'Command uses', 'Circle min', 'Giveaway entrants', 'Campaign'];
+    var sRows = (e.streams || []).slice().reverse().map(function (r) {
+      return [unixDay(r.start), mins((r.end || 0) - (r.start || 0)), r.games || '', mins(r.air), r.counted ? 'yes' : 'no', r.lines || 0, r.imp || 0, r.avgLine || '', r.pins || 0, r.shows || 0, mins(r.ovSec), r.cmds || 0, mins(r.circleSec), r.gw || 0, r.campaign || ''].concat(e.type === 'charity' ? [r.don || 0, r.raised || ''] : []); });
+    if (e.type === 'charity') sHead = sHead.concat(['Donations', 'Raised']);
+    out.push(ptTable('By stream', id + '-streams.csv', sHead, sRows, 'A stream counts for you when it had enough minutes in your game or category.'));
+    var ciHead = ['Circle', 'Game', 'Status', 'Minutes', 'Owed (min)', 'Streams', 'Streams owed', 'Due'];
+    var ciRows = (e.circles || []).map(function (c) { return ['#' + c.id, c.game, c.status, c.min != null ? c.min : '', c.reqMin != null ? c.reqMin : '', c.sessions != null ? c.sessions : '', c.sessionsNeed || '', c.deadline ? unixDay(c.deadline) : '']; });
+    out.push(ptTable('Sponsored circles', id + '-circles.csv', ciHead, ciRows));
+    if (!mRows.length && !cRows.length && !sRows.length && !ciRows.length && !e.charity) out.push(el('p', { class: 'eldr-muted', text: 'Nothing counted yet. The numbers appear after the first stream.' }));
+    return el('section', { class: 'eldr-card' }, out);
+  }
+  function portalAbout(ctx) {
+    return el('details', { class: 'eldr-about', open: !pkeyGet() }, [el('summary', null, el('span', { class: 't', text: 'About this portal' })), el('div', { class: 'ab' }, [
+      el('p', { text: 'Brands, partners and causes that work with the stream can read their own numbers here: chat lines, impressions, overlay time, command uses, on-brand time and streams, campaigns, sponsored circles and giveaway entrants, and for causes the totals raised.' }),
+      el('p', { text: 'Never here: the names of viewers or donors, or anything about other partners.' }),
+      el('p', { text: 'Access is by a personal key that Eldritzh sends you. It works while the partnership runs and for 90 days after it ends, then it stops by itself. We keep only a fingerprint of it, not the key. This browser keeps it for this visit only.' }),
+      el('p', null, ['To have a key switched off right away, or to ask about your numbers, mail ', el('a', { href: 'mailto:dave@eldritzh.com', text: 'dave@eldritzh.com' }), ' or reach out ', discordLink(ctx, 'on Discord'), '.']),
+      el('p', { class: 'eldr-muted eldr-small', text: 'The numbers are updated after every stream.' })])]);
+  }
+  function portal(ctx) {
+    pkeyFromUrl();
+    var api = ctx.site && ctx.site.staffApi ? String(ctx.site.staffApi).replace(/\/+$/, '') : '';
+    var out = [head(ctx.opts, 'Partner portal', 'Patrons of the Ledger', 'Your numbers from the stream, for the brands and causes we work with.')];
+    function signIn(note) {
+      var input = el('input', { class: 'eldr-search eldr-keyin', type: 'password', autocomplete: 'off', spellcheck: 'false', placeholder: 'eldp_… or the link you were sent', 'aria-label': 'Access key' });
+      var msg = el('p', { class: 'eldr-keymsg', text: note || '' });
+      return el('section', { class: 'eldr-card' }, [el('h2', { text: 'Sign in' }),
+        el('form', { onsubmit: function (ev) { ev.preventDefault(); var m = (input.value || '').match(/eldp_[A-Za-z0-9_\-]+/);
+          if (!m || m[0].length > 80) { msg.textContent = 'That doesn\'t look like a portal key. It starts with eldp_.'; return; }
+          pkeySet(m[0]); render(ctx.root, false); } },
+          [el('div', { class: 'eldr-keyrow' }, [input, el('button', { class: 'eldr-chip', type: 'submit', text: 'Show my numbers' })]), msg])]);
+    }
+    if (!api) { out.push(empty('The portal is closed right now.'), portalAbout(ctx)); return out; }
+    var key = pkeyGet();
+    if (!key) { out.push(signIn(), portalAbout(ctx)); return out; }
+    return fetch(api + '/web/partner', { headers: { 'X-Partner-Key': key }, cache: 'no-store', credentials: 'omit' })
+      .then(function (r) { return r.json().then(function (j) { return { status: r.status, j: j }; }); })
+      .then(function (res) {
+        if (res.status === 401) { pkeySet(null); out.push(signIn('That key has expired or was switched off. Ask Eldritzh for a new one.'), portalAbout(ctx)); return out; }
+        if (!res.j || !res.j.ok) { out.push(signIn((res.j && res.j.error) || 'The portal could not be read just now.'), portalAbout(ctx)); return out; }
+        var j = res.j;
+        out.push(el('div', { class: 'eldr-staffbar' }, [
+          el('span', { text: (j.partner && j.partner.name || 'Partner') + ' · ' + (j.label || 'key') + ' · ' + (j.validUntil ? 'key works until ' + day(j.validUntil) : 'key works while the partnership runs, then ' + (j.days || 90) + ' days') }),
+          el('button', { class: 'eldr-chip', type: 'button', text: 'Sign out', onclick: function () { pkeySet(null); render(ctx.root, false); } })]));
+        (j.entries || []).forEach(function (e) { out.push(portalEntry(e)); });
+        out.push(portalAbout(ctx), foot(j.updated ? new Date(j.updated * 1000).toISOString() : ''));
+        return out;
+      })
+      .catch(function () { out.push(empty('The portal is out of reach right now. Try again in a moment.'), portalAbout(ctx)); return out; });
   }
 
   // ================================================================== 26 Nov: CHARITY (partners.json: type "charity" + causes)
@@ -1512,7 +1630,8 @@
     var how = el('section', { class: 'eldr-card' }, [el('h2', { text: 'How it works' }), el('ul', null, [
       '<strong>Get sealed shards</strong>: buy one with <code>!shard</code> (a Pact), or gain them from bits, subs, gifted subs, memberships, Super Chats, Ko-fi and the shop (one per ~2.50 €), hype trains, the Merchant and some achievements.',
       '<strong>Open them</strong> when you like: <code>!shard open</code> in chat, <code>/shard open</code> in Discord, or right here under <strong>Your shards</strong>. Each one shows which effect it holds.',
-      '<strong>Fire one</strong> on stream with <code>!fx &lt;name&gt;</code>: an opened shard pays instead of a Pact. Cooldowns, Elder Sign seals and the line still apply; if chat seals it, you get the shard back.'
+      '<strong>Fire one</strong> on stream with <code>!fx &lt;name&gt;</code>: an opened shard pays instead of a Pact. Cooldowns, Elder Sign seals and the line still apply; if chat seals it, you get the shard back.',
+      '<strong>Trade up spares</strong>: three shards of the same effect fuse into an Onyx-Sealed shard that opens from the darker pool (<code>!shard combine</code>), and three Pact shards rise into one Eldritch shard (<code>!shard ascend</code>). In chat or Discord.'
     ].map(function (h) { return el('li', { html: h }); }))]);
     top.push(how);
     // 12 Nov: the command list comes from commands.md (the Effects, Support & Patrons rows that touch shards or !fx),
@@ -1551,6 +1670,17 @@
           out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: 'Still sealed' }),
             el('p', { text: num(d.sealed.total) + ' sealed shard' + (d.sealed.total === 1 ? '' : 's') + ' wait to be opened.' }),
             d.sealed.holders.length ? el('p', { class: 'eldr-muted eldr-small', text: d.sealed.holders.map(function (h) { return h.name + ' ' + h.qty; }).join(' · ') }) : null]));
+        }
+        // 3 Dec: what came through lately (FX :: Core's fx_history through the forge; !forget names are left out there)
+        if (d.history && d.history.length) {
+          var VIA = { roll: 'Roulette', ritual: 'a rite', surge: 'a surge', storm: 'a Rift Storm', money: 'an offering' };
+          var hl = el('ul', { class: 'eldr-list' });
+          d.history.slice(0, 12).forEach(function (h) {
+            hl.appendChild(el('li', null, [el('strong', { text: h.label }), h.tier === 'eldritch' ? ' (Eldritch)' : '',
+              h.user ? ' · ' + h.user : '', VIA[h.via] ? ' · ' + VIA[h.via] : '',
+              el('span', { class: 'eldr-muted eldr-small', text: ' · ' + ago(h.at) })]));
+          });
+          out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: 'Lately in the rift' }), hl]));
         }
         if (!st.tier) st.tier = 'all';
         var chips = el('div', { class: 'eldr-chips' }), box = el('div');
@@ -3132,7 +3262,7 @@
   var angling = mdPage('angling.md', "The Angler's Guide", 'Night Fishing, explained');
 
   var PAGES = { hub: hub, rift: rift, story: story, commands: commands, pacts: pacts, circles: circles, codex: codex, partners: partners, charity: charity, causes: charity, sounds: sounds, bestiary: bestiary, congregation: congregation, order: order, esorder: order, remembrance: remembrance,
-    investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: deep, delve: deep, angling: angling, anglers: angling };
+    investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: deep, delve: deep, angling: angling, anglers: angling, portal: portal, 'partner-portal': portal };
 
   // ------------------------------------------------------------------ mount
   function render(root, quiet) {
