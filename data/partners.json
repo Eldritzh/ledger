@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:04:32Z",
+  "updated": "2026-12-03T19:44:46Z",
   "partners": [
     {
       "id": "goodfuncorp",
@@ -69,7 +69,7 @@
       "end": "2026-12-20",
       "blurb": "Buy the game on Steam!",
       "link": "https://store.steampowered.com/app/3509380/GrimKeep/",
-      "logo": "",
+      "logo": "logos/grimkeep-42fa4b92.png",
       "codes": [],
       "commands": [
         "!grimkeep"
@@ -87,7 +87,7 @@
       "end": "2027-01-01",
       "blurb": "Buy the game on Steam!",
       "link": "https://store.steampowered.com/app/4643550/Madness_Survivors_A_Case_Gone_Dark/",
-      "logo": "",
+      "logo": "logos/madness-b35aa9ff.png",
       "codes": [],
       "commands": [
         "!madsur"
