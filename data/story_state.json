@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:05:06.8780189Z",
+  "updated": "2026-12-03T19:45:38.0595621Z",
   "unlocked": [
     "toad",
     "margins",
@@ -17,7 +17,7 @@
     "messages": 1450,
     "banishes": 87,
     "delve_bottoms": 9,
-    "sunwait_candles": 3,
+    "sunwait_candles": 4,
     "deaths": 26,
     "gilded_merchants": 1,
     "gates_sealed": 1,
@@ -28,16 +28,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 3,
+    "stream:checkins": 0,
     "sum:merchant_buys": 3,
     "@leng": 100,
     "sum:goblins_grabbed": 18,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 39,
-    "stream:messages": 50,
+    "stream:messages": 0,
     "sum:circle_top": 0,
-    "stream:banishes": 7,
-    "@moon": 68,
+    "stream:banishes": 0,
+    "@moon": 0,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -48,7 +48,7 @@
     "sum:clip_wins": 0,
     "count:cults_joined": 0,
     "sum:haunts_sent": 0,
-    "kinds:legend_weapons": 2,
+    "kinds:legend_weapons": 3,
     "episodes": 0,
     "max:streak": 40,
     "@hand": 10,
@@ -155,11 +155,11 @@
       "wait": ""
     },
     "pews": {
-      "pct": 20.0,
+      "pct": 0.0,
       "parts": [
         {
           "label": "Fifteen souls sign the Ledger in a single stream",
-          "have": 3,
+          "have": 0,
           "need": 15
         }
       ],
@@ -210,16 +210,16 @@
       "wait": ""
     },
     "moon": {
-      "pct": 68.8,
+      "pct": 0.0,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 3,
+          "have": 0,
           "need": 8
         },
         {
           "label": "Beings banished tonight",
-          "have": 4,
+          "have": 0,
           "need": 4
         }
       ],
@@ -319,11 +319,11 @@
       "wait": ""
     },
     "borrowed": {
-      "pct": 13.3,
+      "pct": 20.0,
       "parts": [
         {
           "label": "The congregation draws 15 different legendary weapons",
-          "have": 2,
+          "have": 3,
           "need": 15
         }
       ],
@@ -352,11 +352,11 @@
       "wait": ""
     },
     "longnight": {
-      "pct": 50.0,
+      "pct": 66.7,
       "parts": [
         {
           "label": "Light all six candles of the Sunwait (across the years, if it must be)",
-          "have": 3,
+          "have": 4,
           "need": 6
         }
       ],
