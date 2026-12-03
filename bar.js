@@ -56,7 +56,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.5.1';
+  var VERSION = '1.6.0';   // 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788';
@@ -150,9 +150,19 @@
       if (p.end && today > p.end) return false;
       if (p.banner === false || p.banner === 'off') return false;
       if (p.banner === true || p.banner === 'on') return true;
-      return p.type === 'charity' || !!p.end || !!(p.giveaway && /open|run|live|start/i.test(String(p.giveaway.status || '')));
+      return p.type === 'charity' || !!p.end || !!(p.campaign && p.campaign.end) || !!(p.giveaway && /open|run|live|start/i.test(String(p.giveaway.status || '')));
     }).sort(function (a, b) { return (a.type === 'charity' ? 0 : 1) - (b.type === 'charity' ? 0 : 1) || (a.rank || 0) - (b.rank || 0); })
-      .filter(function (p) { return store('eldrTbHide:' + p.id + ':' + (p.end || '')) !== '1'; });
+      .filter(function (p) { return store(hideKeyOf(p)) !== '1'; });
+  }
+  // hiding a banner lasts until that partner's dates (or its deal) change
+  function hideKeyOf(p) { return 'eldrTbHide:' + p.id + ':' + (p.campaign && p.campaign.name ? p.campaign.name + '@' + (p.campaign.end || '') : (p.end || '')); }
+  // 3 Dec: "ends in 3 days" / "ends in 5 h" / "last day" for a deal
+  function endsIn(c, today) {
+    var at = Number(c.endsAt || 0) * 1000, left = at - Date.now();
+    if (at > 0 && left > 0 && left < 864e5) return 'ends in ' + Math.max(1, Math.round(left / 36e5)) + ' h';
+    if (c.end === today) return 'last day';
+    var d = c.end ? daysBetween(today, c.end) : 0;
+    return d > 0 ? 'ends in ' + d + (d === 1 ? ' day' : ' days') : '';
   }
 
   // ------------------------------------------------------------------ styles
@@ -355,14 +365,19 @@
       p.giveaway.enter ? ' · type ' : null, p.giveaway.enter ? el('code', { text: p.giveaway.enter }) : null, p.giveaway.enter ? ' in chat' : null]));
     var code = (p.codes || []).filter(function (x) { return x && x.code && (!x.expires || x.expires >= today); })[0];
     if (code) extra.push(el('div', { class: 'eldr-tb-extra' }, ['Code ', el('code', { text: code.code }), code.text ? ' ' + code.text : '']));
-    var hideKey = 'eldrTbHide:' + p.id + ':' + (p.end || '');
+    var hideKey = hideKeyOf(p);
+    var camp = p.campaign && p.campaign.name ? p.campaign : null;
+    var lbl = p.label || (charity ? 'Charity' : 'Ad');
+    var adToo = !charity && !/\b(ad|ads|advert|advertising|annons|reklam|sponsored|paid)\b/i.test(lbl);   // the label and Ad, as on the Partners page
     var card = el('div', { class: 'eldr-tb-card', style: { '--k': k, '--kg': hexA(k, .14), '--kg2': hexA(k, .45) } }, [
       logo ? el('img', { class: 'eldr-tb-logo', src: logo, alt: '', loading: 'lazy', decoding: 'async' }) : null,
       el('div', { class: 'eldr-tb-body' }, [
         el('div', { class: 'eldr-tb-top' }, [
-          el('span', { class: 'eldr-tb-label', text: p.label || (charity ? 'Charity' : 'Ad') }),   // the disclosure label always shows
-          el('span', { class: 'eldr-tb-title', text: p.name }),
-          p.end ? el('span', { class: 'eldr-tb-end', text: (p.end === today ? 'last day' : 'until ' + short(p.end)) }) : null
+          el('span', { class: 'eldr-tb-label', text: lbl }),   // the disclosure label always shows
+          adToo ? el('span', { class: 'eldr-tb-label', text: 'Ad' }) : null,
+          el('span', { class: 'eldr-tb-title', text: camp ? p.name + ' · ' + camp.name : p.name }),
+          camp && camp.end ? el('span', { class: 'eldr-tb-end', text: endsIn(camp, today) || 'until ' + short(camp.end) })
+            : p.end ? el('span', { class: 'eldr-tb-end', text: (p.end === today ? 'last day' : 'until ' + short(p.end)) }) : null
         ]),
         p.blurb ? el('div', { class: 'eldr-tb-blurb', text: p.blurb }) : null
       ].concat(extra)),
@@ -394,7 +409,7 @@
     var evs = OPT('events', '1') === '0' ? [] : runningEvents(evData, today);
     var nxt = evs.length ? nextEvent(evData, today, evs) : null;
     var bns = OPT('banners', '1') === '0' ? [] : bannerPartners(ptData, today);
-    var sig = JSON.stringify([today, evs, nxt && nxt.id, bns.map(function (b) { return [b.id, b.charity && b.charity.raised, b.giveaway && b.giveaway.status, b.blurb]; })]);
+    var sig = JSON.stringify([today, evs, nxt && nxt.id, bns.map(function (b) { return [b.id, b.charity && b.charity.raised, b.giveaway && b.giveaway.status, b.blurb, b.campaign && b.campaign.name]; })]);
     if (sig === lastSig && root && root.isConnected) return;
     lastSig = sig;
     var r = mountPoint();
