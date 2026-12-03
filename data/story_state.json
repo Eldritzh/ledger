@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:18:01.3970674Z",
+  "updated": "2026-12-03T20:31:36.1394244Z",
   "unlocked": [
     "toad",
     "margins",
@@ -11,10 +11,10 @@
     "leng"
   ],
   "counters": {
-    "checkins": 125,
+    "checkins": 126,
     "fed": 1674440,
     "tsath_fills": 19,
-    "messages": 1500,
+    "messages": 1525,
     "banishes": 88,
     "delve_bottoms": 9,
     "sunwait_candles": 4,
@@ -28,16 +28,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 5,
+    "stream:checkins": 6,
     "sum:merchant_buys": 3,
     "@leng": 100,
     "sum:goblins_grabbed": 18,
     "sum:hg_challenges_held": 0,
-    "count:streams_attended": 40,
-    "stream:messages": 50,
+    "count:streams_attended": 41,
+    "stream:messages": 75,
     "sum:circle_top": 0,
     "stream:banishes": 1,
-    "@moon": 43,
+    "@moon": 50,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -56,11 +56,11 @@
   },
   "progress": {
     "ink": {
-      "pct": 83.3,
+      "pct": 84.0,
       "parts": [
         {
           "label": "Sign the Ledger 150 times (check-ins)",
-          "have": 125,
+          "have": 126,
           "need": 150
         }
       ],
@@ -155,11 +155,11 @@
       "wait": ""
     },
     "pews": {
-      "pct": 33.3,
+      "pct": 40.0,
       "parts": [
         {
           "label": "Fifteen souls sign the Ledger in a single stream",
-          "have": 5,
+          "have": 6,
           "need": 15
         }
       ],
@@ -188,11 +188,11 @@
       "wait": ""
     },
     "census": {
-      "pct": 40.0,
+      "pct": 41.0,
       "parts": [
         {
           "label": "One hundred different souls sign the Ledger",
-          "have": 40,
+          "have": 41,
           "need": 100
         }
       ],
@@ -210,11 +210,11 @@
       "wait": ""
     },
     "moon": {
-      "pct": 43.8,
+      "pct": 50.0,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 5,
+          "have": 6,
           "need": 8
         },
         {
@@ -401,11 +401,11 @@
       "wait": ""
     },
     "hand": {
-      "pct": 10.6,
+      "pct": 10.8,
       "parts": [
         {
           "label": "Signatures",
-          "have": 125,
+          "have": 126,
           "need": 2500
         },
         {
@@ -420,7 +420,7 @@
         },
         {
           "label": "Souls",
-          "have": 40,
+          "have": 41,
           "need": 200
         }
       ],

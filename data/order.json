@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-03T20:18:50Z",
+  "updated": "2026-12-03T20:33:30Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -583,6 +583,16 @@
     },
     {
       "name": "tvzombie01",
+      "platform": "twitch",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 1,
+      "rep": 100,
+      "astray": false
+    },
+    {
+      "name": "KrazeyHazey",
       "platform": "twitch",
       "rank": 1,
       "rankName": "Seeker",
