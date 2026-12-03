@@ -18,7 +18,7 @@ Summoning circles let chat choose what Dave plays. Pledge Madness, Pacts or real
 The Codex is the achievement book: hundreds of Revelations for chatting, banishing, duelling, delving, feeding and more, in ten tiers from Whisper to the Court of Azathoth. Higher tiers pay Madness, Pacts and Eldritch Pacts, and some give a title that chat greets you with. Linked accounts count together. `!forget` (or `!codex hide`) takes you off this page and every other page here.
 
 ## Page: partners
-The stream's paid partners. Their links and codes support the channel, and their chat commands are listed with them.
+The brands and partners behind the stream. Their links and codes support the channel, and their chat commands are listed with them. When one runs a deal, it shows here and in the bar at the top of the site.
 
 ## Page: charity
 Sometimes the stream raises money for a cause instead of for itself. The card at the top shows how far we are; the button takes you to the cause's own page, so your gift goes straight to them. `!charity` in chat says the same. Below are the causes we raised for before, with what the congregation gave. Only totals are shown here, never who gave.

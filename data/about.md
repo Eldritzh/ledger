@@ -5,7 +5,10 @@
 ## What this site keeps
 Everything here comes from the stream: chat names, levels, achievements, lineages, occupations and talents, and what you've caught or banished. Pronouns are shown only if you set them yourself with `!pronouns` or `!identity`, and `!pronouns none` and `!identity none` take them away again. All of it is already public in chat. Nothing is collected here that isn't said or earned on stream.
 
-There is no viewer sign-in and nothing to fill in. The site doesn't know who is reading it.
+Most pages have no sign-in and nothing to fill in. They don't know who is reading them.
+
+## The members' page
+eldritzh.com members can open the members' page and link it to their chat account once (a code typed in chat). The forge then keeps which member goes with which chat account, and a scrambled fingerprint of the member's e-mail address (never the address itself), so shop orders reach the right person without a claim code. Unlinking on the members' page removes both.
 
 ## Looking someone up
 The Investigator and Night Fishing pages have a look-up box. Type a chat name to see that person's level, title, lineage, occupation, talents, banished Elites and fishing journal: the same things `!level`, `!character`, `!talent`, `!banished` and `!fishing` say in chat.

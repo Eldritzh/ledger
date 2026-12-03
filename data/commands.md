@@ -308,6 +308,7 @@ Miskatonic University posts one horror at a time, from the cultists and Ghouls o
 | `/sunwait` (Discord) | The Sunwait candles before Yule's longest night: how many are lit, this week's rune, the next candle |
 | `/cults` (Discord) | The cults' glory this month, who reigns, and your own cult and glory |
 | `/rites` (Discord) | Your Discord rites: two daily and one weekly challenge done in the Discord (talk, fish, Delve, the fair). Each pays Madness and XP |
+| React to a `/poll` (Discord) | Vote in a poll the mods call in the Discord: react with the option you back (one each unless the poll says otherwise; react to another to change your mind). When it closes, linked voters (`/forge link`) get Madness and XP, more on the winning side and more when the whole congregation turns out. A tie goes to sudden death, and if it's still tied, to the dice |
 | `/order` (Discord) | Your rank and reputation in the Order |
 | `/awakening` (Discord) | Eldritzh's own level, the Covenant and the three crowns |
 
@@ -382,10 +383,12 @@ Some sounds are cheaper (or free) for subs, members and the special folk. Happy 
 | `!shard open` | Open your sealed shards (from bits, subs, gifts, donations, hype trains, the Merchant…) |
 | `!shard eldritch [name] [name]` | An Eldritch Pact: 3 shards from a darker pool, or choose 1 Eldritch shard or 2 Pact shards |
 | `!shard give <user> <name>` | Give a shard to someone (`sealed` for a sealed one) |
-| `!shards` | The shards you hold. In Discord: `/shards`, `/shard open`, `/shard give` |
+| `!shard combine [name]` | Fuse 3 shards of the same effect into an Onyx-Sealed Rift Shard (it opens from the darker pool). No name = every effect you hold 3 or more of |
+| `!shard ascend [name name name]` | Give up 3 Pact shards for 1 random Eldritch shard. No names = the Pact shards you hold most |
+| `!shards` | The shards you hold. In Discord: `/shards`, `/shard open`, `/shard give`, `/shard combine`, `/shard ascend`, and `/rift history` for what came through lately |
 | Discord `/shard key` | A private link to the Rift page on eldritzh.com, where you see your shards and open your sealed ones. It can't give, buy or fire anything. `/shard key revoke:True` kills it |
 | `!seal` | Spend an Elder Sign to stop an Eldritch effect before it lands |
-| `!claim <code>` | Bind a Ko-fi or Fourthwall offering to your account (any account you've linked with `!link` works). A bare `!claim` binds every offering waiting under your names. Put `@twitchname`, `yt:name` or `discord:name` (after `/forge link`) in your Ko-fi note to skip the code |
+| `!claim <code>` | Bind a Ko-fi or Fourthwall offering to your account (any account you've linked with `!link` works). A bare `!claim` binds every offering waiting under your names. Put `@twitchname`, `yt:name` or `discord:name` (after `/forge link`) in your Ko-fi note to skip the code. Shop orders of members linked on the members' page need no code; `for @name` in an order note sends it to someone else without changing who your own orders go to |
 | `!partners` | The stream's current partners and their commands |
 | `!charity` | The cause we're raising for right now: how much is in, the goal and where to give |
 | `!stirring` | How close the stars are to a hype train |

@@ -2,6 +2,60 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.39: Three Become One
+
+*3 December 2026.* Spare Rift Shards can be fused or raised a tier, in chat and in Discord, and the Rift keeps a record of what came through.
+
+### The Rift
+- **Combine.** Three shards of the same effect fuse into an Onyx-Sealed Rift Shard, which opens from the darker pool where Eldritch effects come up far more often. `!shard combine <name>`, or a bare `!shard combine` for every effect you hold three or more of.
+- **Ascend.** Give up three Pact shards for one random Eldritch shard. `!shard ascend` uses the ones you hold most, or name the three: `!shard ascend croak croak drip`.
+- **Lately in the rift.** The Rift page on this site shows the last effects that came through and who sent them, and so does `/rift history` in Discord. If you've used `!forget`, your name stays off it.
+
+### Discord
+- `/shard combine` and `/shard ascend` work like the chat commands, even when Dave is offline: shards are kept by the forge.
+
+### The Delve
+- `!delve perk` (and `/delve perk` in Discord) lists the perks in the order they open, from rank 5 up. They used to come in the order they were added, so Torchbearer showed up after Last Breath.
+
+**Developers' notes:** common shards pile up, often several of the same effect, and had no use but firing. Both trades take three for one, so they turn spares into something rarer without adding shards to the Rift.
+
+## Patch 0.38: Bound by Name
+
+*3 December 2026.* Members' orders from the eldritzh.com shop find their owner by themselves, and anything bought there can be sent to someone else.
+
+### The shop
+- **No more `!claim` for members.** If you've linked your account on the members' page, an order you place with your member e-mail pays you at once: Rift Shards, Madness and Pacts, no claim code. The first order after linking can take a moment longer while the forge checks.
+- **Buy for someone else.** Write `for @name` in the order note (or `for yt:name`, `for discord:name`) and what you bought goes to them. It doesn't change who your own later orders go to. A plain `@name` works as before: it pays them and your later orders go to them too.
+
+**Developers' notes:** a shop order only carries the buyer's e-mail address, and the members' page only knows the Fourthwall member, so the two never met and every first order waited for `!claim`. The forge now asks Fourthwall for a linked member's address and keeps only a scrambled fingerprint of it, the same one Supporter already used for orders, never the address itself.
+
+## Patch 0.37: The Congregation Votes
+
+*3 December 2026.* The mods can put a question to the whole Discord, and everyone answers with a reaction.
+
+### Discord polls
+- **Polls by reaction.** When a mod calls a poll with `/poll`, react with the option you back. One vote each (unless the poll lets you back several): react to another option to change your mind, and the old reaction comes off. Other emoji on a poll are taken off and never count.
+- **Every poll has an end**, shown on the poll itself, and the count in the poll stays up to date while it runs.
+- **Ties are settled.** A tied poll goes to sudden death: a short round with only the tied options. Still tied? Azathoth rolls the dice.
+- **Voting pays** when the poll closes, if your Discord is linked (`/forge link`): Madness and XP, a little more if you were on the winning side, and more for everyone when the whole congregation turns out. Your XP feeds Eldritzh's Awakening, and each vote counts toward your Discord rank.
+- **New achievements** for voting, for reading the room, and for turning out with a full congregation. A few more are secret.
+
+**Developers' notes:** the forge counts the reactions on the poll itself when it closes, not what it saw along the way, so votes cast while the forge was restarting still count and the bot's own reactions never do. Paying only at the close means reacting and taking it back gains nothing.
+
+## Patch 0.36: Patrons' Bargains
+
+*3 December 2026.* Deals from the stream's partners get their own spot in chat, in Discord and on the site, and every partner says plainly that it's an ad.
+
+### Patrons of the Ledger
+- **Deals.** When a partner runs a deal (a sale, a launch, a code for a weekend), chat, `!gportal` and the other brand commands, the overlay card and the Partners page all show the deal and its code until it ends.
+- **A banner for every deal** in the bar at the top of eldritzh.com, with how long it has left.
+- **#announcements** gets a post when a deal starts.
+- **The Partner portal.** Brands and causes that work with the stream can read their own numbers on eldritzh.com with a key from Dave: by month, by campaign and by stream. Never anyone's name.
+- **Partner and Ad side by side.** Every partner line in chat, on the overlay and in Discord now shows what the brand is to the stream (Partner, Affiliate) and that it's an ad, as the Partners page already did.
+
+### The site
+- The Patrons of the Ledger page reads "The brands and partners behind the stream".
+
 ## Patch 0.35: Long Warnings
 
 *2 December 2026.* New talents and Covenant talents, a greeting of your own for the top tier, and stream events that notice when Dave is live on YouTube.
