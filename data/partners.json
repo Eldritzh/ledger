@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T20:28:46Z",
+  "updated": "2026-12-03T19:04:32Z",
   "partners": [
     {
       "id": "goodfuncorp",
@@ -55,6 +55,42 @@
         "!wehype",
         "!store",
         "!games"
+      ],
+      "banner": "",
+      "circles": []
+    },
+    {
+      "id": "grimkeep",
+      "name": "Grimkeep",
+      "label": "Ad",
+      "type": "ad",
+      "rank": 2,
+      "start": "2026-12-03",
+      "end": "2026-12-20",
+      "blurb": "Buy the game on Steam!",
+      "link": "https://store.steampowered.com/app/3509380/GrimKeep/",
+      "logo": "",
+      "codes": [],
+      "commands": [
+        "!grimkeep"
+      ],
+      "banner": "",
+      "circles": []
+    },
+    {
+      "id": "madness",
+      "name": "Madness Survivors: A Case Gone Dark",
+      "label": "Ad",
+      "type": "ad",
+      "rank": 2,
+      "start": "2026-12-03",
+      "end": "2027-01-01",
+      "blurb": "Buy the game on Steam!",
+      "link": "https://store.steampowered.com/app/4643550/Madness_Survivors_A_Case_Gone_Dark/",
+      "logo": "",
+      "codes": [],
+      "commands": [
+        "!madsur"
       ],
       "banner": "",
       "circles": []
