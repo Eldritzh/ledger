@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:00:52.6303079Z",
+  "updated": "2026-12-03T20:18:01.3970674Z",
   "unlocked": [
     "toad",
     "margins",
@@ -11,11 +11,11 @@
     "leng"
   ],
   "counters": {
-    "checkins": 124,
+    "checkins": 125,
     "fed": 1674440,
     "tsath_fills": 19,
-    "messages": 1475,
-    "banishes": 87,
+    "messages": 1500,
+    "banishes": 88,
     "delve_bottoms": 9,
     "sunwait_candles": 4,
     "deaths": 26,
@@ -28,16 +28,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 4,
+    "stream:checkins": 5,
     "sum:merchant_buys": 3,
     "@leng": 100,
     "sum:goblins_grabbed": 18,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 40,
-    "stream:messages": 25,
+    "stream:messages": 50,
     "sum:circle_top": 0,
-    "stream:banishes": 0,
-    "@moon": 25,
+    "stream:banishes": 1,
+    "@moon": 43,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -56,11 +56,11 @@
   },
   "progress": {
     "ink": {
-      "pct": 82.7,
+      "pct": 83.3,
       "parts": [
         {
           "label": "Sign the Ledger 150 times (check-ins)",
-          "have": 124,
+          "have": 125,
           "need": 150
         }
       ],
@@ -155,11 +155,11 @@
       "wait": ""
     },
     "pews": {
-      "pct": 26.7,
+      "pct": 33.3,
       "parts": [
         {
           "label": "Fifteen souls sign the Ledger in a single stream",
-          "have": 4,
+          "have": 5,
           "need": 15
         }
       ],
@@ -210,16 +210,16 @@
       "wait": ""
     },
     "moon": {
-      "pct": 25.0,
+      "pct": 43.8,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 4,
+          "have": 5,
           "need": 8
         },
         {
           "label": "Beings banished tonight",
-          "have": 0,
+          "have": 1,
           "need": 4
         }
       ],
@@ -405,12 +405,12 @@
       "parts": [
         {
           "label": "Signatures",
-          "have": 124,
+          "have": 125,
           "need": 2500
         },
         {
           "label": "Banishments",
-          "have": 87,
+          "have": 88,
           "need": 500
         },
         {
