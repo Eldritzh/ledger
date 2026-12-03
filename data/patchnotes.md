@@ -2,6 +2,14 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.40: Voices Beside the Eye
+
+*3 December 2026.* The live player on eldritzh.com gets the chat beside it, and Twitch links light up while the stream is on.
+
+### The site
+- **Chat beside the player.** While Dave is live on Twitch, the player at the top of eldritzh.com has Twitch chat next to it (under it on a phone or narrow window). You can read it right away; to type, be signed in to Twitch in the same browser. "Hide chat" tucks it away, and the site remembers that on your browser.
+- **Twitch links show LIVE.** The Twitch buttons and footer icons get the same LIVE tag and glow as YouTube's while the stream is on.
+
 ## Patch 0.39: Three Become One
 
 *3 December 2026.* Spare Rift Shards can be fused or raised a tier, in chat and in Discord, and the Rift keeps a record of what came through.
