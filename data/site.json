@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03T21:42:16Z",
+  "updated": "2026-12-03T21:42:24Z",
   "version": "1.8.1",
-  "reason": "stream end",
+  "reason": "twitch offline",
   "files": {
     "story_chapters.json": "2026-11-04T19:52:27Z",
     "story_state.json": "2026-12-03T21:34:01Z",
@@ -27,7 +27,7 @@
     "winners.json": "2026-12-03T21:03:58Z",
     "events.json": "2026-12-03T19:45:39Z",
     "fair.json": "2026-12-03T21:34:01Z",
-    "live.json": "2026-12-03T21:42:16Z",
+    "live.json": "2026-12-03T21:42:24Z",
     "deep.md": "2026-12-02T22:18:10Z",
     "angling.md": "2026-12-02T14:12:07Z"
   },
