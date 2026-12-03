@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.22.2';   // 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.23.0';   // 1.23.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first); 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -1512,7 +1512,8 @@
     var how = el('section', { class: 'eldr-card' }, [el('h2', { text: 'How it works' }), el('ul', null, [
       '<strong>Get sealed shards</strong>: buy one with <code>!shard</code> (a Pact), or gain them from bits, subs, gifted subs, memberships, Super Chats, Ko-fi and the shop (one per ~2.50 €), hype trains, the Merchant and some achievements.',
       '<strong>Open them</strong> when you like: <code>!shard open</code> in chat, <code>/shard open</code> in Discord, or right here under <strong>Your shards</strong>. Each one shows which effect it holds.',
-      '<strong>Fire one</strong> on stream with <code>!fx &lt;name&gt;</code>: an opened shard pays instead of a Pact. Cooldowns, Elder Sign seals and the line still apply; if chat seals it, you get the shard back.'
+      '<strong>Fire one</strong> on stream with <code>!fx &lt;name&gt;</code>: an opened shard pays instead of a Pact. Cooldowns, Elder Sign seals and the line still apply; if chat seals it, you get the shard back.',
+      '<strong>Trade up spares</strong>: three shards of the same effect fuse into an Onyx-Sealed shard that opens from the darker pool (<code>!shard combine</code>), and three Pact shards rise into one Eldritch shard (<code>!shard ascend</code>). In chat or Discord.'
     ].map(function (h) { return el('li', { html: h }); }))]);
     top.push(how);
     // 12 Nov: the command list comes from commands.md (the Effects, Support & Patrons rows that touch shards or !fx),
@@ -1551,6 +1552,17 @@
           out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: 'Still sealed' }),
             el('p', { text: num(d.sealed.total) + ' sealed shard' + (d.sealed.total === 1 ? '' : 's') + ' wait to be opened.' }),
             d.sealed.holders.length ? el('p', { class: 'eldr-muted eldr-small', text: d.sealed.holders.map(function (h) { return h.name + ' ' + h.qty; }).join(' · ') }) : null]));
+        }
+        // 3 Dec: what came through lately (FX :: Core's fx_history through the forge; !forget names are left out there)
+        if (d.history && d.history.length) {
+          var VIA = { roll: 'Roulette', ritual: 'a rite', surge: 'a surge', storm: 'a Rift Storm', money: 'an offering' };
+          var hl = el('ul', { class: 'eldr-list' });
+          d.history.slice(0, 12).forEach(function (h) {
+            hl.appendChild(el('li', null, [el('strong', { text: h.label }), h.tier === 'eldritch' ? ' (Eldritch)' : '',
+              h.user ? ' · ' + h.user : '', VIA[h.via] ? ' · ' + VIA[h.via] : '',
+              el('span', { class: 'eldr-muted eldr-small', text: ' · ' + ago(h.at) })]));
+          });
+          out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: 'Lately in the rift' }), hl]));
         }
         if (!st.tier) st.tier = 'all';
         var chips = el('div', { class: 'eldr-chips' }), box = el('div');
