@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:51:04.4205839Z",
+  "updated": "2026-12-04T20:17:01.1967458Z",
   "unlocked": [
     "toad",
     "margins",
@@ -11,11 +11,11 @@
     "leng"
   ],
   "counters": {
-    "checkins": 131,
+    "checkins": 132,
     "fed": 1681471,
     "tsath_fills": 20,
-    "messages": 1625,
-    "banishes": 89,
+    "messages": 1650,
+    "banishes": 90,
     "delve_bottoms": 12,
     "sunwait_candles": 4,
     "deaths": 26,
@@ -28,16 +28,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 5,
+    "stream:checkins": 6,
     "sum:merchant_buys": 3,
     "@leng": 100,
-    "sum:goblins_grabbed": 18,
+    "sum:goblins_grabbed": 19,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 42,
-    "stream:messages": 25,
+    "stream:messages": 50,
     "sum:circle_top": 0,
-    "stream:banishes": 0,
-    "@moon": 31,
+    "stream:banishes": 1,
+    "@moon": 50,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -56,11 +56,11 @@
   },
   "progress": {
     "ink": {
-      "pct": 87.3,
+      "pct": 88.0,
       "parts": [
         {
           "label": "Sign the Ledger 150 times (check-ins)",
-          "have": 131,
+          "have": 132,
           "need": 150
         }
       ],
@@ -155,22 +155,22 @@
       "wait": ""
     },
     "pews": {
-      "pct": 33.3,
+      "pct": 40.0,
       "parts": [
         {
           "label": "Fifteen souls sign the Ledger in a single stream",
-          "have": 5,
+          "have": 6,
           "need": 15
         }
       ],
       "wait": ""
     },
     "goblins": {
-      "pct": 72.0,
+      "pct": 76.0,
       "parts": [
         {
           "label": "Grab 25 treasure goblins",
-          "have": 18,
+          "have": 19,
           "need": 25
         }
       ],
@@ -210,16 +210,16 @@
       "wait": ""
     },
     "moon": {
-      "pct": 31.2,
+      "pct": 50.0,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 5,
+          "have": 6,
           "need": 8
         },
         {
           "label": "Beings banished tonight",
-          "have": 0,
+          "have": 1,
           "need": 4
         }
       ],
@@ -401,16 +401,16 @@
       "wait": ""
     },
     "hand": {
-      "pct": 11.0,
+      "pct": 11.1,
       "parts": [
         {
           "label": "Signatures",
-          "have": 131,
+          "have": 132,
           "need": 2500
         },
         {
           "label": "Banishments",
-          "have": 89,
+          "have": 90,
           "need": 500
         },
         {
