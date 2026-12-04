@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.25.0';   // 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.26.0';   // 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -3366,6 +3366,7 @@
   // pages remember "not signed in" from their first draw: start them fresh once the session is there
   function fwRedraw() { cache = {}; Array.prototype.forEach.call(document.querySelectorAll('[data-eldr-page]'), function (r) { if (!r.__eldrMounted) return; if (r.__eldr) r.__eldr.state = {}; render(r, false); }); }
   function fwSigned(name) {
+    if (FW.quiet) { if (FW.bar) FW.bar.style.display = 'none'; return; }   // 4 Dec: the giveaway section says nothing while signed in
     fwBar('Signed in' + (name ? ' as <strong>' + esc(name) + '</strong>' : '') + ' through your eldritzh.com membership.', [
       el('button', { class: 'eldr-chip', type: 'button', text: 'Not you? Unlink', style: { marginTop: '8px' }, onclick: function () {
         fwCall('/web/fw/unlink', { method: 'POST', headers: { 'X-Rift-Key': FW.token || '' } }).then(function () { location.reload(); });
@@ -3416,10 +3417,76 @@
     }).catch(function () { fwBar('The forge can\u2019t be reached right now. Reload the page in a moment.'); });
   }
 
+  // 4 Dec (1.26.0): the giveaway on the members' page: member.html?page=giveaway, its own Embedded Section on the
+  // members' page. Nothing shows while no giveaway runs. Signed in, a member enters, boosts, withdraws and claims here;
+  // it is the same giveaway as stream chat and Discord (the forge's gwengine.py), one entry per person.
+  var GW = { box: null, timer: null, msg: '' };
+  function gwNonce() { return 'g' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8); }
+  function gwPost(path, body) {
+    body.nonce = gwNonce();
+    return fwCall(path, { method: 'POST', headers: { 'X-Rift-Key': FW.token || '', 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  }
+  function gwDraw(g) {
+    if (!GW.box) { GW.box = el('div', { class: 'eldr-site' }); FW.root.parentNode.insertBefore(GW.box, FW.root); }
+    GW.box.innerHTML = '';
+    var me = g.me || { tickets: 0 };
+    if (!g.name || (!g.running && !me.won)) { GW.box.style.display = 'none'; return; }
+    GW.box.style.display = '';
+    var how = g.fullCost ? num(g.cost) + ' Madness a ticket' + (g.discount ? ' (happy hour -' + g.discount + '%)' : '') : 'Free to enter';
+    var kids = [
+      el('h2', { text: '\ud83c\udf81 Giveaway: ' + g.name + (g.partner ? ' \u00b7 from ' + g.partner : '') }),
+      g.prefix ? el('p', { class: 'eldr-small', text: g.prefix }) : null,
+      el('p', { text: how + ', up to ' + g.max + ' tickets each. ' + num(g.entrants) + (g.entrants === 1 ? ' entrant' : ' entrants') + ', ' + num(g.tickets) + ' tickets.' +
+        (g.status === 'locked' ? ' Entries are locked.' : '') }),
+      el('p', { html: me.tickets ? 'You have <strong>' + num(me.tickets) + '/' + num(g.max) + '</strong> tickets, ~' + me.odds + '% chance' + (me.boost ? ' (boosted)' : '') + '.'
+        : 'You aren\u2019t entered yet. Entering here, on stream or in Discord is all one entry.' })
+    ];
+    var btns = [];
+    function act(label, body, path) {
+      return el('button', { class: 'eldr-chip tt-save', type: 'button', text: label, onclick: function () {
+        GW.msg = '\u2026'; gwPost(path || '/web/giveaway/enter', body).then(function (res) { GW.msg = res.j.text || res.j.error || ''; gwDraw(res.j.name ? res.j : g); })
+          .catch(function () { GW.msg = 'The forge can\u2019t be reached right now.'; gwDraw(g); });
+      } });
+    }
+    if (me.won === 'wait') btns.push(act('Claim your prize', {}, '/web/giveaway/claim'));
+    if (g.status === 'open' && me.tickets < g.max) {
+      btns.push(act(g.fullCost ? 'Max tickets (' + num((g.max - me.tickets) * g.cost) + ' Madness)' : 'Enter (max tickets)', { tickets: 'max' }));
+      if (g.fullCost && g.max - me.tickets > 1) btns.push(act('1 ticket', { tickets: '1' }));
+      if (g.fullCost && g.pact) btns.push(act('Max for ' + g.pact + ' Pact', { tickets: 'pact' }));
+    }
+    if (g.status === 'open' && me.tickets && !me.boost && g.boost) btns.push(act('Boost (' + g.boost + ' Pact)', { tickets: 'boost' }));
+    if (g.status === 'open' && me.tickets && !(g.winners || []).length) btns.push(act('Withdraw', { tickets: 'withdraw' }));
+    if (btns.length) kids.push(el('div', { class: 'eldr-row', style: { display: 'flex', gap: '8px', flexWrap: 'wrap' } }, btns));
+    if (me.won === 'wait' && me.deadline) kids.push(el('p', { class: 'eldr-small', text: 'You won! Claim it before ' + new Date(me.deadline * 1000).toLocaleTimeString() + '.' }));
+    (g.winners || []).forEach(function (w) { kids.push(el('p', { class: 'eldr-small', text: '\ud83c\udfc6 ' + w.name + (w.state === 'wait' ? ' (to claim)' : w.state === 'late' ? ' (too late)' : ' (claimed)') })); });
+    if (g.terms) kids.push(el('p', { class: 'eldr-small', text: 'Terms: ' + g.terms }));
+    if (GW.msg) kids.push(el('p', { class: 'eldr-keymsg', text: GW.msg }));
+    GW.box.appendChild(el('div', { class: 'eldr-wrap' }, [el('section', { class: 'eldr-card', style: {
+      borderTop: '2px solid #D4AF37', boxShadow: '0 0 0 1px rgba(82,183,136,.35), 0 0 22px rgba(212,175,55,.14)',
+      background: 'linear-gradient(100deg, rgba(212,175,55,.12), rgba(82,183,136,.08) 50%, transparent 85%)' } }, kids)]));
+  }
+  function gwLoop() {
+    function tick() {
+      if (!FW.token || document.hidden) return;
+      fwCall('/web/giveaway/me', { headers: { 'X-Rift-Key': FW.token } }).then(function (res) { if (res.j && res.j.ok) gwDraw(res.j); }).catch(function () {});
+    }
+    tick();
+    if (!GW.timer) GW.timer = setInterval(tick, 30000);
+  }
+
   // Fourthwall may add sections after load (page builder, client-side navigation): watch for them.
   function start() {
     takeKeyFromUrl();
     var fwRoot = document.querySelector('[data-eldr-fw]');
+    if (fwRoot && fwRoot.getAttribute('data-eldr-page') === 'giveaway') {      // 4 Dec: the giveaway section only
+      FW.quiet = true;
+      fwRoot.removeAttribute('data-eldr-page');
+      fwStart(fwRoot).then(function () {
+        if (FW.token) gwLoop();
+        else { var t = setInterval(function () { if (FW.token) { clearInterval(t); gwLoop(); } }, 4000); }
+      });
+      return;
+    }
     if (fwRoot) { fwStart(fwRoot).then(start2, start2); return; }
     start2();
   }
