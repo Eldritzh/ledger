@@ -17,6 +17,7 @@
      <script src="https://ledger.eldritzh.com/bar.js" defer></script>
    Options on that script tag:
      data-eldr-events="0"        no event strip          data-eldr-banners="0"   no banners
+     data-eldr-giveaway="0"      no giveaway banner (1.8.0: while any giveaway runs, from the forge's /web/giveaway)
      data-eldr-mount="#id"       draw inside that element instead of at the top of the page
      data-eldr-next="0"          no "Next: ..." teaser for an event starting within 7 days
    Test a date: add ?eldrbar=2026-12-13 to any page address (Lucia), ?eldrbar=2026-11-24 (Yule + Moon Night).
@@ -60,7 +61,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.7.0';   // 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
+  var VERSION = '1.8.0';   // 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788';
@@ -263,6 +264,12 @@
       '}',
       // 1.1.1: while the shop has its menu, cart or a pop-up open (it locks the page's scrolling), keep out of the way
       '.eldr-tb.eldr-tb-under{visibility:hidden}',
+      // 1.8.0: the giveaway banner, gold and green
+      '.eldr-tb-card.eldr-tb-gw{border:1px solid rgba(212,175,55,.55);border-left:3px solid #D4AF37;background:linear-gradient(100deg,rgba(212,175,55,.22),rgba(82,183,136,.16) 45%,rgba(14,16,19,.92) 80%);box-shadow:0 0 0 1px rgba(82,183,136,.25),0 0 18px rgba(212,175,55,.18)}',
+      '.eldr-tb-gw .eldr-tb-label{background:linear-gradient(90deg,#D4AF37,#52B788)}',
+      '.eldr-tb-gw .eldr-tb-go{background:linear-gradient(90deg,#D4AF37,#52B788);color:#07080a;border-color:transparent}',
+      '@media (prefers-reduced-motion:no-preference){.eldr-tb-gw{animation:eldrTbGw 4.5s ease-in-out infinite}}',
+      '@keyframes eldrTbGw{0%,100%{box-shadow:0 0 0 1px rgba(82,183,136,.25),0 0 14px rgba(212,175,55,.14)}50%{box-shadow:0 0 0 1px rgba(82,183,136,.45),0 0 24px rgba(212,175,55,.3)}}',
       '@media (prefers-reduced-motion:reduce){.eldr-tb-fx{display:none}.eldr-tb-glow{animation:none}}'
     ].join('\n');
     document.head.appendChild(el('style', { id: 'eldr-tb-style', text: css }));
@@ -392,6 +399,42 @@
     return card;
   }
 
+  // 1.8.0 (4 Dec): the giveaway, from the forge (one giveaway for stream chat, Discord and the members' page)
+  function drawGiveaway(g, site) {
+    var hideKey = 'eldr-tb-hide-gw-' + (g.name || '') + '-' + (g.started || '');
+    if (load_hidden(hideKey)) return null;
+    var how = g.fullCost ? (Number(g.cost).toLocaleString('en') + ' Madness a ticket' + (g.discount ? ' (happy hour -' + g.discount + '%)' : '')) : 'Free to enter';
+    var page = site && site.membersPage ? safeUrl(site.membersPage) : '';
+    var card = el('div', { class: 'eldr-tb-card eldr-tb-gw' }, [
+      el('div', { class: 'eldr-tb-body' }, [
+        el('div', { class: 'eldr-tb-top' }, [
+          el('span', { class: 'eldr-tb-label', text: 'Giveaway' }),
+          g.partner ? el('span', { class: 'eldr-tb-label', text: 'Ad' }) : null,
+          el('span', { class: 'eldr-tb-title', text: g.name + (g.partner ? ' · from ' + g.partner : '') }),
+          el('span', { class: 'eldr-tb-end', text: g.status === 'locked' ? 'entries locked' : (g.entrants || 0) + (g.entrants === 1 ? ' entrant' : ' entrants') })
+        ]),
+        el('div', { class: 'eldr-tb-extra' }, [how + ', up to ' + g.max + ' tickets. Enter on stream (', el('code', { text: g.tag || '!ticket' }),
+          '), in Discord (', el('code', { text: '/giveaway enter' }), ')' + (page ? ' or on the members\u2019 page' : '') + '. One entry per person.']),
+        g.terms ? el('div', { class: 'eldr-tb-blurb', text: 'Terms: ' + g.terms }) : null
+      ]),
+      page && g.status === 'open' ? el('a', { class: 'eldr-tb-go', href: page, target: '_top', text: 'Enter' }) : null,
+      el('button', { class: 'eldr-tb-x', type: 'button', 'aria-label': 'Hide the giveaway', title: 'Hide', text: '×',
+        onclick: function () { store(hideKey, '1'); var w = card.parentNode; card.remove(); if (w && !w.children.length && w.parentNode) w.parentNode.remove(); } })
+    ]);
+    return card;
+  }
+  function load_hidden(k) { try { return localStorage.getItem(k) === '1'; } catch (e) { return false; } }
+  var siteInfo = null;
+  function loadGiveaway() {
+    if (OPT('giveaway', '1') === '0') return Promise.resolve(null);
+    var p = siteInfo ? Promise.resolve(siteInfo) : load('site.json').then(function (s) { siteInfo = s || {}; return siteInfo; });
+    return p.then(function (s) {
+      var api = s && s.staffApi ? String(s.staffApi).replace(/\/+$/, '') : '';
+      if (!api) return null;
+      return fetch(api + '/web/giveaway', { cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    }).catch(function () { return null; });
+  }
+
   // ------------------------------------------------------------------ mount
   var root = null, lastSig = '', lastData = null;
   function mountPoint() {
@@ -407,29 +450,31 @@
     return root;
   }
 
-  function render(evData, ptData) {
-    lastData = [evData, ptData];
+  function render(evData, ptData, gwData) {
+    lastData = [evData, ptData, gwData];
+    var gw = gwData && gwData.running ? gwData : null;
     var today = todayStr();
     var evs = OPT('events', '1') === '0' ? [] : runningEvents(evData, today);
     var nxt = evs.length ? nextEvent(evData, today, evs) : null;
     var bns = OPT('banners', '1') === '0' ? [] : bannerPartners(ptData, today);
-    var sig = JSON.stringify([today, evs, nxt && nxt.id, bns.map(function (b) { return [b.id, b.charity && b.charity.raised, b.giveaway && b.giveaway.status, b.blurb, b.campaign && b.campaign.name]; })]);
+    var sig = JSON.stringify([today, gw && [gw.name, gw.status, gw.entrants, gw.cost], evs, nxt && nxt.id, bns.map(function (b) { return [b.id, b.charity && b.charity.raised, b.giveaway && b.giveaway.status, b.blurb, b.campaign && b.campaign.name]; })]);
     if (sig === lastSig && root && root.isConnected) return;
     lastSig = sig;
     var r = mountPoint();
     while (r.firstChild) r.removeChild(r.firstChild);
-    if (!evs.length && !bns.length) { r.style.display = 'none'; return; }
+    var gwCard = gw ? drawGiveaway(gw, siteInfo) : null;
+    if (!evs.length && !bns.length && !gwCard) { r.style.display = 'none'; return; }
     r.style.display = '';
     r.classList.toggle('eldr-tb-under', overlayOpen());
     if (evs.length) r.appendChild(drawEvents(evs, nxt, today));
-    if (bns.length) r.appendChild(el('div', { class: 'eldr-tb-bnwrap', role: 'region', 'aria-label': 'Charity and sponsors' },
-      el('div', { class: 'eldr-tb-bn' }, bns.map(function (b) { return drawBanner(b, today); }))));
+    if (bns.length || gwCard) r.appendChild(el('div', { class: 'eldr-tb-bnwrap', role: 'region', 'aria-label': 'Giveaway, charity and sponsors' },
+      el('div', { class: 'eldr-tb-bn' }, (gwCard ? [gwCard] : []).concat(bns.map(function (b) { return drawBanner(b, today); })))));
   }
 
   function refresh() {
     if (document.hidden) return;
-    Promise.all([OPT('events', '1') === '0' ? null : load('events.json'), OPT('banners', '1') === '0' ? null : load('partners.json')])
-      .then(function (d) { injectStyles(); render(d[0], d[1]); })
+    Promise.all([OPT('events', '1') === '0' ? null : load('events.json'), OPT('banners', '1') === '0' ? null : load('partners.json'), loadGiveaway()])
+      .then(function (d) { injectStyles(); render(d[0], d[1], d[2]); })
       .catch(function (e) { if (window.console) console.warn('[eldr bar]', e); });
   }
 
@@ -852,7 +897,7 @@
     if (window.MutationObserver) new MutationObserver(function () {
       if (!g) g = setTimeout(function () { g = null; markGlow(); markLedgerMenu(); markLive(); if (panel && !panel.isConnected) { panel = null; panelSig = ''; livePanel(); } }, 200);   // menus drawn or swapped later (the phone drawer)
       if (t || !lastData || (root && root.isConnected)) return;
-      t = setTimeout(function () { t = null; if (root && !root.isConnected) { lastSig = ''; root = null; render(lastData[0], lastData[1]); } }, 150);
+      t = setTimeout(function () { t = null; if (root && !root.isConnected) { lastSig = ''; root = null; render(lastData[0], lastData[1], lastData[2]); } }, 150);
     }).observe(document.body, { childList: true, subtree: true });
     setInterval(refresh, 5 * 60 * 1000);   // also turns the day over at midnight
     setInterval(refreshLive, 90 * 1000);   // 1.3.0: the LIVE tags follow within a minute or two
