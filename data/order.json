@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-04T19:40:42Z",
+  "updated": "2026-12-04T19:55:35Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -599,6 +599,16 @@
       "circle": 1,
       "days": 1,
       "rep": 139,
+      "astray": false
+    },
+    {
+      "name": "SouL",
+      "platform": "twitch",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 1,
+      "rep": 100,
       "astray": false
     }
   ]
