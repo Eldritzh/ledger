@@ -102,6 +102,28 @@ Every fish comes in a **quality**, Fine, Choice or Prime (a legendary always com
 
 Happy hours, the season and a personal happy hour multiply what you sell for, like any Madness you earn. Some boons add to it, some banes take a little off.
 
+## Rods
+A **rod** is gear like the Delve's: forged in Discord (`/forge craft`, Delve Gear), put on with `!delve equip <name>` (also while a Delve lantern is lit), shown by `!delve gear`. A rod wears out with casts (150 for most, 200 for cult rods) and is mended with `!delve repair rod`. Cult rods work at full strength only for their cult. **☠ Cursed rods** are stronger and have a price; `!delve cleanse rod` (5 Silver Keys) cuts that price to a quarter, for good. Now and then a catch comes up tangled with a piece of a rod, more often with the rare ones; three pieces make the rod.
+
+| Rod | What it does | Who |
+|---|---|---|
+| **Gull-Feather Rod** | Cats, gulls and night-gaunts never take your catch | anyone |
+| **Harbour Rod** | Bait lasts 25% more casts | anyone |
+| **Merchant's Weighted Rod** | Fish sell for 10% more | anyone |
+| **Shantak-Line Rod** | Every haul from the Wreckage brings up one more thing | anyone |
+| **Willow Rod** | +15% chance your Fishing rises with a catch | anyone |
+| **Deep One Bone Rod** | +10% rare and legendary fish. ☠ The Innsmouth Look: the Merchant pays 40% less for your fish, and casts cost 25% more | anyone; ☠ cursed |
+| **Night-Gaunt Whip-Rod** | 15% chance a second fish bites. ☠ The Gaunts Are Fed Too: a night-gaunt takes 10% of your catches | anyone; ☠ cursed |
+| **Rod of the Black Pool** | Aberrant fish twice as often. ☠ The Pool Takes Its Share: every fish weighs 30% less, and 10% of casts the line snaps | anyone; ☠ cursed |
+| **Angled Rod** | You may cast again 50% sooner | Yog-Sothoth cult gear, full strength only for its cult |
+| **Rod of the Thousand Young** | 15% chance a second fish bites | Shub-Niggurath cult gear, full strength only for its cult |
+| **Toad-Spawn Rod** | Fish fed to Tsathoggua fill him 50% more | Tsathoggua cult gear, full strength only for its cult |
+| **Tusk-Hook Rod** | Bait lasts 50% more casts | Chaugnar Faugn cult gear, full strength only for its cult |
+| **Yellow-Silk Rod** | Finer fish: more Choice and Prime catches | Hastur cult gear, full strength only for its cult |
+| **Black Pharaoh's Rod** | Fish sell for 30% more. ☠ His Servants Are Hungry: a night-gaunt takes 15% of your catches | Nyarlathotep cult gear, full strength only for its cult; ☠ cursed |
+| **Dreamer's Line** | +20% rare and legendary fish. ☠ That Is Not Dead: 15% of casts the line snaps | Cthulhu cult gear, full strength only for its cult; ☠ cursed |
+| **Piper's Reed Rod** | Aberrant fish three times as often. ☠ The Idiot Piping: only Fine fish bite | Azathoth cult gear, full strength only for its cult; ☠ cursed |
+
 ## Strange waters
 - **The Wreckage.** About once an hour while Dave is live, the wreck of the *Alert* drifts in from the fog for two and a half minutes. Every cast in that time hauls up something extra: Madness, Void Dust, often bait, sometimes a curio, now and then a Pact.
 - **Oddities.** Not everything that bites is a fish: junk, trinkets, curios and once in a while real treasure come up on the hook.

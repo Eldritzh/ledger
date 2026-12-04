@@ -2,6 +2,51 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.43: The Faithful Gather
+
+*4 December 2026.* The cults come to Discord: join one from there, and watch the month's war for glory on a board that's always up.
+
+### The Cults
+- `/cults join` swears your oath to a cult from Discord, the same as `!cult join <name>` on stream (one oath a month).
+- **The Cult Board** is pinned in the Gibbering Forge's channel: this month's glory for every cult, how many faithful each has, each cult's champion, the ten most devoted, the boons, the reigning cult and the past months' winners.
+- The forge's channel hears when a cult takes the lead and when the month turns: who reigns, with how much glory, and its most devoted.
+
+## Patch 0.42: Things That Fit Too Well
+
+*4 December 2026.* Forty-one new pieces of gear, a slot for a fishing rod, cursed gear that won't let go, and gear that turns up in pieces in the dark.
+
+### The Delve
+- **New gear.** The Otherworld's orcs, dragons, Daedra, barrow-kings, beasts and goblins each give up a piece; each branch's boss gives up the makings of one more (the Gug Elder's Maul, the Scale-Mail of Dagon, the Moon-Beast's Whip); and every cult now has a weapon, a garb, a trinket and a rod of its own. The Ledger's Into the Deep page lists every piece and what it does.
+- **☠ Cursed gear.** Some of the new pieces are stronger than the rest and carry a price that fits them: the Sigil-Stone Blade costs a wound more for every lost fight, the Pallid Visage takes your name, the Elephant-God's Tusk drinks from your haul. `!delve cleanse <slot>` spends Silver Keys to cleanse the piece you wear: its curse drops to a quarter, for good, and the piece keeps its full power. A cursed weapon's edge isn't held back by the usual limit on gear and Delver Rank odds.
+- **Gear in the dark.** Won fights below the Shallows now and then turn up a **piece** of some gear, more often against a boss or in a branch, and very rarely a whole one. Raids, Sunken Coffers and Reliquaries of Leng can hold them too. Three pieces of the same gear make the whole thing at the forge (`/forge craft`, Delve Gear).
+- `!delve gear <name>` (and `/delve gear name:` in Discord) tells you what any piece does, even one you don't have.
+
+### Night Fishing
+- **A rod slot.** Sixteen rods, put on with `!delve equip <rod>` (also while a Delve lantern is lit). They wear out with casts and are mended with `!delve repair rod`. Rods help skill-ups, bait, prices, the Wreckage, second bites and rarer fish; the cursed ones push further at a price (`!delve cleanse rod` softens it), and each cult has its own.
+- A catch now and then comes up tangled with a piece of a rod, more often with the rare fish.
+
+### The Codex
+- New achievements for gear found in the dark, gear put together from pieces, different gear forged, cursed gear worn (a title waits for wearing every one) and cursed gear cleansed.
+
+### Discord
+- Linking your account now just says to type the code in Twitch or YouTube chat.
+
+**Developers' notes:** cursed pieces trade power for a price you feel every run. Cleansing is meant to be a real expense that softens the price without ever removing it. The Deep One Bone Rod and the Rod of the Black Pool were cut back on purpose: rarer fish are the most valuable thing a rod can give, so the rods that give them pay the most for it.
+
+## Patch 0.41: The Honest Shield
+
+*4 December 2026.* A check of the Delve's and the fishing's sums. Aegis was doing what it was built to do, but its line made it look like a sure block; it now says what it really does.
+
+### The Delve
+- **Aegis, Pathfinder and Second Wind say their chance where you read them.** A boon push used to say "🛡 1 wound blocked · holds 15%", which read like a sure block. It now says "🛡 15% to block a wound": each time you'd take a wound, Aegis rolls that chance, and it blocks one wound at most. Pathfinder reads "🧭 60% to see the path", Second Wind "↺ second wind 70% (40% it comes)".
+- **You see when Aegis tried.** A wound Aegis rolled for and missed now ends in "(🛡 slipped)", so a miss no longer looks like the boon did nothing.
+- `!delve boons <name>` explains that the chance is rolled every time and shrinks with a big stake.
+- **Big stakes keep more of the boon.** A large stake still weakens a boon, but Aegis, Pathfinder and Second Wind now keep at least half their chance, and full strength reaches much bigger stakes than before.
+- Delve gear now wears out in a branch you entered from a waystone start. It used to count the run as having gone nowhere.
+- A bane that lowers your Delve fight odds now counts. Until now, a negative edge was ignored.
+
+**Developers' notes:** Aegis's chance is 45% in the Shallows, 35% in the Deep and 20% in the Abyss. With a stake above what still gets the full boon, every boon shrinks with the stake, the chance included. The 15% in the push that started this came from a Deep push carrying between 4,500 and 4,800 Madness, where two lost fights both missed. That happens about 7 times in 10 at 15%. The fishing sums (cast price, bait charges, rare and quality rolls, weights, skill-ups, ranks, sell and feed prices, the Wreckage) checked out as built.
+
 ## Patch 0.40: Voices Beside the Eye
 
 *3 December 2026.* The live player on eldritzh.com gets the chat beside it, and Twitch links light up while the stream is on.

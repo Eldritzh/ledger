@@ -153,28 +153,57 @@ Forged in Discord (`/forge craft`, category Delve), bought from the Merchant fro
 | **Woven Rope of Leng** | Carried onto the Plateau of Leng. Without it no Rope helps you: a dead end ends the run. Used up on entry. | forge: 2 Nightgaunt Hide + 2 Zoog Whisker + 1 Shantak Egg |
 
 ## Gear
-A **weapon**, a piece of **garb** and a **trinket**, forged in Discord (`/forge craft`, Delve Gear) and worn with `!delve equip <name>`. Gear wears out over runs; a broken piece is mended with half its commons (`!delve repair`), never lost. Each cult has its own piece, at full strength only for its members, and the **Gatekeeper's Sigil** goes into the Gatekeeper gear. `!delve gear` shows what you wear.
+A **weapon**, a piece of **garb** and a **trinket**, forged in Discord (`/forge craft`, Delve Gear) and worn with `!delve equip <name>`. Gear wears out over runs; a broken piece is mended with half its commons (`!delve repair`), never lost. Each cult has its own pieces, at full strength only for its members. The **Gatekeeper's Sigil** goes into the Gatekeeper gear, the Otherworld's materials into its own, and the boss of each branch gives up what its piece needs. `!delve gear` shows what you wear; `!delve gear <name>` tells what any piece does. A fishing rod is gear too: see the [Angler's Guide](/pages/anglers-guide).
+
+- **☠ Cursed gear** is stronger than the rest, and every cursed piece has a price that fits it. `!delve cleanse <slot>` cleanses the piece you wear for **5 Silver Keys**: its curse drops to a quarter of its strength, for good, and the piece keeps its full power. A broken piece does nothing, good or bad. Outside its cult a cult piece works at half strength, but its curse never does.
+- **Found in the dark.** Now and then a fight below the Shallows turns up a **piece** of some gear, more often against a boss or in a branch, and very rarely a whole piece. Raids, Sunken Coffers and Reliquaries of Leng can hold them too. Three pieces of the same gear make the whole thing at the forge.
+- A cursed weapon's edge, its extra against its foes included, isn't held back by the usual limit on what gear and Delver Rank add to your odds together.
 
 | Gear | Slot | What it does | Who |
 |---|---|---|---|
 | **Cudgel of Bog Oak** | weapon | +2% in every fight (replaces the random weapon) | anyone |
 | **Gravedigger's Spade** | weapon | +2% in every fight, +3% against Ghouls and Burrowers | anyone |
 | **Whaler's Harpoon** | weapon | +2% in every fight, +3% against Deep Ones and Star-spawn | anyone |
-| **Piper's Bone Flute** | weapon | +2% in every fight, +3% against the Outer Court and the Otherworld; 1% per fight a rare of a random type | Azathoth cult gear; full strength only for its cult |
-| **Tidecaller's Trident** | weapon | +2% in every fight, +3% against Deep Ones and Star-spawn | Cthulhu cult gear; full strength only for its cult |
+| **Gug Elder's Maul** | weapon | +4% in every fight, +2% more against bosses (the Gatekeeper, a Lord, a branch's end). ☠ Lumbering: more dead ends | anyone; ☠ cursed |
+| **Sigil-Stone Blade** | weapon | +5% in every fight. ☠ Daedric Bargain: every lost fight costs one more wound | anyone; ☠ cursed |
+| **Warchief's Cleaver** | weapon | +3% in every fight, +4% against Orcs and Trolls. ☠ Bloodlust: more of the rooms you walk into hold a monster | anyone; ☠ cursed |
 | **Warden's Glaive** | weapon | +3% in every fight (lasts 25 runs) | Gatekeeper gear: needs a Gatekeeper's Sigil |
+| **Key-Blade of the Gate** | weapon | +2% in every fight, +3% against the Hounds of Tindalos and Sorcerers | Yog-Sothoth cult gear, full strength only for its cult |
+| **Piper's Bone Flute** | weapon | +2% in every fight, +3% against the Outer Court and the Otherworld; 1% per fight a rare of a random type | Azathoth cult gear, full strength only for its cult |
+| **The King's Sceptre** | weapon | +2% in every fight, +3% against the Yellow Court and Cultists | Hastur cult gear, full strength only for its cult |
+| **Thornbranch Staff** | weapon | +2% in every fight, +3% against the Black Goat and the Mi-Go | Shub-Niggurath cult gear, full strength only for its cult |
+| **Tidecaller's Trident** | weapon | +2% in every fight, +3% against Deep Ones and Star-spawn | Cthulhu cult gear, full strength only for its cult |
+| **Toad-Idol Club** | weapon | +2% in every fight, +3% against N'kai and Shoggoths | Tsathoggua cult gear, full strength only for its cult |
+| **Elephant-God's Tusk** | weapon | +4% in every fight, and a won fight heals a wound 10% of the time. ☠ It Hungers: each push it drinks 1% of your haul | Chaugnar Faugn cult gear, full strength only for its cult; ☠ cursed |
+| **Thousand-Faced Dagger** | weapon | +4% in every fight. ☠ The Messenger's Cut: 10% of won fights pay you nothing | Nyarlathotep cult gear, full strength only for its cult; ☠ cursed |
 | **Oilskin Coat** | garb | Traps are skipped 15% of the time | anyone |
 | **Padded Gambeson** | garb | 15% chance a lost fight costs no wound | anyone |
-| **Black Goat's Hide Cloak** | garb | Salves heal 2 wounds | Shub-Niggurath cult gear; full strength only for its cult |
+| **Warg-Pelt Cloak** | garb | Traps are skipped 20% of the time | anyone |
+| **Dragonscale Cuirass** | garb | A fourth wound slot (not together with Hardy), and traps are skipped 10% of the time. ☠ Heavy: a waystone start burns 1 more oil | anyone; ☠ cursed |
+| **Scale-Mail of Dagon** | garb | A fourth wound slot (not together with Hardy), and the Sunken Halls' water never takes a wound. ☠ Kin of the Deep: Deep Ones and Star-spawn drop nothing for you | anyone; ☠ cursed |
 | **Gatekeeper's Mantle** | garb | A fourth wound slot while worn (not together with Hardy) | Gatekeeper gear: needs a Gatekeeper's Sigil |
-| **Tattered Yellow Mantle** | garb | Traps are skipped 25% of the time; a skipped trap sometimes leaves a Yellow Tatter | Hastur cult gear; full strength only for its cult |
+| **Black Goat's Hide Cloak** | garb | Salves heal 2 wounds | Shub-Niggurath cult gear, full strength only for its cult |
+| **Black Pharaoh's Wrappings** | garb | Traps are skipped 15% of the time, and dead ends are 10% rarer | Nyarlathotep cult gear, full strength only for its cult |
+| **Hill-Feeder's Rags** | garb | 20% chance a lost fight costs no wound | Chaugnar Faugn cult gear, full strength only for its cult |
+| **Kelp-Woven Robes** | garb | Gill-Draughts last 2 pushes longer, and traps are skipped 10% of the time | Cthulhu cult gear, full strength only for its cult |
+| **Tattered Yellow Mantle** | garb | Traps are skipped 25% of the time; a skipped trap sometimes leaves a Yellow Tatter | Hastur cult gear, full strength only for its cult |
+| **Cloak of Angles** | garb | Dead ends never stop you. ☠ The Hounds Have Your Scent: Hounds of Tindalos come more often, and you fight them at -3% | Yog-Sothoth cult gear, full strength only for its cult; ☠ cursed |
+| **Motley of the Court** | garb | A lost fight is fought again at random odds 20% of the time. ☠ Mindless Chaos: a won fight is too, 10% of the time | Azathoth cult gear, full strength only for its cult; ☠ cursed |
+| **Sleeper's Robe** | garb | Lantern Oil comes back 50% faster. ☠ Drowsy: -2% in every fight | Tsathoggua cult gear, full strength only for its cult; ☠ cursed |
 | **Brass Compass** | trinket | Dead ends are 20% rarer | anyone |
 | **Prospector's Satchel** | trinket | +1 material from every treasure room that holds materials | anyone |
+| **Barrow-King's Signet** | trinket | A death keeps 25% of your haul (the better of this and Hoarder). ☠ Grave-Cold: 1 less Lantern Oil at most | anyone; ☠ cursed |
+| **Goblin-Stitched Purse** | trinket | +15% Madness found. ☠ Goblin's Itch: each push, 10% chance a goblin's fingers take one thing you found | anyone; ☠ cursed |
+| **Moon-Beast's Whip** | trinket | The Plateau of Leng never swallows your path (no Woven Rope needed) and +1 Lantern Oil at most. ☠ Cruelty Remembered: shrines won't heal you | anyone; ☠ cursed |
 | **Gatekeeper's Lantern** | trinket | +1 material every time you surface alive | Gatekeeper gear: needs a Gatekeeper's Sigil |
-| **Key of Angles** | trinket | Once a day a waystone start costs no extra oil | Yog-Sothoth cult gear; full strength only for its cult |
-| **Mask of a Thousand Faces** | trinket | Once per run a lost fight becomes a draw: no wound, no reward | Nyarlathotep cult gear; full strength only for its cult |
-| **Proboscis Charm** | trinket | +1 Ichor every time you surface alive | Chaugnar Faugn cult gear; full strength only for its cult |
-| **Toad-Stone Amulet** | trinket | Tsathoggua's XP tax is paid in Madness instead of memories | Tsathoggua cult gear; full strength only for its cult |
+| **Fertile Charm** | trinket | Fights drop 25% more materials | Shub-Niggurath cult gear, full strength only for its cult |
+| **Key of Angles** | trinket | Once a day a waystone start costs no extra oil | Yog-Sothoth cult gear, full strength only for its cult |
+| **Mask of a Thousand Faces** | trinket | Once per run a lost fight becomes a draw: no wound, no reward | Nyarlathotep cult gear, full strength only for its cult |
+| **Prism of the Colour** | trinket | Curios turn up 50% more often, and 1 Void Dust every time you surface alive | Azathoth cult gear, full strength only for its cult |
+| **Proboscis Charm** | trinket | +1 Ichor every time you surface alive | Chaugnar Faugn cult gear, full strength only for its cult |
+| **Toad-Stone Amulet** | trinket | Tsathoggua's XP tax is paid in Madness instead of memories | Tsathoggua cult gear, full strength only for its cult |
+| **Dreaming Idol** | trinket | +10% Delve XP. ☠ He Dreams of You: a death costs 10% more of the run's XP | Cthulhu cult gear, full strength only for its cult; ☠ cursed |
+| **The Pallid Visage** | trinket | +15% Madness found. ☠ Not Who You Were: in the Delve's lines you are only "the Stranger" | Hastur cult gear, full strength only for its cult; ☠ cursed |
 
 ## Relics, boons and the forge's basics
 These work across the stream, not only below it. Relics you forge arrive in your stream points within a minute.
