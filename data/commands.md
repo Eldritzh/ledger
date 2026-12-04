@@ -357,6 +357,7 @@ Some sounds are cheaper (or free) for subs, members and the special folk. Happy 
 | `!leave` | Leave the queue (you get refunded) |
 | `!spot` | Your place in the queue |
 | `!ticket` | Enter the giveaway (`!ticket 5`, `!ticket max` or `!ticket pact`) |
+| `/giveaway info` · `/giveaway enter` · `/giveaway boost` · `/giveaway withdraw` · `/giveaway claim` (Discord) | The same giveaway from Discord: one entry per person wherever you enter, and the same odds. A winner claims here, with `!confirm` on stream, or on the members' page. Signed-in members enter on eldritzh.com too |
 | `!gwinfo` (`!info`) | The current giveaway and your odds |
 | `!confirm` | Won a giveaway? Type it in time to claim your prize |
 

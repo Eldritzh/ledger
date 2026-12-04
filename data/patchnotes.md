@@ -2,6 +2,25 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.44: Every Door Opens
+
+*4 December 2026.* One giveaway for stream chat, Discord and the members' page, which can also run while the stream sleeps. And the cults now gain glory from the Delve, the dark waters and Discord.
+
+### The giveaway
+- Enter from Discord with `/giveaway enter`, see your tickets and odds with `/giveaway info`, and `/giveaway boost`, `/giveaway withdraw` and `/giveaway claim` work there too.
+- Members of eldritzh.com enter on the members' page, and a gold-and-green banner on every page of the site shows when a giveaway is running.
+- One entry per person: your linked accounts count as one, and your tickets add up to the same maximum.
+- Your odds come from your best tier anywhere: a Twitch sub, a YouTube membership or your eldritzh.com membership.
+- A giveaway can now run while the stream is off. Its winner has 10 minutes to claim.
+- Stream chat enters the same giveaway as before (`!ticket`, the tag word, `!ticket boost`, `!ticket withdraw`, `!gwinfo`, `!confirm`), and the chat hears when someone enters or wins from Discord or the site during a stream.
+- Omens that touch tickets (Gilded Ticket, Ticket Rot) only work in stream chat, in a giveaway started on stream.
+
+### The Cults
+- More of what you do earns your cult glory: surfacing from the Delve with a haul, breaking a Bottom or a branch's lord, and every fish you land (more for a rare one, much more for a legendary). It counts the same from stream chat and from Discord.
+- Chatting in our Discord earns glory like chatting on stream, at most once a minute.
+
+**Developers' notes:** between streams, only descents from Discord counted for a cult. Now that you can swear your oath and follow the war from Discord, what you do there counts too.
+
 ## Patch 0.43: The Faithful Gather
 
 *4 December 2026.* The cults come to Discord: join one from there, and watch the month's war for glory on a board that's always up.
