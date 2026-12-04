@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:38:23.9576991Z",
+  "updated": "2026-12-04T19:40:41.0438845Z",
   "unlocked": [
     "toad",
     "margins",
@@ -11,10 +11,10 @@
     "leng"
   ],
   "counters": {
-    "checkins": 126,
-    "fed": 1674440,
-    "tsath_fills": 19,
-    "messages": 1600,
+    "checkins": 130,
+    "fed": 1681471,
+    "tsath_fills": 20,
+    "messages": 1625,
     "banishes": 89,
     "delve_bottoms": 12,
     "sunwait_candles": 4,
@@ -28,16 +28,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 6,
+    "stream:checkins": 4,
     "sum:merchant_buys": 3,
     "@leng": 100,
     "sum:goblins_grabbed": 18,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 41,
-    "stream:messages": 150,
+    "stream:messages": 25,
     "sum:circle_top": 0,
-    "stream:banishes": 2,
-    "@moon": 62,
+    "stream:banishes": 0,
+    "@moon": 25,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -46,21 +46,21 @@
     "@seers": 0,
     "sum:raids_brought": 2,
     "sum:clip_wins": 0,
-    "count:cults_joined": 0,
+    "count:cults_joined": 2,
     "sum:haunts_sent": 0,
     "kinds:legend_weapons": 3,
     "episodes": 0,
-    "max:streak": 40,
+    "max:streak": 45,
     "@hand": 10,
     "stream:chants": 0
   },
   "progress": {
     "ink": {
-      "pct": 84.0,
+      "pct": 86.7,
       "parts": [
         {
           "label": "Sign the Ledger 150 times (check-ins)",
-          "have": 126,
+          "have": 130,
           "need": 150
         }
       ],
@@ -155,11 +155,11 @@
       "wait": ""
     },
     "pews": {
-      "pct": 40.0,
+      "pct": 26.7,
       "parts": [
         {
           "label": "Fifteen souls sign the Ledger in a single stream",
-          "have": 6,
+          "have": 4,
           "need": 15
         }
       ],
@@ -210,16 +210,16 @@
       "wait": ""
     },
     "moon": {
-      "pct": 62.5,
+      "pct": 25.0,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 6,
+          "have": 4,
           "need": 8
         },
         {
           "label": "Beings banished tonight",
-          "have": 2,
+          "have": 0,
           "need": 4
         }
       ],
@@ -275,11 +275,11 @@
       "wait": ""
     },
     "dreams": {
-      "pct": 76.0,
+      "pct": 80.0,
       "parts": [
         {
           "label": "Fill Tsathoggua to sleeping 25 times",
-          "have": 19,
+          "have": 20,
           "need": 25
         }
       ],
@@ -297,11 +297,11 @@
       "wait": ""
     },
     "inks": {
-      "pct": 0.0,
+      "pct": 6.7,
       "parts": [
         {
           "label": "Thirty souls swear themselves to a cult",
-          "have": 0,
+          "have": 2,
           "need": 30
         }
       ],
@@ -401,11 +401,11 @@
       "wait": ""
     },
     "hand": {
-      "pct": 10.8,
+      "pct": 10.9,
       "parts": [
         {
           "label": "Signatures",
-          "have": 126,
+          "have": 130,
           "need": 2500
         },
         {

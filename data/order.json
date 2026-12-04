@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-03T21:41:42Z",
+  "updated": "2026-12-04T19:40:42Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -262,13 +262,13 @@
   ],
   "members": [
     {
-      "name": "revenantmessiah",
+      "name": "datduckhs",
       "platform": "twitch",
-      "rank": 3,
-      "rankName": "Dreamer",
+      "rank": 4,
+      "rankName": "Initiate",
       "circle": 1,
       "days": 10,
-      "rep": 1840,
+      "rep": 2031,
       "astray": false
     },
     {
@@ -277,18 +277,18 @@
       "rank": 3,
       "rankName": "Dreamer",
       "circle": 1,
-      "days": 10,
-      "rep": 1433,
+      "days": 11,
+      "rep": 1533,
       "astray": false
     },
     {
-      "name": "datduckhs",
+      "name": "revenantmessiah",
       "platform": "twitch",
       "rank": 3,
       "rankName": "Dreamer",
       "circle": 1,
-      "days": 9,
-      "rep": 1844,
+      "days": 10,
+      "rep": 1840,
       "astray": false
     },
     {
@@ -322,6 +322,16 @@
       "astray": false
     },
     {
+      "name": "marcomandy",
+      "platform": "twitch",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 3,
+      "rep": 345,
+      "astray": false
+    },
+    {
       "name": "burnov",
       "platform": "twitch",
       "rank": 1,
@@ -352,16 +362,6 @@
       "astray": false
     },
     {
-      "name": "marcomandy",
-      "platform": "twitch",
-      "rank": 1,
-      "rankName": "Seeker",
-      "circle": 1,
-      "days": 2,
-      "rep": 245,
-      "astray": false
-    },
-    {
       "name": "TheDukeDeath",
       "platform": "twitch",
       "rank": 1,
@@ -389,6 +389,36 @@
       "circle": 1,
       "days": 2,
       "rep": 300,
+      "astray": false
+    },
+    {
+      "name": "Eldritzh",
+      "platform": "kick",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 2,
+      "rep": 292,
+      "astray": false
+    },
+    {
+      "name": "eldritzh",
+      "platform": "youtube",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 2,
+      "rep": 300,
+      "astray": false
+    },
+    {
+      "name": "tvzombie01",
+      "platform": "twitch",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 2,
+      "rep": 400,
       "astray": false
     },
     {
@@ -559,36 +589,6 @@
       "circle": 1,
       "days": 1,
       "rep": 160,
-      "astray": false
-    },
-    {
-      "name": "Eldritzh",
-      "platform": "kick",
-      "rank": 1,
-      "rankName": "Seeker",
-      "circle": 1,
-      "days": 1,
-      "rep": 192,
-      "astray": false
-    },
-    {
-      "name": "eldritzh",
-      "platform": "youtube",
-      "rank": 1,
-      "rankName": "Seeker",
-      "circle": 1,
-      "days": 1,
-      "rep": 200,
-      "astray": false
-    },
-    {
-      "name": "tvzombie01",
-      "platform": "twitch",
-      "rank": 1,
-      "rankName": "Seeker",
-      "circle": 1,
-      "days": 1,
-      "rep": 200,
       "astray": false
     },
     {
