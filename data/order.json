@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-06T19:11:44Z",
+  "updated": "2026-12-06T19:26:50Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -262,6 +262,16 @@
   ],
   "members": [
     {
+      "name": "revenantmessiah",
+      "platform": "twitch",
+      "rank": 4,
+      "rankName": "Initiate",
+      "circle": 1,
+      "days": 12,
+      "rep": 2060,
+      "astray": false
+    },
+    {
       "name": "datduckhs",
       "platform": "twitch",
       "rank": 4,
@@ -282,23 +292,13 @@
       "astray": false
     },
     {
-      "name": "revenantmessiah",
-      "platform": "twitch",
-      "rank": 3,
-      "rankName": "Dreamer",
-      "circle": 1,
-      "days": 11,
-      "rep": 1960,
-      "astray": false
-    },
-    {
       "name": "s1tv",
       "platform": "twitch",
       "rank": 3,
       "rankName": "Dreamer",
       "circle": 1,
-      "days": 10,
-      "rep": 1461,
+      "days": 11,
+      "rep": 1561,
       "astray": false
     },
     {
@@ -342,8 +342,8 @@
       "astray": false
     },
     {
-      "name": "Eldritzh",
-      "platform": "twitch",
+      "name": "eldritzh",
+      "platform": "youtube",
       "rank": 1,
       "rankName": "Seeker",
       "circle": 1,
@@ -609,6 +609,26 @@
       "circle": 1,
       "days": 1,
       "rep": 132,
+      "astray": false
+    },
+    {
+      "name": "kan_bho",
+      "platform": "twitch",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 1,
+      "rep": 100,
+      "astray": false
+    },
+    {
+      "name": "gintastic8",
+      "platform": "twitch",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 1,
+      "rep": 100,
       "astray": false
     }
   ]
