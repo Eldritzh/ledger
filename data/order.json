@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-06T21:45:49Z",
+  "updated": "2026-12-06T21:51:14Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -268,7 +268,7 @@
       "rankName": "Initiate",
       "circle": 1,
       "days": 12,
-      "rep": 2060,
+      "rep": 2130,
       "astray": false
     },
     {
@@ -288,7 +288,7 @@
       "rankName": "Dreamer",
       "circle": 1,
       "days": 12,
-      "rep": 1657,
+      "rep": 1737,
       "astray": false
     },
     {
@@ -298,7 +298,7 @@
       "rankName": "Dreamer",
       "circle": 1,
       "days": 11,
-      "rep": 1561,
+      "rep": 1573,
       "astray": false
     },
     {
@@ -308,7 +308,7 @@
       "rankName": "Dreamer",
       "circle": 1,
       "days": 10,
-      "rep": 1575,
+      "rep": 1675,
       "astray": false
     },
     {
@@ -328,7 +328,7 @@
       "rankName": "Listener",
       "circle": 1,
       "days": 3,
-      "rep": 600,
+      "rep": 620,
       "astray": false
     },
     {
@@ -338,17 +338,27 @@
       "rankName": "Seeker",
       "circle": 1,
       "days": 4,
-      "rep": 463,
+      "rep": 479,
       "astray": false
     },
     {
-      "name": "eldritzh",
-      "platform": "youtube",
+      "name": "yrael15",
+      "platform": "twitch",
       "rank": 1,
       "rankName": "Seeker",
       "circle": 1,
       "days": 3,
-      "rep": 437,
+      "rep": 436,
+      "astray": false
+    },
+    {
+      "name": "Eldritzh",
+      "platform": "twitch",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 3,
+      "rep": 537,
       "astray": false
     },
     {
@@ -399,16 +409,6 @@
       "circle": 1,
       "days": 2,
       "rep": 292,
-      "astray": false
-    },
-    {
-      "name": "yrael15",
-      "platform": "twitch",
-      "rank": 1,
-      "rankName": "Seeker",
-      "circle": 1,
-      "days": 2,
-      "rep": 300,
       "astray": false
     },
     {
@@ -628,7 +628,7 @@
       "rankName": "Seeker",
       "circle": 1,
       "days": 1,
-      "rep": 100,
+      "rep": 170,
       "astray": false
     },
     {
@@ -648,7 +648,7 @@
       "rankName": "Seeker",
       "circle": 1,
       "days": 1,
-      "rep": 100,
+      "rep": 146,
       "astray": false
     },
     {
@@ -658,7 +658,7 @@
       "rankName": "Seeker",
       "circle": 1,
       "days": 1,
-      "rep": 100,
+      "rep": 126,
       "astray": false
     },
     {
@@ -668,7 +668,7 @@
       "rankName": "Seeker",
       "circle": 1,
       "days": 1,
-      "rep": 100,
+      "rep": 131,
       "astray": false
     },
     {
@@ -678,7 +678,7 @@
       "rankName": "Seeker",
       "circle": 1,
       "days": 1,
-      "rep": 100,
+      "rep": 126,
       "astray": false
     },
     {
@@ -688,7 +688,7 @@
       "rankName": "Seeker",
       "circle": 1,
       "days": 1,
-      "rep": 100,
+      "rep": 129,
       "astray": false
     },
     {
@@ -698,7 +698,7 @@
       "rankName": "Seeker",
       "circle": 1,
       "days": 1,
-      "rep": 100,
+      "rep": 126,
       "astray": false
     }
   ]

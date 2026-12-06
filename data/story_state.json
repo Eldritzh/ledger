@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:45:48.6449674Z",
+  "updated": "2026-12-06T21:47:35.3833408Z",
   "unlocked": [
     "toad",
     "margins",
@@ -13,7 +13,7 @@
     "ink"
   ],
   "counters": {
-    "checkins": 150,
+    "checkins": 151,
     "fed": 1688853,
     "tsath_fills": 21,
     "messages": 2000,
@@ -30,7 +30,7 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 16,
+    "stream:checkins": 17,
     "sum:merchant_buys": 3,
     "@leng": 100,
     "sum:goblins_grabbed": 22,
@@ -381,11 +381,11 @@
       "wait": ""
     },
     "hand": {
-      "pct": 12.4,
+      "pct": 12.5,
       "parts": [
         {
           "label": "Signatures",
-          "have": 150,
+          "have": 151,
           "need": 2500
         },
         {
