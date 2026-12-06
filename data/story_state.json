@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:08:32.2347025Z",
+  "updated": "2026-12-06T20:26:02.8404986Z",
   "unlocked": [
     "toad",
     "margins",
@@ -8,13 +8,14 @@
     "faithful",
     "bestiary",
     "vigil",
-    "leng"
+    "leng",
+    "pews"
   ],
   "counters": {
-    "checkins": 148,
+    "checkins": 149,
     "fed": 1688853,
     "tsath_fills": 21,
-    "messages": 1875,
+    "messages": 1900,
     "banishes": 92,
     "delve_bottoms": 17,
     "sunwait_candles": 4,
@@ -28,13 +29,13 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 14,
+    "stream:checkins": 15,
     "sum:merchant_buys": 3,
     "@leng": 100,
     "sum:goblins_grabbed": 21,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 49,
-    "stream:messages": 200,
+    "stream:messages": 225,
     "sum:circle_top": 0,
     "stream:banishes": 2,
     "@moon": 75,
@@ -56,11 +57,11 @@
   },
   "progress": {
     "ink": {
-      "pct": 98.7,
+      "pct": 99.3,
       "parts": [
         {
           "label": "Sign the Ledger 150 times (check-ins)",
-          "have": 148,
+          "have": 149,
           "need": 150
         }
       ],
@@ -150,17 +151,6 @@
           "label": "Bring down a Warchief together",
           "have": 0,
           "need": 1
-        }
-      ],
-      "wait": ""
-    },
-    "pews": {
-      "pct": 93.3,
-      "parts": [
-        {
-          "label": "Fifteen souls sign the Ledger in a single stream",
-          "have": 14,
-          "need": 15
         }
       ],
       "wait": ""
@@ -405,7 +395,7 @@
       "parts": [
         {
           "label": "Signatures",
-          "have": 148,
+          "have": 149,
           "need": 2500
         },
         {
