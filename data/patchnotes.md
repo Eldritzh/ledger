@@ -2,6 +2,72 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.50: Nothing Lost in the Link
+
+*6 December 2026.* A fix: linking your accounts no longer resets your fishing.
+
+### Night Fishing
+- Linking another account (with `!link`) reset your angler level to 1, and your creel looked empty. Your catches were never gone. The forge now brings your old fishing over, keeping your highest level and rank, your best catches and your creel, and adding up your journals.
+- If you already linked and saw level 1, it fixes itself the next time you fish or look at your angler page.
+
+### Ultra-rares
+- An ultra-rare found before linking could go missing in the same way, and with it the effect of the Lamp of Alhazred. It now comes with the link too.
+
+**Developers' notes:** the forge keeps fishing and ultra-rares per linked group, and a new link gives the group a new id. Dave linked his Kick account and his fishing showed level 1. Group moves are now recorded, and anything kept under an old id is moved over the first time it's needed.
+
+## Patch 0.49: Measure Twice
+
+*5 December 2026.* Mending your gear now shows the bill before anything is used.
+
+### The Delve
+- `!delve repair` (all your gear, or one piece: `!delve repair rod`) now lists what it will mend, with each piece's wear, and the materials it will take. Nothing is used yet.
+- `!delve repair yes` mends at the cost you were shown, within 5 minutes. If your satchel or your gear changed since you looked, you're shown the new cost instead.
+- In Discord, `/delve repair` shows the same and has a **Mend it** button.
+- The Onyx Whetstone works as before: `!delve repair whetstone` mends everything straight away.
+
+## Patch 0.48: The Right Recipe
+
+*5 December 2026.* A fix for the forge in Discord.
+
+### The forge
+- `/forge recipes` now marks the recipes that break something down, like 3 Shantak Eggs from a Silken Veil of Leng. Those are done with `/forge salvage`, not `/forge craft`.
+- When `/forge craft` comes up short but you hold something that breaks down into what you wanted, it says so and names the `/forge salvage` to use.
+
+**Developers' notes:** tvzombie01 saw 3 Shantak Eggs from a Silken Veil in the craftable list, then `/forge craft` asked for Nightgaunt Hide instead. That's the refining recipe, which makes the same egg from 12 hides.
+
+## Patch 0.47: One Investigator
+
+*5 December 2026.* Linking your accounts no longer throws away the levels you earned on the other one.
+
+### Your investigator
+- When you `!link` two accounts that both have levels, you keep the higher one's XP plus half of the other's, and you level up straight away if that's enough. Until now the other account's XP was simply lost.
+- If the profile you keep has no occupation, lineage or talents yet, it takes the other one's.
+- The XP crowns stay as they were: that XP was already counted.
+
+**Developers' notes:** it's half, not all, because many people watched the same streams on two platforms, so the same evening was counted twice.
+
+## Patch 0.46: No Rest for the Keeper
+
+*5 December 2026.* Dave now rests after a death in the Delve like everyone else, and something has been seen in the dark that makes the rest shorter.
+
+### The Delve
+- After a death, staff (Dave included) now rest before their next descent, the same as everyone. Until now staff could skip it.
+- There are rumours of a very rare find in the Delve that halves your rest after a death, for good.
+
+**Developers' notes:** the staff skip was there for testing. Dave asked to rest like everyone else.
+
+## Patch 0.45: The Blood Tells at Once
+
+*5 December 2026.* Changing your character from Discord or this site now happens straight away, even while the stream is off.
+
+### Your investigator
+- `/talent`, `/occupation`, `/lineage`, `/identity` and `/pronouns` in Discord, and saving a build or taking a lineage or occupation on this site, now take effect immediately. `/character` shows the change, and so do the Delve, Night Fishing and the coffers.
+- New in Discord: `/talent build:` takes a whole build in one go (for example `library:5 occult:3`). The site's talent tree writes that line for you.
+- The rules are the same as in chat: a talent still needs the ones before it, and points only go as far as you have them.
+- A paid change (a second lineage or occupation change, or a stay at Arkham Sanitarium) is still paid when the stream side next runs. If you can't pay it then, the change is undone and Discord and the site tell you so.
+
+**Developers' notes:** until now, a change from Discord or the site waited in a queue until Streamer.bot ran, so between streams nothing changed and `/character` kept showing the old picks. The forge now checks the change itself, using the same talent list as the stream side, and holds it until the stream side has caught up.
+
 ## Patch 0.44: Every Door Opens
 
 *4 December 2026.* One giveaway for stream chat, Discord and the members' page, which can also run while the stream sleeps. And the cults now gain glory from the Delve, the dark waters and Discord.
