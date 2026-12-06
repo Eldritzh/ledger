@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:28:16.4620561Z",
+  "updated": "2026-12-06T19:05:48.7409933Z",
   "unlocked": [
     "toad",
     "margins",
@@ -11,10 +11,10 @@
     "leng"
   ],
   "counters": {
-    "checkins": 134,
-    "fed": 1681471,
-    "tsath_fills": 20,
-    "messages": 1675,
+    "checkins": 138,
+    "fed": 1688853,
+    "tsath_fills": 21,
+    "messages": 1700,
     "banishes": 90,
     "delve_bottoms": 17,
     "sunwait_candles": 4,
@@ -28,16 +28,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 8,
+    "stream:checkins": 4,
     "sum:merchant_buys": 3,
     "@leng": 100,
-    "sum:goblins_grabbed": 20,
+    "sum:goblins_grabbed": 21,
     "sum:hg_challenges_held": 0,
-    "count:streams_attended": 43,
-    "stream:messages": 75,
+    "count:streams_attended": 42,
+    "stream:messages": 25,
     "sum:circle_top": 0,
-    "stream:banishes": 1,
-    "@moon": 62,
+    "stream:banishes": 0,
+    "@moon": 25,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -56,11 +56,11 @@
   },
   "progress": {
     "ink": {
-      "pct": 89.3,
+      "pct": 92.0,
       "parts": [
         {
           "label": "Sign the Ledger 150 times (check-ins)",
-          "have": 134,
+          "have": 138,
           "need": 150
         }
       ],
@@ -155,22 +155,22 @@
       "wait": ""
     },
     "pews": {
-      "pct": 53.3,
+      "pct": 26.7,
       "parts": [
         {
           "label": "Fifteen souls sign the Ledger in a single stream",
-          "have": 8,
+          "have": 4,
           "need": 15
         }
       ],
       "wait": ""
     },
     "goblins": {
-      "pct": 80.0,
+      "pct": 84.0,
       "parts": [
         {
           "label": "Grab 25 treasure goblins",
-          "have": 20,
+          "have": 21,
           "need": 25
         }
       ],
@@ -188,11 +188,11 @@
       "wait": ""
     },
     "census": {
-      "pct": 43.0,
+      "pct": 42.0,
       "parts": [
         {
           "label": "One hundred different souls sign the Ledger",
-          "have": 43,
+          "have": 42,
           "need": 100
         }
       ],
@@ -210,16 +210,16 @@
       "wait": ""
     },
     "moon": {
-      "pct": 62.5,
+      "pct": 25.0,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 8,
+          "have": 4,
           "need": 8
         },
         {
           "label": "Beings banished tonight",
-          "have": 1,
+          "have": 0,
           "need": 4
         }
       ],
@@ -275,11 +275,11 @@
       "wait": ""
     },
     "dreams": {
-      "pct": 80.0,
+      "pct": 84.0,
       "parts": [
         {
           "label": "Fill Tsathoggua to sleeping 25 times",
-          "have": 20,
+          "have": 21,
           "need": 25
         }
       ],
@@ -401,11 +401,11 @@
       "wait": ""
     },
     "hand": {
-      "pct": 11.2,
+      "pct": 11.1,
       "parts": [
         {
           "label": "Signatures",
-          "have": 134,
+          "have": 138,
           "need": 2500
         },
         {
@@ -420,7 +420,7 @@
         },
         {
           "label": "Souls",
-          "have": 43,
+          "have": 42,
           "need": 200
         }
       ],

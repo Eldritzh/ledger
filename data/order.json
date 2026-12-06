@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-04T21:01:44Z",
+  "updated": "2026-12-06T19:11:44Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -267,8 +267,18 @@
       "rank": 4,
       "rankName": "Initiate",
       "circle": 1,
-      "days": 10,
-      "rep": 2044,
+      "days": 11,
+      "rep": 2244,
+      "astray": false
+    },
+    {
+      "name": "PithyPlinth",
+      "platform": "twitch",
+      "rank": 3,
+      "rankName": "Dreamer",
+      "circle": 1,
+      "days": 12,
+      "rep": 1657,
       "astray": false
     },
     {
@@ -279,16 +289,6 @@
       "circle": 1,
       "days": 11,
       "rep": 1960,
-      "astray": false
-    },
-    {
-      "name": "PithyPlinth",
-      "platform": "twitch",
-      "rank": 3,
-      "rankName": "Dreamer",
-      "circle": 1,
-      "days": 11,
-      "rep": 1557,
       "astray": false
     },
     {
@@ -322,13 +322,33 @@
       "astray": false
     },
     {
+      "name": "tvzombie01",
+      "platform": "twitch",
+      "rank": 2,
+      "rankName": "Listener",
+      "circle": 1,
+      "days": 3,
+      "rep": 600,
+      "astray": false
+    },
+    {
       "name": "marcomandy",
       "platform": "twitch",
       "rank": 1,
       "rankName": "Seeker",
       "circle": 1,
+      "days": 4,
+      "rep": 463,
+      "astray": false
+    },
+    {
+      "name": "Eldritzh",
+      "platform": "twitch",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
       "days": 3,
-      "rep": 363,
+      "rep": 437,
       "astray": false
     },
     {
@@ -389,36 +409,6 @@
       "circle": 1,
       "days": 2,
       "rep": 300,
-      "astray": false
-    },
-    {
-      "name": "Eldritzh",
-      "platform": "kick",
-      "rank": 1,
-      "rankName": "Seeker",
-      "circle": 1,
-      "days": 2,
-      "rep": 317,
-      "astray": false
-    },
-    {
-      "name": "eldritzh",
-      "platform": "youtube",
-      "rank": 1,
-      "rankName": "Seeker",
-      "circle": 1,
-      "days": 2,
-      "rep": 337,
-      "astray": false
-    },
-    {
-      "name": "tvzombie01",
-      "platform": "twitch",
-      "rank": 1,
-      "rankName": "Seeker",
-      "circle": 1,
-      "days": 2,
-      "rep": 400,
       "astray": false
     },
     {
