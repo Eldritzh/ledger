@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:22:04.3523341Z",
+  "updated": "2026-12-06T21:45:48.6449674Z",
   "unlocked": [
     "toad",
     "margins",
@@ -9,14 +9,15 @@
     "bestiary",
     "vigil",
     "leng",
-    "pews"
+    "pews",
+    "ink"
   ],
   "counters": {
-    "checkins": 149,
+    "checkins": 150,
     "fed": 1688853,
     "tsath_fills": 21,
-    "messages": 1975,
-    "banishes": 93,
+    "messages": 2000,
+    "banishes": 94,
     "delve_bottoms": 17,
     "sunwait_candles": 4,
     "deaths": 26,
@@ -29,16 +30,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 15,
+    "stream:checkins": 16,
     "sum:merchant_buys": 3,
     "@leng": 100,
     "sum:goblins_grabbed": 22,
     "sum:hg_challenges_held": 0,
-    "count:streams_attended": 49,
-    "stream:messages": 300,
+    "count:streams_attended": 50,
+    "stream:messages": 325,
     "sum:circle_top": 0,
-    "stream:banishes": 3,
-    "@moon": 87,
+    "stream:banishes": 4,
+    "@moon": 100,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -56,17 +57,6 @@
     "stream:chants": 0
   },
   "progress": {
-    "ink": {
-      "pct": 99.3,
-      "parts": [
-        {
-          "label": "Sign the Ledger 150 times (check-ins)",
-          "have": 149,
-          "need": 150
-        }
-      ],
-      "wait": ""
-    },
     "chant": {
       "pct": 0.0,
       "parts": [
@@ -178,11 +168,11 @@
       "wait": ""
     },
     "census": {
-      "pct": 49.0,
+      "pct": 50.0,
       "parts": [
         {
           "label": "One hundred different souls sign the Ledger",
-          "have": 49,
+          "have": 50,
           "need": 100
         }
       ],
@@ -200,7 +190,7 @@
       "wait": ""
     },
     "moon": {
-      "pct": 87.5,
+      "pct": 100.0,
       "parts": [
         {
           "label": "Souls signed tonight",
@@ -209,7 +199,7 @@
         },
         {
           "label": "Beings banished tonight",
-          "have": 3,
+          "have": 4,
           "need": 4
         }
       ],
@@ -391,16 +381,16 @@
       "wait": ""
     },
     "hand": {
-      "pct": 12.3,
+      "pct": 12.4,
       "parts": [
         {
           "label": "Signatures",
-          "have": 149,
+          "have": 150,
           "need": 2500
         },
         {
           "label": "Banishments",
-          "have": 93,
+          "have": 94,
           "need": 500
         },
         {
@@ -410,7 +400,7 @@
         },
         {
           "label": "Souls",
-          "have": 49,
+          "have": 50,
           "need": 200
         }
       ],
