@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:55:14.3276884Z",
+  "updated": "2026-12-06T20:08:32.2347025Z",
   "unlocked": [
     "toad",
     "margins",
@@ -11,11 +11,11 @@
     "leng"
   ],
   "counters": {
-    "checkins": 142,
+    "checkins": 148,
     "fed": 1688853,
     "tsath_fills": 21,
-    "messages": 1825,
-    "banishes": 91,
+    "messages": 1875,
+    "banishes": 92,
     "delve_bottoms": 17,
     "sunwait_candles": 4,
     "deaths": 26,
@@ -28,39 +28,39 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 8,
+    "stream:checkins": 14,
     "sum:merchant_buys": 3,
     "@leng": 100,
     "sum:goblins_grabbed": 21,
     "sum:hg_challenges_held": 0,
-    "count:streams_attended": 44,
-    "stream:messages": 150,
+    "count:streams_attended": 49,
+    "stream:messages": 200,
     "sum:circle_top": 0,
-    "stream:banishes": 1,
-    "@moon": 62,
+    "stream:banishes": 2,
+    "@moon": 75,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
     "prophecies": 0,
     "bounties": 0,
     "@seers": 0,
-    "sum:raids_brought": 2,
+    "sum:raids_brought": 3,
     "sum:clip_wins": 0,
     "count:cults_joined": 2,
     "sum:haunts_sent": 0,
     "kinds:legend_weapons": 3,
     "episodes": 0,
     "max:streak": 45,
-    "@hand": 11,
+    "@hand": 12,
     "stream:chants": 0
   },
   "progress": {
     "ink": {
-      "pct": 94.7,
+      "pct": 98.7,
       "parts": [
         {
           "label": "Sign the Ledger 150 times (check-ins)",
-          "have": 142,
+          "have": 148,
           "need": 150
         }
       ],
@@ -155,11 +155,11 @@
       "wait": ""
     },
     "pews": {
-      "pct": 53.3,
+      "pct": 93.3,
       "parts": [
         {
           "label": "Fifteen souls sign the Ledger in a single stream",
-          "have": 8,
+          "have": 14,
           "need": 15
         }
       ],
@@ -188,11 +188,11 @@
       "wait": ""
     },
     "census": {
-      "pct": 44.0,
+      "pct": 49.0,
       "parts": [
         {
           "label": "One hundred different souls sign the Ledger",
-          "have": 44,
+          "have": 49,
           "need": 100
         }
       ],
@@ -210,7 +210,7 @@
       "wait": ""
     },
     "moon": {
-      "pct": 62.5,
+      "pct": 75.0,
       "parts": [
         {
           "label": "Souls signed tonight",
@@ -219,7 +219,7 @@
         },
         {
           "label": "Beings banished tonight",
-          "have": 1,
+          "have": 2,
           "need": 4
         }
       ],
@@ -264,11 +264,11 @@
       "wait": ""
     },
     "visitors": {
-      "pct": 20.0,
+      "pct": 30.0,
       "parts": [
         {
           "label": "Ten raids bring other congregations through the door",
-          "have": 2,
+          "have": 3,
           "need": 10
         }
       ],
@@ -401,16 +401,16 @@
       "wait": ""
     },
     "hand": {
-      "pct": 11.5,
+      "pct": 12.2,
       "parts": [
         {
           "label": "Signatures",
-          "have": 142,
+          "have": 148,
           "need": 2500
         },
         {
           "label": "Banishments",
-          "have": 91,
+          "have": 92,
           "need": 500
         },
         {
@@ -420,7 +420,7 @@
         },
         {
           "label": "Souls",
-          "have": 44,
+          "have": 49,
           "need": 200
         }
       ],
