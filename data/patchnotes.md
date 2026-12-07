@@ -2,6 +2,17 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.52: The Merchant Answers
+
+*7 December 2026.* Trading with the Merchant from Leng in Discord or on the site now tells you what happened.
+
+### The Onyx Fair
+- `/fair trade` and the site's stall now check up front what the Merchant would turn down later. That's a second rare good from the same shelf turn (one each per person), or not enough Madness on the account your Discord is linked to. You get a clear answer straight away, with the numbers.
+- Once a trade has gone through, `/fair` tells you whether the Merchant handed it over. If he didn't, it says why (sold out, or the shelf had turned) and that nothing was taken. Until now, a trade made while the stream was off could just never arrive, with no word.
+- When the stream is on, the Merchant now says your goods come "in a moment" instead of "once Streamer.bot next runs".
+
+**Developers' notes:** Dave bought two Inquanok Balms in Discord while the stream was off. Neither came, and nothing said why. The second one could never have come, since rare goods are one per shelf turn. The forge now catches that up front and follows up on the rest.
+
 ## Patch 0.51: Bait for the Pier
 
 *7 December 2026.* The first angler rank is no longer down to luck.
