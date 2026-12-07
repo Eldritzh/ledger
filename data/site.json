@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T20:00:09Z",
+  "updated": "2026-12-07T20:00:25Z",
   "version": "1.8.1",
-  "reason": "stream end",
+  "reason": "youtube offline",
   "files": {
     "story_chapters.json": "2026-11-04T19:52:27Z",
     "story_state.json": "2026-12-07T20:00:09Z",
@@ -27,7 +27,7 @@
     "winners.json": "2026-12-07T20:00:09Z",
     "events.json": "2026-12-07T18:56:45Z",
     "fair.json": "2026-12-07T20:00:09Z",
-    "live.json": "2026-12-07T20:00:09Z",
+    "live.json": "2026-12-07T20:00:25Z",
     "deep.md": "2026-12-06T18:31:50Z",
     "angling.md": "2026-12-07T18:56:45Z"
   },
