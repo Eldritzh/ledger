@@ -54,6 +54,8 @@ Bait turns up while fishing, in the Wreckage and in coffers, and comes as a than
 |---|---|---|---|---|
 | **Glimmering Trinket** | 0 | never runs out | the starting waters | always on your line when nothing else is (`!bait trinket`) |
 | **Pickled Eel** | 1 | 10 casts | Devil Reef, Kingsport, The Sky-Sea of Serannian, The Cove, The Fishing Hamlet, The Sea of Ghosts | fishing, the Wreckage, coffers, support thank-yous; forge: 2 Brine Scale + 1 Grave Dust |
+| **Pier Scraps** | 1 | 5 casts | Devil Reef, Kingsport, The Sky-Sea of Serannian, The Cove, The Fishing Hamlet, The Sea of Ghosts | about a third of what bites is a Wharf Eel, where they swim (the first angler rank); forge: 1 Brine Scale + 1 Grave Dust |
+| **Grave Worms** | 1 | 5 casts | Devil Reef, Kingsport, The Sky-Sea of Serannian, The Cove, The Fishing Hamlet, The Sea of Ghosts | about a third of what bites is a Grave Mudskipper, where they swim (the first angler rank); forge: 2 Grave Dust |
 | **Deep One Scale Spinner** | 2 | 10 casts | The Cerenarian Sea, The Unterzee, The Twisted Strand, The Lost River, The Well on the Blasted Heath | fishing, the Wreckage, coffers, support thank-yous; forge: 3 Brine Scale + 1 Barnacled Coin + 1 Void Dust |
 | **Inquanok Glow-Worms** | 2 | 15 casts | The Cerenarian Sea, The Unterzee, The Twisted Strand, The Lost River, The Well on the Blasted Heath | the fish come up finer (Choice and Prime far likelier); only from the Merchant from Leng at the Onyx Fair |
 | **Shoggoth Jelly** | 3 | 8 casts | The Lake of Hali, The Black Pool of N'kai, The Devil's Roar, The Inkwater of Apocrypha, The lake beneath the Mountains of Madness | fishing, the Wreckage, coffers, support thank-yous; forge: 3 Shoggoth Slough + 2 Protoplasm + 1 Black Wax |
@@ -80,7 +82,7 @@ Your Fishing stops at your rank's limit until you earn the next rank. The trial 
 | Angler rank | Fishing can reach | To earn it | Reward |
 |---|---|---|---|
 | **Wharf Rat** | 75 | where everyone starts | – |
-| **Harbour Hand** | 150 | land 10 Wharf Eel or Grave Mudskipper on 2 different days | 500 Madness |
+| **Harbour Hand** | 150 | land 6 Wharf Eel or Grave Mudskipper on 2 different days | 500 Madness |
 | **Deep Caster** | 225 | `!fish train` buys the Deep Caster's Almanac (3,000 Madness), then 3 catches on 3 different days | 1,500 Madness |
 | **Dagon's Chosen** | 300 | fish up Captain Obed Marsh's Logbook: it's somewhere in your waters, and every catch makes it a little likelier | 5,000 Madness |
 

@@ -2,6 +2,17 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.51: Bait for the Pier
+
+*7 December 2026.* The first angler rank is no longer down to luck.
+
+### Night Fishing
+- Two new baits, cheap to craft with `/forge craft` (3 at a time): **Pier Scraps** (1 Brine Scale, 1 Grave Dust) and **Grave Worms** (2 Grave Dust). Each lasts 5 casts.
+- With Pier Scraps on the line, about a third of what bites is a **Wharf Eel**, wherever Wharf Eels swim. Grave Worms do the same for the **Grave Mudskipper**. Put them on with `!bait pier` or `!bait worms`.
+- **Harbour Hand** now asks for **6** Wharf Eels or Grave Mudskippers instead of 10, still on 2 different days.
+
+**Developers' notes:** both fish are uncommon. Without help, that's about 1 cast in 10 at Innsmouth and 1 in 28 at the Miskatonic, so the first rank took 100 to 280 casts of luck. With the new bait it's roughly 15 to 20.
+
 ## Patch 0.50: Nothing Lost in the Link
 
 *6 December 2026.* A fix: linking your accounts no longer resets your fishing.
