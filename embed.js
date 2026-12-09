@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.27.0';   // 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.28.0';   // 1.28.0 (9 Dec): Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -3261,12 +3261,62 @@
     });
   });
   var about = mdPage('about.md', 'About the Ledger', 'Embrace the Tentacle');
+  // 9 Dec (Patch 0.59): "Your Delve": your own bestiary and companions, when signed in (the members' page, or a staff key)
+  function myDelve(ctx) {
+    var api = ctx.site && ctx.site.staffApi ? String(ctx.site.staffApi).replace(/\/+$/, '') : '';
+    var out = [head(ctx.opts, 'Your Delve', 'Your bestiary and your companions',
+      'Every family of foe you have met in the dark, how often you have beaten it, and who waits for you at home.')];
+    var root = el('div');
+    out.push(root);
+    function draw(d) {
+      root.innerHTML = '';
+      if (!d) { root.appendChild(empty('Sign in on the members’ page of eldritzh.com to see your own bestiary and companions.')); return; }
+      if (d.err) { root.appendChild(empty(d.err)); return; }
+      if (d.busy) { root.appendChild(empty('Reading your pages…')); return; }
+      var fam = d.bestiary || [], studied = fam.filter(function (f) { return f.tier >= 1; }).length, mastered = fam.filter(function (f) { return f.tier >= 2; }).length;
+      var rows = fam.map(function (f) {
+        var tag = f.tier === 2 ? el('span', { class: 'eldr-badge green', text: 'Mastered +2' }) : f.tier === 1 ? el('span', { class: 'eldr-badge', text: 'Studied +1' })
+          : el('span', { class: 'eldr-small', text: (d.studied - f.wins) + ' more wins to Studied' });
+        return el('tr', null, [el('td', { text: f.label }), el('td', { text: num(f.seen) }), el('td', { text: num(f.wins) }),
+          el('td', null, [tag, f.weak ? el('span', { class: 'eldr-badge red', style: { marginLeft: '6px' }, text: 'weakness known' }) : null]),
+          el('td', null, bar(pct(Math.min(f.wins, d.mastered), d.mastered)))]);
+      });
+      root.appendChild(el('section', { class: 'eldr-card' }, [
+        el('div', { class: 'eldr-row' }, [el('h2', { text: '📖 ' + (d.name ? d.name + '’s bestiary' : 'Your bestiary') }),
+          d.supporter ? el('span', { class: 'eldr-badge green', text: '✦ supporters’ edition' }) : null]),
+        el('p', { text: fam.length + (fam.length === 1 ? ' family' : ' families') + ' met, ' + studied + ' studied, ' + mastered + ' mastered. Beat a family ' +
+          d.studied + ' times and it’s Studied (+1 against it), ' + d.mastered + ' times and it’s Mastered (+2).' }),
+        fam.length ? el('table', { class: 'eldr-table' }, [el('thead', null, el('tr', null, ['Family', 'Met', 'Beaten', '', 'To Mastered'].map(function (h) { return el('th', { text: h }); }))),
+          el('tbody', null, rows)]) : empty('No pages yet. Go down and meet something.'),
+        (d.lords || []).length ? el('p', { class: 'eldr-small', text: 'Broken: ' + d.lords.map(function (l) { return l.name + (l.wins > 1 ? ' ×' + l.wins : ''); }).join(', ') + '.' }) : null]));
+      var comps = d.companions || [];
+      root.appendChild(el('section', { class: 'eldr-card' }, [el('h2', { text: '🐾 Companions' }),
+        comps.length ? el('ul', null, comps.map(function (c) {
+          var where = c.where === 'along' ? 'comes along' : c.where === 'lost' ? 'lost in the dark' + (c.until ? ', comes home by itself (' + left(c.until) + ')' : '') : 'waits at home';
+          return el('li', { html: '<strong>' + esc(c.label) + '</strong> · ' + esc(where) + (c.progress ? ' · deep delves survived ' + esc(c.progress) : '') +
+            '<br><span class="eldr-small">' + esc(c.what) + '</span>' });
+        })) : empty('No companion follows you yet. Some wait in the dark, if you take them; now and then the Merchant from Leng has one at the Onyx Fair.'),
+        el('p', { class: 'eldr-small', html: '<code>!delve companion</code> · <code>!delve bring &lt;name&gt;</code> · <code>!delve name &lt;name&gt;</code> · <code>/delve companion</code> in the Discord.' })]));
+    }
+    takeRiftKey();
+    if (!api || !stored(RIFT_KEY)) { draw(null); }
+    else {
+      draw({ busy: true });
+      fetch(api + '/web/delve/me', { headers: { 'X-Rift-Key': stored(RIFT_KEY) || '' }, cache: 'no-store', credentials: 'omit' })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { status: r.status, j: j || {} }; }); })
+        .then(function (res) {
+          if (res.status === 401) { store(RIFT_KEY, null); draw({ err: 'This visit has run out. Reload the page to sign in again.' }); return; }
+          draw(res.status === 200 && res.j.ok ? res.j : { err: res.j.error || 'Your pages are out of reach right now.' });
+        }).catch(function () { draw({ err: 'Your pages are out of reach right now (the forge may be offline).' }); });
+    }
+    return Promise.resolve(out);
+  }
   // 1.20.0 (29 Nov): the guides, built by tools/build_guides.py from the game's own data
   var deep = mdPage('deep.md', 'Into the Deep', 'The Delve, Descend, raids, the Stars and the Wanted');
   var angling = mdPage('angling.md', "The Angler's Guide", 'Night Fishing, explained');
 
   var PAGES = { hub: hub, rift: rift, story: story, commands: commands, pacts: pacts, circles: circles, codex: codex, partners: partners, charity: charity, causes: charity, sounds: sounds, bestiary: bestiary, congregation: congregation, order: order, esorder: order, remembrance: remembrance,
-    investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: deep, delve: deep, angling: angling, anglers: angling, portal: portal, 'partner-portal': portal };
+    investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: deep, delve: deep, mydelve: myDelve, 'my-delve': myDelve, angling: angling, anglers: angling, portal: portal, 'partner-portal': portal };
 
   // ------------------------------------------------------------------ mount
   function render(root, quiet) {
