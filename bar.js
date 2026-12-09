@@ -61,7 +61,8 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.8.0';   // 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
+  var T0 = Date.now();
+  var VERSION = '1.9.0';   // 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788';
@@ -242,6 +243,8 @@
       '.eldr-tb-extra code{font-family:ui-monospace,Menlo,monospace;color:var(--k);background:rgba(255,255,255,.04);border:1px solid #1f2328;border-radius:4px;padding:0 5px}',
       '.eldr-tb-prog{height:6px;border-radius:999px;background:#1a1d21;overflow:hidden;margin-top:6px}',
       '.eldr-tb-prog i{display:block;height:100%;background:linear-gradient(90deg,#2f7a5a,var(--k));box-shadow:0 0 8px var(--k)}',
+      '@keyframes eldr-tb-grow{from{width:0}}',   // 1.9.0: the event bar's progress fills up when the page opens
+      '@media (prefers-reduced-motion:no-preference){.eldr-tb-prog.eldr-grow i{animation:eldr-tb-grow 1.6s cubic-bezier(.25,.8,.25,1)}}',
       '.eldr-tb-go{flex:none;align-self:center;font:600 11px/1 Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:#07080a;background:var(--k);border-radius:999px;padding:8px 13px;white-space:nowrap;transition:filter .15s,box-shadow .15s}',
       '.eldr-tb-go:hover,.eldr-tb-go:focus-visible{filter:brightness(1.12);box-shadow:0 0 14px var(--kg2);outline:none}',
       '.eldr-tb-x{position:absolute;top:6px;right:6px;width:24px;height:24px;border:0;border-radius:50%;background:none;color:#6f6b62;font:16px/1 system-ui,sans-serif;cursor:pointer}',
@@ -369,7 +372,7 @@
       var c = p.charity;
       extra.push(el('div', { class: 'eldr-tb-extra' }, [el('b', { text: c.raised || '0' }), c.goal ? ' raised of ' + c.goal : ' raised',
         c.donors ? ' · ' + c.donors + (c.donors === 1 ? ' donor' : ' donors') : '', c.matched ? ' · ' + c.matched + ' matched' : '']));
-      if (c.pct != null && c.pct >= 0) extra.push(el('div', { class: 'eldr-tb-prog', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-valuenow': String(Math.round(c.pct)) },
+      if (c.pct != null && c.pct >= 0) extra.push(el('div', { class: 'eldr-tb-prog' + (Date.now() - T0 < 6000 ? ' eldr-grow' : ''), role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-valuenow': String(Math.round(c.pct)) },
         el('i', { style: { width: Math.max(2, Math.min(100, c.pct)).toFixed(1) + '%' } })));
     }
     if (p.giveaway && p.giveaway.prize) extra.push(el('div', { class: 'eldr-tb-extra' }, ['Giveaway: ', el('b', { text: p.giveaway.prize }),
@@ -780,11 +783,21 @@
     ].join('\n');
     document.head.appendChild(st);
   }
+  // 1.9.0 (9 Dec): the panel only on eldritzh.com's main page (Dave: "not follow to other pages"). data-eldr-live-panel:
+  // "home" (default) = the shop's front page only, "all" (or the old "1") = every page, "0" = off. ?eldrlive= shows it
+  // anywhere, for testing.
+  function panelHere() {
+    var o = OPT('live-panel', 'home');
+    if (o === '0') return false;
+    if (o === 'all' || o === '1' || /[?&]eldrlive=/i.test(location.search)) return true;
+    var h = location.hostname.toLowerCase().replace(/^www\./, ''), p = location.pathname.replace(/\/+$/, '');
+    return h === 'eldritzh.com' && (p === '' || /^\/[a-z]{2}(-[a-z]{2})?$/i.test(p));   // "/" or a language root ("/sv")
+  }
   function livePanel() {
     var main = ['twitch', 'youtube', 'kick'].filter(function (k) { return liveNow[k]; });
     var start = main.length ? Math.min.apply(null, main.map(function (k) { return liveNow[k]; })) : 0;
     var hidden = start && store('eldr_lp_hide') === String(start);
-    if (OPT('live-panel', '1') === '0' || !main.length || hidden) {
+    if (!panelHere() || !main.length || hidden) {
       if (panel && panel.parentNode) panel.parentNode.removeChild(panel);
       panel = null; panelSig = ''; playerOpen = null; return;
     }
