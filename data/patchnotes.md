@@ -2,6 +2,162 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.61: The Merchant Never Sleeps
+
+*9 December 2026.* The Onyx Fair's stall and the rift keep trading while the stream PC is off.
+
+### The Onyx Fair
+- While Streamer.bot is off, a trade at the Merchant's stall (`/fair trade` or the site) goes through at once. Bait, Delve tools, shards, curios and the rare lots land in your satchel straight away. Wards, Pacts, Candles, keys and XP arrive when the stream PC is back, and so do the tickets or Madness you paid.
+- Your tickets, the stock and today's trades count those trades straight away, in Discord and on the site, so nobody can buy what's already gone.
+- While the stream is running, trades work as before.
+
+### Rift Shards
+- `/shard buy` buys sealed Rift Shards with Pacts, and `/shard eldritch` pours an Eldritch Pact into the rift (draw three, or choose one Eldritch effect or two Pact effects), the same as `!shard` on stream. Both work while the stream is off: the shards are yours at once and the Pacts come off when the stream PC is back. Shard-Haggler counts here too.
+
+## Patch 0.60: That Which Lies Beneath the Abyss
+
+*9 December 2026.* The biggest Delve update yet. Three new ladders open below the Abyss, the dark starts asking questions, your Nerve can break, two new gear slots arrive, and every foe you fight goes into your own bestiary.
+
+### Below the Abyss
+- **The Nameless City** (`!delve nameless 6500`): a buried city of the Crawling Ones, where the halls are too low to stand up in. Opens once you've broken the Bottom of the Abyss.
+- **K'n-yan** (`!delve knyan 9750`): the blue-lit cavern world of bored immortals, and their dead slaves keeping the gates. Opens once you've broken the Bottom of the Nameless City.
+- **Yuggoth** (`!delve yuggoth 13000`): the Mi-Go's black world at the rim. Opens once you've broken the Bottom of K'n-yan.
+- Each has its own monsters, its own Gatekeeper at depth 50 and its own lord at the Bottom, always the same one, whatever lure you carry. Three new material types come with them (Dust, Tsath and Pit), with their lures and gate keys.
+- The fights are harder the deeper you go, but the treasure is richer, so a careful delver comes out about as well as in the Abyss. What grows is the risk.
+- **Each ladder does something to you.** In the Nameless City the **Night-Wind** rises every few pushes: no Torches, worse traps, harder fights, and chests worth half again (double in the dark). In K'n-yan the **Gates of Tsath** take a tenth of your haul, or a stone. On Yuggoth the lantern burns two oil a push below depth 50, and most deaths are a **harvest**: your stake and haul wait in a Mi-Go cylinder for three days. `!delve ransom` buys them back, or someone else on Yuggoth comes down for them and takes a cut.
+- Each of them has its secret ways around. They're not on this site, and they never will be.
+- Cracks in the World open on the new ladders too: the Sunken Halls from all three, the Underworld from K'n-yan, and Leng from Yuggoth for those who already know the way.
+- New achievements for every new ladder count toward *Warden of the Lower Dark* and *The Lightless*. If you already hold them, you keep them.
+
+### Encounters and Nerve
+- **Encounters.** About one push in five, something stops you and waits: a monster (`!delve fight`, `!delve flee`, `!delve sneak`), an oddity (`!delve look`), a shrine (`!delve pray`) or a strange object (`!delve take`). `!delve leave` walks on. Just `!push` and a monster is fought and anything else left alone, as before. Answering well finds extra materials, and very rarely a **Star-Stone Charm** (`!delve use starstone`).
+- **Nerve.** Every run starts with 8. Lost fights, horrors and pushing in a hurry wear it down. At 5 you're shaking, at 3 breaking and the dark plays tricks on you, and at 0 you go mad. `!delve rest` and Smelling Salts (`/forge craft`, `!delve use salts`) help. Some occupations and lineages have steadier nerves, and the Survivor tree has a new talent, *Steady Nerves*.
+- **Madness** has more than one face: you may run screaming without your haul, sit down in the dark until someone on the same ladder comes down far enough to bring you up, or come out with a derangement that lasts a few delves. `!delve cure` at Arkham Sanitarium takes it away.
+- **Out of oil, you can now push into the dark** with `!push dark`. It's harsh: one dark push usually works, a few in a row rarely do.
+
+### Lanterns and Grimoires
+- **A lantern slot.** Six lanterns, forged or found: the Ghast-Bone Lantern makes the dark kinder and lights the Underworld, the Mi-Go Lamp keeps your Nerve in the dark, the Witch-Light brings oil back faster, the Glow-Jar lets you sneak for free once a run, the Lantern of Nodens makes every prayer land (only found), and the Lamp of the Black Pharaoh shows you which rooms lie, for a price.
+- **A grimoire slot.** Thirty-nine books: the cults' own, one for each occupation, books for the new ladders, a few from the games we play, two jokes, and five famous books that are only ever found. Each gives +1 against its own kind of foe, and in every fight when you carry the weapon it pairs with, or no crafted weapon at all. Many are cursed. `!delve read` reads one aloud, `!delve portal` opens A Tome of Town Portal.
+- **Gear counts again at the top.** Rank, talents and sets still give at most +5 in a fight, but gear now has room of its own above that (up to +3), and a grimoire +1 more. A weapon's bonus against its foes is never wasted.
+
+### The Bestiary
+- **Your bestiary** (`!bestiary`, `/delve bestiary`): a page for every family of foe you meet. Beat one 10 times and it's Studied (+1 against it), 50 times and it's Mastered (+2). Looking closer at an oddity sometimes shows you how something can be hurt: +2 against it for the rest of the run. Lords and Gatekeepers get pages too.
+
+### Companions
+- **Something may follow you out.** Now and then an encounter isn't a threat at all: a cat of Ulthar, a ghoul pup, a night-gaunt that won't leave, a shantak chick. `!delve take` and it's yours. Now and then the Merchant from Leng has one at his stall at the Onyx Fair too, in a basket, a crate, a cage or an egg: `!delve use <basket>` lets it out. Keep as many as you find; one comes along at a time: `!delve bring <name>` chooses which, and the others wait at home.
+- **What they do:** the cat makes running away safer and hisses at things that aren't there; the ghoul hound helps when you look closer and sniffs out a common material every push; the Night-Gaunt carries you out, haul and all, once a delve when you'd go mad; the shantak carries you over one dead end a delve.
+- **They eat.** A companion eats one common material at the start of a delve, or it sulks and does nothing. Subs' companions eat nothing.
+- **Name it** with `!delve name <name>` (once). `!delve companion` shows yours, `!delve companion stay` leaves this one home, `!delve bring` takes it again, `!delve companion release <name>` lets one go. In Discord: `/delve companion`.
+- **They can be lost.** On a death or a madness your companion may be lost where it happened. For a few days only you can find it again, by delving near that spot on the same ladder. If you don't, it finds its way home (a day sooner for subs).
+- Companions can be traded: `!trade <name> companion`.
+- There are stories about a duck. Whoever picks it up wears it, and it won't come off: it quacks, and everything down there hears it. They say it comes off with Silver Keys (`!delve cleanse duck`), or once you've brought it back from the deep end of a ladder three times, and that after that it's a good duck to have. You should not wear a duck on your head in a dungeon.
+
+### The crowd
+- **Chat can pick a side.** When someone reaches the Gatekeeper's warning or the floor of the Bottom, or a legendary horror stops them in an encounter, the crowd gets 75 seconds: `!aid <name>` gives them +1 in the fight, `!hinder <name>` gives them -1. Each costs 100 Madness (half for subs, and a sub's voice counts twice). The crowd adds up to ±6 at most. In Discord it's the Aid and Hinder buttons on their card.
+- **The winning side is paid.** If the delver wins, the helpers get their Madness back and share 5% of the haul. If they fall, the hinderers get theirs back and share 10% of what was dropped. If the fight never comes (or the delver runs or sneaks from the horror), everyone gets their Madness back.
+- **Gifts down the shaft.** `!delve give <name> torch` (or `rope`, `salts`, `salve`) sends something from your satchel into someone's run. `!delve give <name> nerve` lends them 1 Nerve now; you start your own next delve with 1 less.
+- **A light for the lost.** When someone goes catatonic in the dark, chat gets 75 seconds too: each `!aid <name>` gives them an hour more to be found (subs two), each `!hinder <name>` an hour less (never under one). If they're brought up, the helpers win; if nobody comes, the hinderers do.
+- **Candles.** `!candle <name>` burns a Ritual Candle for someone in the Delve: +1 Nerve.
+- New achievements for aiding, hindering and gifts, and one Unspeakable Deed for those who win anyway.
+
+### Trading
+- **Trade with each other.** `!trade <name> <what> for <what>` offers items from your satchel or Madness for something back, e.g. `!trade kai 2 torch, 500 madness for 1 salve`. Leave out `for ...` and it's a gift.
+- The other side answers with `!trade accept` or `!trade decline`. `!trade` lists your open offers, `!trade cancel` takes yours back. An offer can't be changed once made.
+- What you offer is held until it's answered, or for 60 minutes, then it comes back to you.
+- 5% of any Madness that changes hands is lost to the dark. Linked accounts are one person, so you can't trade with yourself. Worn and equipped gear can't be traded.
+- In Discord: `/trade offer`, with Accept and Decline buttons for the other person, and `/trade list`, `accept`, `decline`, `cancel`.
+
+### Weekly portents
+- Every Monday a **portent** rules the Delve for the week: the Night-Wind is restless, Nodens walks, Dagon stirs, the stars are wrong, a ghoul feast, the Black Goat's year, the lamps burn low, or hunting season. Each bends the rules a little. `!delve portent` says which one, the depth board and the run card show it, and stream chat hears it once a week. Subs and members see next week's on Sunday.
+
+### Subs and members
+- Subs, YouTube members and members of eldritzh.com get small boons in the Delve: more Nerve at the start, a cheaper aid or hinder that counts twice, a cheaper Sanitarium, derangements that pass sooner, companions that eat nothing and come home a day sooner, next week's portent a day early, and a mark on their bestiary. None of them changes your own odds in a fight.
+- Tier 1: Twitch tier 1 subs, every YouTube member, and the Please Sir and Tentacle Supporter memberships. Tier 2: Twitch tier 2, Generous Tentacle and VIP Tentacle. Tier 3: Twitch tier 3 and Legendary Tentacle. Tier 3 starts with 2 more Nerve instead of 1.
+
+### The site
+- **Your Delve**, on the members' page of eldritzh.com: your own bestiary (every family you've met, how often you've beaten it, Studied and Mastered, the weaknesses you know, the lords you've broken) and your companions, who comes along, who waits at home, and who is lost in the dark.
+
+### Discord
+- The run card shows your Nerve, the wind, and a button for every answer, plus Push into the dark and Rest when they're open. Anyone else can press Aid or Hinder on a run card while the crowd gathers. New `/delve` commands: `bestiary`, `rest`, `cure`, `read`, `ransom`.
+- **Answers others can see.** Boards and what's on right now answer in the channel for everyone: `/cults`, `/awakening`, `/workings`, `/bounties`, `/story`, `/deaths`, `/season`, `/stars`, `/sunwait`, `/happyhour`, `/stirring`, `/wanted`, `/circles board`, `/prophecy view`, `/vote view`, `/fish board`, `/fish tide`, `/fish derby`, `/deepest`, `/rift history`, `/fair booth`, `/fair wares`. So does your progress: `/codex`, `/level`, `/rank`, `/character`, `/order`, `/nemesis`, `/banished`, `/litany`, `/rites`, `/delve bestiary`, `/delve rank`, and your fortune at the fair. Each has a `private` option if you'd rather keep it to yourself.
+- If someone just posted the same board in the channel, you get it privately with a link to theirs, so the channel doesn't fill up with copies.
+- What you carry stays private, with a `show` option to share it: `/balance`, `/relics`, `/shards`, `/forge satchel`, `recipes` and `journal`, `/fish creel`, `info` and `train`, `/fair tickets`, `/coffer list`, `/devotion`, `/benison`, `/delve status` and `gear`.
+- `/giveaway enter` and `boost` say in the channel that you're in (never your tickets or odds); `private` keeps it quiet.
+
+**Developers' notes:** viewers had broken all three Bottoms, so the old ladders had nothing left for the best delvers. The simulator puts a careful dive on the new ladders at the Abyss's payback (about 0.91–0.93 per Madness staked, kit not counted), while each Bottom gets rarer: from waystone 90, about 1 run in 9 breaks the Nameless City's lord and 1 in 14 Yuggoth's. Never answering an encounter leaves payback where it was; answering well is worth about 1.5–2 points plus the finds. At the old single cap of 5 a maxed delver's weapon added nothing: gear up to +3 puts a careful deep dive at 1.34 and a book on top at 1.37, still under the 1.37–1.42 we called too generous in November. The twists aren't in the simulator yet, so their numbers will move once there are runs to look at.
+
+## Patch 0.59: The Rift Omen
+
+*9 December 2026.* Every week, chat picks one Rift effect to be the Rift Omen.
+
+### The Rift
+- Early in the first stream of each week, chat votes between four Rift effects. The winner is the **Rift Omen** until next week's vote.
+- Opened Rift Shards hold the Omen about three times as often.
+- When the Omen is fired with a Pact or an Eldritch Pact, about one cast in three gives its price back.
+- If the Omen is an Eldritch effect, it can also be woken with 3 Pacts instead of an Eldritch Pact.
+- The Rift page on eldritzh.com shows the week's Omen, and Discord gets a post when a new one is chosen.
+
+**Developers' notes:** last week's Omen sits out the next vote, so the favourite can't win every week. Rituals and cult signatures never make the ballot, and neither do effects that are switched off.
+## Patch 0.58: Back on Your Feet
+
+*9 December 2026.* A new Survivor talent for those who die in the Delve a lot.
+
+### Talents
+- **Quick Recovery** (Survivor, 2 ranks, after First Aid): the rest after a Delve death is 15% shorter per rank. It works with the Lamp of Alhazred.
+## Patch 0.57: The Slow Fill
+
+*9 December 2026.* Bars fill instead of jumping, and the live panel stays on the front page.
+
+### On stream
+- Vote and prophecy bars now glide to their new share over about two seconds. The first vote no longer snaps a bar straight to full.
+- The Workings, the Litany card and the story, Wanted and charity cards fill their bars the same way.
+
+### The site
+- The "Live right now" panel shows only on eldritzh.com's front page. Every other page keeps the LIVE tags on the platform links.
+- Bars on the Ledger's pages fill up when a page opens.
+## Patch 0.56: One Card Each
+
+*9 December 2026.* In Discord, opening coffers, fishing, trading at the stall, crafting and every Delve run now show up on one card per person instead of a line each time.
+
+### Discord
+- `/coffer open`, `/fish cast`, `/fair trade` and `/forge craft` each put a card in the channel with your name. Do the same again within 45 seconds and it's added to that card instead of a new post. The card keeps your best find, catch, ware or piece of work at the top.
+- After 45 seconds without another, your next one starts a new card.
+- You still get the full answer just for you, as before.
+- Coffers, stall trades and crafting used to be private, so others now see them on your card. Fishing casts no longer post a line each.
+
+### The Delve
+- Your run's card in #descent now changes as you go: depth, wounds, oil, haul and the last three things that happened. Pushing, using a Salve or surfacing no longer posts new lines under it.
+- Typing `!push` in #descent gets a ✅ on your message, and `/delve push` tells you privately. The card shows the rest.
+- Runs played in Twitch chat get a card of their own in #descent too, marked 🔴 on stream, instead of a line for every push. If your Discord is linked, its buttons work for you.
+- When a run ends, its card stays as the record: ☠ for a death, ⬆ for surfacing, 👑 for the Bottom. Reaching the Bottom still gets its own announcement.
+
+**Developers' notes:** a busy evening in #descent was a wall of push lines, and you had to scroll to find out how a run ended. One card per run keeps the channel readable, and it's where the coming encounter choices will live.
+## Patch 0.55: The Keeper's Key
+
+*9 December 2026.* A fix: staff keys work on the site again.
+
+### The site
+- A staff key from `/shard key` now opens your character on the talent, lineage, Covenant and Fair pages, so a build or a pick saves from the site. It works on the members' page too, and is remembered there.
+
+**Developers' notes:** the forge checked whether a key belonged to staff using only the Discord members it happened to remember, which is almost nobody. So it turned staff away. It now asks Discord. On the members' page, a key saved earlier was never sent at all.
+## Patch 0.54: No Broken Seal
+
+*9 December 2026.* A fix: one broken partner file no longer silences every partner.
+
+### Partners
+- Since 6 December, one empty partner file stopped all sponsor lines, partner overlay shows, Branded Content and the Partner portal's numbers. Now a file that doesn't load is set aside, and every other partner and deal runs as normal.
+- The Partner portal gets its numbers again.
+
+**Developers' notes:** the empty file loaded as a partner with no disclosure label. Building the label failed on every 15-second check, and that check runs before everything else. Staff are now told once in chat when a partner file doesn't load, and `!partner reload` names it.
+## Patch 0.53: Heralds of the Draw
+
+*9 December 2026.* Giveaways in Discord move to where people will see them.
+
+### The Giveaway
+- The giveaway card, the start, the winner and the end are now posted in #announcements.
+- The smaller updates (entries locked or re-opened, winners confirming) go to #bot-spam instead of #gibbering-forge.
+- Stream chat still hears all of it, the same as before.
+
 ## Patch 0.52: The Merchant Answers
 
 *7 December 2026.* Trading with the Merchant from Leng in Discord or on the site now tells you what happened.

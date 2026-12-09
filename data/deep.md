@@ -13,7 +13,7 @@ All of it runs on the same things: **Madness** you stake, **Pacts** for boons, a
 | **The Stars Are Right** | the whole chat | about fifteen minutes | nothing | Madness, Ichor, Eldritch Pacts and Wards |
 | **The Wanted** | the whole chat | a bounty filled over time, then one hunt | what you put on the bounty | XP, Madness, spoils, a Ward |
 
-Everything here works in stream chat on Twitch and YouTube. The Delve and Descend also work in the Discord **#descent** channel, even while the stream is offline: it's the same run and the same satchel.
+Everything here works in stream chat on Twitch and YouTube. The Delve and Descend also work in the Discord **#descent** channel, even while the stream is offline: it's the same run and the same satchel. Every Delve run, yours from Discord or from stream chat, gets **one card** in #descent that follows it down: depth, wounds, oil, haul and the last three things that happened, with Push, Surface and Salve buttons for its owner. When the run ends the card stays as its record.
 
 ## The Delve
 A run into the dark that lasts. Start with a stake, then **push** deeper five depths at a time and **surface** before the dark gets you. Each push is three rooms. The deeper you are, the harder the fights and the richer the chests.
@@ -26,16 +26,40 @@ A run into the dark that lasts. Start with a stake, then **push** deeper five de
 - **The Bottom** waits at depth 100 on every ladder. Beat its lord and your haul is doubled.
 
 ### The ladders
-There are three, and each opens when you reach depth 50 on the one before.
+There are six. The first three each open when you reach depth 50 on the one before. Below the Abyss lie three more, the **Nameless City**, **K'n-yan** and **Yuggoth**: each opens once you've broken the Bottom of the one before. They ask a bigger stake (at least 6,500 / 9,750 / 13,000 Madness), the fights are harder, and the treasure is richer: a careful delver comes out about as well as in the Abyss, but deaths come more often and every Bottom is rarer than the last. Their Bottoms are always the same lord, whatever lure you carry.
 
 | Ladder | Opens | Fights won (depth 1 → 100) | Treasure (of what you carry) |
 |---|---|---|---|
 | **The Shallows** | always | 85% → 65% | 1% → 8% |
 | **The Deep** | after depth 50 on the Shallows | 80% → 55% | 2.5% → 14% |
 | **The Abyss** | after depth 50 on the Deep | 75% → 45% | 3.5% → 20% |
+| **The Nameless City** | after breaking the Bottom of the Abyss | 73% → 42% | 5% → 27% |
+| **K'n-yan** | after breaking the Bottom of the Nameless City | 71% → 40% | 6.5% → 32% |
+| **Yuggoth** | after breaking the Bottom of K'n-yan | 69% → 38% | 8% → 38% |
 
 ### The rooms
 **Monsters** to fight (you win more often with a good weapon, a boon or rank), **traps** that cost a wound unless a Torch spots them, **treasure** chests (some locked), **dead ends** that need a Rope, **quiet rooms**, and now and then something **special**: a shrine that heals a wound for a tenth of your haul, or the Merchant from Leng's lost cart.
+
+### Encounters and Nerve
+About one push in five, something stops you in one of the rooms and waits for an answer. A **monster**: `!delve fight`, `!delve flee` (you drop some of the haul as you run; a Ward makes it safer) or `!delve sneak` (costs a Lantern Oil). An **oddity**: `!delve look` closer, or leave it. A **shrine**: `!delve pray`, or leave it. A **strange object**: `!delve take` it, or leave it. `!delve leave` walks on. If you just `!push` again, a monster is fought and anything else is left alone, which is the old game. In Discord the card has a button for every answer. Answering well finds extra materials, and once in a long while a **Star-Stone Charm** (`!delve use starstone`: your weapon +4 for this delve and maybe the next two).
+
+Every run starts with **8 Nerve** (your occupation and lineage move it a little, and the *Steady Nerves* talent adds more). Lost fights, horrors and pushing again in a hurry wear it down. At 5 or less you're **shaking** (−2 in fights), at 3 or less you're **breaking** (−5, and the dark starts playing tricks on you). At 0 you **go mad**, and that rarely ends well: you may run screaming for the light without your haul, sit down in the dark until someone comes for you, or worse. Some madness follows you out for a few delves; **Arkham Sanitarium** cures it for 1,500 Madness (`!delve cure`), and so does a shrine now and then. `!delve rest` (1 oil, twice a run) and **Smelling Salts** (`/forge craft`, `!delve use salts`) bring it back up.
+
+**Companions.** Now and then what waits in the dark is a cat, a ghoul pup, a night-gaunt or a shantak, and it will follow you if you `!delve take` it. Keep as many as you find, bring one at a time (`!delve bring <name>`); name it with `!delve name <name>`. It eats a common material each delve, and it can be lost if you die or go mad, though only for a while, and only you can find it again.
+
+**The crowd.** When someone reaches a Gatekeeper or the Bottom, or meets a legendary horror, or sits down catatonic in the dark, chat gets 75 seconds to take a side: `!aid <name>` or `!hinder <name>`, 100 Madness each (half for subs). The side that turns out right gets its Madness back and a share. You can also send a torch, rope, salts or a salve down to someone (`!delve give <name> torch`), lend them a little nerve, or burn a Ritual Candle for them (`!candle <name>`).
+
+**Weekly portents.** Every Monday a portent rules the Delve for the week and bends its rules a little: kinder darkness, a feast of ghouls, the stars gone wrong. `!delve portent` tells you which.
+
+**The bestiary.** Every family of foe you meet gets a page (`!bestiary`, `!bestiary <family>`). Beat one 10 times and it's **Studied** (+1 against it), 50 times and it's **Mastered** (+2). Looking closer sometimes shows you how something can be hurt: +2 against it for the rest of the run. Lords and Gatekeepers get pages too, with how often you've broken them.
+
+**Out of oil?** `!push dark` goes on in the dark: −15 in every fight, Torches don't catch, something may touch you before the rooms, and it costs Nerve. One dark push to reach a waystone usually works. Three in a row rarely does.
+
+### Below the Abyss: what each ladder does to you
+- **The Nameless City** has the **Night-Wind**. Every push adds to it (the Discord card shows 🌬). When it's rising, the next push is in the wind: Torches don't catch, traps hit more often, every fight is harder, but the wind tears the sand off the treasure and chests pay half again. Push into the wind for the gold, or surface before it.
+- **K'n-yan** is full of **Gates of Tsath**, kept by dead slaves that are still working. A gate takes a tenth of your haul, or a Blue Lightstone or an Ingot of Tulu-Metal if you have nothing. Below depth 50 there are more of them. Can't pay at all? They fight you for it.
+- **Yuggoth** burns two Lantern Oil a push below depth 50, and most deaths there are a **harvest**: the Mi-Go put your brain in a cylinder and hold your stake and haul for three days. `!delve ransom` buys it back for 40% of it (or 2 Silver Keys), and anyone who comes down Yuggoth past that depth frees you, for a cut.
+- Every one of them has its ways around. Nobody will tell you what they are.
 
 ### Boons and spells
 - `!push boon` spends 1 Pact on a boon for that push: **Steady**, **Greed**, **Aegis**, **Pathfinder** or **Second Wind**. It may also turn your weapon legendary or Golden for the rest of the run. A forge **Charm** names the boon instead: `!push charm:aegis`. `!delve boons` explains them.
@@ -46,7 +70,7 @@ Bring a lure (`!delve shallow 500 lure:grave`) and you meet mostly that family, 
 
 ### The Gatekeepers and the branches
 - At depth 50 every ladder has a **Gatekeeper**. Beat it for a **Gatekeeper's Sigil** and a lot of XP, or pay 1 oil to sneak past (`!delve around`) with nothing.
-- Now and then a **Crack in the World** opens in the Deep or the Abyss: `!delve branch` takes it into thirty depths of the **Underworld**, the **Sunken Halls of Y'ha-nthlei** or the **Plateau of Leng**, with their own enemies, materials, curios and a boss at the end (the haul counts half again). Each wants its own tool, below. Leng only opens through a Dreamland quest that reaches it.
+- Now and then a **Crack in the World** opens in the Deep, the Abyss or the ladders below it: `!delve branch` takes it into thirty depths of the **Underworld**, the **Sunken Halls of Y'ha-nthlei** or the **Plateau of Leng**, with their own enemies, materials, curios and a boss at the end (the haul counts half again). Each wants its own tool, below. Leng only opens through a Dreamland quest that reaches it.
 
 ### Delver Rank
 Every run earns Delve XP: more per push the deeper the ladder, and a big share for the depth you reach when you surface alive (if you fall, the dark keeps half of it). Subscribers and members earn a little more, and a happy hour multiplies it. Each rank gives a little more luck in every fight, and every four ranks you pick a **perk** (`!delve perk`, `!delve perk about <name>` says what one does); `!delve respec` gives them all back for an Eldritch Pact. Beware the toad: while nobody has fed **Tsathoggua** this stream, he licks a tenth of the XP off every surfacing.
@@ -153,7 +177,7 @@ Forged in Discord (`/forge craft`, category Delve), bought from the Merchant fro
 | **Woven Rope of Leng** | Carried onto the Plateau of Leng. Without it no Rope helps you: a dead end ends the run. Used up on entry. | forge: 2 Nightgaunt Hide + 2 Zoog Whisker + 1 Shantak Egg |
 
 ## Gear
-A **weapon**, a piece of **garb** and a **trinket**, forged in Discord (`/forge craft`, Delve Gear) and worn with `!delve equip <name>`. Gear wears out over runs; a broken piece is mended with half its commons (`!delve repair` shows the cost first, `!delve repair yes` mends), never lost. Each cult has its own pieces, at full strength only for its members. The **Gatekeeper's Sigil** goes into the Gatekeeper gear, the Otherworld's materials into its own, and the boss of each branch gives up what its piece needs. `!delve gear` shows what you wear; `!delve gear <name>` tells what any piece does. A fishing rod is gear too: see the [Angler's Guide](/pages/anglers-guide).
+A **weapon**, a piece of **garb**, a **trinket**, a **lantern** and a **grimoire**, forged in Discord (`/forge craft`, Delve Gear) and worn with `!delve equip <name>`. A **lantern** helps in the dark and with your Nerve; a **grimoire** (tomes, scrolls, tablets) gives +1 against its own kind of foe, and in every fight when you carry the weapon it pairs with, or no crafted weapon at all. Rank, talents and sets give at most +5 in a fight; gear can add up to +3 on top, and a book +1 on top of that, so gear always counts. Some books are only found, never forged, and some can be read aloud (`!delve read`). Gear wears out over runs; a broken piece is mended with half its commons (`!delve repair` shows the cost first, `!delve repair yes` mends), never lost. Each cult has its own pieces, at full strength only for its members. The **Gatekeeper's Sigil** goes into the Gatekeeper gear, the Otherworld's materials into its own, and the boss of each branch gives up what its piece needs. `!delve gear` shows what you wear; `!delve gear <name>` tells what any piece does. A fishing rod is gear too: see the [Angler's Guide](/pages/anglers-guide).
 
 - **☠ Cursed gear** is stronger than the rest, and every cursed piece has a price that fits it. `!delve cleanse <slot>` cleanses the piece you wear for **5 Silver Keys**: its curse drops to a quarter of its strength, for good, and the piece keeps its full power. A broken piece does nothing, good or bad. Outside its cult a cult piece works at half strength, but its curse never does.
 - **Found in the dark.** Now and then a fight below the Shallows turns up a **piece** of some gear, more often against a boss or in a branch, and very rarely a whole piece. Raids, Sunken Coffers and Reliquaries of Leng can hold them too. Three pieces of the same gear make the whole thing at the forge.
@@ -204,6 +228,51 @@ A **weapon**, a piece of **garb** and a **trinket**, forged in Discord (`/forge 
 | **Toad-Stone Amulet** | trinket | Tsathoggua's XP tax is paid in Madness instead of memories | Tsathoggua cult gear, full strength only for its cult |
 | **Dreaming Idol** | trinket | +10% Delve XP. ☠ He Dreams of You: a death costs 10% more of the run's XP | Cthulhu cult gear, full strength only for its cult; ☠ cursed |
 | **The Pallid Visage** | trinket | +15% Madness found. ☠ Not Who You Were: in the Delve's lines you are only "the Stranger" | Hastur cult gear, full strength only for its cult; ☠ cursed |
+| **Ghast-Bone Lantern** | lantern | A dark push is −8 instead of −15, and it's the Underworld's light (no Bone Lantern needed there) | anyone |
+| **Lantern of Nodens** | lantern | 🙏 a prayer at a shrine always answers well. Only found: at the Abyss's Bottom and the Deep's shrines | only found |
+| **Glow-Jar of Y'ha-nthlei** | lantern | One free 🤫 sneak a run (no oil). ☠ Out of the Water: −2 in the first push's fights | anyone; ☠ cursed |
+| **Lamp of the Black Pharaoh** | lantern | You see which rooms lie (no hallucinations), and +1 in every fight (gear's layer). ☠ The Black Pharaoh's Gaze: −1 Nerve every push | anyone; ☠ cursed |
+| **Mi-Go Lamp** | lantern | A dark push costs no Nerve. ☠ They Know Their Own Light: −1 against the Mi-Go | anyone; ☠ cursed |
+| **Witch-Light of Keziah** | lantern | Lantern Oil comes back 20% faster. ☠ Brown Jenkin Watches: −1 Nerve on every encounter | anyone; ☠ cursed |
+| **A Burglar's Red Book** | grimoire | +1 against Orcs and Trolls; one free 🤫 sneak a run (no oil) | anyone |
+| **A Delver's Guide, 3rd Edition (Mostly Wrong)** | grimoire | Nothing, but beautifully illustrated. Whispers are always lies | anyone |
+| **A Very Old Raid Strategy Guide** | grimoire | +1 against legendary horrors; in a crowd fight every `!aid` counts 1 more (when the crowd is built) | anyone |
+| **Annotated Lecture Notes** | grimoire | +1 against Shoggoths; 🔍 looking closer +10%, and +1 Nerve to start | the Professor's book, full strength only for it |
+| **Case Journal** | grimoire | +1 against the Restless Dead; a Salve also gives 1 Nerve | the Doctor's book, full strength only for it |
+| **Ledger of Provenance** | grimoire | +1 against Treasure Goblins; ✋ taking something finds one more, curios +10% | the Antiquarian's book, full strength only for it |
+| **Reporter's Notebook** | grimoire | +1 against Cultists; Whispers are true 75% of the time | the Journalist's book, full strength only for it |
+| **Rubbing of the Low Frescoes** | grimoire | +1 in every fight in the Nameless City; wind-push treasure ×1.75 (when the twist is built) | anyone |
+| **Scrapbook of the Unexplained** | grimoire | +1 against the Dreamlands; curios +25% | the Dilettante's book, full strength only for it |
+| **Ship's Log** | grimoire | +1 in every fight in the Shallows and the Sunken Halls | the Sailor's book, full strength only for it |
+| **The Bounty Hunter's Clue Ledger** | grimoire | +1 against Gatekeepers and lords; 🔍 looking closer +10% | anyone |
+| **The Casebook** | grimoire | +1 against the type of your last lost fight (you've got a lead) | the Private Eye's book, full strength only for it |
+| **The Eltdown Shards** | grimoire | +1 against the Hounds of Tindalos; Whispers are always true | anyone |
+| **The Ponape Scripture** | grimoire | +1 against Deep Ones; 🏃 fleeing from them +20% | anyone |
+| **The Tulu-Metal Codex** | grimoire | +1 in every fight in K'n-yan; the Tolls of Tsath take a stone before the haul (when the twist is built) | anyone |
+| **The Zanthu Tablets** | grimoire | +1 against Star-spawn; 🙏 praying +30% | anyone |
+| **A Hunter's Notes on Insight** | grimoire | +1 in every fight once you've survived a horror this run. ☠ Insight: each horror costs 1 more Nerve | anyone; ☠ cursed |
+| **A Tome of Town Portal** | grimoire | +1 against Treasure Goblins; `!delve` portal once a run: your next delve here starts at this depth. ☠ A Goblin Slips Through: 30% of the haul | anyone; ☠ cursed |
+| **An Elder Scroll** | grimoire | +1 against Dragons; `!delve` read once a run: the next push's rooms are shown and its fights +2. ☠ Blinded by It: then no Torches for 3 pushes | anyone; ☠ cursed |
+| **Cultes des Goules** | grimoire | +1 against Ghouls. ☠ You Stopped Minding the Dead: Salves heal nothing | ☠ cursed; only found |
+| **De Vermis Mysteriis** | grimoire | +1 against Sorcerers; once a run, a lost fight is won by something you called. ☠ What You Called: −2 Nerve and a found item | ☠ cursed; only found |
+| **Field Guide to Dungeon Ducks** | grimoire | Nothing at all. ☠ That's It. That's the Book: the Duck is three times as likely to find you (once the Duck is down there) | anyone; ☠ cursed |
+| **The Ancestor's Journal** | grimoire | +1 in every fight at full Nerve. ☠ Overconfidence: −1 Nerve every 5 pushes | anyone; ☠ cursed |
+| **The Black Book of a Forgotten Prince** | grimoire | +1 against Daedra and the Restless Dead. ☠ Too Many Eyes: −1 Nerve every 4 pushes | anyone; ☠ cursed |
+| **The King in Yellow** | grimoire | +1 against the Yellow Court; `!delve` read Act II once a run: +3 in every fight for one push. ☠ Then −3 Nerve, and 25% a Phobia | ☠ cursed; only found |
+| **The Lighthouse Keeper's Log** | grimoire | +1 against Deep Ones; a dark push is 5 easier. ☠ Something Follows the Light: a dark push costs 1 more Nerve | anyone; ☠ cursed |
+| **The Mi-Go Star-Chart** | grimoire | +1 against the Mi-Go; on Yuggoth below 50, every other push burns 1 oil instead of 2 (when the twist is built). ☠ The Mi-Go Want It Back: −2 against the Mi-Go | anyone; ☠ cursed |
+| **The Necronomicon** | grimoire | +1 in every fight in the Abyss and below; 🔍 looking closer always turns out well. ☠ The Mad Arab's Words: −1 Nerve every 3 pushes | ☠ cursed; only found |
+| **Unaussprechlichen Kulten** | grimoire | +1 against Cultists and Sorcerers. ☠ The Wrong God Notices: 🙏 praying costs 1 Nerve | ☠ cursed; only found |
+| **Whateley's Ledger** | grimoire | +1 against Sorcerers. ☠ Something Reads It at Night: −1 Nerve every 4 pushes | anyone; ☠ cursed |
+| **Book of Shadows** | grimoire | +1 against Sorcerers; 🙏 praying +15% | the Occultist's book, full strength only for it |
+| **The Celaeno Fragments** | grimoire | +1 against the Yellow Court; the Nameless City's wind counts 1 less (when the twist is built) | Hastur cult book, full strength only for its cult |
+| **The Voorish Sign** | grimoire | +1 against the Hounds of Tindalos; one free 🤫 sneak a run (no oil) | Yog-Sothoth cult book, full strength only for its cult |
+| **Liturgy of the Thousand Young** | grimoire | +1 against Beasts and Fey; ✋ taking something finds one more. ☠ They Recognise It: −1 against the Black Goat | Shub-Niggurath cult book, full strength only for its cult; ☠ cursed |
+| **Notes on the Shining Trapezohedron** | grimoire | +1 against Cultists; rooms never lie to you (no hallucinations). ☠ The Haunter: −2 in the first push's fights | Nyarlathotep cult book, full strength only for its cult; ☠ cursed |
+| **The Book of Eibon** | grimoire | +1 against N'kai; `!delve` rest gives 1 more Nerve. ☠ He Likes Being Read About: a death costs 5% more of the run's XP | Tsathoggua cult book, full strength only for its cult; ☠ cursed |
+| **The R'lyeh Text** | grimoire | +1 against Deep Ones and Star-spawn. ☠ He Dreams of You: −1 Nerve every 6 pushes | Cthulhu cult book, full strength only for its cult; ☠ cursed |
+| **The Seventh Cryptical Book of Hsan** | grimoire | +1 against the Outer Court; 1% a fight, a random type's rare. ☠ The Idiot Piping: −1 Nerve every 3 pushes | Azathoth cult book, full strength only for its cult; ☠ cursed |
+| **The Tcho-Tcho Ritual Scroll** | grimoire | +1 against Burrowers and Ghouls. ☠ It Is Fed: each push costs 1% of the haul | Chaugnar Faugn cult book, full strength only for its cult; ☠ cursed |
 
 ## Relics, boons and the forge's basics
 These work across the stream, not only below it. Relics you forge arrive in your stream points within a minute.
