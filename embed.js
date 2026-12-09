@@ -1494,7 +1494,7 @@
         out.push(sec);
       }
       // the depths (from the Codex boards)
-      var want = [['delve_deepest_shallow', 'Deepest in the Shallows'], ['delve_deepest_deep', 'Deepest in the Deep'], ['delve_deepest_abyss', 'Deepest in the Abyss'], ['delve_bottoms', 'Bottoms broken'], ['nemeses_slain', 'Nemeses slain'], ['warchiefs_slain', 'Warchiefs slain']];
+      var want = [['delve_deepest_shallow', 'Deepest in the Shallows'], ['delve_deepest_deep', 'Deepest in the Deep'], ['delve_deepest_abyss', 'Deepest in the Abyss'], ['delve_deepest_nameless', 'Deepest in the Nameless City'], ['delve_deepest_knyan', "Deepest in K'n-yan"], ['delve_deepest_yuggoth', 'Deepest in Yuggoth'], ['delve_bottoms', 'Bottoms broken'], ['nemeses_slain', 'Nemeses slain'], ['warchiefs_slain', 'Warchiefs slain']];
       var boards = (cx.leaderboards || []);
       var tiles = el('div', { class: 'eldr-grid' }), anyB = false;
       want.forEach(function (w) {
