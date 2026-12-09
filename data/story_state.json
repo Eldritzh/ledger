@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:54:01.5828086Z",
+  "updated": "2026-12-09T18:53:26.3520815Z",
   "unlocked": [
     "toad",
     "margins",
@@ -14,11 +14,11 @@
   ],
   "counters": {
     "checkins": 153,
-    "fed": 1688853,
+    "fed": 1688857,
     "tsath_fills": 21,
     "messages": 2025,
     "banishes": 94,
-    "delve_bottoms": 17,
+    "delve_bottoms": 20,
     "sunwait_candles": 4,
     "deaths": 26,
     "gilded_merchants": 1,
@@ -50,7 +50,7 @@
     "sum:clip_wins": 0,
     "count:cults_joined": 2,
     "sum:haunts_sent": 0,
-    "kinds:legend_weapons": 3,
+    "kinds:legend_weapons": 5,
     "episodes": 0,
     "max:streak": 45,
     "@hand": 12,
@@ -299,11 +299,11 @@
       "wait": ""
     },
     "borrowed": {
-      "pct": 20.0,
+      "pct": 33.3,
       "parts": [
         {
           "label": "The congregation draws 15 different legendary weapons",
-          "have": 3,
+          "have": 5,
           "need": 15
         }
       ],
