@@ -1339,7 +1339,7 @@
             : el('p', { class: 'eldr-muted', text: 'Nobody has tried yet.' })]));
         var bn = d.bounties || [];
         out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: '💰 Bounties in the Delve' }),
-          el('p', { class: 'eldr-small eldr-muted', text: 'Nemeses born in the Delve grow a price with every delver they beat, and climb deeper as they win. Beat one on its own ladder to collect.' }),
+          el('p', { class: 'eldr-small eldr-muted', text: 'Nemeses born in the Delve grow a price with every delver they beat, and climb deeper as they win. They hunt their delvers on every ladder; beat one, wherever, to collect.' }),
           bn.length ? blockNode({ type: 'table', head: ['Nemesis', 'Where', 'Climbed', 'Bounty'], rows: bn.map(function (r) { return [r.name, r.ladder, r.step ? String(r.step) : '–', num(r.bounty) + ' Madness']; }) })
             : el('p', { class: 'eldr-muted', text: 'No price on anything down there right now.' })]));
         return out;
