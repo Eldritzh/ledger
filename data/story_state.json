@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:21:48.2138875Z",
+  "updated": "2026-12-11T21:31:16.7254798Z",
   "unlocked": [
     "toad",
     "margins",
@@ -13,10 +13,10 @@
     "ink"
   ],
   "counters": {
-    "checkins": 158,
+    "checkins": 159,
     "fed": 1696604,
     "tsath_fills": 22,
-    "messages": 2125,
+    "messages": 2150,
     "banishes": 96,
     "delve_bottoms": 21,
     "sunwait_candles": 5,
@@ -30,16 +30,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 5,
+    "stream:checkins": 6,
     "sum:merchant_buys": 6,
     "@leng": 100,
     "sum:goblins_grabbed": 22,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 50,
-    "stream:messages": 100,
+    "stream:messages": 125,
     "sum:circle_top": 0,
     "stream:banishes": 2,
-    "@moon": 56,
+    "@moon": 62,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -190,11 +190,11 @@
       "wait": ""
     },
     "moon": {
-      "pct": 56.2,
+      "pct": 62.5,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 5,
+          "have": 6,
           "need": 8
         },
         {
@@ -385,7 +385,7 @@
       "parts": [
         {
           "label": "Signatures",
-          "have": 158,
+          "have": 159,
           "need": 2500
         },
         {
