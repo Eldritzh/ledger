@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:35:07.8892985Z",
+  "updated": "2026-12-11T19:47:40.1675074Z",
   "unlocked": [
     "toad",
     "margins",
@@ -19,7 +19,7 @@
     "messages": 2025,
     "banishes": 94,
     "delve_bottoms": 21,
-    "sunwait_candles": 4,
+    "sunwait_candles": 5,
     "deaths": 26,
     "gilded_merchants": 1,
     "gates_sealed": 1,
@@ -30,16 +30,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 2,
+    "stream:checkins": 0,
     "sum:merchant_buys": 3,
     "@leng": 100,
     "sum:goblins_grabbed": 22,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 50,
-    "stream:messages": 25,
+    "stream:messages": 0,
     "sum:circle_top": 0,
     "stream:banishes": 0,
-    "@moon": 12,
+    "@moon": 0,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -190,11 +190,11 @@
       "wait": ""
     },
     "moon": {
-      "pct": 12.5,
+      "pct": 0.0,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 2,
+          "have": 0,
           "need": 8
         },
         {
@@ -332,11 +332,11 @@
       "wait": ""
     },
     "longnight": {
-      "pct": 66.7,
+      "pct": 83.3,
       "parts": [
         {
           "label": "Light all six candles of the Sunwait (across the years, if it must be)",
-          "have": 4,
+          "have": 5,
           "need": 6
         }
       ],
