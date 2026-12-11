@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-11T19:33:45Z",
+  "updated": "2026-12-11T19:47:35Z",
   "version": "1.8.1",
-  "reason": "routine",
+  "reason": "youtube live",
   "files": {
     "story_chapters.json": "2026-11-04T19:52:27Z",
     "story_state.json": "2026-12-11T18:38:42Z",
     "pacts.json": "2026-12-11T19:33:45Z",
     "circles.json": "2026-12-11T19:33:45Z",
     "codex.json": "2026-12-11T19:08:43Z",
-    "partners.json": "2026-12-03T19:45:39Z",
+    "partners.json": "2026-12-11T19:47:35Z",
     "commands.md": "2026-12-11T18:38:42Z",
     "guide.md": "2026-12-03T19:18:47Z",
     "sounds.json": "2026-12-02T21:07:59Z",
@@ -27,7 +27,7 @@
     "winners.json": "2026-12-07T20:00:09Z",
     "events.json": "2026-12-11T18:38:42Z",
     "fair.json": "2026-12-11T18:38:42Z",
-    "live.json": "2026-12-07T20:00:25Z",
+    "live.json": "2026-12-11T19:47:35Z",
     "deep.md": "2026-12-11T18:38:42Z",
     "angling.md": "2026-12-11T18:38:42Z"
   },
