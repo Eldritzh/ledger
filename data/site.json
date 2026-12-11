@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:53:40Z",
+  "updated": "2026-12-11T19:08:43Z",
   "version": "1.8.1",
   "reason": "routine",
   "files": {
@@ -7,7 +7,7 @@
     "story_state.json": "2026-12-11T18:38:42Z",
     "pacts.json": "2026-12-07T18:56:45Z",
     "circles.json": "2026-12-07T20:16:48Z",
-    "codex.json": "2026-12-11T18:38:42Z",
+    "codex.json": "2026-12-11T19:08:43Z",
     "partners.json": "2026-12-03T19:45:39Z",
     "commands.md": "2026-12-11T18:38:42Z",
     "guide.md": "2026-12-03T19:18:47Z",
