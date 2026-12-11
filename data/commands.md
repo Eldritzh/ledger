@@ -79,13 +79,14 @@ A run into the dark that lasts: push deeper five depths at a time, carry your ha
 | `!delve use salts` · `!delve use starstone` | Smelling Salts: +2 Nerve. A Star-Stone Charm (only found in encounters): your weapon +4 for this delve and up to two more *(new)* |
 | `!push dark` | Out of oil? Push on in the dark: −15 in every fight, no Torches, it costs Nerve and may cost a wound *(new)* |
 | `!delve cure` | A stay at Arkham Sanitarium takes away the madness that followed you out (1,500 Madness; subs and members pay less) *(new)* |
+| `!delve wake [salts\|key]` | Snap out of catatonia now with Smelling Salts or a Silver Key; the run goes on. A friend can send salts down too: `!delve give <name> salts` *(new)* |
 | `!delve read` | Read your grimoire aloud, once a run (The King in Yellow, An Elder Scroll): a push with better odds, and a price after *(new)* |
 | `!delve portal` | A Tome of Town Portal: your next delve on this ladder starts at this depth. A treasure goblin slips through and takes 30% of the haul *(new)* |
 | `!delve ransom` | Your brain is in a Mi-Go cylinder on Yuggoth: pay 40% of what it holds (or `!delve ransom keys`: 2 Silver Keys) and get the rest back *(new)* |
 | `!bestiary [family]` (or `!delve bestiary`) | Your bestiary: every family of foe you've met. 10 wins against one: Studied (+1 against it); 50: Mastered (+2) *(new)* |
 | `!delve portent` | This week's portent, the rule that bends the Delve until Monday (subs and members see next week's on Sunday) *(new)* |
-| `!aid <name>` / `!hinder <name>` (or `!delve aid`) | Before someone's Gatekeeper, Bottom or legendary fight, or when they sit catatonic, 75 s to take a side: ±1 in their fight (subs ±2) for 100 Madness (subs 50). The winning side gets it back and a share *(new)* |
-| `!delve give <name> <torch\|rope\|salts\|salve\|nerve>` | Send something from your satchel into someone's run, or lend them 1 Nerve from your own next delve *(new)* |
+| `!aid <name>` / `!hinder <name>` (or `!delve aid`) | Before someone's Gatekeeper, Bottom or legendary fight, or when they sit catatonic, 75 s to take a side: ±1 in their fight (subs ±2; around someone catatonic each person is 30 min sooner or later) for 100 Madness (subs 50). The winning side gets it back and a share *(new)* |
+| `!delve give <name> <torch\|rope\|salts\|salve\|ward\|lesser ward\|nerve>` | Send something from your satchel into someone's run, a Ward or Lesser Ward (one a run), or lend them 1 Nerve from your own next delve |
 | `!candle <name>` (or `!delve candle`) | Burn a Ritual Candle for someone in the Delve: +1 Nerve *(new)* |
 | `!trade <name> <what> [for <what>]` (or `!delve trade`) | Offer items from your satchel or Madness for something back (or a gift). Held until answered or 60 min pass; 5% of Madness moved is lost to the dark *(new)* |
 | `!trade` / `!trade accept` / `decline` / `cancel [id]` | Your open offers, answer one made to you, or take yours back *(new)* |

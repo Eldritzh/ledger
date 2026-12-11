@@ -2,6 +2,71 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.67: Coming To
+
+*10 December 2026.* Catatonia no longer takes your whole day or your life.
+
+### The Delve
+- Going catatonic now lasts **2 hours** instead of 24. When the time runs out, you **come to by yourself** and crawl out with a quarter of your haul. The stake stays in the dark, but it's no longer a death, so there's no rest before you can delve again.
+- **Snap out of it at once** with Smelling Salts or a Silver Key: `!delve wake` (or `!delve wake key`), or the new buttons on your Discord run card. The run goes on with 2 Nerve.
+- Friends can send Smelling Salts down to you (`!delve give <name> salts`), and that wakes you too.
+- Someone who reaches your depth first still brings you up with half the haul, as before.
+- **Hurrying costs less often:** a push now only counts as hurrying (−1 Nerve) if it comes within **30 seconds** of your last one, down from 90.
+- The crowd now counts in time: every `!aid` brings you round 30 minutes sooner, and every `!hinder` keeps you down 30 minutes longer. It can't drop below 45 minutes unless everyone who joined aided you. Your run card shows when you'll come to.
+
+**Developers' notes:** 24 hours locked out of the Delve, and a death at the end of it, was far too harsh for something you can't do anything about. Now it's a setback you can buy your way out of, or wait out over a stream break.
+
+## Patch 0.66: The Lamp Refills Itself
+
+*10 December 2026.* Your Delve card notices when your lantern has oil again.
+
+### The Delve
+- When your Lantern Oil runs dry mid-run, the Discord run card offers *Push into the dark*. As soon as a drop of oil comes back, the card redraws by itself: the oil count goes up and the button turns back into a normal *Push*. You no longer have to push into the dark, or push just to see whether the oil is back.
+
+## Patch 0.65: Something Was Left for You
+
+*10 December 2026.* When something of value lands on you while you're not there, the Thing in the Ledger tells you.
+
+### The forge
+- If you get a coffer, a Rift Shard, Pacts or Eldritch Pacts, a Ward, a key, Onyx Tickets, a piece of gear or a gear piece, a legendary or an ultra-rare **while you're away**, you're @'d. While the stream is live, that happens in stream chat. Otherwise the forge pings you in its Discord channel, if you've linked Discord (`/forge link`).
+- "While you're away" means someone else's doing: a trade's other side, a gift or a staff give, a rescuer bringing your share back from Yuggoth. It also means the forge's own clock: dream-quests coming home, giveaway, derby and board prizes, and runs the dark ends for you.
+- What you get from your own command isn't pinged, because you're already looking at the answer.
+- Several things at once come as one line, for example *@Nyx you got 🎁 1 Coffer of Leng, 📜 2 Pacts (from Kai)*.
+
+## Patch 0.64: What the Sea Throws Back
+
+*10 December 2026.* A greedy new bait for anglers who don't mind rubbish, and the things that kill you in the Delve can now come back for you.
+
+### Night Fishing
+- **Dagon's Rot-Chum**, a new tier-2 bait (10 casts): half the time a second fish bites on the same cast, but the sea sends its rubbish too, and about a quarter of what comes up is junk. Good for filling the creel and the angler ranks, bad when you're hunting one rare fish.
+- Junk is no longer worthless: every piece leaves **Sea-Wrack** behind. Four Sea-Wrack and a Grave Dust rot down into two Rot-Chum (`!fish craft rot-chum`, or `/forge craft` in Discord).
+- The Rot-Chum doesn't add to a Double-Hook boon or a rod's extra bite. Whichever one triggers first gives the cast its second fish.
+
+**Developers' notes:** without it, junk is only about 1 pull in 14. With the chum you get about one and a half pulls a cast, so a little more fish than plain bait, plus a pile of junk, and that junk is what you make the next batch from.
+
+### The Delve
+- **Nemeses are born in the Delve now.** When a monster kills you, it may survive and remember you, the same as a lost descent. Your push line says so: *☠ the Ghoul that killed you lives, and it remembers you*.
+- A nemesis born in the Delve haunts the ladder where it killed you. It only hunts you there, and more often than anywhere else. It won't turn up in your descents unless you call it with a Named Lure (`!hunt`).
+- They work like every other nemesis: they grow when they win, and slaying one pays the slaying bonus, its trophy and the title *Slayer of …*. `!nemesis` shows where each one haunts.
+- Gatekeepers, the lords at the Bottom and traps never become nemeses. If a nemesis you already have kills you, it grows stronger instead.
+
+## Patch 0.63: The Card Tells It
+
+*10 December 2026.* Tidier run cards in Discord.
+
+### The Delve
+- A run card now shows its numbers first (wounds, haul, stake, oil, gear) and what happened underneath, with whatever waits in the room at the very bottom, right above the buttons.
+- `/delve start` and `/delve push` in #descent no longer post their line a second time next to the card: the card is the answer.
+- A strange room that speaks your name now actually says it.
+
+## Patch 0.62: A Light Kept Burning
+
+*9 December 2026.* Two more ways for the crowd to help someone in the Delve.
+
+### The Delve
+- `!delve give <name> ward` (or `lesser ward`) sends one of your Wards down to someone already in the Delve. If the dark takes them, it gives some of the haul back, the same as a Ward they packed themselves. One Ward a run.
+- When your `!aid` is what turned someone's fight (they'd have lost without the crowd), or the hours your light added kept a catatonic delver waiting until someone found them, it counts towards a new achievement ladder: *A Light Kept Burning*, *Keeper of the Lamps* and *The Crowd's Own Saint*.
+
 ## Patch 0.61: The Merchant Never Sleeps
 
 *9 December 2026.* The Onyx Fair's stall and the rift keep trading while the stream PC is off.
