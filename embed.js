@@ -8,7 +8,7 @@
 
    Pages: hub · story · commands · pacts · circles · codex · partners · charity (or causes) · sounds · bestiary · congregation ·
           order (or esorder) · remembrance · rift · investigator (or talents, lineages, occupations) · covenant · fishing · fair ·
-          winners (or events) · patchnotes · about · deep (the Delve, Descend, raids, the Stars, the Wanted) · angling (fishing guide)
+          winners (or events) · patchnotes · about · deep (the Delve, Descend, raids, the Stars, the Wanted) · angling (fishing guide) · wall (the Wall of the Fallen)
    Options on the div:
      data-eldr-game="hunt-showdown"   pacts: open on this game (default: the game on the wheel now)
      data-eldr-refresh="5"            minutes between quiet re-checks while the page is open (0 = off)
@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.29.0';   // 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.30.0';   // 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -1305,6 +1305,47 @@
   var GROUPS = { mythos: 'The Mythos', otherworld: 'The Otherworld', legend: 'Legends' };
   var DEPTH = { shallow: 'Shallows', deep: 'Deep', abyss: 'Abyss' };
   var WHERE = { deep: 'the Deep', abyss: 'the Abyss', any: 'any depth', raid: 'raid boss', shallow: 'the Shallows' };
+  // 1.30.0 (10 Dec): the Wall of the Fallen: who fell in the Delve this week with their epitaphs, the week's trial board
+  // and the bounties on the Delve's nemeses (the forge's /web/wall; hidden names are counted, never named)
+  function wall(ctx) {
+    var api = ctx.site && ctx.site.staffApi;
+    var top = [head(ctx.opts, 'The Wall of the Fallen', 'Remember them, briefly',
+      'Everyone the Delve kept this week, and what was carved for them. Below: this week\'s trial and the nemeses with a price on their heads.')];
+    if (!api) { top.push(el('p', { class: 'eldr-note', text: 'The Wall appears here once the forge address is set.' })); return top; }
+    return fetch(api.replace(/\/+$/, '') + '/web/wall', { cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d || !d.ok) throw new Error('no data');
+        var out = top.slice();
+        var fallen = d.fallen || [];
+        var wallCard = el('section', { class: 'eldr-card' }, [el('h2', { text: '🪦 The last ' + (d.days || 7) + ' days' })]);
+        if (!fallen.length) wallCard.appendChild(el('p', { class: 'eldr-muted', text: 'Nobody fell. The Delve is hungry.' }));
+        else {
+          var grid = el('div', { class: 'eldr-grid' });
+          fallen.forEach(function (f) {
+            grid.appendChild(el('article', { class: 'ci' }, [
+              el('div', { class: 'eldr-row' }, [el('h3', { text: f.name }), el('span', { class: 'eldr-badge', text: f.ladder + ' ' + f.depth })]),
+              f.epitaph ? el('p', { class: 'eldr-small', style: { fontStyle: 'italic', margin: '6px 0' }, text: '“' + f.epitaph + '”' }) : null,
+              el('div', { class: 'eldr-small eldr-muted', text: (f.killer ? 'Taken by ' + f.killer + ' · ' : '') + num(f.haul) + ' Madness lost · ' + ago(f.at) })
+            ]));
+          });
+          wallCard.appendChild(grid);
+        }
+        if (d.unnamed) wallCard.appendChild(el('p', { class: 'eldr-small eldr-muted', text: '…and ' + d.unnamed + ' who asked not to be named.' }));
+        out.push(wallCard);
+        var t = d.trial || {}, b = t.board || [];
+        out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: '⏳ This week\'s trial: ' + (t.ladder || '') }),
+          el('p', { class: 'eldr-small eldr-muted', html: 'The same rooms for everyone this week. <code>!delve trial &lt;stake&gt;</code> on stream, <code>/delve trial</code> in Discord. The best run gets a deed when the week turns.' }),
+          b.length ? blockNode({ type: 'table', head: ['Delver', 'Depth', ''], rows: b.map(function (r, i) { return [(i + 1) + '. ' + r.name, String(r.depth), r.survived ? '✓ came back' : '☠']; }) })
+            : el('p', { class: 'eldr-muted', text: 'Nobody has tried yet.' })]));
+        var bn = d.bounties || [];
+        out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: '💰 Bounties in the Delve' }),
+          el('p', { class: 'eldr-small eldr-muted', text: 'Nemeses born in the Delve grow a price with every delver they beat, and climb deeper as they win. Beat one on its own ladder to collect.' }),
+          bn.length ? blockNode({ type: 'table', head: ['Nemesis', 'Where', 'Climbed', 'Bounty'], rows: bn.map(function (r) { return [r.name, r.ladder, r.step ? String(r.step) : '–', num(r.bounty) + ' Madness']; }) })
+            : el('p', { class: 'eldr-muted', text: 'No price on anything down there right now.' })]));
+        return out;
+      }).catch(function () { top.push(el('p', { class: 'eldr-note', text: 'The Wall is dark right now. Try again in a minute.' })); return top; });
+  }
+
   function bestiary(ctx) {
     return load('bestiary.json').then(function (d) {
       var st = ctx.state, fams = d.families || [], beings = d.beings || [], horrors = d.horrors || [], weapons = d.weapons || [];
@@ -3334,7 +3375,7 @@
   var deep = mdPage('deep.md', 'Into the Deep', 'The Delve, Descend, raids, the Stars and the Wanted');
   var angling = mdPage('angling.md', "The Angler's Guide", 'Night Fishing, explained');
 
-  var PAGES = { hub: hub, rift: rift, story: story, commands: commands, pacts: pacts, circles: circles, codex: codex, partners: partners, charity: charity, causes: charity, sounds: sounds, bestiary: bestiary, congregation: congregation, order: order, esorder: order, remembrance: remembrance,
+  var PAGES = { hub: hub, rift: rift, wall: wall, story: story, commands: commands, pacts: pacts, circles: circles, codex: codex, partners: partners, charity: charity, causes: charity, sounds: sounds, bestiary: bestiary, congregation: congregation, order: order, esorder: order, remembrance: remembrance,
     investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: deep, delve: deep, mydelve: myDelve, 'my-delve': myDelve, angling: angling, anglers: angling, portal: portal, 'partner-portal': portal };
 
   // ------------------------------------------------------------------ mount
