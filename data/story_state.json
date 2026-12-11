@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:08:17.6155033Z",
+  "updated": "2026-12-11T22:17:46.4912368Z",
   "unlocked": [
     "toad",
     "margins",
@@ -17,7 +17,7 @@
     "fed": 1696604,
     "tsath_fills": 22,
     "messages": 2200,
-    "banishes": 96,
+    "banishes": 97,
     "delve_bottoms": 21,
     "sunwait_candles": 5,
     "deaths": 26,
@@ -38,8 +38,8 @@
     "count:streams_attended": 50,
     "stream:messages": 175,
     "sum:circle_top": 0,
-    "stream:banishes": 2,
-    "@moon": 62,
+    "stream:banishes": 3,
+    "@moon": 75,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -190,7 +190,7 @@
       "wait": ""
     },
     "moon": {
-      "pct": 62.5,
+      "pct": 75.0,
       "parts": [
         {
           "label": "Souls signed tonight",
@@ -199,7 +199,7 @@
         },
         {
           "label": "Beings banished tonight",
-          "have": 2,
+          "have": 3,
           "need": 4
         }
       ],
@@ -381,7 +381,7 @@
       "wait": ""
     },
     "hand": {
-      "pct": 12.6,
+      "pct": 12.7,
       "parts": [
         {
           "label": "Signatures",
@@ -390,7 +390,7 @@
         },
         {
           "label": "Banishments",
-          "have": 96,
+          "have": 97,
           "need": 500
         },
         {
