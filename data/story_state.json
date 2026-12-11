@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:43:30.4932454Z",
+  "updated": "2026-12-11T22:08:17.6155033Z",
   "unlocked": [
     "toad",
     "margins",
@@ -16,7 +16,7 @@
     "checkins": 159,
     "fed": 1696604,
     "tsath_fills": 22,
-    "messages": 2175,
+    "messages": 2200,
     "banishes": 96,
     "delve_bottoms": 21,
     "sunwait_candles": 5,
@@ -36,7 +36,7 @@
     "sum:goblins_grabbed": 23,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 50,
-    "stream:messages": 150,
+    "stream:messages": 175,
     "sum:circle_top": 0,
     "stream:banishes": 2,
     "@moon": 62,
