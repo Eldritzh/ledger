@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T22:28:31Z",
+  "updated": "2026-12-11T22:44:02Z",
   "version": "1.8.1",
-  "reason": "youtube offline",
+  "reason": "routine",
   "files": {
     "story_chapters.json": "2026-11-04T19:52:27Z",
     "story_state.json": "2026-12-11T22:28:22Z",
     "pacts.json": "2026-12-11T19:33:45Z",
-    "circles.json": "2026-12-11T19:47:42Z",
+    "circles.json": "2026-12-11T22:44:02Z",
     "codex.json": "2026-12-11T22:28:22Z",
     "partners.json": "2026-12-11T19:52:00Z",
     "commands.md": "2026-12-11T18:38:42Z",
