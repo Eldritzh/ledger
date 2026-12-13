@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:11:10Z",
+  "updated": "2026-12-13T21:21:13Z",
   "partners": [
     {
       "id": "goodfuncorp",
@@ -107,9 +107,30 @@
       "link": "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/",
       "logo": "",
       "codes": [],
-      "commands": [],
+      "commands": [
+        "!eschaton"
+      ],
       "banner": "",
-      "circles": []
+      "circles": [],
+      "partners": [
+        {
+          "id": "eschatology",
+          "name": "Eschatology Entertainment",
+          "role": "developer",
+          "logo": "",
+          "lead": true,
+          "via": false
+        },
+        {
+          "id": "playerfound",
+          "name": "Player Found",
+          "role": "supplier",
+          "logo": "logos/playerfound-07269740.png",
+          "lead": false,
+          "via": true
+        }
+      ],
+      "via": "Player Found"
     },
     {
       "id": "madness",
