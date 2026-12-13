@@ -132,7 +132,7 @@ A **rod** is gear like the Delve's: forged in Discord (`/forge craft`, Delve Gea
 - **Oddities.** Not everything that bites is a fish: junk, trinkets, curios and once in a while real treasure come up on the hook.
 - **Curses and blessings.** The sea has moods. Now and then it curses an angler for a few casts, or blesses one. Tipping your creel into Tsathoggua's pool washes a curse off, an Elder Sign burns the worse ones away by itself, and a Ginkgo Leaf of Aran turns the next one aside. What the curses are, you'll find out.
 - **The week's tide.** Every Monday one water gets a small boon for the week. `!fish tide` says which.
-- **Derbies.** Timed contests on stream with their own rules: the heaviest fish, the most kilos, the most species, the first to land a certain fish …. `!fish derby` shows the one running. The top three each win a coffer. Booty Bay's Extravaganza runs every Sunday stream.
+- **Derbies.** Timed contests on stream with their own rules: the heaviest fish, the most kilos, the most species, the first to land a certain fish …. `!fish derby` shows the one running. The top three each win a coffer. Booty Bay's Extravaganza runs every Saturday stream.
 - **Tsathoggua.** While he sleeps after a fill, the Black Pool of N'kai turns up rarer fish. You can't feed him fish while he's asleep.
 - **The Sky-Sea of Serannian** is sealed. It opens on Galley Nights; any other night a cast there turns a Silver Key.
 - **Shoals.** When three or more people cast the same water within five minutes, a shoal gathers there and everyone fishing it gets a small rare boost for ten minutes. `!fish shoal` shows where.

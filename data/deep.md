@@ -57,7 +57,7 @@ Every run starts with **8 Nerve** (your occupation and lineage move it a little,
 
 **Black lakes.** In K'n-yan and the Nameless City the dark sometimes opens onto still black water. With a rod in your gear, `!delve cast` (1 Nerve) lands a blind fish nothing in the daylight waters holds; `!delve leave` walks on.
 
-**The weekly trial.** Every Monday one ladder becomes the week's trial: the same rooms, the same foes and the same encounters for everyone who goes down it. `!delve trial 500` starts your trial run, `!delve trial` shows the week's board, and the deepest delver at the end of the week takes a deed for it.
+**The Black Pyramid.** The weekly trial has become the Black Pyramid: a new one-life climb every Monday, the same doors for everyone, nothing of your own carried in. Your first climb each week is free, and Black Keys buy more, sometimes found deep in the Delve. See [The Black Pyramid](https://eldritzh.com/pages/the-black-pyramid) or type `!pyramid`.
 
 **Nemeses in the dark.** Die in the Delve and something may keep your memory, and the ladder you fell on. It hunts you on every ladder after that, and harder on its own. Every time it wins it grows, the price on its head goes up and, now and then, it climbs deeper into its own ladder. Meet it and there's no creeping past: `!delve fight` or `!delve flee`, and running feeds it just as a kill would. Beat it and you collect the bounty. The ones who climb all the way stand at the lord's side. `!delve bounties` shows who's wanted.
 

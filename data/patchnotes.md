@@ -2,6 +2,48 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.73: Saturday in Booty Bay
+
+*13 December 2026.* The Booty Bay Fishing Extravaganza moves to Saturdays.
+
+### Night Fishing
+- **The Booty Bay Fishing Extravaganza** now runs on the first stream of every **Saturday** instead of Sunday: the same open waters, half-price casts and the race to land 15 Speckled Rumfin. `!fish derby` shows it while it runs.
+
+## Patch 0.72: The Black Pyramid
+
+*13 December 2026.* Under the desert stands the Black Pharaoh's tomb. Every Monday he rebuilds it, and everyone climbs the same pyramid that week, with one life. The weekly trial steps aside for it.
+
+### The Black Pyramid
+- **A new pyramid every week:** 10 to 25 levels, a rule of the week, three weapons at the gate, three doors on every level. The same for everyone; what you find and how your fights go is your own luck. `!pyramid` on stream, `/pyramid climb` in Discord, and both count the same.
+- **One life, everyone equal:** you bring nothing in, no gear, perks, talents or companion. Pick one of the three weapons, then find shields, helms, rings and charms inside. Three wounds, and the climb is over.
+- **Doors, blessings and the throne:** each door gives a hint (drums far off, gold light, wet stone underfoot). Every third level a voice offers three blessings, some of them curses with a gift attached. At the top the throne's keeper waits: `!pyramid fight`.
+- **What you carry out:** your gold as Madness, all of it from the throne and a third if you fall, plus a Bundle of Wrack for every five levels cleared and a Sunken Coffer at the throne (a Reliquary of Leng when the pyramid stood 20 levels or more).
+- **Runs and Black Keys:** your first run each week is free; up to 3 a week, each extra one costs a Black Key. Your best run counts. `!pyramid keys`.
+- **The week's best:** the highest level, then the fewest runs, then the most kills. When the week turns, the best climber gets a Black Key, a random mix of goodies and the Discord role *Chosen of the Black Pharaoh* (it takes over from the trial's champion). Whoever wins the most weeks in a year carries the title *Chosen of the Black Pharaoh* with the year, on stream and on the site.
+- **The Faceless Herald** waits on some levels with a bargain: a gift now, and a price further up. He tells you the price, but not when it comes due. `!pyramid accept` or `!pyramid refuse`.
+- **Sealed doors:** three signs, one of them right. The right one is carved on a wall somewhere below, the same for everyone that week. `!pyramid sign <1-3>`.
+- **Ghosts of the fallen:** where someone died, their ghost stays for the week. Kneel by their bones once a level and take what they dropped: `!pyramid loot`.
+- **The dead keep playing:** fell this week and not climbing? Haunt a climber's next door or guard them from a wound, 3 times a week: `!pyramid haunt @name`, `!pyramid guard @name`.
+- **Sacrifice:** once a week, give up a find or a Black Key so another climber escapes one death: `!pyramid save @name`.
+- **The throne's last choice:** take the crown (all the gold, his mark on you next week), smash it (part of the gold, his favour next week) or gamble with him (double or nothing): `!pyramid crown`, `smash` or `gamble`.
+- **The Pharaoh's Hour:** when it's called on stream, the Herald waits on every level and the dead's haunts and guards count double.
+- **Chat picks the rule:** now and then chat votes on next week's rule: `!pyramid vote <1-3>`.
+- **The pit:** on stream, a pit fighter's door opens the pit, and the fight waits a minute while chat bets Madness on the climber or the champion: `!pyramid bet climber <amount>` or `!pyramid bet champion <amount>`. Back the underdog, win more. A pit fight won pays double gold.
+- **On screen:** while someone climbs on stream, the Black Pyramid shows up on screen with every climber's mark on their level, the pit's bets and chat's vote, then fades.
+- Two new rules of the week: *The Pharaoh Watches* (a bargain on every level) and *The Sealed Week* (a sealed door on every level).
+- `!delve trial` and `/delve trial` now point to the Pyramid.
+
+### Black Keys
+- **From supporting:** a good chance with a sub, a membership or gifted subs, with bits and tips, and with a raid (a raid of 5 or more always brings one).
+- **Around the game:** a hype train that reaches level 3 (a chance for everyone who joined it), the Wanted (a chance for every hunter), the Litany's weekly Pact, now and then in the Delve (more often on the three deep ladders), in Sunken Coffers and Reliquaries of Leng, at the Wrack Pile, and on the Merchant's rare-goods shelf at the Onyx Fair.
+- **Forged:** `!pyramid forge` turns a Silver Key and three rare materials into a Black Key.
+
+### The site
+- **A new guide page, The Black Pyramid:** how a climb goes, the weapons, the rules of the week, what turns up inside, and the blessings.
+- **The Wall of the Fallen** shows the Pyramid's week (the board, who's climbing, who fell) where the trial was.
+
+**Developers' notes:** we ran hundreds of simulated climbs through the real Pyramid before opening the doors, with the bargains, sealed doors and ghosts in. A typical climb ends around level 9 or 10, and about 1 in 12 takes the throne; in a 25-level week it's closer to 1 in 25. That's meant to make the throne worth talking about. The trial's seeding, board and Monday winner live on in the Pyramid.
+
 ## Patch 0.71: Buttons on the Giveaway
 
 *12 December 2026.* The giveaway's card in Discord can be used straight from the card.
