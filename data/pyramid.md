@@ -22,6 +22,9 @@ everyone. You climb it with one life, and the best climb of the week takes the c
 - **The Faceless Herald.** Now and then the Pharaoh's herald waits on a level with a bargain: a gift now, and a price that
   comes due a few levels further up. He tells you the price, not when. `!pyramid accept` or `!pyramid refuse`; opening a
   door walks past him.
+- **Strange doors.** Some doors open on something odd: a chained captive, a lost merchant, the altar of Set, a black well,
+  skeletons playing dice … Each gives you two or three choices, and none of them is safe for sure. `!pyramid choose 1`,
+  `2` or `3` (or the buttons on your card).
 - **Sealed doors.** Some doors are sealed with three signs. Press the right one and a treasure room opens; press the wrong
   one and the seal burns you as you squeeze past. The right sign is carved on a wall somewhere below, the same for everyone
   that week, so look at the walls. `!pyramid sign 1`, `2` or `3`.
@@ -92,6 +95,10 @@ Three of these wait at the gate each week.
 | **Temple War-Hammer** | brutal |
 | **Horn Bow** | far |
 | **Chain-Flail** | wild |
+| **Sickle-Sword of Set** | cruel |
+| **Gladiator's Net and Trident** | cunning |
+| **Star-Mace of Acheron** | crushing |
+| **Shepherd's Sling** | humble |
 
 ## The rules of the week
 
@@ -106,17 +113,22 @@ Three of these wait at the gate each week.
 | **Gold of the Dead** | The tombs are open: gold everywhere, and every trap is armed. |
 | **The Pharaoh Watches** | The Faceless Herald waits on every level with an offer. |
 | **The Sealed Week** | A sealed door on every level; the walls remember the signs. |
+| **The Restless Dead** | The pyramid's own dead walk: harder fights, richer tombs. |
+| **The Strange Week** | The pyramid is full of strange doors this week. |
+| **The Great Thirst** | The shrines run with water; the gold runs dry. |
+| **The Pharaoh's Hoard** | Gold in every hall, and more guards for it. |
 
 ## Finds
 
 | Slot | What turns up |
 |---|---|
 | Shield | Bronze Buckler, Temple Tower-Shield |
-| Helm | Horned Helm, Serpent Mask |
-| Ring | Ring of Yig, Gold Ring of the Dead |
-| Amulet | Ankh of Nephren-Ka, Scarab Charm |
-| Charm | Pot of Lotus Paste, Lamp of the Black Pharaoh |
-| Feet | Sandals of the Dune-Runner, Bronze Greaves |
+| Helm | Horned Helm, Serpent Mask, Circlet of the Dead Queen |
+| Ring | Ring of Yig, Gold Ring of the Dead, Serpent-Ring of Set, Ring of Thoth-Amon |
+| Amulet | Ankh of Nephren-Ka, Scarab Charm, Heart of Ahriman, Gold Collar of a Priest |
+| Charm | Pot of Lotus Paste, Lamp of the Black Pharaoh, Jade Idol of the Apes, Black Lotus Blossom |
+| Feet | Sandals of the Dune-Runner, Bronze Greaves, Hob-Nailed War-Boots |
+| Cloak | Cloak of Desert Shadows, Lion-Pelt of a Champion |
 
 ## Blessings
 
@@ -132,3 +144,11 @@ Three of these wait at the gate each week.
 | **Iron Hide** | Skin like old bronze. |
 | **Keen Eye** | You see the seams in the stone, and what glints between them. |
 | **War-Cry of the Sands** | Your shout fills the pyramid's halls. |
+| **Stygian Curse** | Your blows are terrible. Gold slides from your hands. |
+| **Sand-Sight** | You see the traps and nothing else. |
+| **The Crow's Favour** | Crows follow you; where they circle, gold lies. |
+| **Lion's Heart** | A heart that doesn't stop, and doesn't count coins. |
+| **The Touch of Set** | Set marks you for the throne, and for his traps. |
+| **The Ancestors Walk** | The old kings walk beside you. |
+| **Blood-Price** | Strength now, paid in blood forever. |
+| **The Quiet Step** | Nothing hears you; you hear everything. |

@@ -39,6 +39,9 @@
 - **The pit:** on stream, a pit fighter's door opens the pit, and the fight waits a minute while chat bets Madness on the climber or the champion: `!pyramid bet climber <amount>` or `!pyramid bet champion <amount>`. Back the underdog, win more. A pit fight won pays double gold.
 - **On screen:** while someone climbs on stream, the Black Pyramid shows up on screen with every climber's mark on their level, the pit's bets and chat's vote, then fades.
 - Two new rules of the week: *The Pharaoh Watches* (a bargain on every level) and *The Sealed Week* (a sealed door on every level).
+- **Strange doors:** some doors open on something odd (a chained captive, a lost merchant, the altar of Set, a black well, skeletons playing dice and more), each with two or three choices and none of them safe for sure: `!pyramid choose <1-3>`.
+- **More of everything:** the Faceless Herald has three times the bargains (some now cost a blessing, half your kills, or his own hunt), and there are more blessings, finds (a cloak), foes, weapons, signs, rules of the week (*The Restless Dead*, *The Strange Week*, *The Great Thirst*, *The Pharaoh's Hoard*) and many more hints at the doors.
+- **Your climb is public:** the card is posted for everyone to follow, in the Pyramid's channel.
 - **Its own Discord channel, #the-black-pyramid:** a pinned board (this week's best, who's climbing, the fallen, the pit, the vote, the crown and this year's crowns), every climb's card, and the news as it happens. `/pyramid climb` from anywhere puts your climb there, and `!pyramid` can be typed there too.
 - `!delve trial` and `/delve trial` now point to the Pyramid.
 
