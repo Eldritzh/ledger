@@ -19,7 +19,7 @@
 | `!character` | Your investigator in one line: level, title, lineage, occupation; `!character <name>` for someone else's |
 | `/talent`, `/occupation`, `/lineage`, `/identity`, `/pronouns`, `/character` (Discord) | The same in the forge bot, in effect at once, even while the stream is off (`/talent build:library:5 occult:3` takes a whole build; the stream side catches up when Streamer.bot next runs); `/occupation info:` and `/lineage info:` show one in full |
 | `!rebirth` (`!reborn`) | At the top level (60): be born again at level 1 with a ✦ mark (`!rebirth confirm`) |
-| `!litany` (`!dailies`, `!daily`) | Your Litany: three small rites of your own this stream (speak, banish, fish, look something up …). Each pays XP and Madness, all of them a bonus and a chance at a Pact. On stream it shows as a card with your rites for about 10 s (cards take turns); `!litany text` answers in chat. `!litany swap` trades one rite once a stream. Discord `/litany` |
+| `!litany` (`!dailies`, `!daily`) | Your Litany: three small rites of your own this stream (speak, banish, fish, look something up …). Each pays XP and Madness, all of them a bonus and a chance at a Pact. On stream it shows as a card with your rites for about 10 s (cards take turns); `!litany text` answers in chat. `!litany swap` trades one rite once a stream. **Supporters** (subs, YouTube members, members of eldritzh.com) get a fourth rite, an extra swap and 10% more XP, and a ✦ by their name. Now and then one rite is an offering (cheer, gift, subscribe, tip): never required, swap it if you like. Discord `/litany` |
 | `!workings` (`!working`) | The Workings: what the whole congregation works at this stream. Everyone who helps one to the end is paid when it's done; some must be done early or they fail |
 | `!dreaming` (`!dreams`) | Your Dreaming XP. Watching quietly builds it (twice as fast after `!lurk`); when you speak again your chat XP counts double until it's spent |
 | `!lurk` / `!unlurk` | Slip into the dark to watch quietly (your dreams come twice as fast), or step back out |
@@ -85,6 +85,9 @@ A run into the dark that lasts: push deeper five depths at a time, carry your ha
 | `!delve ransom` | Your brain is in a Mi-Go cylinder on Yuggoth: pay 40% of what it holds (or `!delve ransom keys`: 2 Silver Keys) and get the rest back *(new)* |
 | `!bestiary [family]` (or `!delve bestiary`) | Your bestiary: every family of foe you've met. 10 wins against one: Studied (+1 against it); 50: Mastered (+2) *(new)* |
 | `!delve portent` | This week's portent, the rule that bends the Delve until Monday (subs and members see next week's on Sunday) *(new)* |
+| `!delve cast` | A **black lake** in K'n-yan or the Nameless City: cast your rod into it (−1 Nerve) for a blind cave fish no daylight water holds. `!delve leave` (or a plain `!push`) walks on. Needs a rod in your gear *(new)* |
+| `!delve trial [stake]` | **This week's trial**: the same rooms, foes and encounters for everyone, on one ladder that changes every Monday. With a stake it starts your trial run; without, the week's leaderboard. The best at week's end wins a deed. Discord `/delve trial` *(new)* |
+| `!delve bounties` | The **bounties** on nemeses born in the Delve: they hunt you on every ladder, each death they deal (and each delver who flees them) raises the price, and whoever beats one collects. They climb deeper into their own ladder the more they win, and the worst stand at the lord's side *(new)* |
 | `!aid <name>` / `!hinder <name>` (or `!delve aid`) | Before someone's Gatekeeper, Bottom or legendary fight, or when they sit catatonic, 75 s to take a side: ±1 in their fight (subs ±2; around someone catatonic each person is 30 min sooner or later) for 100 Madness (subs 50). The winning side gets it back and a share *(new)* |
 | `!delve give <name> <torch\|rope\|salts\|salve\|ward\|lesser ward\|nerve>` | Send something from your satchel into someone's run, a Ward or Lesser Ward (one a run), or lend them 1 Nerve from your own next delve |
 | `!candle <name>` (or `!delve candle`) | Burn a Ritual Candle for someone in the Delve: +1 Nerve *(new)* |
@@ -315,6 +318,7 @@ Miskatonic University posts one horror at a time, from the cultists and Ghouls o
 | `!devotion last` | Last month's Remembrance: the Heralds and who got what |
 | `!devotion gifts` | The gifts of the Old Ones |
 | `/devotion` (Discord) | Your stream days this month and the current Heralds, in the forge bot |
+| `/honours` (Discord) | **The Honours**: limited roles you can only earn (the week's trial champion, the derby champion, the fiercest hunter, the reigning cult's faithful, the month's patrons and clip master, the seasons' witnesses with their year, the almsgivers and champion of each cause, and ones staff give for events and tournaments), who holds them, and yours. Link your stream account (`/forge link`) to get them *(new)* |
 | `/level [name]` (Discord) | Your investigator level (or someone's), as of Streamer.bot's last mirror |
 | `/litany [swap]` (Discord) | Your Litany this stream; `swap:<n>` trades a rite (applied when Streamer.bot next runs, live only) |
 | `/workings` (Discord) | The congregation's Workings this stream |
@@ -379,7 +383,7 @@ Some sounds are cheaper (or free) for subs, members and the special folk. Happy 
 | `!leave` | Leave the queue (you get refunded) |
 | `!spot` | Your place in the queue |
 | `!ticket` | Enter the giveaway (`!ticket 5`, `!ticket max` or `!ticket pact`) |
-| `/giveaway info` · `/giveaway enter` · `/giveaway boost` · `/giveaway withdraw` · `/giveaway claim` (Discord) | The same giveaway from Discord: one entry per person wherever you enter, and the same odds. A winner claims here, with `!confirm` on stream, or on the members' page. Signed-in members enter on eldritzh.com too |
+| `/giveaway info` · `/giveaway enter` · `/giveaway boost` · `/giveaway withdraw` · `/giveaway claim` (Discord) | The same giveaway from Discord: one entry per person wherever you enter, and the same odds. A winner claims here, with `!confirm` on stream, or on the members' page. Signed-in members enter on eldritzh.com too. The giveaway's card in #announcements has buttons: **Join**, **My tickets**, **Withdraw**, and **I won: claim** while a winner waits *(new)* |
 | `!gwinfo` (`!info`) | The current giveaway and your odds |
 | `!confirm` | Won a giveaway? Type it in time to claim your prize |
 
@@ -484,6 +488,8 @@ On Twitch, prophecies also appear as a **Twitch prediction** (bet Sanity there) 
 | `!water` | The waters open to you; `!water <name>` to move there (deeper waters need skill and better bait) |
 | `!bait` | Your tackle box; `!bait <name>` puts bait on the line (`!bait trinket` for the one that never runs out) |
 | `!fish creel` · `!fish sell` · `!fish feed` | What you've caught; sell it all to the Merchant from Leng; or tip it into Tsathoggua's pool |
+| `!fish wrack [n]` | **The Wrack Pile**: trade 5 Sea-Wrack for Delve materials, sometimes bait, very rarely a piece of gear (up to 10 trades at once). Discord `/fish wrack` *(new)* |
+| `!fish shoal` | A **shoal**: when three or more people cast the same water within five minutes, everyone fishing there gets a small rare boost for ten minutes. `!fish shoal` shows the ones running *(new)* |
 | `!fish derby` | The fishing derby running on stream: its rules, the minutes left, the top three and your score. Booty Bay's Extravaganza runs every Sunday stream |
 | `/fish` (Discord) | The same in the forge bot: `cast`, `water`, `bait`, `info`, `creel`, `sell`, `feed` (a few casts a day, rare fish bite less while we're offline) |
 

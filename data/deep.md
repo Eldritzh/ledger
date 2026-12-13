@@ -55,6 +55,14 @@ Every run starts with **8 Nerve** (your occupation and lineage move it a little,
 
 **The bestiary.** Every family of foe you meet gets a page (`!bestiary`, `!bestiary <family>`). Beat one 10 times and it's **Studied** (+1 against it), 50 times and it's **Mastered** (+2). Looking closer sometimes shows you how something can be hurt: +2 against it for the rest of the run. Lords and Gatekeepers get pages too, with how often you've broken them.
 
+**Black lakes.** In K'n-yan and the Nameless City the dark sometimes opens onto still black water. With a rod in your gear, `!delve cast` (1 Nerve) lands a blind fish nothing in the daylight waters holds; `!delve leave` walks on.
+
+**The weekly trial.** Every Monday one ladder becomes the week's trial: the same rooms, the same foes and the same encounters for everyone who goes down it. `!delve trial 500` starts your trial run, `!delve trial` shows the week's board, and the deepest delver at the end of the week takes a deed for it.
+
+**Nemeses in the dark.** Die in the Delve and something may keep your memory, and the ladder you fell on. It hunts you on every ladder after that, and harder on its own. Every time it wins it grows, the price on its head goes up and, now and then, it climbs deeper into its own ladder. Meet it and there's no creeping past: `!delve fight` or `!delve flee`, and running feeds it just as a kill would. Beat it and you collect the bounty. The ones who climb all the way stand at the lord's side. `!delve bounties` shows who's wanted.
+
+**Epitaphs.** Every death in the Delve gets a line on the run card, and the last week's dead stand on the Ledger's **Wall of the Fallen**.
+
 **Out of oil?** `!push dark` goes on in the dark: −15 in every fight, Torches don't catch, something may touch you before the rooms, and it costs Nerve. One dark push to reach a waystone usually works. Three in a row rarely does.
 
 ### Below the Abyss: what each ladder does to you

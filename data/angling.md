@@ -135,6 +135,10 @@ A **rod** is gear like the Delve's: forged in Discord (`/forge craft`, Delve Gea
 - **Derbies.** Timed contests on stream with their own rules: the heaviest fish, the most kilos, the most species, the first to land a certain fish …. `!fish derby` shows the one running. The top three each win a coffer. Booty Bay's Extravaganza runs every Sunday stream.
 - **Tsathoggua.** While he sleeps after a fill, the Black Pool of N'kai turns up rarer fish. You can't feed him fish while he's asleep.
 - **The Sky-Sea of Serannian** is sealed. It opens on Galley Nights; any other night a cast there turns a Silver Key.
+- **Shoals.** When three or more people cast the same water within five minutes, a shoal gathers there and everyone fishing it gets a small rare boost for ten minutes. `!fish shoal` shows where.
+- **The Wrack Pile.** The beachcomber takes Sea-Wrack off your hands, five at a time (`!fish wrack`), for Delve materials, sometimes bait, and once in a long while a piece of gear.
+- **Companions fish too.** The one you bring along has opinions about fishing. The Duck steals the odd fish and drops the odd trinket at your feet; the others have their own habits.
+- **Black lakes.** Deep in K'n-yan and the Nameless City there is water no light has touched. A rod in your gear lets you cast there from the Delve (`!delve cast`).
 - **Happy hours** make rare fish and skill-ups likelier, and hold the banes of omens and Tsathoggua's moods back while they last.
 
 ## Commands
@@ -149,4 +153,5 @@ A **rod** is gear like the Delve's: forged in Discord (`/forge craft`, Delve Gea
 | `!fish craft` | Forge bait from your satchel |
 | `!fish train` | Buy the book that opens the road to the third angler rank |
 | `!fish tide` · `!fish derby` | The week's tide; the derby running now |
-| `/fish` (Discord) | The same in the forge bot: `cast`, `water`, `bait`, `info`, `creel`, `sell`, `feed` |
+| `!fish shoal` · `!fish wrack` | The shoals running now; trade Sea-Wrack at the Wrack Pile |
+| `/fish` (Discord) | The same in the forge bot: `cast`, `water`, `bait`, `info`, `creel`, `sell`, `feed`, `wrack` |

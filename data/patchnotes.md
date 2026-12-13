@@ -2,6 +2,76 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.71: Buttons on the Giveaway
+
+*12 December 2026.* The giveaway's card in Discord can be used straight from the card.
+
+### Discord
+- **Join, My tickets, Withdraw:** buttons on the giveaway card in #announcements. Join takes the most tickets when it's free, or buys one when tickets cost Madness. The answers are private, and the card's count updates by itself.
+- **I won: claim:** while a winner waits to claim, the card has a claim button too.
+
+## Patch 0.70: The Faithful and the Fearful
+
+*12 December 2026.* Supporters get the same small thanks wherever they support from, the Litany learns a few offerings, duels get teeth, the biggest supporters can claim Feats no one else ever will, and your page shows where your XP came from.
+
+### Supporters
+- **One rank for all supporters:** Twitch and Kick subs, YouTube members and members of eldritzh.com get a fourth rite in the Litany (on top of the extra swap they already had), 10% more XP to their own level from playing and turning up, and a ✦ by their name when the Codex speaks of them.
+
+### The Litany
+- **Offerings:** now and then one of your rites is an offering: cheer some bits (a power-up counts), gift a sub, subscribe or resub, or leave a tip. Never more than one, never required: `!litany swap` it away like any other.
+
+### Duels
+- **Craven and Fearsome:** refuse a rite and you're Craven for 15 minutes (half the XP from chat); the one you refused is Fearsome (a quarter more). Once per pair in 12 hours. A rite nobody answered doesn't count.
+- **The underdog's bite:** beat someone 3 or more investigator levels above you and the void adds 10% of your winnings per level between you, up to double.
+
+### The Codex
+- **Feats:** fourteen deeds only one person will ever hold: the first to 10,000, 50,000 and 100,000 bits, to 25, 100 and 250 gifted subs, to 100, 500 and 1,000 euros given, to 1, 2 and 3 years subscribed, and to 10 and 25 raids. Each carries a title. Everyone still gets the usual achievements on the way.
+
+### The site
+- **The Feats on the Codex page:** who holds each one, or the three closest (by how far along, never the amounts).
+- **Where your XP came from:** your character card on the members' pages now splits your XP by where it came from (chat, fishing, the Delve, the Litany, supporting …), and shows the ✦ when you're a supporter.
+
+**Developers' notes:** these come from Andi's patch notes 0.7.5–0.7.6 (our review of 29 November). The XP split starts with this patch; XP from before it shows as chat, supporting and "playing (before the split was kept)".
+
+## Patch 0.69: The Honours
+
+*13 December 2026.* Limited roles in Discord, earned by taking part: for the week's champions, the month's best, the seasons you were there for and the causes you gave to. The weekly and monthly ones pass from hand to hand; the yearly and charity ones are yours to keep.
+
+### Discord
+- **The Honours:** limited roles the forge hands out and takes back on its own. `/honours` shows them all, who holds each one, and yours.
+- **Every week:** *Champion of the Trial* (deepest in last week's Delve trial), *Derby Champion* (won the last fishing derby, for a week), *Fiercest of the Hunt* (struck hardest when the last Wanted poster was brought in, for a week).
+- **Every month:** *Of the Reigning Cult* (the faithful of the cult that won last month's glory), *Patron of the Month* (last month's three biggest supporters), *Clip Master* (last month's best Clipomania clipper).
+- **Every year, kept for good:** *Keeper of the Yule Flame 2026* (5 or more streams of Yule), *Witness of the Streamaversary*, *Keeper of the Birthday Candle* (Lovecraft's birthday) and *Witness of Hallowmass*, each with its year in the name. Next year brings a new one, and this year's stays.
+- **For the causes, kept for good:** *Almsgiver: <the cause>* for everyone who gives to a charity we raise for on stream, and *Charity Champion: <the cause>* for each campaign's biggest giver. Each cause gets roles of its own.
+- **Given by hand:** *Event Participant*, *Tournament Champion*, *Subathon Supporter* and *Founding Supporter*.
+- Link your stream account with `/forge link` to get the ones you earn on stream. New honours are told in Discord.
+
+**Developers' notes:** every Honour comes from something the stream already keeps (the trial board, derby results, the Remembrance's stream days, the charity totals, Clipomania's month), so nothing new has to be tracked by hand.
+
+## Patch 0.68: What the Dark Remembers
+
+*11 December 2026.* The Delve remembers its dead, its nemeses climb and carry prices on their heads, a trial runs every week, and the water finds new ways to surprise you.
+
+### The Delve
+- **Black lakes** in K'n-yan and the Nameless City: now and then a room opens onto still black water. With a rod in your gear, `!delve cast` (1 Nerve) brings up a blind cave fish that lives nowhere else. `!delve leave` (or a plain `!push`) walks on. In Discord the card has a *Cast a line* button.
+- **The weekly trial:** every Monday one ladder becomes the week's trial, with the same rooms, foes and encounters for everyone who goes down it. `!delve trial <stake>` starts your trial run, `!delve trial` shows the week's board, and in Discord `/delve trial`. The deepest delver at the end of the week takes a deed.
+- **Nemeses hunt you everywhere:** a nemesis born from a death in the Delve now finds you on any ladder you go down, not only the one it was born on (it still hunts hardest there).
+- **Nemeses climb:** it grows every time it wins. Every couple of wins it climbs deeper, and the ones that climb all the way stand at the lord's side and make the Bottom harder.
+- **Bounties in the Delve:** every win puts a bigger price on a nemesis's head. Beat it, wherever it finds you, and the bounty is yours. `!delve bounties` shows who's wanted, and so does `/nemesis` in Discord.
+- **Fight or flee:** a nemesis now stops you as an encounter, and there's no sneaking past it: `!delve fight` or `!delve flee`. Fleeing saves your skin but feeds it, just as if it had killed you: it grows, and its bounty and climb go up.
+- **Epitaphs:** when someone dies in the Delve, their run card gets an epitaph: where they fell, what took them, and what they were carrying.
+
+### Night Fishing
+- **Shoals:** when three or more people cast the same water within five minutes, a shoal gathers and everyone fishing there gets a small rare boost for ten minutes. The fishing overlay shows it, and `!fish shoal` lists the ones running.
+- **The Wrack Pile:** trade your Sea-Wrack at the beachcomber, five at a time, for Delve materials, sometimes bait, and very rarely a piece of gear: `!fish wrack [n]` or `/fish wrack`.
+- **Companions fish too:** the one you bring along now has its own habits at the water. The Duck steals the odd fish but finds trinkets; the cat, the Hound, the night-gaunt and the shantak each have theirs.
+- New Codex achievements for black lakes, trials, nemeses and their bounties, the Wrack Pile and the Duck's trinkets, and one Unspeakable Deed for the fishing-minded.
+
+### The site
+- **The Wall of the Fallen:** a new page on the Ledger with everyone who died in the Delve in the last week, their epitaphs, the week's trial board and the bounties on the Delve's nemeses.
+
+**Developers' notes:** nemeses born in the Delve only grew stronger at home before; now they have somewhere to go and a reason to be hunted. The trial is seeded per week, so everyone gets the same dark and the board compares like with like.
+
 ## Patch 0.67: Coming To
 
 *10 December 2026.* Catatonia no longer takes your whole day or your life.

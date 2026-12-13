@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:34:57Z",
+  "updated": "2026-12-13T18:45:02Z",
   "version": "1.8.1",
   "reason": "routine",
   "files": {
@@ -9,7 +9,7 @@
     "circles.json": "2026-12-13T18:34:57Z",
     "codex.json": "2026-12-13T18:34:57Z",
     "partners.json": "2026-12-11T19:52:00Z",
-    "commands.md": "2026-12-11T18:38:42Z",
+    "commands.md": "2026-12-13T18:45:02Z",
     "guide.md": "2026-12-03T19:18:47Z",
     "sounds.json": "2026-12-02T21:07:59Z",
     "bestiary.json": "2026-12-11T21:08:53Z",
@@ -18,7 +18,7 @@
     "remembrance.json": "2026-12-03T20:03:51Z",
     "investigator.json": "2026-12-13T18:34:57Z",
     "fishing.json": "2026-12-13T18:34:57Z",
-    "patchnotes.md": "2026-12-11T18:38:42Z",
+    "patchnotes.md": "2026-12-13T18:45:02Z",
     "about.md": "2026-12-03T19:18:47Z",
     "nav.json": "2026-11-29T12:46:46Z",
     "covenant.json": "2026-12-13T18:34:57Z",
@@ -28,8 +28,8 @@
     "events.json": "2026-12-13T18:34:57Z",
     "fair.json": "2026-12-11T18:38:42Z",
     "live.json": "2026-12-11T22:28:31Z",
-    "deep.md": "2026-12-11T18:38:42Z",
-    "angling.md": "2026-12-11T18:38:42Z"
+    "deep.md": "2026-12-13T18:45:02Z",
+    "angling.md": "2026-12-13T18:45:02Z"
   },
   "staffApi": "https://forge-web.warden.se",
   "membersPage": "https://eldritzh.com/pages/sanctum"
