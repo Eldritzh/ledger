@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:10:22.3070180Z",
+  "updated": "2026-12-13T20:35:03.5927413Z",
   "unlocked": [
     "toad",
     "margins",
@@ -13,10 +13,10 @@
     "ink"
   ],
   "counters": {
-    "checkins": 165,
-    "fed": 1696604,
-    "tsath_fills": 22,
-    "messages": 2225,
+    "checkins": 166,
+    "fed": 1704742,
+    "tsath_fills": 23,
+    "messages": 2250,
     "banishes": 97,
     "delve_bottoms": 22,
     "sunwait_candles": 5,
@@ -30,16 +30,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 5,
+    "stream:checkins": 6,
     "sum:merchant_buys": 10,
     "@leng": 100,
     "sum:goblins_grabbed": 23,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 50,
-    "stream:messages": 0,
+    "stream:messages": 25,
     "sum:circle_top": 0,
     "stream:banishes": 0,
-    "@moon": 31,
+    "@moon": 37,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -190,11 +190,11 @@
       "wait": ""
     },
     "moon": {
-      "pct": 31.2,
+      "pct": 37.5,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 5,
+          "have": 6,
           "need": 8
         },
         {
@@ -255,11 +255,11 @@
       "wait": ""
     },
     "dreams": {
-      "pct": 88.0,
+      "pct": 92.0,
       "parts": [
         {
           "label": "Fill Tsathoggua to sleeping 25 times",
-          "have": 22,
+          "have": 23,
           "need": 25
         }
       ],
@@ -385,7 +385,7 @@
       "parts": [
         {
           "label": "Signatures",
-          "have": 165,
+          "have": 166,
           "need": 2500
         },
         {
