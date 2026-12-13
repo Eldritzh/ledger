@@ -2,6 +2,14 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.74: Through Player Found
+
+*13 December 2026.* Sponsorships that come through a supplier are shown that way, and the supplier sees all of them in one place.
+
+### The Partners
+- **"via":** a sponsorship brought by a supplier (like Player Found) says so on the Partners page, and its Ad tag in chat can name both: *Ad · Studio X via Player Found*.
+- **The Partner portal:** a supplier's key now shows every sponsorship it brought, whoever holds the contract, with an **All together** table on top: each partnership with its chat lines, impressions, overlay time, on-brand hours and giveaway entrants, and a total. Each deal also shows the supplier's part in it.
+
 ## Patch 0.73: Saturday in Booty Bay
 
 *13 December 2026.* The Booty Bay Fishing Extravaganza moves to Saturdays.
