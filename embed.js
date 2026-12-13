@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.32.0';   // 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.33.0';   // 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -965,6 +965,7 @@
               el('span', { class: 'eldr-badge', text: 'Ad' })
             ])
           ]),
+          p.via ? el('p', { class: 'eldr-small eldr-muted', text: 'via ' + p.via, style: { margin: 0 } }) : null,   // 13 Dec: the supplier who brought it
           p.campaign && p.campaign.name ? el('div', null, el('span', { class: 'eldr-badge red', text: p.campaign.name + (p.campaign.end ? ' · until ' + day(p.campaign.end) : '') })) : null,   // 3 Dec: a running deal
           p.blurb ? el('p', { text: p.blurb, style: { margin: 0 } }) : null,
           (p.codes || []).length ? el('div', { class: 'cd' }, p.codes.map(function (c) {
@@ -1018,6 +1019,8 @@
     var id = e.id || 'partner', out = [];
     var meta = [e.label, e.start || e.end ? (e.start ? day(e.start) : '…') + ' – ' + (e.end ? day(e.end) : 'ongoing') : 'ongoing'];
     if (e.partners) meta.push(e.partners);
+    if (e.via) meta.push('via ' + e.via);
+    if (e.yourRole) meta.push('your part: ' + e.yourRole);
     if (e.ended) meta.push('ended');
     out.push(el('div', { class: 'eldr-row' }, [el('h2', { text: e.name }), el('span', { class: 'eldr-badge gold', text: e.type === 'deal' ? 'Deal' : (e.type === 'charity' ? 'Cause' : 'Partner') })]));
     out.push(el('p', { class: 'eldr-muted eldr-small', text: meta.filter(Boolean).join(' · ') }));
@@ -1054,6 +1057,22 @@
     if (!mRows.length && !cRows.length && !sRows.length && !ciRows.length && !e.charity) out.push(el('p', { class: 'eldr-muted', text: 'Nothing counted yet. The numbers appear after the first stream.' }));
     return el('section', { class: 'eldr-card' }, out);
   }
+  // 13 Dec: every partnership this key sees, added up (one row each, all months), for a supplier with many deals
+  function portalSummary(sm) {
+    var head = ['Partnership', 'Your part', 'Status', 'Start', 'End', 'Chat lines', 'Impressions', 'Overlay shows', 'Overlay min', 'Command uses', 'On-brand hours', 'Streams', 'Circle hours', 'Giveaways', 'Giveaway entrants'];
+    var row = function (r, name, status) { return [name, r.role || '', status, r.start || '', r.end || '', r.posts || 0, r.impressions || 0, r.overlayShows || 0, mins(r.overlaySeconds),
+      r.commandUses || 0, hrs(r.airSec), r.streams || 0, hrs(r.circleSec), r.giveaways || 0, r.gwEntrants || 0]; };
+    var rows = (sm.rows || []).map(function (r) { return row(r, r.name, r.active ? 'running' : 'ended'); });
+    rows.push(row(sm.total || {}, 'All together', sm.running + ' of ' + sm.count + ' running'));
+    var t = sm.total || {};
+    return el('section', { class: 'eldr-card' }, [
+      el('div', { class: 'eldr-row' }, [el('h2', { text: 'All together' }), el('span', { class: 'eldr-badge gold', text: sm.count + ' partnerships' })]),
+      el('p', null, [el('b', { text: num(t.posts || 0) }), ' chat lines · ', el('b', { text: num(t.impressions || 0) }), ' impressions · ',
+        el('b', { text: num(t.overlayShows || 0) }), ' overlay shows · ', el('b', { text: hrs(t.airSec) }), ' on-brand hours · ',
+        el('b', { text: num(t.gwEntrants || 0) }), ' giveaway entrants']),
+      ptTable('Each partnership, all months', 'all-partnerships.csv', head, rows, 'Streams are counted per partnership, so one stream with two of them counts twice in the total.')
+    ]);
+  }
   function portalAbout(ctx) {
     return el('details', { class: 'eldr-about', open: !pkeyGet() }, [el('summary', null, el('span', { class: 't', text: 'About this portal' })), el('div', { class: 'ab' }, [
       el('p', { text: 'Brands, partners and causes that work with the stream can read their own numbers here: chat lines, impressions, overlay time, command uses, on-brand time and streams, campaigns, sponsored circles and giveaway entrants, and for causes the totals raised.' }),
@@ -1087,6 +1106,7 @@
         out.push(el('div', { class: 'eldr-staffbar' }, [
           el('span', { text: (j.partner && j.partner.name || 'Partner') + ' · ' + (j.label || 'key') + ' · ' + (j.validUntil ? 'key works until ' + day(j.validUntil) : 'key works while the partnership runs, then ' + (j.days || 90) + ' days') }),
           el('button', { class: 'eldr-chip', type: 'button', text: 'Sign out', onclick: function () { pkeySet(null); render(ctx.root, false); } })]));
+        if (j.summary && j.summary.count > 1) out.push(portalSummary(j.summary));   // 13 Dec: a supplier's deals together
         (j.entries || []).forEach(function (e) { out.push(portalEntry(e)); });
         out.push(portalAbout(ctx), foot(j.updated ? new Date(j.updated * 1000).toISOString() : ''));
         return out;
