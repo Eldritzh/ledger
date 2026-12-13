@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.30.0';   // 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.31.0';   // 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -818,7 +818,22 @@
         drawBoard();
         out.push(sec);
       }
-      var achs = d.achievements || [];
+      // 12 Dec (Andi's 0.7.5): the Feats: only the very first to get there holds one; the rest show the three closest
+      var feats = (d.achievements || []).filter(function (a) { return a.feat; });
+      if (feats.length) {
+        var fs = el('section', { class: 'eldr-card' }, [el('div', { class: 'eldr-row' }, [el('h2', { text: 'The Feats' }),
+          el('span', { class: 'eldr-badge gold', text: feats.filter(function (a) { return a.holder; }).length + ' of ' + feats.length + ' claimed' })]),
+          el('p', { class: 'eldr-small eldr-muted', text: 'Only the very first to get there holds a Feat and its title. Everyone else still gets the achievements on the way.' })]);
+        feats.forEach(function (a) {
+          var who = a.holder ? el('span', { class: 'ds', html: 'Claimed by <b>' + esc(a.holder) + '</b>' + (a.title ? ' · title: ' + esc(a.title) : '') })
+            : el('span', { class: 'ds', text: 'Unclaimed' + (a.title ? ' · title: ' + a.title : '') + ((a.closest || []).length ? ' · closest: ' + a.closest.map(function (c) { return c.name + ' (' + c.pct + '%)'; }).join(', ') : '') });
+          fs.appendChild(el('div', { class: 'cx-ach' }, [el('span', { class: 'nm', text: a.name }),
+            el('span', { class: 'eldr-badge' + (a.holder ? ' gold' : ''), text: a.holder ? 'Claimed' : 'Open' }),
+            a.desc ? el('span', { class: 'ds', text: a.desc }) : null, who, a.flavor ? el('span', { class: 'fl', text: a.flavor }) : null]));
+        });
+        out.push(fs);
+      }
+      var achs = (d.achievements || []).filter(function (a) { return !a.feat; });
       if (achs.length) {
         var catName = {}, catOrder = [];
         (d.categories || []).forEach(function (c) { catName[c.id] = c.name; catOrder.push(c.id); });
@@ -2222,6 +2237,17 @@
       if (!a.canSave && a.why) box.appendChild(el('p', { class: 'eldr-note', style: { margin: '10px 0 0' }, text: a.why }));
       if (a.note) box.appendChild(el('p', { class: 'eldr-note', style: { margin: '10px 0 0' }, text: a.note }));
       if (a.pending) box.appendChild(el('p', { class: 'eldr-small eldr-muted', style: { margin: '10px 0 0' }, text: 'Your last change is already in effect here; the stream side catches up when Streamer.bot next runs.' }));
+      // 12 Dec (Andi's 0.7.6): where your XP came from, and the supporters' mark
+      if (a.supporter) box.appendChild(el('p', { class: 'eldr-small', style: { margin: '10px 0 0' }, html: '<b style="color:var(--gold)">\u2726 Supporter</b> · one more rite in your Litany, one more swap, and 10% more XP to your own level while you sub or are a member.' }));
+      if (a.xpSplit && a.xpSplit.length) {
+        var sp = el('details', { class: 'eldr-xpsplit', style: { marginTop: '10px' } }, [el('summary', { text: 'Where your XP came from' })]);
+        a.xpSplit.forEach(function (x) {
+          sp.appendChild(el('div', { class: 'eldr-small', style: { marginTop: '6px' } }, [
+            el('div', { class: 'eldr-row', style: { margin: '0' } }, [el('span', { text: x.name }), el('span', { class: 'eldr-muted', text: num(x.xp) + ' XP · ' + x.pct + '%' })]),
+            bar(x.pct, x.id === 'support' ? 'gold' : '')]));
+        });
+        box.appendChild(sp);
+      }
       return box;
     }
     function saveToCharacter(cmd, btn, msg) {
