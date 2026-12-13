@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:51:47Z",
+  "updated": "2026-12-13T19:20:34Z",
   "partners": [
     {
       "id": "goodfuncorp",
@@ -92,6 +92,22 @@
       "commands": [
         "!grimkeep"
       ],
+      "banner": "",
+      "circles": []
+    },
+    {
+      "id": "gunseschaton",
+      "name": "Gunseschaton",
+      "label": "Ad",
+      "type": "ad",
+      "rank": 2,
+      "start": "2026-12-13",
+      "end": "2026-12-14",
+      "blurb": "Buy now on Steam!",
+      "link": "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/",
+      "logo": "",
+      "codes": [],
+      "commands": [],
       "banner": "",
       "circles": []
     },
