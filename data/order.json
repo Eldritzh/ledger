@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-11T22:28:17Z",
+  "updated": "2026-12-13T19:35:44Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -267,8 +267,8 @@
       "rank": 4,
       "rankName": "Initiate",
       "circle": 1,
-      "days": 14,
-      "rep": 2049,
+      "days": 15,
+      "rep": 2149,
       "astray": false
     },
     {
@@ -307,8 +307,28 @@
       "rank": 3,
       "rankName": "Dreamer",
       "circle": 1,
-      "days": 10,
-      "rep": 1675,
+      "days": 11,
+      "rep": 1779,
+      "astray": false
+    },
+    {
+      "name": "tvzombie01",
+      "platform": "twitch",
+      "rank": 2,
+      "rankName": "Listener",
+      "circle": 1,
+      "days": 6,
+      "rep": 1106,
+      "astray": false
+    },
+    {
+      "name": "Eldritzh",
+      "platform": "twitch",
+      "rank": 2,
+      "rankName": "Listener",
+      "circle": 1,
+      "days": 6,
+      "rep": 1137,
       "astray": false
     },
     {
@@ -319,26 +339,6 @@
       "circle": 1,
       "days": 5,
       "rep": 695,
-      "astray": false
-    },
-    {
-      "name": "Eldritzh",
-      "platform": "kick",
-      "rank": 2,
-      "rankName": "Listener",
-      "circle": 1,
-      "days": 5,
-      "rep": 937,
-      "astray": false
-    },
-    {
-      "name": "tvzombie01",
-      "platform": "twitch",
-      "rank": 2,
-      "rankName": "Listener",
-      "circle": 1,
-      "days": 4,
-      "rep": 906,
       "astray": false
     },
     {
