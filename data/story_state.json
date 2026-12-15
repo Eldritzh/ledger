@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:56:50.3103734Z",
+  "updated": "2026-12-15T20:09:57.1786491Z",
   "unlocked": [
     "toad",
     "margins",
@@ -20,7 +20,7 @@
     "banishes": 98,
     "delve_bottoms": 25,
     "sunwait_candles": 5,
-    "deaths": 27,
+    "deaths": 28,
     "gilded_merchants": 1,
     "gates_sealed": 1,
     "chants": 0,
@@ -69,11 +69,11 @@
       "wait": ""
     },
     "deaths": {
-      "pct": 27.0,
+      "pct": 28.0,
       "parts": [
         {
           "label": "The Keeper must fall 100 times",
-          "have": 27,
+          "have": 28,
           "need": 100
         }
       ],
@@ -310,11 +310,11 @@
       "wait": ""
     },
     "graves": {
-      "pct": 5.4,
+      "pct": 5.6,
       "parts": [
         {
           "label": "The Keeper must fall 500 times",
-          "have": 27,
+          "have": 28,
           "need": 500
         }
       ],
