@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:35:03.5927413Z",
+  "updated": "2026-12-15T18:21:12.5090857Z",
   "unlocked": [
     "toad",
     "margins",
@@ -18,7 +18,7 @@
     "tsath_fills": 23,
     "messages": 2250,
     "banishes": 97,
-    "delve_bottoms": 22,
+    "delve_bottoms": 24,
     "sunwait_candles": 5,
     "deaths": 26,
     "gilded_merchants": 1,
@@ -33,7 +33,7 @@
     "stream:checkins": 6,
     "sum:merchant_buys": 10,
     "@leng": 100,
-    "sum:goblins_grabbed": 23,
+    "sum:goblins_grabbed": 24,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 50,
     "stream:messages": 25,
@@ -146,11 +146,11 @@
       "wait": ""
     },
     "goblins": {
-      "pct": 92.0,
+      "pct": 96.0,
       "parts": [
         {
           "label": "Grab 25 treasure goblins",
-          "have": 23,
+          "have": 24,
           "need": 25
         }
       ],

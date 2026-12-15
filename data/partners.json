@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:21:13Z",
+  "updated": "2026-12-15T18:19:49Z",
   "partners": [
     {
       "id": "goodfuncorp",
@@ -60,24 +60,6 @@
       "circles": []
     },
     {
-      "id": "ashen-swarm",
-      "name": "Ashen Swarm",
-      "label": "Ad",
-      "type": "ad",
-      "rank": 2,
-      "start": "2026-12-11",
-      "end": "2026-12-14",
-      "blurb": "Wishlist Ashen Swarm on Steam!",
-      "link": "https://store.steampowered.com/app/4303930/Ashen_Swarm/",
-      "logo": "",
-      "codes": [],
-      "commands": [
-        "!ashenswarm"
-      ],
-      "banner": "",
-      "circles": []
-    },
-    {
       "id": "grimkeep",
       "name": "Grimkeep",
       "label": "Ad",
@@ -94,43 +76,6 @@
       ],
       "banner": "",
       "circles": []
-    },
-    {
-      "id": "gunseschaton",
-      "name": "Guns of Eschaton",
-      "label": "Ad",
-      "type": "ad",
-      "rank": 2,
-      "start": "2026-12-13",
-      "end": "2026-12-14",
-      "blurb": "Buy now on Steam!",
-      "link": "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/",
-      "logo": "",
-      "codes": [],
-      "commands": [
-        "!eschaton"
-      ],
-      "banner": "",
-      "circles": [],
-      "partners": [
-        {
-          "id": "eschatology",
-          "name": "Eschatology Entertainment",
-          "role": "developer",
-          "logo": "",
-          "lead": true,
-          "via": false
-        },
-        {
-          "id": "playerfound",
-          "name": "Player Found",
-          "role": "supplier",
-          "logo": "logos/playerfound-07269740.png",
-          "lead": false,
-          "via": true
-        }
-      ],
-      "via": "Player Found"
     },
     {
       "id": "madness",
