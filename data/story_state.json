@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:27:45.5572795Z",
+  "updated": "2026-12-15T19:05:58.0615915Z",
   "unlocked": [
     "toad",
     "margins",
@@ -13,14 +13,14 @@
     "ink"
   ],
   "counters": {
-    "checkins": 166,
-    "fed": 1704742,
-    "tsath_fills": 23,
+    "checkins": 168,
+    "fed": 1713286,
+    "tsath_fills": 24,
     "messages": 2250,
     "banishes": 97,
     "delve_bottoms": 25,
     "sunwait_candles": 5,
-    "deaths": 26,
+    "deaths": 27,
     "gilded_merchants": 1,
     "gates_sealed": 1,
     "chants": 0,
@@ -30,16 +30,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 6,
+    "stream:checkins": 2,
     "sum:merchant_buys": 10,
     "@leng": 100,
     "sum:goblins_grabbed": 24,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 50,
-    "stream:messages": 25,
+    "stream:messages": 0,
     "sum:circle_top": 0,
     "stream:banishes": 0,
-    "@moon": 37,
+    "@moon": 12,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -69,11 +69,11 @@
       "wait": ""
     },
     "deaths": {
-      "pct": 26.0,
+      "pct": 27.0,
       "parts": [
         {
           "label": "The Keeper must fall 100 times",
-          "have": 26,
+          "have": 27,
           "need": 100
         }
       ],
@@ -190,11 +190,11 @@
       "wait": ""
     },
     "moon": {
-      "pct": 37.5,
+      "pct": 12.5,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 6,
+          "have": 2,
           "need": 8
         },
         {
@@ -255,11 +255,11 @@
       "wait": ""
     },
     "dreams": {
-      "pct": 92.0,
+      "pct": 96.0,
       "parts": [
         {
           "label": "Fill Tsathoggua to sleeping 25 times",
-          "have": 23,
+          "have": 24,
           "need": 25
         }
       ],
@@ -310,11 +310,11 @@
       "wait": ""
     },
     "graves": {
-      "pct": 5.2,
+      "pct": 5.4,
       "parts": [
         {
           "label": "The Keeper must fall 500 times",
-          "have": 26,
+          "have": 27,
           "need": 500
         }
       ],
@@ -385,7 +385,7 @@
       "parts": [
         {
           "label": "Signatures",
-          "have": 166,
+          "have": 168,
           "need": 2500
         },
         {
