@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:35:49.6370966Z",
+  "updated": "2026-12-15T19:40:36.1998765Z",
   "unlocked": [
     "toad",
     "margins",
@@ -16,8 +16,8 @@
     "checkins": 170,
     "fed": 1713286,
     "tsath_fills": 24,
-    "messages": 2325,
-    "banishes": 97,
+    "messages": 2350,
+    "banishes": 98,
     "delve_bottoms": 25,
     "sunwait_candles": 5,
     "deaths": 27,
@@ -36,10 +36,10 @@
     "sum:goblins_grabbed": 24,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 50,
-    "stream:messages": 75,
+    "stream:messages": 100,
     "sum:circle_top": 0,
-    "stream:banishes": 0,
-    "@moon": 25,
+    "stream:banishes": 1,
+    "@moon": 37,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -190,7 +190,7 @@
       "wait": ""
     },
     "moon": {
-      "pct": 25.0,
+      "pct": 37.5,
       "parts": [
         {
           "label": "Souls signed tonight",
@@ -199,7 +199,7 @@
         },
         {
           "label": "Beings banished tonight",
-          "have": 0,
+          "have": 1,
           "need": 4
         }
       ],
@@ -390,7 +390,7 @@
         },
         {
           "label": "Banishments",
-          "have": 97,
+          "have": 98,
           "need": 500
         },
         {

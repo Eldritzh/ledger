@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-15T19:39:12Z",
+  "updated": "2026-12-15T19:49:14Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -312,8 +312,8 @@
       "astray": false
     },
     {
-      "name": "eldritzh",
-      "platform": "youtube",
+      "name": "Eldritzh",
+      "platform": "kick",
       "rank": 3,
       "rankName": "Dreamer",
       "circle": 1,
@@ -699,6 +699,16 @@
       "circle": 1,
       "days": 1,
       "rep": 126,
+      "astray": false
+    },
+    {
+      "name": "kdaintz",
+      "platform": "twitch",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 1,
+      "rep": 100,
       "astray": false
     }
   ]
