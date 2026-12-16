@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.35.0';   // 1.35.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal;  1.34.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned;  1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.36.0';   // 1.36.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists;  1.35.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal;  1.34.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned;  1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -288,6 +288,20 @@
     '.eldr-site .pp-block .eldr-row{align-items:center;gap:10px}',
     '.eldr-site section.eldr-staff{border-top-color:#a8433a;background:linear-gradient(180deg,rgba(122,42,36,.16),var(--panel) 120px)}',
     '.eldr-site section.eldr-staff h2{color:#e08a7f}',
+    // 1.36.0: the Staff Handbook
+    '.eldr-site .hb-wrap{display:grid;grid-template-columns:230px 1fr;gap:20px;align-items:start}',
+    '@media (max-width:760px){.eldr-site .hb-wrap{grid-template-columns:1fr}.eldr-site .hb-nav{position:static}}',
+    '.eldr-site .hb-nav{position:sticky;top:12px;display:flex;flex-direction:column;gap:4px;background:var(--panel);border:1px solid rgba(122,42,36,.6);border-radius:10px;padding:10px}',
+    '.eldr-site .hb-nav a{display:block;padding:7px 10px;border-radius:7px;color:var(--text);text-decoration:none;font-size:14px}',
+    '.eldr-site .hb-nav a[aria-current="true"]{background:rgba(122,42,36,.45);color:#fff}',
+    '.eldr-site .hb-nav .hb-grp{margin:10px 4px 2px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}',
+    '.eldr-site .hb-badge{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;font-size:11px;background:#5a3a10;color:#f3d48a;vertical-align:middle}',
+    '.eldr-site ul.eldr-checks{list-style:none;padding-left:0}',
+    '.eldr-site li.eldr-check label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}',
+    '.eldr-site li.eldr-check input{margin-top:4px;accent-color:#a8433a;flex:none}',
+    '.eldr-site li.eldr-check input:checked+span{opacity:.55;text-decoration:line-through}',
+    '.eldr-site .eldr-adminblock{border-left:3px solid #c9902f;background:rgba(201,144,47,.08);padding:4px 12px;margin:10px 0;border-radius:0 8px 8px 0}',
+    '.eldr-site .hb-hits li{margin:6px 0}.eldr-site .hb-hits small{color:var(--muted)}',
     /* 11 Nov: the menu, the hub, dots for ranks, the look-up card */
     '.eldr-site nav.eldr-nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:-18px 0 30px;padding:0 0 16px;border-bottom:1px solid var(--line)}',
     '.eldr-site nav.eldr-nav .eldr-chip{font-size:11px;padding:5px 11px}',
@@ -528,7 +542,11 @@
       .map(function (c) { return c.replace(/\u0000/g, '|').trim(); });
   }
   function parseMd(md) {
-    var lines = String(md || '').replace(/\r/g, '').split('\n');
+    // 1.36.0: <!-- admin --> … <!-- /admin --> (only in an admin's copy: the forge leaves them out for others) become an
+    // admin block; every other HTML comment is left out
+    md = String(md || '').replace(/\r/g, '').replace(/^[ \t]*<!--\s*admin\s*-->[ \t]*$/gim, '\u0001admin').replace(/^[ \t]*<!--\s*\/admin\s*-->[ \t]*$/gim, '\u0001/admin')
+      .replace(/<!--[\s\S]*?-->/g, '');
+    var lines = md.split('\n'), inAdmin = false;
     var doc = { title: '', intro: [], sections: [] }, cur = null, para = [];
     function flush() {
       if (!para.length) return;
@@ -539,10 +557,13 @@
     for (var i = 0; i < lines.length; i++) {
       var ln = lines[i];
       if (/^#\s+/.test(ln)) { flush(); doc.title = ln.replace(/^#\s+/, '').replace(/[⛧✦☩✠]/g, '').trim(); continue; }
+      if (ln === '\u0001admin' || ln === '\u0001/admin') { flush(); inAdmin = ln === '\u0001admin'; (cur ? cur.blocks : doc.intro).push({ type: inAdmin ? 'adminStart' : 'adminEnd' }); continue; }
       if (/^##\s+/.test(ln)) {
         flush();
         var ttl = ln.replace(/^##\s+/, '').trim(), offH = /\s*\{off\}\s*$/.test(ttl);   // {off}: the whole system is switched off
-        cur = { title: ttl.replace(/\s*\{off\}\s*$/, ''), off: offH, blocks: [] }; doc.sections.push(cur); continue;
+        var hb = /\{handbook\}/.test(ttl), adm = /\{admin\}/.test(ttl);                   // 1.36.0: a handbook chapter, admin only
+        ttl = ttl.replace(/\s*\{(handbook|admin)\}/g, '');
+        cur = { title: ttl.replace(/\s*\{off\}\s*$/, ''), off: offH, handbook: hb, admin: adm, blocks: [] }; doc.sections.push(cur); continue;
       }
       if (/^###\s+/.test(ln)) { flush(); (cur ? cur.blocks : doc.intro).push({ type: 'h3', text: ln.replace(/^###\s+/, '') }); continue; }
       if (/^\s*(-{3,}|\*{3,})\s*$/.test(ln)) { flush(); continue; }
@@ -554,6 +575,14 @@
         var hdr = cells(rows[0]), body = rows.slice(1).filter(function (r) { return !/^\s*\|?\s*:?-{2,}/.test(r); }).map(cells);
         body.forEach(function (r) { if (/^\{off\}\s*/.test(r[0] || '')) { r[0] = r[0].replace(/^\{off\}\s*/, ''); r.off = true; } });   // {off}: this one is switched off
         (cur ? cur.blocks : doc.intro).push({ type: 'table', head: hdr, rows: body });
+        continue;
+      }
+      if (/^\s*\d+[.)]\s+/.test(ln)) {   // 1.36.0: numbered lists
+        flush();
+        var oi = [];
+        while (i < lines.length && /^\s*\d+[.)]\s+/.test(lines[i])) { oi.push(lines[i].replace(/^\s*\d+[.)]\s+/, '')); i++; }
+        i--;
+        (cur ? cur.blocks : doc.intro).push({ type: 'ol', items: oi });
         continue;
       }
       if (/^\s*[-*]\s+/.test(ln)) {
@@ -573,7 +602,14 @@
   function blockNode(b, offWord, offAll) {
     if (b.type === 'p') return el('p', { class: 'eldr-note', html: inline(b.text) });
     if (b.type === 'h3') return el('h3', { html: inline(b.text) });
-    if (b.type === 'ul') return el('ul', null, b.items.map(function (t) { return el('li', { html: inline(t) }); }));
+    if (b.type === 'adminStart' || b.type === 'adminEnd') return el('span', { class: 'eldr-admark', 'data-admin': b.type === 'adminStart' ? '1' : '0' });
+    if (b.type === 'ol') return el('ol', null, b.items.map(function (t) { return el('li', { html: inline(t) }); }));
+    if (b.type === 'ul') return el('ul', { class: b.items.some(function (t) { return /^\[( |x)\]\s/i.test(t); }) ? 'eldr-checks' : null }, b.items.map(function (t) {
+      var m = t.match(/^\[( |x)\]\s+/i);   // 1.36.0: "- [ ] …" is a tick box (kept in this browser by the handbook)
+      if (!m) return el('li', { html: inline(t) });
+      var rest = t.slice(m[0].length);
+      return el('li', { class: 'eldr-check' }, [el('label', null, [el('input', { type: 'checkbox', 'data-ck': slug(rest).slice(0, 60) }), el('span', { html: inline(rest) })])]);
+    }));
     var t = el('table', { class: 'stack' });
     t.appendChild(el('thead', null, el('tr', null, b.head.map(function (h) { return el('th', { html: inline(h) }); }))));
     var tb = el('tbody');
@@ -1283,11 +1319,97 @@
           el('span', { text: 'Staff view · ' + (res.j.name || 'staff') + ' · key valid until ' + day(res.j.expires) }),
           el('button', { class: 'eldr-chip', type: 'button', text: 'Sign out', onclick: function () { store(STAFF_KEY, null); location.reload(); } })])];
         var doc = parseMd(res.j.markdown || '');
-        if (doc.intro.length) out.push(el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { text: 'For staff' })].concat(doc.intro.map(blockNode))));
-        doc.sections.forEach(function (s) { out.push(el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { html: inline(s.title) })].concat(s.blocks.map(blockNode)))); });
+        // 1.36.0: the handbook's chapters live on their own page; here only the command lists, and a way there
+        var hbs = doc.sections.filter(function (s) { return s.handbook; });
+        if (hbs.length) out[0].insertBefore(el('a', { class: 'eldr-chip', href: handbookUrl(ctx), text: '📖 Staff Handbook' }), out[0].lastChild);
+        if (doc.intro.length) out.push(el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { text: 'For staff' })].concat(blockNodes(doc.intro))));
+        doc.sections.filter(function (s) { return !s.handbook; }).forEach(function (s) { out.push(el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { html: inline(s.title) + (s.admin ? '<span class="hb-badge">Admin</span>' : '') })].concat(blockNodes(s.blocks)))); });
         return out;
       })
       .catch(function () { return [el('div', { class: 'eldr-staffbar off', text: 'The staff view is out of reach right now (the forge may be offline).' })]; });
+  }
+
+  // ================================================================== 1.36.0 (16 Dec): THE STAFF HANDBOOK
+  // The same /web/staff text as the Commands page's staff sections: "## … {handbook}" sections are chapters, the rest are
+  // the command lists (one more chapter, Commands). {admin} chapters and <!-- admin --> blocks only reach admins' keys
+  // (the forge leaves them out for everyone else); the page marks them. Tick boxes are kept in this browser only.
+  function handbookUrl(ctx) { return (ctx.site && ctx.site.handbookPage) || 'https://eldritzh.com/pages/staff-handbook'; }
+  function blockNodes(blocks) {
+    var out = [], box = null;
+    blocks.forEach(function (b) {
+      if (b.type === 'adminStart') { box = el('div', { class: 'eldr-adminblock' }, [el('span', { class: 'hb-badge', text: 'Admin only', style: { marginLeft: '0' } })]); out.push(box); return; }
+      if (b.type === 'adminEnd') { box = null; return; }
+      (box || { appendChild: function (n) { out.push(n); } }).appendChild(blockNode(b));
+    });
+    return out;
+  }
+  var HB_TICKS = 'eldr_hb_ticks';
+  function hbTicks() { try { return JSON.parse(stored(HB_TICKS) || '{}') || {}; } catch (e) { return {}; } }
+  function handbook(ctx) {
+    var out = [head(ctx.opts, 'Staff Handbook', 'For the crew', 'What to do on stream night, with partners, and when something breaks.')];
+    var key = stored(STAFF_KEY), api = ctx.site && ctx.site.staffApi;
+    if (!api) { out.push(empty('The handbook is closed right now.')); return out; }
+    if (!key) { out.push(el('p', { class: 'eldr-note', text: 'Only for staff. Run /modkey get in Discord and paste the key below.' }), staffSignIn()); return out; }
+    return fetch(api.replace(/\/+$/, '') + '/web/staff', { headers: { 'X-Staff-Key': key }, cache: 'no-store', credentials: 'omit' })
+      .then(function (r) { return r.json().then(function (j) { return { status: r.status, j: j }; }); })
+      .then(function (res) {
+        if (res.status === 401) { store(STAFF_KEY, null); out.push(el('div', { class: 'eldr-staffbar off', text: 'Your staff key has expired or was revoked. Get a new one in Discord with /modkey get.' }), staffSignIn()); return out; }
+        if (!res.j || !res.j.ok) { out.push(el('div', { class: 'eldr-staffbar off', text: (res.j && res.j.error) || 'The handbook could not be loaded.' })); return out; }
+        var j = res.j, doc = parseMd(j.markdown || '');
+        out.push(el('div', { class: 'eldr-staffbar' }, [
+          el('span', { html: 'Staff Handbook · ' + esc(j.name || 'staff') + (j.admin ? '<span class="hb-badge">Admin</span>' : '') + ' · key valid until ' + esc(day(j.expires)) }),
+          el('button', { class: 'eldr-chip', type: 'button', text: 'Sign out', onclick: function () { store(STAFF_KEY, null); location.reload(); } })]));
+        var chapters = doc.sections.filter(function (s) { return s.handbook; }).map(function (s) { return { id: slug(s.title.replace(/^[^\w]+/, '')), title: s.title, admin: s.admin, secs: [s] }; });
+        chapters = chapters.filter(function (c) { return !c.admin; }).concat(chapters.filter(function (c) { return c.admin; }));   // Dave's chapters together, after the crew's
+        var cmds = doc.sections.filter(function (s) { return !s.handbook; });
+        if (cmds.length) chapters.push({ id: 'commands', title: '⌨ Commands', admin: false, secs: cmds, intro: doc.intro });
+        if (!chapters.length) { out.push(empty('Nothing here yet.')); return out; }
+        var nav = el('nav', { class: 'hb-nav', 'aria-label': 'Chapters' }), main = el('div');
+        var search = el('input', { class: 'eldr-search', type: 'search', placeholder: 'Search the handbook…', 'aria-label': 'Search the handbook' });
+        function current() { var h = (location.hash || '').replace(/^#/, ''); return chapters.some(function (c) { return c.id === h; }) ? h : chapters[0].id; }
+        function draw() {
+          var q = (search.value || '').trim().toLowerCase(), cur = current();
+          nav.innerHTML = '';
+          var lastAdmin = null;
+          chapters.forEach(function (c) {
+            if (c.admin && lastAdmin === false) nav.appendChild(el('div', { class: 'hb-grp', text: 'Admin only' }));
+            if (c.id === 'commands') nav.appendChild(el('div', { class: 'hb-grp', text: 'Reference' }));
+            lastAdmin = c.admin;
+            nav.appendChild(el('a', { href: '#' + c.id, 'aria-current': String(!q && c.id === cur), html: inline(c.title) }));
+          });
+          main.innerHTML = '';
+          if (q) {   // search: every line that matches, with its chapter
+            var hits = [];
+            chapters.forEach(function (c) {
+              var tmp = el('div', null, c.secs.map(function (s) { return el('section', null, [el('h3', { html: inline(s.title) })].concat(blockNodes(s.blocks))); }));
+              tmp.querySelectorAll('li, p, tr, h3').forEach(function (n) { var t = n.textContent || ''; if (t.toLowerCase().indexOf(q) >= 0 && hits.length < 60) hits.push({ c: c, t: t.trim() }); });
+            });
+            main.appendChild(el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { text: hits.length ? hits.length + (hits.length === 60 ? '+' : '') + ' found' : 'Nothing found' }),
+              el('ul', { class: 'hb-hits' }, hits.map(function (h) { return el('li', null, [el('a', { href: '#' + h.c.id, text: h.t.length > 160 ? h.t.slice(0, 157) + '…' : h.t, onclick: function () { search.value = ''; } }), ' ', el('small', { html: '· ' + inline(h.c.title) })]); }))]));
+            return;
+          }
+          var c = chapters.filter(function (x) { return x.id === cur; })[0];
+          if (c.intro && c.intro.length) main.appendChild(el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { text: 'For staff' })].concat(blockNodes(c.intro))));
+          c.secs.forEach(function (s) {
+            main.appendChild(el('section', { class: 'eldr-card eldr-staff', id: 'hb-' + slug(s.title) }, [el('h2', { html: inline(s.title) + (s.admin ? '<span class="hb-badge">Admin only</span>' : '') })].concat(blockNodes(s.blocks))));
+          });
+          // tick boxes, kept in this browser per chapter
+          var ticks = hbTicks();
+          main.querySelectorAll('input[data-ck]').forEach(function (cb) {
+            var k = c.id + ':' + cb.getAttribute('data-ck');
+            cb.checked = !!ticks[k];
+            cb.addEventListener('change', function () { var t = hbTicks(); if (cb.checked) t[k] = 1; else delete t[k]; store(HB_TICKS, JSON.stringify(t)); });
+          });
+          if (main.querySelector('input[data-ck]')) main.appendChild(el('button', { class: 'eldr-chip', type: 'button', text: 'Clear the ticks in this chapter', onclick: function () {
+            var t = hbTicks(); Object.keys(t).forEach(function (k) { if (k.indexOf(c.id + ':') === 0) delete t[k]; }); store(HB_TICKS, JSON.stringify(t)); draw(); } }));
+        }
+        search.addEventListener('input', draw);
+        window.addEventListener('hashchange', function () { draw(); try { window.scrollTo({ top: Math.max(0, main.getBoundingClientRect().top + window.scrollY - 80) }); } catch (e) {} });
+        draw();
+        out.push(search, el('div', { class: 'hb-wrap' }, [nav, main]), foot(j.updated ? new Date(j.updated * 1000).toISOString() : ''));
+        return out;
+      })
+      .catch(function () { out.push(el('div', { class: 'eldr-staffbar off', text: 'The handbook is out of reach right now (the forge may be offline).' })); return out; });
   }
 
   // ================================================================== SOUNDS (sounds.txt)
@@ -3468,7 +3590,7 @@
   var pyramid = mdPage('pyramid.md', 'The Black Pyramid', 'One life, a new pyramid every week'); // 1.32.0 (13 Dec)
 
   var PAGES = { hub: hub, rift: rift, wall: wall, story: story, commands: commands, pacts: pacts, circles: circles, codex: codex, partners: partners, charity: charity, causes: charity, sounds: sounds, bestiary: bestiary, congregation: congregation, order: order, esorder: order, remembrance: remembrance,
-    investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: deep, delve: deep, mydelve: myDelve, 'my-delve': myDelve, angling: angling, anglers: angling, pyramid: pyramid, 'black-pyramid': pyramid, portal: portal, 'partner-portal': portal };
+    investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: deep, delve: deep, mydelve: myDelve, 'my-delve': myDelve, angling: angling, anglers: angling, pyramid: pyramid, 'black-pyramid': pyramid, portal: portal, 'partner-portal': portal, handbook: handbook, 'staff-handbook': handbook };
 
   // ------------------------------------------------------------------ mount
   function render(root, quiet) {
