@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.33.0';   // 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.34.0';   // 1.34.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned;  1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -993,7 +993,9 @@
     h = h.replace(m[0], '').replace(/^#&/, '#'); if (h === '#') h = '';
     try { history.replaceState(null, '', location.pathname + location.search + h); } catch (e) {}
   }
-  function csvCell(v) { v = v == null ? '' : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+  // 1.34.0: a cell can be a link, { text, href }: a link on the page, the address in the CSV
+  function cellText(v) { return v && typeof v === 'object' ? (v.href || v.text || '') : v; }
+  function csvCell(v) { v = cellText(v); v = v == null ? '' : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
   function csvButton(name, head, rows) {
     return el('button', { class: 'eldr-chip', type: 'button', text: 'Download CSV', onclick: function () {
       var txt = [head].concat(rows).map(function (r) { return r.map(csvCell).join(','); }).join('\r\n');
@@ -1005,7 +1007,9 @@
     if (!rows.length) return null;
     var t = el('table', { class: 'stack' });
     t.appendChild(el('thead', null, el('tr', null, head.map(function (h) { return el('th', { text: h }); }))));
-    t.appendChild(el('tbody', null, rows.map(function (r) { return el('tr', null, r.map(function (c) { return el('td', { text: c == null ? '' : String(c) }); })); })));
+    t.appendChild(el('tbody', null, rows.map(function (r) { return el('tr', null, r.map(function (c) {
+      if (c && typeof c === 'object') return el('td', null, c.href ? el('a', { href: c.href, target: '_blank', rel: 'noopener', text: c.text || 'link' }) : el('span', { class: 'eldr-muted', text: c.text || '' }));
+      return el('td', { text: c == null ? '' : String(c) }); })); })));
     return el('div', { class: 'pp-block' }, [
       el('div', { class: 'eldr-row' }, [el('h3', { text: title }), csvButton(file, head, rows)]),
       note ? el('p', { class: 'eldr-muted eldr-small', text: note }) : null,
@@ -1033,24 +1037,46 @@
       var k = e.commitment;
       out.push(el('p', { class: 'eldr-small', text: 'Commitment: ' + k.hours + ' h' + (k.streams ? ' over ' + k.streams + ' streams of at least ' + k.streamMin + ' min' : '') + (k.game ? ' in ' + k.game : '') + (k.repeat === 'monthly' ? ', every month' : '') + '.' }));
     }
+    // 1.34.0: how long the partner has been on show: the site, a banner, the credits, the pinned link
+    var sh = e.shown || {};
+    if (sh.siteDays || sh.creditStreams || sh.pinnedStreams || e.autopin) {
+      var bits = [];
+      if (sh.siteDays) bits.push(['On the site ', el('b', { text: num(sh.siteDays) + (sh.siteDays === 1 ? ' day' : ' days') }), sh.siteFirst ? ' since ' + day(sh.siteFirst) : '', sh.siteNow === false && sh.siteLast ? ' (until ' + day(sh.siteLast) + ')' : '']);
+      if (sh.bannerDays) bits.push([el('b', { text: num(sh.bannerDays) }), sh.bannerDays === 1 ? ' day with a banner' : ' days with a banner']);
+      if (sh.creditStreams) bits.push(['in the credits of ', el('b', { text: num(sh.creditStreams) }), sh.creditStreams === 1 ? ' stream' : ' streams']);
+      if (sh.pinnedStreams || e.autopin) bits.push(['your link pinned in chat in ', el('b', { text: num(sh.pinnedStreams || 0) }), (sh.pinnedStreams === 1 ? ' stream' : ' streams') + (e.autopin === 'all' ? ' (every stream while you run)' : e.autopin ? ' (' + e.autopin + ' agreed)' : '')]);
+      var line = [];
+      bits.forEach(function (b, i) { if (i) line.push(' · '); line = line.concat(b); });
+      out.push(el('p', { class: 'eldr-small' }, line));
+    }
     var months = Object.keys(e.months || {}).sort().reverse();
     var mHead = ['Month', 'Chat lines', 'Impressions', 'Avg viewers per line', 'Pinned', 'Overlay shows', 'Overlay min', 'Avg viewers on overlay', 'Command uses', 'On-brand hours', 'Streams', 'Circle hours', 'Giveaways', 'Giveaway entrants'];
     var mRows = months.map(function (m) { var s = e.months[m] || {};
       return [m, s.posts || 0, s.impressions || 0, avg(s.impressions, s.postViewerSamples), s.pins || 0, s.overlayShows || 0, mins(s.overlaySeconds), avg(s.overlayViewers, s.overlayViewerSamples),
-              s.commandUses || 0, hrs(s.airSec), s.streams || 0, hrs(s.circleSec), s.giveaways || 0, s.gwEntrants || 0]; });
+              s.commandUses || 0, hrs(s.airSec), s.streams || 0, hrs(s.circleSec), s.giveaways || 0, s.gwEntrants || 0,
+              s.ytPosts || 0, s.ytImpressions || 0, avg(s.ytImpressions, s.ytPostSamples), avg(s.ytOverlayViewers, s.ytOverlayViewerSamples), s.siteDays || 0, s.bannerDays || 0, s.creditStreams || 0, s.pinnedStreams || 0]; });
+    mHead = mHead.concat(['YouTube chat lines', 'YouTube impressions', 'Avg YouTube viewers per line', 'Avg YouTube viewers on overlay', 'Days on the site', 'Days with a banner', 'Streams in the credits', 'Streams with your link pinned']);
     if (e.type === 'charity' || months.some(function (m) { return (e.months[m] || {}).chDonations; })) {   // a cause: what was raised each month
       mHead = mHead.concat(['Donations', 'Donors', 'Raised', 'Biggest gift', 'Matched']);
       mRows = mRows.map(function (r, i) { var s = e.months[months[i]] || {}; return r.concat([s.chDonations || 0, s.chDonors || 0, s.raised || '', s.biggest || '', s.matched || '']); });
     }
-    out.push(ptTable('By month', id + '-months.csv', mHead, mRows, 'Impressions: each chat line counted once per viewer watching on Twitch at that moment.'));
-    var cHead = ['Campaign', 'Start', 'End', 'Chat lines', 'Impressions', 'Overlay shows', 'Command uses', 'On-brand hours', 'Streams', 'Giveaway entrants'];
-    var cRows = (e.campaigns || []).map(function (c) { return [c.name, c.start, c.end, c.posts || 0, c.impressions || 0, c.overlayShows || 0, c.commandUses || 0, hrs(c.airSec), c.streams || 0, c.gwEntrants || 0]; }).reverse();
+    out.push(ptTable('By month', id + '-months.csv', mHead, mRows, 'Impressions: each chat line counted once per viewer watching at that moment, on Twitch and on YouTube apart. A day on the site counts once, whatever the hour.'));
+    var cHead = ['Campaign', 'Start', 'End', 'Chat lines', 'Impressions', 'YouTube impressions', 'Overlay shows', 'Command uses', 'On-brand hours', 'Streams', 'Giveaway entrants', 'Days on the site', 'Days with a banner'];
+    var cRows = (e.campaigns || []).map(function (c) { return [c.name, c.start, c.end, c.posts || 0, c.impressions || 0, c.ytImpressions || 0, c.overlayShows || 0, c.commandUses || 0, hrs(c.airSec), c.streams || 0, c.gwEntrants || 0, c.siteDays || 0, c.bannerDays || 0]; }).reverse();
     out.push(ptTable('Campaigns', id + '-campaigns.csv', cHead, cRows));
     var sHead = ['Stream start', 'Length (min)', 'Games', 'On-brand min', 'Counted', 'Chat lines', 'Impressions', 'Avg viewers per line', 'Pinned', 'Overlay shows', 'Overlay min', 'Command uses', 'Circle min', 'Giveaway entrants', 'Campaign'];
+    var nowS = Date.now() / 1000;
     var sRows = (e.streams || []).slice().reverse().map(function (r) {
-      return [unixDay(r.start), mins((r.end || 0) - (r.start || 0)), r.games || '', mins(r.air), r.counted ? 'yes' : 'no', r.lines || 0, r.imp || 0, r.avgLine || '', r.pins || 0, r.shows || 0, mins(r.ovSec), r.cmds || 0, mins(r.circleSec), r.gw || 0, r.campaign || ''].concat(e.type === 'charity' ? [r.don || 0, r.raised || ''] : []); });
+      // 1.34.0: where it was live, the YouTube half, the credits, and the recordings (Twitch keeps its VODs only for a while)
+      var tw = r.twUrl ? (r.twUntil && r.twUntil < nowS ? { text: 'expired' } : { text: 'Twitch VOD', href: r.twUrl }) : '';
+      return [unixDay(r.start), mins((r.end || 0) - (r.start || 0)), r.games || '', (r.plat || '').split(',').filter(Boolean).map(function (p) { return p === 'youtube' ? 'YouTube' : p === 'twitch' ? 'Twitch' : p; }).join(' + '),
+        mins(r.air), r.counted ? 'yes' : 'no', r.lines || 0, r.imp || 0, r.avgLine || '', r.ytLines || 0, r.ytImp || 0, r.ytPeak || '', r.ytAvg || '', r.ytViews || '',
+        r.pins || 0, r.pinned ? 'yes' : 'no', r.shows || 0, mins(r.ovSec), r.cmds || 0, mins(r.circleSec), r.gw || 0, r.credits ? 'yes' : 'no', r.campaign || '',
+        r.ytUrl ? { text: 'YouTube', href: r.ytUrl } : '', tw].concat(e.type === 'charity' ? [r.don || 0, r.raised || ''] : []); });
+    sHead = ['Stream start', 'Length (min)', 'Games', 'Live on', 'On-brand min', 'Counted', 'Chat lines', 'Impressions', 'Avg viewers per line', 'YouTube chat lines', 'YouTube impressions',
+      'YouTube peak viewers', 'YouTube avg viewers', 'YouTube views', 'Pinned', 'Link pinned all stream', 'Overlay shows', 'Overlay min', 'Command uses', 'Circle min', 'Giveaway entrants', 'In the credits', 'Campaign', 'YouTube video', 'Twitch VOD'];
     if (e.type === 'charity') sHead = sHead.concat(['Donations', 'Raised']);
-    out.push(ptTable('By stream', id + '-streams.csv', sHead, sRows, 'A stream counts for you when it had enough minutes in your game or category.'));
+    out.push(ptTable('By stream', id + '-streams.csv', sHead, sRows, 'A stream counts for you when it had enough minutes in your game or category. YouTube views are counted again for 30 days after the stream. Twitch keeps its recordings only for a while; the YouTube video stays.'));
     var ciHead = ['Circle', 'Game', 'Status', 'Minutes', 'Owed (min)', 'Streams', 'Streams owed', 'Due'];
     var ciRows = (e.circles || []).map(function (c) { return ['#' + c.id, c.game, c.status, c.min != null ? c.min : '', c.reqMin != null ? c.reqMin : '', c.sessions != null ? c.sessions : '', c.sessionsNeed || '', c.deadline ? unixDay(c.deadline) : '']; });
     out.push(ptTable('Sponsored circles', id + '-circles.csv', ciHead, ciRows));
@@ -1059,9 +1085,9 @@
   }
   // 13 Dec: every partnership this key sees, added up (one row each, all months), for a supplier with many deals
   function portalSummary(sm) {
-    var head = ['Partnership', 'Your part', 'Status', 'Start', 'End', 'Chat lines', 'Impressions', 'Overlay shows', 'Overlay min', 'Command uses', 'On-brand hours', 'Streams', 'Circle hours', 'Giveaways', 'Giveaway entrants'];
-    var row = function (r, name, status) { return [name, r.role || '', status, r.start || '', r.end || '', r.posts || 0, r.impressions || 0, r.overlayShows || 0, mins(r.overlaySeconds),
-      r.commandUses || 0, hrs(r.airSec), r.streams || 0, hrs(r.circleSec), r.giveaways || 0, r.gwEntrants || 0]; };
+    var head = ['Partnership', 'Your part', 'Status', 'Start', 'End', 'Chat lines', 'Impressions', 'YouTube impressions', 'Overlay shows', 'Overlay min', 'Command uses', 'On-brand hours', 'Streams', 'Circle hours', 'Giveaways', 'Giveaway entrants', 'Days on the site', 'Streams in the credits'];
+    var row = function (r, name, status) { return [name, r.role || '', status, r.start || '', r.end || '', r.posts || 0, r.impressions || 0, r.ytImpressions || 0, r.overlayShows || 0, mins(r.overlaySeconds),
+      r.commandUses || 0, hrs(r.airSec), r.streams || 0, hrs(r.circleSec), r.giveaways || 0, r.gwEntrants || 0, r.siteDays || 0, r.creditStreams || 0]; };
     var rows = (sm.rows || []).map(function (r) { return row(r, r.name, r.active ? 'running' : 'ended'); });
     rows.push(row(sm.total || {}, 'All together', sm.running + ' of ' + sm.count + ' running'));
     var t = sm.total || {};
@@ -1075,7 +1101,7 @@
   }
   function portalAbout(ctx) {
     return el('details', { class: 'eldr-about', open: !pkeyGet() }, [el('summary', null, el('span', { class: 't', text: 'About this portal' })), el('div', { class: 'ab' }, [
-      el('p', { text: 'Brands, partners and causes that work with the stream can read their own numbers here: chat lines, impressions, overlay time, command uses, on-brand time and streams, campaigns, sponsored circles and giveaway entrants, and for causes the totals raised.' }),
+      el('p', { text: 'Brands, partners and causes that work with the stream can read their own numbers here: chat lines, impressions, overlay time, command uses, on-brand time and streams, campaigns, sponsored circles and giveaway entrants, and for causes the totals raised. Twitch and YouTube are counted apart, each stream links its YouTube video and Twitch recording, and you can see how many days you were on the site and in how many streams you were in the credits.' }),
       el('p', { text: 'Never here: the names of viewers or donors, or anything about other partners.' }),
       el('p', { text: 'Access is by a personal key that Eldritzh sends you. It works while the partnership runs and for 90 days after it ends, then it stops by itself. We keep only a fingerprint of it, not the key. This browser keeps it for this visit only.' }),
       el('p', null, ['To have a key switched off right away, or to ask about your numbers, mail ', el('a', { href: 'mailto:dave@eldritzh.com', text: 'dave@eldritzh.com' }), ' or reach out ', discordLink(ctx, 'on Discord'), '.']),
