@@ -1830,7 +1830,8 @@
         draw();
         var oddsNote = odds ? el('p', { class: 'eldr-small eldr-muted', text: 'Chance = how likely one sealed shard is to hold that effect right now. The second figure is for an Onyx-Sealed shard or an Eldritch Pact poured into the rift, which reach deeper.'
           + (d.omen && d.omen.id ? ' This week\'s Omen is already counted in.' : '') + (d.odds && d.odds.glimmerPct ? ' So is the Covenant\'s Shard-Glimmer.' : '')
-          + ' Switched-off effects are never drawn, so the figures move a little when the Rift changes.' }) : null;
+          + ' Switched-off effects are never drawn, so the figures move a little when the Rift changes.'
+          + (d.odds && d.odds.pityN ? ' Bad-luck protection: nobody draws more than ' + d.odds.pityN + ' shards in a row without an Eldritch one.' : '') }) : null;
         out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: 'Every shard' }), oddsNote, chips, box]));
         return out.concat(foot(d.updated));
       })
@@ -1937,6 +1938,9 @@
       box.appendChild(el('p', { text: sealed ? sealed + ' sealed shard' + (sealed === 1 ? '' : 's') + ' waiting.' : 'No sealed shards right now.' }));
       if (sealed) box.appendChild(el('div', { class: 'eldr-keyrow' }, sealed > 1 ? [b1, ba] : [b1]));
       box.appendChild(msg);
+      if (d.pity && d.pity.left) box.appendChild(el('p', { class: 'eldr-small eldr-muted', text: d.pity.left === 1
+        ? 'Bad-luck protection: your next shard is Eldritch.'
+        : 'Bad-luck protection: an Eldritch shard is yours within the next ' + d.pity.left + ' shards you open (it resets when one comes).' }));
       // 1.34.0 (16 Dec): Bound shards from the shop take the effect you choose
       if (d.bound || d.boundEld) box.appendChild(bindBox(d));
       if (d.shop) box.appendChild(buyBox(d));
