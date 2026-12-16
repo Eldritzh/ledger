@@ -62,7 +62,7 @@
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
   var T0 = Date.now();
-  var VERSION = '1.9.0';   // 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
+  var VERSION = '1.10.0';   // 1.10.0 (16 Dec): a deal's "ends in" counts down (minutes in the last hour) and its banner goes the moment it's over; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788';
@@ -156,15 +156,18 @@
       if (p.end && today > p.end) return false;
       if (p.banner === false || p.banner === 'off') return false;
       if (p.banner === true || p.banner === 'on') return true;
-      return p.type === 'charity' || !!p.end || !!(p.campaign && p.campaign.end) || !!(p.giveaway && /open|run|live|start/i.test(String(p.giveaway.status || '')));
+      return p.type === 'charity' || !!p.end || !!(campLive(p) && p.campaign.end) || !!(p.giveaway && /open|run|live|start/i.test(String(p.giveaway.status || '')));
     }).sort(function (a, b) { return (a.type === 'charity' ? 0 : 1) - (b.type === 'charity' ? 0 : 1) || (a.rank || 0) - (b.rank || 0); })
       .filter(function (p) { return store(hideKeyOf(p)) !== '1'; });
   }
   // hiding a banner lasts until that partner's dates (or its deal) change
   function hideKeyOf(p) { return 'eldrTbHide:' + p.id + ':' + (p.campaign && p.campaign.name ? p.campaign.name + '@' + (p.campaign.end || '') : (p.end || '')); }
-  // 3 Dec: "ends in 3 days" / "ends in 5 h" / "last day" for a deal
+  // 16 Dec: a deal whose end time has passed is over (the page may be older than that)
+  function campLive(p) { var c = p && p.campaign; return !!(c && c.name && !(Number(c.endsAt || 0) > 0 && Number(c.endsAt) <= nowUnix())); }
+  // 3 Dec: "ends in 3 days" / "ends in 5 h" / "last day" for a deal; 16 Dec: minutes in the last hour, and it ticks
   function endsIn(c, today) {
-    var at = Number(c.endsAt || 0) * 1000, left = at - Date.now();
+    var at = Number(c.endsAt || 0) * 1000, left = at - nowUnix() * 1000;
+    if (at > 0 && left > 0 && left < 36e5) return 'ends in ' + Math.max(1, Math.ceil(left / 6e4)) + ' min';
     if (at > 0 && left > 0 && left < 864e5) return 'ends in ' + Math.max(1, Math.round(left / 36e5)) + ' h';
     if (c.end === today) return 'last day';
     var d = c.end ? daysBetween(today, c.end) : 0;
@@ -380,7 +383,7 @@
     var code = (p.codes || []).filter(function (x) { return x && x.code && (!x.expires || x.expires >= today); })[0];
     if (code) extra.push(el('div', { class: 'eldr-tb-extra' }, ['Code ', el('code', { text: code.code }), code.text ? ' ' + code.text : '']));
     var hideKey = hideKeyOf(p);
-    var camp = p.campaign && p.campaign.name ? p.campaign : null;
+    var camp = campLive(p) ? p.campaign : null;
     var lbl = p.label || (charity ? 'Charity' : 'Ad');
     var adToo = !charity && !/\b(ad|ads|advert|advertising|annons|reklam|sponsored|paid)\b/i.test(lbl);   // the label and Ad, as on the Partners page
     var card = el('div', { class: 'eldr-tb-card', style: { '--k': k, '--kg': hexA(k, .14), '--kg2': hexA(k, .45) } }, [
@@ -390,7 +393,7 @@
           el('span', { class: 'eldr-tb-label', text: lbl }),   // the disclosure label always shows
           adToo ? el('span', { class: 'eldr-tb-label', text: 'Ad' }) : null,
           el('span', { class: 'eldr-tb-title', text: camp ? p.name + ' · ' + camp.name : p.name }),
-          camp && camp.end ? el('span', { class: 'eldr-tb-end', text: endsIn(camp, today) || 'until ' + short(camp.end) })
+          camp && camp.end ? el('span', { class: 'eldr-tb-end', 'data-ends': String(camp.endsAt || ''), text: endsIn(camp, today) || 'until ' + short(camp.end) })
             : p.end ? el('span', { class: 'eldr-tb-end', text: (p.end === today ? 'last day' : 'until ' + short(p.end)) }) : null
         ]),
         p.blurb ? el('div', { class: 'eldr-tb-blurb', text: p.blurb }) : null
@@ -460,7 +463,7 @@
     var evs = OPT('events', '1') === '0' ? [] : runningEvents(evData, today);
     var nxt = evs.length ? nextEvent(evData, today, evs) : null;
     var bns = OPT('banners', '1') === '0' ? [] : bannerPartners(ptData, today);
-    var sig = JSON.stringify([today, gw && [gw.name, gw.status, gw.entrants, gw.cost], evs, nxt && nxt.id, bns.map(function (b) { return [b.id, b.charity && b.charity.raised, b.giveaway && b.giveaway.status, b.blurb, b.campaign && b.campaign.name]; })]);
+    var sig = JSON.stringify([today, gw && [gw.name, gw.status, gw.entrants, gw.cost], evs, nxt && nxt.id, bns.map(function (b) { return [b.id, b.charity && b.charity.raised, b.giveaway && b.giveaway.status, b.blurb, campLive(b) && b.campaign.name]; })]);
     if (sig === lastSig && root && root.isConnected) return;
     lastSig = sig;
     var r = mountPoint();
@@ -472,6 +475,19 @@
     if (evs.length) r.appendChild(drawEvents(evs, nxt, today));
     if (bns.length || gwCard) r.appendChild(el('div', { class: 'eldr-tb-bnwrap', role: 'region', 'aria-label': 'Giveaway, charity and sponsors' },
       el('div', { class: 'eldr-tb-bn' }, (gwCard ? [gwCard] : []).concat(bns.map(function (b) { return drawBanner(b, today); })))));
+  }
+
+  // 1.10.0 (16 Dec): the banners' "ends in" keeps counting, and a deal that runs out goes without a reload
+  function tickEnds() {
+    if (!root || !root.isConnected || !lastData) return;
+    var over = false, today = todayStr();
+    Array.prototype.forEach.call(root.querySelectorAll('.eldr-tb-end[data-ends]'), function (n) {
+      var at = Number(n.getAttribute('data-ends')) || 0;
+      if (!at) return;
+      if (at <= nowUnix()) { over = true; return; }
+      var t = endsIn({ endsAt: at }, today); if (t && n.textContent !== t) n.textContent = t;
+    });
+    if (over) { lastSig = ''; render(lastData[0], lastData[1], lastData[2]); }
   }
 
   function refresh() {
@@ -913,6 +929,7 @@
       t = setTimeout(function () { t = null; if (root && !root.isConnected) { lastSig = ''; root = null; render(lastData[0], lastData[1], lastData[2]); } }, 150);
     }).observe(document.body, { childList: true, subtree: true });
     setInterval(refresh, 5 * 60 * 1000);   // also turns the day over at midnight
+    setInterval(tickEnds, 30 * 1000);       // 1.10.0: a deal's time left counts down, and its banner goes when it's over
     setInterval(refreshLive, 90 * 1000);   // 1.3.0: the LIVE tags follow within a minute or two
     setInterval(function () { if (!document.hidden) livePanel(); }, 60 * 1000);   // 1.4.0: the panel's clock
     document.addEventListener('visibilitychange', function () { if (!document.hidden) { refresh(); refreshLive(); } });
