@@ -62,7 +62,7 @@
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
   var T0 = Date.now();
-  var VERSION = '1.9.0';   // 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
+  var VERSION = '1.10.0';   // 1.10.0 (16 Dec): a banner uses the partner's bannerLink (its counted /go link) when partners.json has one; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788';
@@ -365,7 +365,7 @@
   function drawBanner(p, today) {
     var charity = p.type === 'charity';
     var k = charity ? GREEN : GOLD;
-    var link = safeUrl(p.link);
+    var link = safeUrl(p.bannerLink) || safeUrl(p.link);   // 1.10.0: the banner's own counted link (/go/<id>/banner) when there is one
     var logo = p.logo ? (safeUrl(p.logo) || (/^[\w\/.-]+$/.test(p.logo) ? BASE + 'data/' + p.logo : '')) : '';
     var extra = [];
     if (charity && p.charity) {
