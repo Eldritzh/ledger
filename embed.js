@@ -818,7 +818,7 @@
         drawBoard();
         out.push(sec);
       }
-      // 12 Dec (Andi's 0.7.5): the Feats: only the very first to get there holds one; the rest show the three closest
+      // 12 Dec: the Feats: only the very first to get there holds one; the rest show the three closest
       var feats = (d.achievements || []).filter(function (a) { return a.feat; });
       if (feats.length) {
         var fs = el('section', { class: 'eldr-card' }, [el('div', { class: 'eldr-row' }, [el('h2', { text: 'The Feats' }),
@@ -2268,7 +2268,7 @@
       if (!a.canSave && a.why) box.appendChild(el('p', { class: 'eldr-note', style: { margin: '10px 0 0' }, text: a.why }));
       if (a.note) box.appendChild(el('p', { class: 'eldr-note', style: { margin: '10px 0 0' }, text: a.note }));
       if (a.pending) box.appendChild(el('p', { class: 'eldr-small eldr-muted', style: { margin: '10px 0 0' }, text: 'Your last change is already in effect here; the stream side catches up when Streamer.bot next runs.' }));
-      // 12 Dec (Andi's 0.7.6): where your XP came from, and the supporters' mark
+      // 12 Dec: where your XP came from, and the supporters' mark
       if (a.supporter) box.appendChild(el('p', { class: 'eldr-small', style: { margin: '10px 0 0' }, html: '<b style="color:var(--gold)">\u2726 Supporter</b> · one more rite in your Litany, one more swap, and 10% more XP to your own level while you sub or are a member.' }));
       if (a.xpSplit && a.xpSplit.length) {
         var sp = el('details', { class: 'eldr-xpsplit', style: { marginTop: '10px' } }, [el('summary', { text: 'Where your XP came from' })]);
