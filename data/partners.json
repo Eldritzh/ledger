@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:19:49Z",
+  "updated": "2026-12-15T21:00:48Z",
   "partners": [
     {
       "id": "goodfuncorp",
@@ -84,7 +84,7 @@
       "type": "ad",
       "rank": 2,
       "start": "2026-12-03",
-      "end": "2027-01-01",
+      "end": "2027-03-01",
       "blurb": "Buy the game on Steam!",
       "link": "https://store.steampowered.com/app/4643550/Madness_Survivors_A_Case_Gone_Dark/",
       "logo": "logos/madness-b35aa9ff.png",

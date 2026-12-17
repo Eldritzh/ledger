@@ -2,6 +2,101 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.81: Right on Cue
+
+*17 December 2026.* Subs, resubs, gifts and cheers get their sound and banner the moment they land.
+
+### Alerts
+- **No more waiting for the voice:** the sound and the banner for a sub, resub, gifted sub, gift bomb or cheer start as soon as Twitch tells us, and the thank-you in chat follows right after.
+
+**Developers' notes:** the sound and the banner used to wait until every reward for the sub had been handed out (Madness, Pacts, shards, bait, the lure, a Black Key, achievements). On a busy night that was many seconds after Twitch's own notice in chat. Now the rewards are handed out beside the alert, and the slowest of them after the thank-you.
+
+## Patch 0.80: Contests and Quiet Watchers
+
+*16 December 2026.* Contests come to the Delve and the Black Pyramid, the anglers get a derby they win together, and those who watch quietly now and then bring something back from their dreams.
+
+### Contests
+- **The Deepest Hour** (the Delve): go deepest in an hour. Deeper ladders beat any depth above them. Discord delves count too. `!delve event` shows the standings.
+- **The Bone Count** (the Delve): win the most fights in 45 minutes.
+- **The Pyramid Sprint** (the Black Pyramid, the first Monday of the month): climb as often as you like for 90 minutes, no Black Key and nothing taken from your week's runs. The highest level cleared wins. `!pyramid event`.
+- Weekly and monthly events follow the stream days (Monday, Thursday, Saturday): if their day has no stream, they come on the next one, unless that stream has its own. Contests turn up now and then on stream, never beside a fishing derby, and pay Pacts, Madness, coffers and for the Sprint's winner a Black Key.
+
+### Night Fishing
+- **The Long Line Relay** (Thursdays, sometimes): everyone's kilos fill one long line. Fill it before time runs out and everyone who landed a fish shares the haul; the top three get more either way.
+
+### Watching quietly
+- While you watch without chatting and dream, you now and then bring something back: bait, Lantern Oil, rarely a sealed Rift Shard or a Lesser Ward. A few a stream at most. It lands in your satchel.
+
+## Patch 0.79: The Rift Market
+
+*16 December 2026.* Rift Shards can now be bought in the shop, including shards where you choose the effect yourself. Everyone can see the drop odds, and members can buy shards with their Pacts on the members' page.
+
+### Rift Shards
+- **Bound shards** are new. They come from the shop and hold nothing until you choose an effect: `!shard bind <name>` in chat, `/shard bind` in Discord, or the Bind button under Your shards on the Rift page. A Bound Rift Shard takes a Pact effect, and an Eldritch Bound Shard takes an Eldritch one.
+- **Shards in the shop:** shard packs of 1, 5, 10, 50 or 100, and Bound shards, on eldritzh.com. A pack arrives **already opened**: a random mix at the odds shown on the Rift page, ready to fire with `!fx`, with nothing to open first. Put `@yourname` in the order note, or link your membership on the members' page, and they reach you by themselves.
+- **The odds are open:** the Rift page shows how likely each effect is in a sealed shard right now, and in an Onyx-Sealed shard or an Eldritch Pact draw. This week's Rift Omen is already counted in.
+- **Buy with Pacts on the members' page:** members can buy sealed shards or pour an Eldritch Pact into the rift from the site, even while the stream is off. Each buy asks you to confirm first.
+- **Bad-luck protection:** nobody opens more than 25 shards in a row without an Eldritch one. Your shards on the site shows how close yours is.
+- **Big packs on stream:** opening 10 or more shards at once (a shop pack or `!shard open`) tears the rift open on stream and shows what came out, with a sound.
+- **Gift packs for the congregation:** a shop pack that rains its shards on everyone in chat instead of the buyer. Bought while the stream is off, it waits for the next one.
+- **Trade shards:** `!trade nyx 2 eye for eclipse` (or `!shard trade`, `/trade` in Discord). Shards go by their names now: `eye`, `shard of the eclipse`, `sealed shard`, `bound shard`.
+- **Auto-fuse:** your own switch (`!shard autofuse on`, `/shard autofuse`, or on the site). Keep one of each effect, and the rest fuse in threes into Onyx-Sealed shards as they arrive.
+- **Your shard history** on the site: what came in, what went out, and why.
+- **Seasonal effects:** The Frozen Sign and The Long Winter wake only during Yule, The Moon Watches only on Moon Nights. Their shards wait for the season to come back.
+
+### The Rift
+- **Rift Storms drop shards:** when a storm hits, three people who were chatting lately each catch a sealed Rift Shard.
+- **Faster hands:** after an in-game effect ends, the next one can follow after 2 seconds instead of 20. Rift Roulette's cooldown is 2 seconds too.
+- **Dave's Dare:** now and then Dave dares chat to wake one effect. Whoever does it next gets double Madness.
+- **Convergence:** three of you waking three different effects within 30 seconds pulls a fourth one through for free, and pays each of you 50 Madness.
+- **The Rift in numbers** on the Rift page: the most-woken effects this month and of all time, the top casters, the most-sealed effects and the Keepers of the Sign.
+
+**Developers' notes:** Shards are now sold for real money, so the odds behind a sealed shard belong in plain sight. Bound shards are there for anyone who'd rather pay for exactly the effect they want than take a chance.
+
+## Patch 0.78: Counted, Not Watched
+
+*15 December 2026.* Partner links now count how often they're used, and nothing about who uses them.
+
+### The site
+- Links to our partners, on stream, in Discord and here, go through a short link of ours that counts the click and sends you straight on. Same link for everyone, no cookies, nothing about you saved. The About page says how.
+
+## Patch 0.77: The Pinned Patron
+
+*15 December 2026.* On a partner's stream, its link waits pinned at the top of Twitch chat.
+
+### The Partners
+- While a partner's game is on, its link is **pinned in Twitch chat** for the whole stream, with its Ad tag. Two partners at once share one pinned message. On YouTube the same link is posted once.
+
+## Patch 0.76: One Purse
+
+*14 December 2026.* Linked accounts now share one purse, and nothing is lost when you link.
+
+### Linking your accounts
+- **One main account:** when you link (`!link`), your Madness, Pacts, Eldritch Pacts and relics from your other accounts move onto your main account, and what you earn on the others moves over after each stream. Your Twitch account is the main one unless you type `!link main` on another. `!link status` shows which it is.
+- **In Discord and on the site**, everything on your linked accounts counts together: one balance in `/balance`, and you can spend all of it.
+- **Nothing lost on a link:** Delve perks, the Shantak Quill's charges, your companions and your bestiary now come along when two accounts that both delved are linked. The second companion waits at home.
+
+### The site
+- **Visits before you link count:** opening the members' page as a member before linking your account keeps that day's visit (up to 30 days). The XP lands on your character the moment you link, and the page shows how many are waiting.
+
+## Patch 0.75: The Toad Keeps Time
+
+*14 December 2026.* Deals and codes count down on the site, Tsathoggua stops wasting his blessings, the satchel shows everything in it, and riddles let a stream settle in first.
+
+### The site
+- **The Partners page** shows the dates on every partner, deal and code, with the time left counting down (to the second in the last hour). When a deal, a code or a partnership runs out, it disappears from the page right away, without a reload.
+- **The banners** at the top of eldritzh.com count down too ("ends in 40 min"), and a deal's banner goes the moment it ends.
+- **The Charity page** shows the time left on the running fundraiser.
+
+### Tsathoggua
+- When he's full and falls asleep, his blessing is never **the Toad's Appetite** any more (extra fullness from fish is no use to a sleeping toad). The same goes for a Glutton's Feast while he sleeps, and for an Eldritch Pact that fills him.
+
+### The satchel
+- `/forge satchel` in Discord and `!satchel` on stream now show **coffers, Rift Shards, gear, gear pieces and the Gatekeeper's Sigil**. They were in your satchel all along, just not listed.
+
+### Lore riddles
+- The first riddle of a stream now comes at least **10 minutes** in, never right at the start.
+
 ## Patch 0.74: Through Player Found
 
 *13 December 2026.* Sponsorships that come through a partner like Player Found now say so.
@@ -41,6 +136,7 @@
 - **Strange doors:** some doors open on something odd (a chained captive, a lost merchant, the altar of Set, a black well, skeletons playing dice and more), each with two or three choices and none of them safe for sure: `!pyramid choose <1-3>`.
 - **More of everything:** the Faceless Herald has three times the bargains (some now cost a blessing, half your kills, or his own hunt), and there are more blessings, finds (a cloak), foes, weapons, signs, rules of the week (*The Restless Dead*, *The Strange Week*, *The Great Thirst*, *The Pharaoh's Hoard*) and many more hints at the doors.
 - **Your climb is public:** the card is posted for everyone to follow, in the Pyramid's channel.
+- **Fixed:** the choices on a strange door (and other offers) didn't always show on the card. The card now always shows what's waiting, also after a move typed in chat or made on stream.
 - **Its own Discord channel, #the-black-pyramid:** a pinned board (this week's best, who's climbing, the fallen, the pit, the vote, the crown and this year's crowns), every climb's card, and the news as it happens. `/pyramid climb` from anywhere puts your climb there, and `!pyramid` can be typed there too.
 - `!delve trial` and `/delve trial` now point to the Pyramid.
 

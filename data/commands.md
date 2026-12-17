@@ -36,7 +36,7 @@
 | `!codex` | Your achievements |
 | `!forget` | Take yourself off every public page on eldritzh.com: the Codex, the leaderboards and your own look-up entry. Nothing changes in the game, and `!forget undo` brings you back (`!codex hide` / `!codex show` do the same) |
 | `!title` | Show or pick a title you've earned (`!title <name>`, `!title off`). Slaying a nemesis adds its *Slayer of …* title here too |
-| `!link` | Link your Twitch and YouTube accounts into one ledger. `!unlink` splits them again |
+| `!link` | Link your Twitch and YouTube accounts into one ledger. `!unlink` splits them again. Your Madness, Pacts and relics gather on one main account when you link and after each stream; `!link main` makes the account you type it on the main one, `!link status` shows which it is |
 | `!forge <code>` | Link your Discord account (get the code with `/forge link` in Discord) |
 
 Your first message each stream signs the ledger automatically. You get a check-in reward, a chance at an **omen** (a boon or a curse), and milestone rewards at check-in #10, #25, #50, #100 and #200.
@@ -87,12 +87,13 @@ A run into the dark that lasts: push deeper five depths at a time, carry your ha
 | `!delve portent` | This week's portent, the rule that bends the Delve until Monday (subs and members see next week's on Sunday) *(new)* |
 | `!delve cast` | A **black lake** in K'n-yan or the Nameless City: cast your rod into it (−1 Nerve) for a blind cave fish no daylight water holds. `!delve leave` (or a plain `!push`) walks on. Needs a rod in your gear *(new)* |
 | `!pyramid` | **The Black Pyramid** *(new)*: one life, a new pyramid every Monday, the same doors for everyone. `!pyramid` shows the gate (the week's height, rule and three weapons) or your climb. `!pyramid take <1-3>` picks a weapon and steps in, `!pyramid door <1-3>` (or `!pyramid 1`) opens a door, `!pyramid pick <1-3>` takes a blessing, `!pyramid fight` at the top. Your first run each week is free, more take a Black Key (`!pyramid keys`; `!pyramid forge` makes one from a Silver Key). `!pyramid board`: the week's best. On the way: `!pyramid accept` / `refuse` (the Faceless Herald's bargain), `!pyramid sign <1-3>` (a sealed door; the right sign is carved on an earlier level), `!pyramid choose <1-3>` (a strange door: what you do), `!pyramid loot` (what a fallen climber dropped, once a level), and at the top `!pyramid crown`, `smash` or `gamble`. Fell this week? `!pyramid haunt @name` / `guard @name` (3 a week). Once a week: `!pyramid save @name` (a find or a Black Key for their life). `!pyramid vote <1-3>`: next week's rule, when a vote is open. `!pyramid bet climber <Madness>` / `!pyramid bet champion <Madness>`: bet on a pit fight while it's open (on stream). Discord `/pyramid climb` |
+| `!pyramid event` | A Pyramid contest running on stream *(new)*: the Pyramid Sprint, the first Monday of the month: climb as often as you like (no Black Key, not counted against your week), the highest level cleared wins |
 | `!delve trial` | The weekly trial has become the Black Pyramid: it points you there |
 | `!delve bounties` | The **bounties** on nemeses born in the Delve: they hunt you on every ladder, each death they deal (and each delver who flees them) raises the price, and whoever beats one collects. They climb deeper into their own ladder the more they win, and the worst stand at the lord's side *(new)* |
 | `!aid <name>` / `!hinder <name>` (or `!delve aid`) | Before someone's Gatekeeper, Bottom or legendary fight, or when they sit catatonic, 75 s to take a side: ±1 in their fight (subs ±2; around someone catatonic each person is 30 min sooner or later) for 100 Madness (subs 50). The winning side gets it back and a share *(new)* |
 | `!delve give <name> <torch\|rope\|salts\|salve\|ward\|lesser ward\|nerve>` | Send something from your satchel into someone's run, a Ward or Lesser Ward (one a run), or lend them 1 Nerve from your own next delve |
 | `!candle <name>` (or `!delve candle`) | Burn a Ritual Candle for someone in the Delve: +1 Nerve *(new)* |
-| `!trade <name> <what> [for <what>]` (or `!delve trade`) | Offer items from your satchel or Madness for something back (or a gift). Held until answered or 60 min pass; 5% of Madness moved is lost to the dark *(new)* |
+| `!trade <name> <what> [for <what>]` (or `!delve trade`, `!shard trade`) | Offer items from your satchel, Rift Shards (`2 eye`, `shard of the eclipse`, `sealed shard`, `bound shard`) or Madness for something back (or a gift). Held until answered or 60 min pass; 5% of Madness moved is lost to the dark *(new)* |
 | `!trade` / `!trade accept` / `decline` / `cancel [id]` | Your open offers, answer one made to you, or take yours back *(new)* |
 | `!delve companion [stay\|release <name>]` | Your companions (found in the dark): see them, leave this one home, or let one go *(new)* |
 | `!delve bring [name]` | Choose which companion comes along (the others wait at home) *(new)* |
@@ -106,6 +107,7 @@ A run into the dark that lasts: push deeper five depths at a time, carry your ha
 | `!delve deep 2000 from 40` | Start at a waystone you've reached (one every 10 depths, yours forever) |
 | `!delve shallow 500 lure:grave` | Bring a lure: mostly that enemy type, more of its materials, and its lord waits at the bottom |
 | `!deepest` | The deepest delvers, and who has broken the Bottom |
+| `!delve event` | A Delve contest running on stream *(new)*: the Deepest Hour (deepest wins) or the Bone Count (most fights won). Its rules, the minutes left, the top three and your score. Discord play counts too |
 | `!delve rank` | Your **Delver Rank**: XP, the next rank, your fight edge and perks |
 | `!delve perk` / `!delve perk lamplighter` / `!delve perk about <name>` | List the perks you can pick, pick one (a pick every 4 ranks, each perk once, 25 to choose from), or see what one does. `!delve respec` gives them all back for 1 Eldritch Pact |
 | `!delve feed 500` | Feed your XP to Tsathoggua (only progress toward your next rank; your rank never drops). 100 XP fills him by 1 Madness |
@@ -410,11 +412,14 @@ Some sounds are cheaper (or free) for subs, members and the special folk. Happy 
 | `!shard` | Buy a sealed Rift Shard for a Pact (`!shard 3` buys three). `!shard open` shows what it holds. In Discord `/shard buy`, also while the stream is off |
 | `!shard open` | Open your sealed shards (from bits, subs, gifts, donations, hype trains, the Merchant…) |
 | `!shard eldritch [name] [name]` | An Eldritch Pact: 3 shards from a darker pool, or choose 1 Eldritch shard or 2 Pact shards. In Discord `/shard eldritch` |
+| `!shard bind <name>` | Choose what a **Bound shard** (from the shop) holds: a Bound Rift Shard takes a Pact effect, an Eldritch Bound Shard an Eldritch one. In Discord `/shard bind`, or under Your shards on the Rift page |
 | `!shard give <user> <name>` | Give a shard to someone (`sealed` for a sealed one) |
+| `!shard trade <user> <what> for <what>` | Swap shards with someone, e.g. `!shard trade nyx 2 eye for eclipse` (the same as `!trade`; they answer with `!trade accept`) |
+| `!shard autofuse on` / `off` | Spares fuse by themselves: keep one of each effect, the rest fuse in threes into Onyx-Sealed shards as they arrive. In Discord `/shard autofuse`, or the switch under Your shards on the Rift page |
 | `!shard combine [name]` | Fuse 3 shards of the same effect into an Onyx-Sealed Rift Shard (it opens from the darker pool). No name = every effect you hold 3 or more of |
 | `!shard ascend [name name name]` | Give up 3 Pact shards for 1 random Eldritch shard. No names = the Pact shards you hold most |
 | `!shards` | The shards you hold. In Discord: `/shards`, `/shard open`, `/shard give`, `/shard combine`, `/shard ascend`, and `/rift history` for what came through lately |
-| Discord `/shard key` | A private link to the Rift page on eldritzh.com, where you see your shards and open your sealed ones. It can't give, buy or fire anything. `/shard key revoke:True` kills it |
+| Discord `/shard key` | A private link to the Rift page on eldritzh.com, where you see your shards, open your sealed ones and bind your Bound ones. It can't give, buy or fire anything. `/shard key revoke:True` kills it. Members buy shards with Pacts on the members' page |
 | `!seal` | Spend an Elder Sign to stop an Eldritch effect before it lands |
 | `!claim <code>` | Bind a Ko-fi or Fourthwall offering to your account (any account you've linked with `!link` works). A bare `!claim` binds every offering waiting under your names. Put `@twitchname`, `yt:name` or `discord:name` (after `/forge link`) in your Ko-fi note to skip the code. Shop orders of members linked on the members' page need no code; `for @name` in an order note sends it to someone else without changing who your own orders go to |
 | `!partners` | The stream's current partners and their commands |

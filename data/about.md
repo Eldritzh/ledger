@@ -27,5 +27,8 @@ The numbers behind the games. These pages say what things are and what they do, 
 ## Cookies
 None. The site sets no cookies and has no trackers of its own. The lettering is loaded from Google Fonts. Staff who sign in with a key have that key remembered in their own browser, nothing else. The shop around these pages (Fourthwall) has its own cookie notice.
 
+## Partner links
+Links to our partners, here, on stream and in Discord, go through a short link of ours first. It counts that the link was used (how many times a day, and where it was posted) and sends you straight on. It's the same link for everyone and sets no cookie. Nothing about you is saved: your IP address is only held in memory for a minute, so pressing twice counts once, and never written down.
+
 ## Who runs it
 Eldritzh. Questions and mistakes: tell us in Discord.
