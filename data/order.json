@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-15T20:49:22Z",
+  "updated": "2026-12-17T19:21:54Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -262,6 +262,16 @@
   ],
   "members": [
     {
+      "name": "datduckhs",
+      "platform": "twitch",
+      "rank": 5,
+      "rankName": "Novice of the Veil",
+      "circle": 1,
+      "days": 15,
+      "rep": 3103,
+      "astray": false
+    },
+    {
       "name": "s1tv",
       "platform": "twitch",
       "rank": 4,
@@ -279,16 +289,6 @@
       "circle": 1,
       "days": 15,
       "rep": 2165,
-      "astray": false
-    },
-    {
-      "name": "datduckhs",
-      "platform": "twitch",
-      "rank": 4,
-      "rankName": "Initiate",
-      "circle": 1,
-      "days": 14,
-      "rep": 2903,
       "astray": false
     },
     {
@@ -313,12 +313,12 @@
     },
     {
       "name": "Eldritzh",
-      "platform": "twitch",
+      "platform": "kick",
       "rank": 3,
       "rankName": "Dreamer",
       "circle": 1,
-      "days": 7,
-      "rep": 1337,
+      "days": 8,
+      "rep": 1537,
       "astray": false
     },
     {
