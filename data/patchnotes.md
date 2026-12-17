@@ -84,7 +84,7 @@
 - **The Feats on the Codex page:** who holds each one, or the three closest (by how far along, never the amounts).
 - **Where your XP came from:** your character card on the members' pages now splits your XP by where it came from (chat, fishing, the Delve, the Litany, supporting …), and shows the ✦ when you're a supporter.
 
-**Developers' notes:** these come from Andi's patch notes 0.7.5–0.7.6 (our review of 29 November). The XP split starts with this patch; XP from before it shows as chat, supporting and "playing (before the split was kept)".
+**Developers' notes:** the XP split starts with this patch; XP from before it shows as chat, supporting and "playing (before the split was kept)".
 
 ## Patch 0.69: The Honours
 

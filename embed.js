@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.34.0';   // 1.34.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.39.0';   // 1.39.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.38.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists; 1.37.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal; 1.36.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned; 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -252,6 +252,12 @@
     '.eldr-site .pt-plate img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}',
     '.eldr-site .pt-plate.art{height:140px;padding:0;overflow:hidden}',
     '.eldr-site .pt-plate.art img{width:100%;height:100%;object-fit:cover}',
+    /* 16 Dec: dates, countdowns, and things that go when they're over */
+    '.eldr-site .pt-dates,.eldr-site .pt-camp{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}',
+    '.eldr-site .pt-left{font-size:12px;letter-spacing:.06em;color:var(--green,#52B788);font-variant-numeric:tabular-nums;white-space:nowrap}',
+    '.eldr-site .pt-left::before{content:"\\00b7  ";color:var(--muted)}',
+    '.eldr-site .pt-left.soon{color:var(--gold)}',
+    '.eldr-site .pt-gone{opacity:0;transform:scale(.98);transition:opacity .5s,transform .5s}',
     /* 26 Nov: the Charity page */
     '.eldr-site .ch-point{display:flex;flex-wrap:wrap;gap:.4rem;align-items:baseline;justify-content:center;text-align:center;border-color:rgba(82,183,136,.45)}',
     '.eldr-site .ch-now{border-color:rgba(82,183,136,.55)}',
@@ -288,6 +294,20 @@
     '.eldr-site .pp-block .eldr-row{align-items:center;gap:10px}',
     '.eldr-site section.eldr-staff{border-top-color:#a8433a;background:linear-gradient(180deg,rgba(122,42,36,.16),var(--panel) 120px)}',
     '.eldr-site section.eldr-staff h2{color:#e08a7f}',
+    // 1.38.0: the Staff Handbook
+    '.eldr-site .hb-wrap{display:grid;grid-template-columns:230px 1fr;gap:20px;align-items:start}',
+    '@media (max-width:760px){.eldr-site .hb-wrap{grid-template-columns:1fr}.eldr-site .hb-nav{position:static}}',
+    '.eldr-site .hb-nav{position:sticky;top:12px;display:flex;flex-direction:column;gap:4px;background:var(--panel);border:1px solid rgba(122,42,36,.6);border-radius:10px;padding:10px}',
+    '.eldr-site .hb-nav a{display:block;padding:7px 10px;border-radius:7px;color:var(--text);text-decoration:none;font-size:14px}',
+    '.eldr-site .hb-nav a[aria-current="true"]{background:rgba(122,42,36,.45);color:#fff}',
+    '.eldr-site .hb-nav .hb-grp{margin:10px 4px 2px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}',
+    '.eldr-site .hb-badge{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;font-size:11px;background:#5a3a10;color:#f3d48a;vertical-align:middle}',
+    '.eldr-site ul.eldr-checks{list-style:none;padding-left:0}',
+    '.eldr-site li.eldr-check label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}',
+    '.eldr-site li.eldr-check input{margin-top:4px;accent-color:#a8433a;flex:none}',
+    '.eldr-site li.eldr-check input:checked+span{opacity:.55;text-decoration:line-through}',
+    '.eldr-site .eldr-adminblock{border-left:3px solid #c9902f;background:rgba(201,144,47,.08);padding:4px 12px;margin:10px 0;border-radius:0 8px 8px 0}',
+    '.eldr-site .hb-hits li{margin:6px 0}.eldr-site .hb-hits small{color:var(--muted)}',
     /* 11 Nov: the menu, the hub, dots for ranks, the look-up card */
     '.eldr-site nav.eldr-nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:-18px 0 30px;padding:0 0 16px;border-bottom:1px solid var(--line)}',
     '.eldr-site nav.eldr-nav .eldr-chip{font-size:11px;padding:5px 11px}',
@@ -528,7 +548,11 @@
       .map(function (c) { return c.replace(/\u0000/g, '|').trim(); });
   }
   function parseMd(md) {
-    var lines = String(md || '').replace(/\r/g, '').split('\n');
+    // 1.38.0: <!-- admin --> … <!-- /admin --> (only in an admin's copy: the forge leaves them out for others) become an
+    // admin block; every other HTML comment is left out
+    md = String(md || '').replace(/\r/g, '').replace(/^[ \t]*<!--\s*admin\s*-->[ \t]*$/gim, '\u0001admin').replace(/^[ \t]*<!--\s*\/admin\s*-->[ \t]*$/gim, '\u0001/admin')
+      .replace(/<!--[\s\S]*?-->/g, '');
+    var lines = md.split('\n'), inAdmin = false;
     var doc = { title: '', intro: [], sections: [] }, cur = null, para = [];
     function flush() {
       if (!para.length) return;
@@ -539,10 +563,13 @@
     for (var i = 0; i < lines.length; i++) {
       var ln = lines[i];
       if (/^#\s+/.test(ln)) { flush(); doc.title = ln.replace(/^#\s+/, '').replace(/[⛧✦☩✠]/g, '').trim(); continue; }
+      if (ln === '\u0001admin' || ln === '\u0001/admin') { flush(); inAdmin = ln === '\u0001admin'; (cur ? cur.blocks : doc.intro).push({ type: inAdmin ? 'adminStart' : 'adminEnd' }); continue; }
       if (/^##\s+/.test(ln)) {
         flush();
         var ttl = ln.replace(/^##\s+/, '').trim(), offH = /\s*\{off\}\s*$/.test(ttl);   // {off}: the whole system is switched off
-        cur = { title: ttl.replace(/\s*\{off\}\s*$/, ''), off: offH, blocks: [] }; doc.sections.push(cur); continue;
+        var hb = /\{handbook\}/.test(ttl), adm = /\{admin\}/.test(ttl);                   // 1.38.0: a handbook chapter, admin only
+        ttl = ttl.replace(/\s*\{(handbook|admin)\}/g, '');
+        cur = { title: ttl.replace(/\s*\{off\}\s*$/, ''), off: offH, handbook: hb, admin: adm, blocks: [] }; doc.sections.push(cur); continue;
       }
       if (/^###\s+/.test(ln)) { flush(); (cur ? cur.blocks : doc.intro).push({ type: 'h3', text: ln.replace(/^###\s+/, '') }); continue; }
       if (/^\s*(-{3,}|\*{3,})\s*$/.test(ln)) { flush(); continue; }
@@ -554,6 +581,14 @@
         var hdr = cells(rows[0]), body = rows.slice(1).filter(function (r) { return !/^\s*\|?\s*:?-{2,}/.test(r); }).map(cells);
         body.forEach(function (r) { if (/^\{off\}\s*/.test(r[0] || '')) { r[0] = r[0].replace(/^\{off\}\s*/, ''); r.off = true; } });   // {off}: this one is switched off
         (cur ? cur.blocks : doc.intro).push({ type: 'table', head: hdr, rows: body });
+        continue;
+      }
+      if (/^\s*\d+[.)]\s+/.test(ln)) {   // 1.38.0: numbered lists
+        flush();
+        var oi = [];
+        while (i < lines.length && /^\s*\d+[.)]\s+/.test(lines[i])) { oi.push(lines[i].replace(/^\s*\d+[.)]\s+/, '')); i++; }
+        i--;
+        (cur ? cur.blocks : doc.intro).push({ type: 'ol', items: oi });
         continue;
       }
       if (/^\s*[-*]\s+/.test(ln)) {
@@ -573,7 +608,14 @@
   function blockNode(b, offWord, offAll) {
     if (b.type === 'p') return el('p', { class: 'eldr-note', html: inline(b.text) });
     if (b.type === 'h3') return el('h3', { html: inline(b.text) });
-    if (b.type === 'ul') return el('ul', null, b.items.map(function (t) { return el('li', { html: inline(t) }); }));
+    if (b.type === 'adminStart' || b.type === 'adminEnd') return el('span', { class: 'eldr-admark', 'data-admin': b.type === 'adminStart' ? '1' : '0' });
+    if (b.type === 'ol') return el('ol', null, b.items.map(function (t) { return el('li', { html: inline(t) }); }));
+    if (b.type === 'ul') return el('ul', { class: b.items.some(function (t) { return /^\[( |x)\]\s/i.test(t); }) ? 'eldr-checks' : null }, b.items.map(function (t) {
+      var m = t.match(/^\[( |x)\]\s+/i);   // 1.38.0: "- [ ] …" is a tick box (kept in this browser by the handbook)
+      if (!m) return el('li', { html: inline(t) });
+      var rest = t.slice(m[0].length);
+      return el('li', { class: 'eldr-check' }, [el('label', null, [el('input', { type: 'checkbox', 'data-ck': slug(rest).slice(0, 60) }), el('span', { html: inline(rest) })])]);
+    }));
     var t = el('table', { class: 'stack' });
     t.appendChild(el('thead', null, el('tr', null, b.head.map(function (h) { return el('th', { html: inline(h) }); }))));
     var tb = el('tbody');
@@ -818,7 +860,7 @@
         drawBoard();
         out.push(sec);
       }
-      // 12 Dec (Andi's 0.7.5): the Feats: only the very first to get there holds one; the rest show the three closest
+      // 12 Dec: the Feats: only the very first to get there holds one; the rest show the three closest
       var feats = (d.achievements || []).filter(function (a) { return a.feat; });
       if (feats.length) {
         var fs = el('section', { class: 'eldr-card' }, [el('div', { class: 'eldr-row' }, [el('h2', { text: 'The Feats' }),
@@ -917,6 +959,77 @@
     var u = discordUrl(ctx);
     return u ? el('a', { href: u, target: '_blank', rel: 'noopener', text: text }) : text;
   }
+  // 16 Dec: dates and timers on the Partners page, like the banner (bar.js). The stream's calendar runs on Stockholm time:
+  // a plain date ends at the midnight after it. ?eldrnow=2026-12-20T17:00 (Stockholm) sets the clock for a check.
+  function sthlmOffset(ms) {
+    try {
+      var p = {};
+      new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Stockholm', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' })
+        .formatToParts(new Date(ms)).forEach(function (x) { p[x.type] = x.value; });
+      return Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute, +p.second) - Math.floor(ms / 1000) * 1000;
+    } catch (e) { return 3600000; }
+  }
+  function sthlmMs(v, endOfDay) {
+    if (typeof v === 'number') return v > 0 ? (v < 1e12 ? v * 1000 : v) : 0;
+    var m = String(v || '').match(/^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2}))?/);
+    if (!m) return 0;
+    var utc = Date.UTC(+m[1], +m[2] - 1, +m[3] + (endOfDay && !m[4] ? 1 : 0), m[4] ? +m[4] : 0, m[5] ? +m[5] : 0);
+    return utc - sthlmOffset(utc);
+  }
+  function nowMs() {
+    var t = (location.search.match(/[?&]eldrnow=(\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2})?)/) || [])[1];
+    return t ? sthlmMs(t, false) + (Date.now() - T_OPEN) : Date.now();
+  }
+  var T_OPEN = Date.now();
+  function dayS(s) {   // "2026-12-20" as 20 Dec 2026, the same day for every visitor
+    var m = String(s || '').match(/^\d{4}-\d{2}-\d{2}/);
+    return m ? new Date(m[0] + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }) : '';
+  }
+  function datesText(start, end) {
+    var a = dayS(start), b = dayS(end);
+    return a && b ? (a === b ? 'On ' + a : a + ' – ' + b) : a ? 'Since ' + a : b ? 'Until ' + b : '';
+  }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function leftText(ms) {
+    var s = Math.max(0, Math.floor(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
+    if (d >= 2) return d + ' days';
+    if (d === 1) return '1 day ' + h + 'h';
+    if (h) return h + 'h ' + pad2(m) + 'm';
+    return m + 'm ' + pad2(s % 60) + 's';
+  }
+  // things that end: their countdown ticks every second, and each goes away (fades) the moment it's over
+  function ptClock(root, items, onEmpty) {
+    function tick() {
+      var now = nowMs();
+      items.forEach(function (it) {
+        if (it.gone) return;
+        var left = it.ends - now;
+        if (left <= 0) {
+          it.gone = true;
+          if (it.node && it.node.parentNode) { it.node.classList.add('pt-gone'); setTimeout(function () { if (it.node.parentNode) it.node.parentNode.removeChild(it.node); if (onEmpty) onEmpty(); }, 600); }
+          return;
+        }
+        if (it.timer) {
+          it.timer.textContent = (it.verb || 'ends in') + ' ' + leftText(left);
+          it.timer.classList.toggle('soon', left < 864e5);
+        }
+      });
+    }
+    tick();
+    var born = Date.now(), iv = setInterval(function () {
+      if (!document.documentElement.contains(root) && Date.now() - born > 10000) { clearInterval(iv); return; }
+      tick();
+    }, 1000);
+  }
+  // a partner's own end, its running deal's and each code's: the moment each is over (0 = no end)
+  function ptEnds(p) { return p.endsAt ? sthlmMs(Number(p.endsAt)) : p.end ? sthlmMs(p.end, true) : 0; }
+  function campEnds(c) { return c.endsAt ? sthlmMs(Number(c.endsAt)) : c.end ? sthlmMs(c.end, true) : 0; }
+  function codeEnds(c) { return c.expiresAt ? sthlmMs(Number(c.expiresAt)) : c.expires ? sthlmMs(c.expires, true) : 0; }
+  function ptOn(p, now) {
+    var st = p.startsAt ? sthlmMs(Number(p.startsAt)) : p.start ? sthlmMs(p.start, false) : 0, en = ptEnds(p);
+    return !(st && now < st) && !(en && now >= en);
+  }
+
   // 18 Nov: partners first, then affiliates, then ads (Partners :: Core sends rank; older files fall back on the label)
   function ptRank(p) {
     if (typeof p.rank === 'number') return p.rank;
@@ -926,8 +1039,9 @@
   function partners(ctx) {
     return load('partners.json').then(function (d) {
       // 26 Nov: causes have their own page (charity); here only a pointer to it
-      var causes = (d.partners || []).filter(isCause);
-      var list = (d.partners || []).filter(function (p) { return !isCause(p); }).map(function (p, i) { return { p: p, i: i }; })
+      var now = nowMs(), timed = [];
+      var causes = (d.partners || []).filter(isCause).filter(function (p) { return ptOn(p, now); });
+      var list = (d.partners || []).filter(function (p) { return !isCause(p) && ptOn(p, now); }).map(function (p, i) { return { p: p, i: i }; })
         .sort(function (a, b) { return ptRank(a.p) - ptRank(b.p) || a.i - b.i; }).map(function (x) { return x.p; });
       var out = [head(ctx.opts, 'Patrons of the Ledger', 'Brands that signed the book',
         'The brands and partners behind the stream. Using their links and codes supports the channel.')];
@@ -940,7 +1054,8 @@
       var inquiry = el('p', { class: 'eldr-note eldr-small eldr-ask', style: { textAlign: 'center', marginTop: '24px' } }, [
         'Want to be seen here? Contact Eldritzh at ', el('a', { href: 'mailto:dave@eldritzh.com', text: 'dave@eldritzh.com' }),
         ' or ', discordLink(ctx, 'on Discord'), '.']);
-      if (!list.length) { out.push(empty('No patrons have signed the Ledger yet.'), inquiry); return out.concat(foot(d.updated)); }
+      var none = empty('No patrons have signed the Ledger yet.');
+      if (!list.length) { out.push(none, inquiry); return out.concat(foot(d.updated)); }
       var grid = el('div', { class: 'eldr-grid' });
       list.forEach(function (p) {
         var cos = (p.partners || []).filter(function (m) { return m && m.name; });
@@ -955,7 +1070,22 @@
             el('span', { class: 'rl', text: m.role || '' })
           ]);
         })) : null;
-        grid.appendChild(el('article', { class: 'pt' }, [
+        // 16 Dec: dates on everything that has them; a countdown on everything that ends; gone the moment it's over
+        var pEnd = ptEnds(p), dTxt = datesText(p.start, p.end), dTimer = pEnd ? el('span', { class: 'pt-left' }) : null;
+        var dates = dTxt || dTimer ? el('div', { class: 'pt-dates eldr-small' }, [dTxt ? el('span', { class: 'eldr-muted', text: dTxt }) : null, dTimer]) : null;
+        var c0 = p.campaign && p.campaign.name ? p.campaign : null, cEnd = c0 ? campEnds(c0) : 0, camp = null;
+        if (c0 && !(cEnd && now >= cEnd)) {
+          var cTimer = cEnd ? el('span', { class: 'pt-left' }) : null, cTxt = datesText(c0.start, c0.end);
+          camp = el('div', { class: 'pt-camp' }, [el('span', { class: 'eldr-badge red', text: c0.name }), cTxt ? el('span', { class: 'eldr-small eldr-muted', text: cTxt }) : null, cTimer]);
+          if (cEnd) timed.push({ ends: cEnd, node: camp, timer: cTimer });
+        }
+        var codes = (p.codes || []).filter(function (c) { var e = codeEnds(c); return c && c.code && !(e && now >= e); }).map(function (c) {
+          var e = codeEnds(c), t = e ? el('span', { class: 'pt-left' }) : null;
+          var n = el('span', null, [el('code', { text: c.code }), c.text ? ' ' + c.text : '', c.expires ? el('span', { class: 'eldr-muted eldr-small', text: ' until ' + dayS(c.expires) }) : null, t ? ' ' : null, t]);
+          if (e) timed.push({ ends: e, node: n, timer: t });
+          return n;
+        });
+        var card = grid.appendChild(el('article', { class: 'pt' }, [
           plate,
           row,
           el('div', { class: 'eldr-row' }, [
@@ -966,16 +1096,17 @@
             ])
           ]),
           p.via ? el('p', { class: 'eldr-small eldr-muted', text: 'via ' + p.via, style: { margin: 0 } }) : null,   // 13 Dec: the supplier who brought it
-          p.campaign && p.campaign.name ? el('div', null, el('span', { class: 'eldr-badge red', text: p.campaign.name + (p.campaign.end ? ' · until ' + day(p.campaign.end) : '') })) : null,   // 3 Dec: a running deal
+          dates,                                                                                                    // 16 Dec: its dates and time left
+          camp,                                                                                                     // 3 Dec: a running deal
           p.blurb ? el('p', { text: p.blurb, style: { margin: 0 } }) : null,
-          (p.codes || []).length ? el('div', { class: 'cd' }, p.codes.map(function (c) {
-            return el('span', null, [el('code', { text: c.code }), c.text ? ' ' + c.text : '', c.expires ? el('span', { class: 'eldr-muted eldr-small', text: ' until ' + day(c.expires) }) : null]);
-          })) : null,
+          codes.length ? el('div', { class: 'cd' }, codes) : null,
           (p.commands || []).length ? el('div', { class: 'eldr-small eldr-muted' }, ['In chat: '].concat(p.commands.map(function (c) { return el('code', { text: c }); }))) : null,
           /^https?:\/\//i.test(p.link || '') ? el('a', { href: p.link, target: '_blank', rel: 'sponsored noopener', text: 'Visit ' + p.name + ' →' }) : null
         ]));
+        if (pEnd) timed.push({ ends: pEnd, node: card, timer: dTimer });
       });
       out.push(grid, inquiry, foot(d.updated));
+      if (timed.length) ptClock(grid, timed, function () { if (!grid.querySelector('article.pt') && grid.parentNode) grid.parentNode.replaceChild(none, grid); });
       return out;
     });
   }
@@ -993,7 +1124,9 @@
     h = h.replace(m[0], '').replace(/^#&/, '#'); if (h === '#') h = '';
     try { history.replaceState(null, '', location.pathname + location.search + h); } catch (e) {}
   }
-  function csvCell(v) { v = v == null ? '' : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+  // 1.36.0: a cell can be a link, { text, href }: a link on the page, the address in the CSV
+  function cellText(v) { return v && typeof v === 'object' ? (v.href || v.text || '') : v; }
+  function csvCell(v) { v = cellText(v); v = v == null ? '' : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
   function csvButton(name, head, rows) {
     return el('button', { class: 'eldr-chip', type: 'button', text: 'Download CSV', onclick: function () {
       var txt = [head].concat(rows).map(function (r) { return r.map(csvCell).join(','); }).join('\r\n');
@@ -1005,7 +1138,9 @@
     if (!rows.length) return null;
     var t = el('table', { class: 'stack' });
     t.appendChild(el('thead', null, el('tr', null, head.map(function (h) { return el('th', { text: h }); }))));
-    t.appendChild(el('tbody', null, rows.map(function (r) { return el('tr', null, r.map(function (c) { return el('td', { text: c == null ? '' : String(c) }); })); })));
+    t.appendChild(el('tbody', null, rows.map(function (r) { return el('tr', null, r.map(function (c) {
+      if (c && typeof c === 'object') return el('td', null, c.href ? el('a', { href: c.href, target: '_blank', rel: 'noopener', text: c.text || 'link' }) : el('span', { class: 'eldr-muted', text: c.text || '' }));
+      return el('td', { text: c == null ? '' : String(c) }); })); })));
     return el('div', { class: 'pp-block' }, [
       el('div', { class: 'eldr-row' }, [el('h3', { text: title }), csvButton(file, head, rows)]),
       note ? el('p', { class: 'eldr-muted eldr-small', text: note }) : null,
@@ -1033,24 +1168,53 @@
       var k = e.commitment;
       out.push(el('p', { class: 'eldr-small', text: 'Commitment: ' + k.hours + ' h' + (k.streams ? ' over ' + k.streams + ' streams of at least ' + k.streamMin + ' min' : '') + (k.game ? ' in ' + k.game : '') + (k.repeat === 'monthly' ? ', every month' : '') + '.' }));
     }
+    // 1.36.0: how long the partner has been on show: the site, a banner, the credits, the pinned link
+    var sh = e.shown || {};
+    if (sh.siteDays || sh.creditStreams || sh.pinnedStreams || e.autopin) {
+      var bits = [];
+      if (sh.siteDays) bits.push(['On the site ', el('b', { text: num(sh.siteDays) + (sh.siteDays === 1 ? ' day' : ' days') }), sh.siteFirst ? ' since ' + day(sh.siteFirst) : '', sh.siteNow === false && sh.siteLast ? ' (until ' + day(sh.siteLast) + ')' : '']);
+      if (sh.bannerDays) bits.push([el('b', { text: num(sh.bannerDays) }), sh.bannerDays === 1 ? ' day with a banner' : ' days with a banner']);
+      if (sh.creditStreams) bits.push(['in the credits of ', el('b', { text: num(sh.creditStreams) }), sh.creditStreams === 1 ? ' stream' : ' streams']);
+      if (sh.pinnedStreams || e.autopin) bits.push(['your link pinned in chat in ', el('b', { text: num(sh.pinnedStreams || 0) }), (sh.pinnedStreams === 1 ? ' stream' : ' streams') + (e.autopin === 'all' ? ' (every stream while you run)' : e.autopin ? ' (' + e.autopin + ' agreed)' : '')]);
+      var line = [];
+      bits.forEach(function (b, i) { if (i) line.push(' · '); line = line.concat(b); });
+      out.push(el('p', { class: 'eldr-small' }, line));
+    }
+    // 1.37.0: clicks on your link, by where it was posted
+    var cs = e.clickSources || {}, csKeys = Object.keys(cs).sort(function (a, b) { return cs[b] - cs[a]; });
+    if (csKeys.length) {
+      var srcName = { pin: 'pinned in chat', twitch: 'Twitch chat', youtube: 'YouTube chat', kick: 'Kick chat', site: 'the site', banner: 'the site banner', qr: 'the QR code on stream', discord: 'Discord', other: 'elsewhere' };
+      var total = csKeys.reduce(function (t, k) { return t + cs[k]; }, 0);
+      out.push(el('p', { class: 'eldr-small' }, [el('b', { text: num(total) }), total === 1 ? ' click on your link: ' : ' clicks on your link: ', csKeys.map(function (k) { return (srcName[k] || k) + ' ' + num(cs[k]); }).join(' · ')]));
+    }
     var months = Object.keys(e.months || {}).sort().reverse();
     var mHead = ['Month', 'Chat lines', 'Impressions', 'Avg viewers per line', 'Pinned', 'Overlay shows', 'Overlay min', 'Avg viewers on overlay', 'Command uses', 'On-brand hours', 'Streams', 'Circle hours', 'Giveaways', 'Giveaway entrants'];
     var mRows = months.map(function (m) { var s = e.months[m] || {};
       return [m, s.posts || 0, s.impressions || 0, avg(s.impressions, s.postViewerSamples), s.pins || 0, s.overlayShows || 0, mins(s.overlaySeconds), avg(s.overlayViewers, s.overlayViewerSamples),
-              s.commandUses || 0, hrs(s.airSec), s.streams || 0, hrs(s.circleSec), s.giveaways || 0, s.gwEntrants || 0]; });
+              s.commandUses || 0, hrs(s.airSec), s.streams || 0, hrs(s.circleSec), s.giveaways || 0, s.gwEntrants || 0,
+              s.ytPosts || 0, s.ytImpressions || 0, avg(s.ytImpressions, s.ytPostSamples), avg(s.ytOverlayViewers, s.ytOverlayViewerSamples), s.siteDays || 0, s.bannerDays || 0, s.creditStreams || 0, s.pinnedStreams || 0, s.clicks || 0]; });
+    mHead = mHead.concat(['YouTube chat lines', 'YouTube impressions', 'Avg YouTube viewers per line', 'Avg YouTube viewers on overlay', 'Days on the site', 'Days with a banner', 'Streams in the credits', 'Streams with your link pinned', 'Link clicks']);
     if (e.type === 'charity' || months.some(function (m) { return (e.months[m] || {}).chDonations; })) {   // a cause: what was raised each month
       mHead = mHead.concat(['Donations', 'Donors', 'Raised', 'Biggest gift', 'Matched']);
       mRows = mRows.map(function (r, i) { var s = e.months[months[i]] || {}; return r.concat([s.chDonations || 0, s.chDonors || 0, s.raised || '', s.biggest || '', s.matched || '']); });
     }
-    out.push(ptTable('By month', id + '-months.csv', mHead, mRows, 'Impressions: each chat line counted once per viewer watching on Twitch at that moment.'));
-    var cHead = ['Campaign', 'Start', 'End', 'Chat lines', 'Impressions', 'Overlay shows', 'Command uses', 'On-brand hours', 'Streams', 'Giveaway entrants'];
-    var cRows = (e.campaigns || []).map(function (c) { return [c.name, c.start, c.end, c.posts || 0, c.impressions || 0, c.overlayShows || 0, c.commandUses || 0, hrs(c.airSec), c.streams || 0, c.gwEntrants || 0]; }).reverse();
+    out.push(ptTable('By month', id + '-months.csv', mHead, mRows, 'Impressions: each chat line counted once per viewer watching at that moment, on Twitch and on YouTube apart. A day on the site counts once, whatever the hour.'));
+    var cHead = ['Campaign', 'Start', 'End', 'Chat lines', 'Impressions', 'YouTube impressions', 'Overlay shows', 'Command uses', 'On-brand hours', 'Streams', 'Giveaway entrants', 'Days on the site', 'Days with a banner'];
+    var cRows = (e.campaigns || []).map(function (c) { return [c.name, c.start, c.end, c.posts || 0, c.impressions || 0, c.ytImpressions || 0, c.overlayShows || 0, c.commandUses || 0, hrs(c.airSec), c.streams || 0, c.gwEntrants || 0, c.siteDays || 0, c.bannerDays || 0]; }).reverse();
     out.push(ptTable('Campaigns', id + '-campaigns.csv', cHead, cRows));
     var sHead = ['Stream start', 'Length (min)', 'Games', 'On-brand min', 'Counted', 'Chat lines', 'Impressions', 'Avg viewers per line', 'Pinned', 'Overlay shows', 'Overlay min', 'Command uses', 'Circle min', 'Giveaway entrants', 'Campaign'];
+    var nowS = Date.now() / 1000;
     var sRows = (e.streams || []).slice().reverse().map(function (r) {
-      return [unixDay(r.start), mins((r.end || 0) - (r.start || 0)), r.games || '', mins(r.air), r.counted ? 'yes' : 'no', r.lines || 0, r.imp || 0, r.avgLine || '', r.pins || 0, r.shows || 0, mins(r.ovSec), r.cmds || 0, mins(r.circleSec), r.gw || 0, r.campaign || ''].concat(e.type === 'charity' ? [r.don || 0, r.raised || ''] : []); });
+      // 1.36.0: where it was live, the YouTube half, the credits, and the recordings (Twitch keeps its VODs only for a while)
+      var tw = r.twUrl ? (r.twUntil && r.twUntil < nowS ? { text: 'expired' } : { text: 'Twitch VOD', href: r.twUrl }) : '';
+      return [unixDay(r.start), mins((r.end || 0) - (r.start || 0)), r.games || '', (r.plat || '').split(',').filter(Boolean).map(function (p) { return p === 'youtube' ? 'YouTube' : p === 'twitch' ? 'Twitch' : p; }).join(' + '),
+        mins(r.air), r.counted ? 'yes' : 'no', r.lines || 0, r.imp || 0, r.avgLine || '', r.ytLines || 0, r.ytImp || 0, r.ytPeak || '', r.ytAvg || '', r.ytViews || '',
+        r.pins || 0, r.pinned ? 'yes' : 'no', r.shows || 0, mins(r.ovSec), r.cmds || 0, mins(r.circleSec), r.gw || 0, r.credits ? 'yes' : 'no', r.campaign || '',
+        r.clicks || 0, r.ytUrl ? { text: 'YouTube', href: r.ytUrl } : '', tw].concat(e.type === 'charity' ? [r.don || 0, r.raised || ''] : []); });
+    sHead = ['Stream start', 'Length (min)', 'Games', 'Live on', 'On-brand min', 'Counted', 'Chat lines', 'Impressions', 'Avg viewers per line', 'YouTube chat lines', 'YouTube impressions',
+      'YouTube peak viewers', 'YouTube avg viewers', 'YouTube views', 'Pinned', 'Link pinned all stream', 'Overlay shows', 'Overlay min', 'Command uses', 'Circle min', 'Giveaway entrants', 'In the credits', 'Campaign', 'Link clicks', 'YouTube video', 'Twitch VOD'];
     if (e.type === 'charity') sHead = sHead.concat(['Donations', 'Raised']);
-    out.push(ptTable('By stream', id + '-streams.csv', sHead, sRows, 'A stream counts for you when it had enough minutes in your game or category.'));
+    out.push(ptTable('By stream', id + '-streams.csv', sHead, sRows, 'A stream counts for you when it had enough minutes in your game or category. YouTube views are counted again for 30 days after the stream. Twitch keeps its recordings only for a while; the YouTube video stays.'));
     var ciHead = ['Circle', 'Game', 'Status', 'Minutes', 'Owed (min)', 'Streams', 'Streams owed', 'Due'];
     var ciRows = (e.circles || []).map(function (c) { return ['#' + c.id, c.game, c.status, c.min != null ? c.min : '', c.reqMin != null ? c.reqMin : '', c.sessions != null ? c.sessions : '', c.sessionsNeed || '', c.deadline ? unixDay(c.deadline) : '']; });
     out.push(ptTable('Sponsored circles', id + '-circles.csv', ciHead, ciRows));
@@ -1059,9 +1223,9 @@
   }
   // 13 Dec: every partnership this key sees, added up (one row each, all months), for a supplier with many deals
   function portalSummary(sm) {
-    var head = ['Partnership', 'Your part', 'Status', 'Start', 'End', 'Chat lines', 'Impressions', 'Overlay shows', 'Overlay min', 'Command uses', 'On-brand hours', 'Streams', 'Circle hours', 'Giveaways', 'Giveaway entrants'];
-    var row = function (r, name, status) { return [name, r.role || '', status, r.start || '', r.end || '', r.posts || 0, r.impressions || 0, r.overlayShows || 0, mins(r.overlaySeconds),
-      r.commandUses || 0, hrs(r.airSec), r.streams || 0, hrs(r.circleSec), r.giveaways || 0, r.gwEntrants || 0]; };
+    var head = ['Partnership', 'Your part', 'Status', 'Start', 'End', 'Chat lines', 'Impressions', 'YouTube impressions', 'Overlay shows', 'Overlay min', 'Command uses', 'On-brand hours', 'Streams', 'Circle hours', 'Giveaways', 'Giveaway entrants', 'Days on the site', 'Streams in the credits', 'Link clicks'];
+    var row = function (r, name, status) { return [name, r.role || '', status, r.start || '', r.end || '', r.posts || 0, r.impressions || 0, r.ytImpressions || 0, r.overlayShows || 0, mins(r.overlaySeconds),
+      r.commandUses || 0, hrs(r.airSec), r.streams || 0, hrs(r.circleSec), r.giveaways || 0, r.gwEntrants || 0, r.siteDays || 0, r.creditStreams || 0, r.clicks || 0]; };
     var rows = (sm.rows || []).map(function (r) { return row(r, r.name, r.active ? 'running' : 'ended'); });
     rows.push(row(sm.total || {}, 'All together', sm.running + ' of ' + sm.count + ' running'));
     var t = sm.total || {};
@@ -1075,7 +1239,8 @@
   }
   function portalAbout(ctx) {
     return el('details', { class: 'eldr-about', open: !pkeyGet() }, [el('summary', null, el('span', { class: 't', text: 'About this portal' })), el('div', { class: 'ab' }, [
-      el('p', { text: 'Brands, partners and causes that work with the stream can read their own numbers here: chat lines, impressions, overlay time, command uses, on-brand time and streams, campaigns, sponsored circles and giveaway entrants, and for causes the totals raised.' }),
+      el('p', { text: 'Brands, partners and causes that work with the stream can read their own numbers here: chat lines, impressions, overlay time, command uses, on-brand time and streams, campaigns, sponsored circles and giveaway entrants, and for causes the totals raised. Twitch and YouTube are counted apart, each stream links its YouTube video and Twitch recording, and you can see how many days you were on the site and in how many streams you were in the credits.' }),
+      el('p', { text: 'Link clicks: your links on stream, in Discord and on the site go through our own short link, which counts the click and sends the visitor straight on to you. We count clicks only, per day and per place the link was posted. The link is the same for everyone, sets no cookie, and nothing about the person clicking is stored. Link previews by bots and the same person clicking again within a minute aren\'t counted.' }),
       el('p', { text: 'Never here: the names of viewers or donors, or anything about other partners.' }),
       el('p', { text: 'Access is by a personal key that Eldritzh sends you. It works while the partnership runs and for 90 days after it ends, then it stops by itself. We keep only a fingerprint of it, not the key. This browser keeps it for this visit only.' }),
       el('p', null, ['To have a key switched off right away, or to ask about your numbers, mail ', el('a', { href: 'mailto:dave@eldritzh.com', text: 'dave@eldritzh.com' }), ' or reach out ', discordLink(ctx, 'on Discord'), '.']),
@@ -1124,7 +1289,8 @@
   }
   function charity(ctx) {
     return load('partners.json').then(function (d) {
-      var now = (d.partners || []).filter(isCause), before = d.causes || [];
+      var t0 = nowMs(), timed = [];   // 16 Dec: a cause past its end goes, and its time left ticks
+      var now = (d.partners || []).filter(isCause).filter(function (p) { return ptOn(p, t0); }), before = d.causes || [];
       var out = [head(ctx.opts, 'The Charity Ledger', 'What the congregation gives to',
         'Now and then the stream raises money for a cause instead of for itself. Gifts go straight to the cause, never through the stream, and what the congregation has given is kept here.')];
       if (!now.length) out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: 'No fundraiser right now' }),
@@ -1136,21 +1302,24 @@
           c.donors ? el('div', { class: 'eldr-stat' }, [el('b', { text: num(c.donors) }), el('span', { text: c.donors === 1 ? 'Giver' : 'Givers' })]) : null,
           c.donations ? el('div', { class: 'eldr-stat' }, [el('b', { text: num(c.donations) }), el('span', { text: c.donations === 1 ? 'Gift' : 'Gifts' })]) : null,
           c.matched ? el('div', { class: 'eldr-stat' }, [el('b', { text: c.matched }), el('span', { text: 'Matched' })]) : null]);
-        var dates = p.start && p.end ? 'Runs ' + day(p.start) + ' – ' + day(p.end) + '.' : p.start ? 'Running since ' + day(p.start) + '.' : p.end ? 'Runs until ' + day(p.end) + '.' : '';
-        out.push(el('section', { class: 'eldr-card ch-now' }, [
+        var dates = p.start && p.end ? 'Runs ' + dayS(p.start) + ' – ' + dayS(p.end) + '.' : p.start ? 'Running since ' + dayS(p.start) + '.' : p.end ? 'Runs until ' + dayS(p.end) + '.' : '';
+        var cEnd = ptEnds(p), cLeft = cEnd ? el('span', { class: 'pt-left' }) : null;
+        var sec = out[out.push(el('section', { class: 'eldr-card ch-now' }, [
           src ? el('div', { class: 'pt-plate ch-plate' }, logoImg(src, p.name + ' logo')) : null,
           el('div', { class: 'eldr-row' }, [el('h2', { text: p.name }), el('span', { class: 'eldr-badge gold', text: 'Raising now' })]),
           p.blurb ? el('p', { text: p.blurb }) : null,
           has ? el('div', { class: 'ch-goal' }, [bar(Math.min(100, c.pct)), el('div', { class: 'eldr-row eldr-small' }, [
             el('span', { text: c.raised + ' of ' + c.goal }), el('span', { class: 'n', text: c.pct + '%' + (c.pct >= 100 ? ', the goal is met!' : '') })])]) : null,
           stats,
-          dates ? el('div', { class: 'eldr-small eldr-muted', text: dates }) : null,
+          dates || cLeft ? el('div', { class: 'pt-dates eldr-small' }, [dates ? el('span', { class: 'eldr-muted', text: dates }) : null, cLeft]) : null,
           el('div', { class: 'ch-act' }, [
             /^https?:\/\//i.test(p.link || '') ? el('a', { class: 'eldr-chip', href: p.link, target: '_blank', rel: 'noopener', text: 'Give to ' + p.name + ' →' }) : null,
             el('span', { class: 'eldr-small eldr-muted' }, ['In chat: '].concat(['!charity'].concat(p.commands || []).filter(function (w, i, a) { return a.indexOf(w) === i; })
               .map(function (w, i) { return [i ? ' ' : '', el('code', { text: w })]; }).reduce(function (a, b) { return a.concat(b); }, [])))])
-        ]));
+        ])) - 1];
+        if (cEnd) timed.push({ ends: cEnd, node: sec, timer: cLeft });
       });
+      if (timed.length) ptClock(out[0], timed);
       if (before.length) {
         var given = {};
         before.forEach(function (b) { if (b.currency) given[b.currency] = (given[b.currency] || 0) + Number(b.raisedMinor || 0); });
@@ -1249,11 +1418,97 @@
           el('span', { text: 'Staff view · ' + (res.j.name || 'staff') + ' · key valid until ' + day(res.j.expires) }),
           el('button', { class: 'eldr-chip', type: 'button', text: 'Sign out', onclick: function () { store(STAFF_KEY, null); location.reload(); } })])];
         var doc = parseMd(res.j.markdown || '');
-        if (doc.intro.length) out.push(el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { text: 'For staff' })].concat(doc.intro.map(blockNode))));
-        doc.sections.forEach(function (s) { out.push(el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { html: inline(s.title) })].concat(s.blocks.map(blockNode)))); });
+        // 1.38.0: the handbook's chapters live on their own page; here only the command lists, and a way there
+        var hbs = doc.sections.filter(function (s) { return s.handbook; });
+        if (hbs.length) out[0].insertBefore(el('a', { class: 'eldr-chip', href: handbookUrl(ctx), text: '📖 Staff Handbook' }), out[0].lastChild);
+        if (doc.intro.length) out.push(el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { text: 'For staff' })].concat(blockNodes(doc.intro))));
+        doc.sections.filter(function (s) { return !s.handbook; }).forEach(function (s) { out.push(el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { html: inline(s.title) + (s.admin ? '<span class="hb-badge">Admin</span>' : '') })].concat(blockNodes(s.blocks)))); });
         return out;
       })
       .catch(function () { return [el('div', { class: 'eldr-staffbar off', text: 'The staff view is out of reach right now (the forge may be offline).' })]; });
+  }
+
+  // ================================================================== 1.38.0 (16 Dec): THE STAFF HANDBOOK
+  // The same /web/staff text as the Commands page's staff sections: "## … {handbook}" sections are chapters, the rest are
+  // the command lists (one more chapter, Commands). {admin} chapters and <!-- admin --> blocks only reach admins' keys
+  // (the forge leaves them out for everyone else); the page marks them. Tick boxes are kept in this browser only.
+  function handbookUrl(ctx) { return (ctx.site && ctx.site.handbookPage) || 'https://eldritzh.com/pages/staff-handbook'; }
+  function blockNodes(blocks) {
+    var out = [], box = null;
+    blocks.forEach(function (b) {
+      if (b.type === 'adminStart') { box = el('div', { class: 'eldr-adminblock' }, [el('span', { class: 'hb-badge', text: 'Admin only', style: { marginLeft: '0' } })]); out.push(box); return; }
+      if (b.type === 'adminEnd') { box = null; return; }
+      (box || { appendChild: function (n) { out.push(n); } }).appendChild(blockNode(b));
+    });
+    return out;
+  }
+  var HB_TICKS = 'eldr_hb_ticks';
+  function hbTicks() { try { return JSON.parse(stored(HB_TICKS) || '{}') || {}; } catch (e) { return {}; } }
+  function handbook(ctx) {
+    var out = [head(ctx.opts, 'Staff Handbook', 'For the crew', 'What to do on stream night, with partners, and when something breaks.')];
+    var key = stored(STAFF_KEY), api = ctx.site && ctx.site.staffApi;
+    if (!api) { out.push(empty('The handbook is closed right now.')); return out; }
+    if (!key) { out.push(el('p', { class: 'eldr-note', text: 'Only for staff. Run /modkey get in Discord and paste the key below.' }), staffSignIn()); return out; }
+    return fetch(api.replace(/\/+$/, '') + '/web/staff', { headers: { 'X-Staff-Key': key }, cache: 'no-store', credentials: 'omit' })
+      .then(function (r) { return r.json().then(function (j) { return { status: r.status, j: j }; }); })
+      .then(function (res) {
+        if (res.status === 401) { store(STAFF_KEY, null); out.push(el('div', { class: 'eldr-staffbar off', text: 'Your staff key has expired or was revoked. Get a new one in Discord with /modkey get.' }), staffSignIn()); return out; }
+        if (!res.j || !res.j.ok) { out.push(el('div', { class: 'eldr-staffbar off', text: (res.j && res.j.error) || 'The handbook could not be loaded.' })); return out; }
+        var j = res.j, doc = parseMd(j.markdown || '');
+        out.push(el('div', { class: 'eldr-staffbar' }, [
+          el('span', { html: 'Staff Handbook · ' + esc(j.name || 'staff') + (j.admin ? '<span class="hb-badge">Admin</span>' : '') + ' · key valid until ' + esc(day(j.expires)) }),
+          el('button', { class: 'eldr-chip', type: 'button', text: 'Sign out', onclick: function () { store(STAFF_KEY, null); location.reload(); } })]));
+        var chapters = doc.sections.filter(function (s) { return s.handbook; }).map(function (s) { return { id: slug(s.title.replace(/^[^\w]+/, '')), title: s.title, admin: s.admin, secs: [s] }; });
+        chapters = chapters.filter(function (c) { return !c.admin; }).concat(chapters.filter(function (c) { return c.admin; }));   // Dave's chapters together, after the crew's
+        var cmds = doc.sections.filter(function (s) { return !s.handbook; });
+        if (cmds.length) chapters.push({ id: 'commands', title: '⌨ Commands', admin: false, secs: cmds, intro: doc.intro });
+        if (!chapters.length) { out.push(empty('Nothing here yet.')); return out; }
+        var nav = el('nav', { class: 'hb-nav', 'aria-label': 'Chapters' }), main = el('div');
+        var search = el('input', { class: 'eldr-search', type: 'search', placeholder: 'Search the handbook…', 'aria-label': 'Search the handbook' });
+        function current() { var h = (location.hash || '').replace(/^#/, ''); return chapters.some(function (c) { return c.id === h; }) ? h : chapters[0].id; }
+        function draw() {
+          var q = (search.value || '').trim().toLowerCase(), cur = current();
+          nav.innerHTML = '';
+          var lastAdmin = null;
+          chapters.forEach(function (c) {
+            if (c.admin && lastAdmin === false) nav.appendChild(el('div', { class: 'hb-grp', text: 'Admin only' }));
+            if (c.id === 'commands') nav.appendChild(el('div', { class: 'hb-grp', text: 'Reference' }));
+            lastAdmin = c.admin;
+            nav.appendChild(el('a', { href: '#' + c.id, 'aria-current': String(!q && c.id === cur), html: inline(c.title) }));
+          });
+          main.innerHTML = '';
+          if (q) {   // search: every line that matches, with its chapter
+            var hits = [];
+            chapters.forEach(function (c) {
+              var tmp = el('div', null, c.secs.map(function (s) { return el('section', null, [el('h3', { html: inline(s.title) })].concat(blockNodes(s.blocks))); }));
+              tmp.querySelectorAll('li, p, tr, h3').forEach(function (n) { var t = n.textContent || ''; if (t.toLowerCase().indexOf(q) >= 0 && hits.length < 60) hits.push({ c: c, t: t.trim() }); });
+            });
+            main.appendChild(el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { text: hits.length ? hits.length + (hits.length === 60 ? '+' : '') + ' found' : 'Nothing found' }),
+              el('ul', { class: 'hb-hits' }, hits.map(function (h) { return el('li', null, [el('a', { href: '#' + h.c.id, text: h.t.length > 160 ? h.t.slice(0, 157) + '…' : h.t, onclick: function () { search.value = ''; } }), ' ', el('small', { html: '· ' + inline(h.c.title) })]); }))]));
+            return;
+          }
+          var c = chapters.filter(function (x) { return x.id === cur; })[0];
+          if (c.intro && c.intro.length) main.appendChild(el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { text: 'For staff' })].concat(blockNodes(c.intro))));
+          c.secs.forEach(function (s) {
+            main.appendChild(el('section', { class: 'eldr-card eldr-staff', id: 'hb-' + slug(s.title) }, [el('h2', { html: inline(s.title) + (s.admin ? '<span class="hb-badge">Admin only</span>' : '') })].concat(blockNodes(s.blocks))));
+          });
+          // tick boxes, kept in this browser per chapter
+          var ticks = hbTicks();
+          main.querySelectorAll('input[data-ck]').forEach(function (cb) {
+            var k = c.id + ':' + cb.getAttribute('data-ck');
+            cb.checked = !!ticks[k];
+            cb.addEventListener('change', function () { var t = hbTicks(); if (cb.checked) t[k] = 1; else delete t[k]; store(HB_TICKS, JSON.stringify(t)); });
+          });
+          if (main.querySelector('input[data-ck]')) main.appendChild(el('button', { class: 'eldr-chip', type: 'button', text: 'Clear the ticks in this chapter', onclick: function () {
+            var t = hbTicks(); Object.keys(t).forEach(function (k) { if (k.indexOf(c.id + ':') === 0) delete t[k]; }); store(HB_TICKS, JSON.stringify(t)); draw(); } }));
+        }
+        search.addEventListener('input', draw);
+        window.addEventListener('hashchange', function () { draw(); try { window.scrollTo({ top: Math.max(0, main.getBoundingClientRect().top + window.scrollY - 80) }); } catch (e) {} });
+        draw();
+        out.push(search, el('div', { class: 'hb-wrap' }, [nav, main]), foot(j.updated ? new Date(j.updated * 1000).toISOString() : ''));
+        return out;
+      })
+      .catch(function () { out.push(el('div', { class: 'eldr-staffbar off', text: 'The handbook is out of reach right now (the forge may be offline).' })); return out; });
   }
 
   // ================================================================== SOUNDS (sounds.txt)
@@ -1732,7 +1987,7 @@
       '<strong>Trade shards</strong> with each other: <code>!trade &lt;name&gt; 2 eye for eclipse</code> (or <code>!shard trade</code>, <code>/trade</code> in Discord).'
     ].map(function (h) { return el('li', { html: h }); }))]);
     top.push(how);
-    // 1.34.0 (16 Dec): where to get shards: the shop (sealed packs and Bound shards), the members' page (Pacts), chat, Discord
+    // 1.39.0 (16 Dec): where to get shards: the shop (sealed packs and Bound shards), the members' page (Pacts), chat, Discord
     var shopUrl = navUrl(ctx, 'shardshop'), mineUrl = navUrl(ctx, 'myshards');
     top.push(el('section', { class: 'eldr-card' }, [el('h2', { text: 'Getting shards' }), el('ul', null, [
       (shopUrl ? '<a href="' + esc(shopUrl) + '">In the shop</a>' : 'In the shop on eldritzh.com') + ': <strong>shard packs</strong> (1 to 100) that arrive already opened, a random mix at the odds below, ready for <code>!fx</code>; and <strong>Bound shards</strong> where you choose the effect yourself. Put <code>@yourname</code> in the order note, or link your membership on the members\' page, and they reach you by themselves.',
@@ -1785,14 +2040,14 @@
               'Chat picks the next one on the first stream of each week. <code>!fx ' + esc(om.id) + '</code> fires it.'
             ].filter(Boolean).map(function (h) { return el('li', { html: h }); }))]));
         }
-        // 1.34.0 (16 Dec): Dave's Dare
+        // 1.39.0 (16 Dec): Dave's Dare
         if (d.dare && d.dare.id) {
           out.splice(1, 0, el('section', { class: 'eldr-card', style: { borderColor: '#a3122e' } }, [
             el('div', { class: 'eldr-small eldr-muted', text: 'Dave dares you' }),
             el('h2', { text: '😈 ' + d.dare.label, style: { marginTop: '2px' } }),
             el('p', { html: 'Whoever wakes it next gets double Madness. <code>!fx ' + esc(d.dare.id) + '</code>' + (d.dare.until ? ' · ends ' + ago(d.dare.until).replace(' ago', '') : '') })]));
         }
-        // 1.34.0 (16 Dec): the Rift's own numbers (the forge keeps every cast and seal)
+        // 1.39.0 (16 Dec): the Rift's own numbers (the forge keeps every cast and seal)
         if (d.stats && d.stats.month) {
           var sm = d.stats.month, sa = d.stats.all || {};
           var VIAN = { pact: 'Pacts', shard: 'shards', roll: 'Roulette', ritual: 'rites', surge: 'surges', storm: 'storms', money: 'offerings', queue: 'the line', convergence: 'Convergence' };
@@ -1829,7 +2084,7 @@
         if (!st.tier) st.tier = 'all';
         var chips = el('div', { class: 'eldr-chips' }), box = el('div');
         var list = (d.effects || []).filter(function (e) { return e.drawable || e.held > 0; });
-        var odds = list.some(function (e) { return typeof e.pct === 'number'; });   // 1.34.0 (16 Dec): the forge sends the drop odds
+        var odds = list.some(function (e) { return typeof e.pct === 'number'; });   // 1.39.0 (16 Dec): the forge sends the drop odds
         function pctTxt(v) { return (v >= 10 ? Math.round(v) : Math.round(v * 10) / 10) + ' %'; }
         function draw() {
           chips.innerHTML = '';
@@ -1970,7 +2225,7 @@
       if (d.pity && d.pity.left) box.appendChild(el('p', { class: 'eldr-small eldr-muted', text: d.pity.left === 1
         ? 'Bad-luck protection: your next shard is Eldritch.'
         : 'Bad-luck protection: an Eldritch shard is yours within the next ' + d.pity.left + ' shards you open (it resets when one comes).' }));
-      // 1.34.0 (16 Dec): Bound shards from the shop take the effect you choose
+      // 1.39.0 (16 Dec): Bound shards from the shop take the effect you choose
       if (d.bound || d.boundEld) box.appendChild(bindBox(d));
       if (d.shop) box.appendChild(buyBox(d));
       if (typeof d.autofuse === 'boolean') box.appendChild(fuseBox(d));
@@ -2077,7 +2332,7 @@
       sec.appendChild(note);
       return sec;
     }
-    // 1.34.0 (16 Dec): auto-fuse, the person's own switch
+    // 1.39.0 (16 Dec): auto-fuse, the person's own switch
     function fuseBox(d) {
       var sec = el('div', { style: { margin: '14px 0 0' } }), note = el('p', { class: 'eldr-keymsg' });
       var cb = el('input', { type: 'checkbox', id: 'eldr-autofuse' }); cb.checked = !!d.autofuse;
@@ -2091,7 +2346,7 @@
       sec.appendChild(note);
       return sec;
     }
-    // 1.34.0 (16 Dec): what came in and went out, newest first
+    // 1.39.0 (16 Dec): what came in and went out, newest first
     function historyBox(h) {
       var t = el('table', { class: 'stack' });
       t.appendChild(el('thead', null, el('tr', null, ['When', 'What', 'In', 'Out'].map(function (x) { return el('th', { text: x }); }))));
@@ -2120,7 +2375,7 @@
   // nav.json (website\nav.txt): [{page, label, url, group, text}]. On the preview (index.html next to this file) the
   // links are ?page=…; on eldritzh.com they are the Fourthwall addresses from nav.txt.
   var PREVIEW = (function () { try { return new URL(BASE, location.href).origin === location.origin; } catch (e) { return false; } })();
-  // 1.34.0 (16 Dec): nav.txt lines that pages link to but the menu leaves out (the shop's shard products, the members' shards page)
+  // 1.39.0 (16 Dec): nav.txt lines that pages link to but the menu leaves out (the shop's shard products, the members' shards page)
   var NAV_HIDDEN = { shardshop: 1, myshards: 1 };
   function navPages(ctx) {
     return ((ctx.nav && ctx.nav.pages) || []).filter(function (p) { return p && p.page && p.label && !NAV_HIDDEN[p.page] && (PREVIEW ? PAGES[p.page] : p.url); });
@@ -2441,7 +2696,7 @@
       if (!a.canSave && a.why) box.appendChild(el('p', { class: 'eldr-note', style: { margin: '10px 0 0' }, text: a.why }));
       if (a.note) box.appendChild(el('p', { class: 'eldr-note', style: { margin: '10px 0 0' }, text: a.note }));
       if (a.pending) box.appendChild(el('p', { class: 'eldr-small eldr-muted', style: { margin: '10px 0 0' }, text: 'Your last change is already in effect here; the stream side catches up when Streamer.bot next runs.' }));
-      // 12 Dec (Andi's 0.7.6): where your XP came from, and the supporters' mark
+      // 12 Dec: where your XP came from, and the supporters' mark
       if (a.supporter) box.appendChild(el('p', { class: 'eldr-small', style: { margin: '10px 0 0' }, html: '<b style="color:var(--gold)">\u2726 Supporter</b> · one more rite in your Litany, one more swap, and 10% more XP to your own level while you sub or are a member.' }));
       if (a.xpSplit && a.xpSplit.length) {
         var sp = el('details', { class: 'eldr-xpsplit', style: { marginTop: '10px' } }, [el('summary', { text: 'Where your XP came from' })]);
@@ -3606,7 +3861,7 @@
   var angling = mdPage('angling.md', "The Angler's Guide", 'Night Fishing, explained');
   var pyramid = mdPage('pyramid.md', 'The Black Pyramid', 'One life, a new pyramid every week'); // 1.32.0 (13 Dec)
 
-  // 1.34.0 (16 Dec): the members' page's own shards (member.html?page=shards): open, bind, buy with Pacts
+  // 1.39.0 (16 Dec): the members' page's own shards (member.html?page=shards): open, bind, buy with Pacts
   function myShards(ctx) {
     var api = ctx.site && ctx.site.staffApi;
     var out = [head(ctx.opts, 'Your Rift Shards', 'Hold the tear in your hand',
@@ -3617,7 +3872,7 @@
   }
 
   var PAGES = { hub: hub, rift: rift, shards: myShards, myshards: myShards, wall: wall, story: story, commands: commands, pacts: pacts, circles: circles, codex: codex, partners: partners, charity: charity, causes: charity, sounds: sounds, bestiary: bestiary, congregation: congregation, order: order, esorder: order, remembrance: remembrance,
-    investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: deep, delve: deep, mydelve: myDelve, 'my-delve': myDelve, angling: angling, anglers: angling, pyramid: pyramid, 'black-pyramid': pyramid, portal: portal, 'partner-portal': portal };
+    investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: deep, delve: deep, mydelve: myDelve, 'my-delve': myDelve, angling: angling, anglers: angling, pyramid: pyramid, 'black-pyramid': pyramid, portal: portal, 'partner-portal': portal, handbook: handbook, 'staff-handbook': handbook };
 
   // ------------------------------------------------------------------ mount
   function render(root, quiet) {
@@ -3727,9 +3982,11 @@
         fwCall('/web/fw/unlink', { method: 'POST', headers: { 'X-Rift-Key': FW.token || '' } }).then(function () { location.reload(); });
       } })]);
   }
-  function fwWait(code, until) {
+  function fwWait(code, until, held) {
+    held = Number(held) || 0;   // 16 Dec: visits kept until the link, paid as XP when it's made
     fwBar('Link this membership to your character once: type <code>!forge ' + esc(code) + '</code> in Twitch chat (any time), or in YouTube chat while the stream is on. ' +
-      'Already linked in Discord? <code>/forge site ' + esc(code) + '</code> there works too. This page notices by itself. The code works for 15 minutes.');
+      'Already linked in Discord? <code>/forge site ' + esc(code) + '</code> there works too. This page notices by itself. The code works for 15 minutes.' +
+      (held ? ' <strong>' + held + (held === 1 ? ' visit is' : ' visits are') + ' kept for you</strong>: the XP lands on your character when you link.' : ''));
     var t = setInterval(function () {
       if (until && Date.now() / 1000 > until) { clearInterval(t); fwBar('The code ran out. Reload the page for a new one.'); return; }
       fwCall('/web/fw/state', { headers: { 'X-Rift-Key': FW.pending || '' } }).then(function (res) {
@@ -3767,7 +4024,7 @@
       return fwCall('/web/fw/session', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ params: params }) }).then(function (res) {
         if (!res.j.ok) { fwBar(esc(res.j.error || 'Signing in didn\u2019t work. Reload the page.')); return; }
         if (res.j.linked) { FW.token = res.j.token; fwSigned(res.j.name); }
-        else { FW.pending = res.j.token; fwWait(res.j.code, res.j.codeExpires); }
+        else { FW.pending = res.j.token; fwWait(res.j.code, res.j.codeExpires, res.j.heldVisits); }
       });
     }).catch(function () { fwBar('The forge can\u2019t be reached right now. Reload the page in a moment.'); });
   }
