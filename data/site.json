@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:39:55Z",
+  "updated": "2026-12-17T20:54:56Z",
   "version": "1.8.1",
   "reason": "routine",
   "files": {
@@ -7,13 +7,13 @@
     "story_state.json": "2026-12-17T19:22:42Z",
     "pacts.json": "2026-12-17T18:59:49Z",
     "circles.json": "2026-12-17T19:18:23Z",
-    "codex.json": "2026-12-17T20:24:54Z",
+    "codex.json": "2026-12-17T20:54:56Z",
     "partners.json": "2026-12-17T19:18:23Z",
     "commands.md": "2026-12-17T18:59:49Z",
     "guide.md": "2026-12-03T19:18:47Z",
     "sounds.json": "2026-12-02T21:07:59Z",
     "bestiary.json": "2026-12-11T21:08:53Z",
-    "congregation.json": "2026-12-17T20:39:55Z",
+    "congregation.json": "2026-12-17T20:54:56Z",
     "order.json": "2026-12-17T20:39:55Z",
     "remembrance.json": "2026-12-03T20:03:51Z",
     "investigator.json": "2026-12-17T20:24:54Z",
