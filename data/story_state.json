@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:55:43.7054908Z",
+  "updated": "2026-12-17T19:18:22.2645954Z",
   "unlocked": [
     "toad",
     "margins",
@@ -10,7 +10,8 @@
     "vigil",
     "leng",
     "pews",
-    "ink"
+    "ink",
+    "longnight"
   ],
   "counters": {
     "checkins": 172,
@@ -19,7 +20,7 @@
     "messages": 2425,
     "banishes": 98,
     "delve_bottoms": 26,
-    "sunwait_candles": 5,
+    "sunwait_candles": 6,
     "deaths": 29,
     "gilded_merchants": 1,
     "gates_sealed": 1,
@@ -31,16 +32,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 6,
+    "stream:checkins": 0,
     "sum:merchant_buys": 10,
     "@leng": 100,
     "sum:goblins_grabbed": 24,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 51,
-    "stream:messages": 175,
+    "stream:messages": 0,
     "sum:circle_top": 0,
-    "stream:banishes": 1,
-    "@moon": 50,
+    "stream:banishes": 0,
+    "@moon": 0,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -191,16 +192,16 @@
       "wait": ""
     },
     "moon": {
-      "pct": 50.0,
+      "pct": 0.0,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 6,
+          "have": 0,
           "need": 8
         },
         {
           "label": "Beings banished tonight",
-          "have": 1,
+          "have": 0,
           "need": 4
         }
       ],
@@ -328,17 +329,6 @@
           "label": "Dave suffers five Madness Episodes",
           "have": 0,
           "need": 5
-        }
-      ],
-      "wait": ""
-    },
-    "longnight": {
-      "pct": 83.3,
-      "parts": [
-        {
-          "label": "Light all six candles of the Sunwait (across the years, if it must be)",
-          "have": 5,
-          "need": 6
         }
       ],
       "wait": ""
