@@ -2,6 +2,23 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.82: A Quieter Congregation
+
+*17 December 2026.* A tune-up after Thursday's stream: achievements that could never be earned now can, your own results come back at once, and the bot talks a little less over you.
+
+### Achievements
+- **Achievements that never unlocked now do:** the later steps of the curio sets, the Black Pyramid, trading, the Elites and other short ladders sat at an impossible target. They count from what you've already done, so some of you will unlock a few at once.
+
+### Chat
+- **Your own result comes back at once:** a catch, a Delve push or another game you just played answers straight away while chat is calm. Every fishing catch still gets its own line.
+- **No more "@you @you":** a reply that already names you no longer comes as a reply thread on top of it.
+- **Fewer empty votes:** the Covenant and Rift Omen votes wait until at least three people are chatting, and "No one voted" only shows on stream.
+
+### Night Fishing
+- **Double catches read properly:** a second fish on the same cast now reads "A second bite: …" instead of running into the first.
+
+**Developers' notes:** on Thursday's stream the bot wrote 102 lines to chat's 90, and most of chat's lines were `!fish`. Commands no longer earn the bot room to talk; game results for the person playing go through at once instead.
+
 ## Patch 0.81: Right on Cue
 
 *17 December 2026.* Subs, resubs, gifts and cheers get their sound and banner the moment they land.
