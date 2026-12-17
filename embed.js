@@ -1088,7 +1088,7 @@
     h = h.replace(m[0], '').replace(/^#&/, '#'); if (h === '#') h = '';
     try { history.replaceState(null, '', location.pathname + location.search + h); } catch (e) {}
   }
-  // 1.34.0: a cell can be a link, { text, href }: a link on the page, the address in the CSV
+  // 1.36.0: a cell can be a link, { text, href }: a link on the page, the address in the CSV
   function cellText(v) { return v && typeof v === 'object' ? (v.href || v.text || '') : v; }
   function csvCell(v) { v = cellText(v); v = v == null ? '' : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
   function csvButton(name, head, rows) {
@@ -1132,7 +1132,7 @@
       var k = e.commitment;
       out.push(el('p', { class: 'eldr-small', text: 'Commitment: ' + k.hours + ' h' + (k.streams ? ' over ' + k.streams + ' streams of at least ' + k.streamMin + ' min' : '') + (k.game ? ' in ' + k.game : '') + (k.repeat === 'monthly' ? ', every month' : '') + '.' }));
     }
-    // 1.34.0: how long the partner has been on show: the site, a banner, the credits, the pinned link
+    // 1.36.0: how long the partner has been on show: the site, a banner, the credits, the pinned link
     var sh = e.shown || {};
     if (sh.siteDays || sh.creditStreams || sh.pinnedStreams || e.autopin) {
       var bits = [];
@@ -1162,7 +1162,7 @@
     var sHead = ['Stream start', 'Length (min)', 'Games', 'On-brand min', 'Counted', 'Chat lines', 'Impressions', 'Avg viewers per line', 'Pinned', 'Overlay shows', 'Overlay min', 'Command uses', 'Circle min', 'Giveaway entrants', 'Campaign'];
     var nowS = Date.now() / 1000;
     var sRows = (e.streams || []).slice().reverse().map(function (r) {
-      // 1.34.0: where it was live, the YouTube half, the credits, and the recordings (Twitch keeps its VODs only for a while)
+      // 1.36.0: where it was live, the YouTube half, the credits, and the recordings (Twitch keeps its VODs only for a while)
       var tw = r.twUrl ? (r.twUntil && r.twUntil < nowS ? { text: 'expired' } : { text: 'Twitch VOD', href: r.twUrl }) : '';
       return [unixDay(r.start), mins((r.end || 0) - (r.start || 0)), r.games || '', (r.plat || '').split(',').filter(Boolean).map(function (p) { return p === 'youtube' ? 'YouTube' : p === 'twitch' ? 'Twitch' : p; }).join(' + '),
         mins(r.air), r.counted ? 'yes' : 'no', r.lines || 0, r.imp || 0, r.avgLine || '', r.ytLines || 0, r.ytImp || 0, r.ytPeak || '', r.ytAvg || '', r.ytViews || '',
