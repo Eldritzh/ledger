@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.33.0';   // 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.35.0';   // 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -252,6 +252,12 @@
     '.eldr-site .pt-plate img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}',
     '.eldr-site .pt-plate.art{height:140px;padding:0;overflow:hidden}',
     '.eldr-site .pt-plate.art img{width:100%;height:100%;object-fit:cover}',
+    /* 16 Dec: dates, countdowns, and things that go when they're over */
+    '.eldr-site .pt-dates,.eldr-site .pt-camp{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}',
+    '.eldr-site .pt-left{font-size:12px;letter-spacing:.06em;color:var(--green,#52B788);font-variant-numeric:tabular-nums;white-space:nowrap}',
+    '.eldr-site .pt-left::before{content:"\\00b7  ";color:var(--muted)}',
+    '.eldr-site .pt-left.soon{color:var(--gold)}',
+    '.eldr-site .pt-gone{opacity:0;transform:scale(.98);transition:opacity .5s,transform .5s}',
     /* 26 Nov: the Charity page */
     '.eldr-site .ch-point{display:flex;flex-wrap:wrap;gap:.4rem;align-items:baseline;justify-content:center;text-align:center;border-color:rgba(82,183,136,.45)}',
     '.eldr-site .ch-now{border-color:rgba(82,183,136,.55)}',
@@ -917,6 +923,77 @@
     var u = discordUrl(ctx);
     return u ? el('a', { href: u, target: '_blank', rel: 'noopener', text: text }) : text;
   }
+  // 16 Dec: dates and timers on the Partners page, like the banner (bar.js). The stream's calendar runs on Stockholm time:
+  // a plain date ends at the midnight after it. ?eldrnow=2026-12-20T17:00 (Stockholm) sets the clock for a check.
+  function sthlmOffset(ms) {
+    try {
+      var p = {};
+      new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Stockholm', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' })
+        .formatToParts(new Date(ms)).forEach(function (x) { p[x.type] = x.value; });
+      return Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute, +p.second) - Math.floor(ms / 1000) * 1000;
+    } catch (e) { return 3600000; }
+  }
+  function sthlmMs(v, endOfDay) {
+    if (typeof v === 'number') return v > 0 ? (v < 1e12 ? v * 1000 : v) : 0;
+    var m = String(v || '').match(/^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2}))?/);
+    if (!m) return 0;
+    var utc = Date.UTC(+m[1], +m[2] - 1, +m[3] + (endOfDay && !m[4] ? 1 : 0), m[4] ? +m[4] : 0, m[5] ? +m[5] : 0);
+    return utc - sthlmOffset(utc);
+  }
+  function nowMs() {
+    var t = (location.search.match(/[?&]eldrnow=(\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2})?)/) || [])[1];
+    return t ? sthlmMs(t, false) + (Date.now() - T_OPEN) : Date.now();
+  }
+  var T_OPEN = Date.now();
+  function dayS(s) {   // "2026-12-20" as 20 Dec 2026, the same day for every visitor
+    var m = String(s || '').match(/^\d{4}-\d{2}-\d{2}/);
+    return m ? new Date(m[0] + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }) : '';
+  }
+  function datesText(start, end) {
+    var a = dayS(start), b = dayS(end);
+    return a && b ? (a === b ? 'On ' + a : a + ' – ' + b) : a ? 'Since ' + a : b ? 'Until ' + b : '';
+  }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function leftText(ms) {
+    var s = Math.max(0, Math.floor(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
+    if (d >= 2) return d + ' days';
+    if (d === 1) return '1 day ' + h + 'h';
+    if (h) return h + 'h ' + pad2(m) + 'm';
+    return m + 'm ' + pad2(s % 60) + 's';
+  }
+  // things that end: their countdown ticks every second, and each goes away (fades) the moment it's over
+  function ptClock(root, items, onEmpty) {
+    function tick() {
+      var now = nowMs();
+      items.forEach(function (it) {
+        if (it.gone) return;
+        var left = it.ends - now;
+        if (left <= 0) {
+          it.gone = true;
+          if (it.node && it.node.parentNode) { it.node.classList.add('pt-gone'); setTimeout(function () { if (it.node.parentNode) it.node.parentNode.removeChild(it.node); if (onEmpty) onEmpty(); }, 600); }
+          return;
+        }
+        if (it.timer) {
+          it.timer.textContent = (it.verb || 'ends in') + ' ' + leftText(left);
+          it.timer.classList.toggle('soon', left < 864e5);
+        }
+      });
+    }
+    tick();
+    var born = Date.now(), iv = setInterval(function () {
+      if (!document.documentElement.contains(root) && Date.now() - born > 10000) { clearInterval(iv); return; }
+      tick();
+    }, 1000);
+  }
+  // a partner's own end, its running deal's and each code's: the moment each is over (0 = no end)
+  function ptEnds(p) { return p.endsAt ? sthlmMs(Number(p.endsAt)) : p.end ? sthlmMs(p.end, true) : 0; }
+  function campEnds(c) { return c.endsAt ? sthlmMs(Number(c.endsAt)) : c.end ? sthlmMs(c.end, true) : 0; }
+  function codeEnds(c) { return c.expiresAt ? sthlmMs(Number(c.expiresAt)) : c.expires ? sthlmMs(c.expires, true) : 0; }
+  function ptOn(p, now) {
+    var st = p.startsAt ? sthlmMs(Number(p.startsAt)) : p.start ? sthlmMs(p.start, false) : 0, en = ptEnds(p);
+    return !(st && now < st) && !(en && now >= en);
+  }
+
   // 18 Nov: partners first, then affiliates, then ads (Partners :: Core sends rank; older files fall back on the label)
   function ptRank(p) {
     if (typeof p.rank === 'number') return p.rank;
@@ -926,8 +1003,9 @@
   function partners(ctx) {
     return load('partners.json').then(function (d) {
       // 26 Nov: causes have their own page (charity); here only a pointer to it
-      var causes = (d.partners || []).filter(isCause);
-      var list = (d.partners || []).filter(function (p) { return !isCause(p); }).map(function (p, i) { return { p: p, i: i }; })
+      var now = nowMs(), timed = [];
+      var causes = (d.partners || []).filter(isCause).filter(function (p) { return ptOn(p, now); });
+      var list = (d.partners || []).filter(function (p) { return !isCause(p) && ptOn(p, now); }).map(function (p, i) { return { p: p, i: i }; })
         .sort(function (a, b) { return ptRank(a.p) - ptRank(b.p) || a.i - b.i; }).map(function (x) { return x.p; });
       var out = [head(ctx.opts, 'Patrons of the Ledger', 'Brands that signed the book',
         'The brands and partners behind the stream. Using their links and codes supports the channel.')];
@@ -940,7 +1018,8 @@
       var inquiry = el('p', { class: 'eldr-note eldr-small eldr-ask', style: { textAlign: 'center', marginTop: '24px' } }, [
         'Want to be seen here? Contact Eldritzh at ', el('a', { href: 'mailto:dave@eldritzh.com', text: 'dave@eldritzh.com' }),
         ' or ', discordLink(ctx, 'on Discord'), '.']);
-      if (!list.length) { out.push(empty('No patrons have signed the Ledger yet.'), inquiry); return out.concat(foot(d.updated)); }
+      var none = empty('No patrons have signed the Ledger yet.');
+      if (!list.length) { out.push(none, inquiry); return out.concat(foot(d.updated)); }
       var grid = el('div', { class: 'eldr-grid' });
       list.forEach(function (p) {
         var cos = (p.partners || []).filter(function (m) { return m && m.name; });
@@ -955,7 +1034,22 @@
             el('span', { class: 'rl', text: m.role || '' })
           ]);
         })) : null;
-        grid.appendChild(el('article', { class: 'pt' }, [
+        // 16 Dec: dates on everything that has them; a countdown on everything that ends; gone the moment it's over
+        var pEnd = ptEnds(p), dTxt = datesText(p.start, p.end), dTimer = pEnd ? el('span', { class: 'pt-left' }) : null;
+        var dates = dTxt || dTimer ? el('div', { class: 'pt-dates eldr-small' }, [dTxt ? el('span', { class: 'eldr-muted', text: dTxt }) : null, dTimer]) : null;
+        var c0 = p.campaign && p.campaign.name ? p.campaign : null, cEnd = c0 ? campEnds(c0) : 0, camp = null;
+        if (c0 && !(cEnd && now >= cEnd)) {
+          var cTimer = cEnd ? el('span', { class: 'pt-left' }) : null, cTxt = datesText(c0.start, c0.end);
+          camp = el('div', { class: 'pt-camp' }, [el('span', { class: 'eldr-badge red', text: c0.name }), cTxt ? el('span', { class: 'eldr-small eldr-muted', text: cTxt }) : null, cTimer]);
+          if (cEnd) timed.push({ ends: cEnd, node: camp, timer: cTimer });
+        }
+        var codes = (p.codes || []).filter(function (c) { var e = codeEnds(c); return c && c.code && !(e && now >= e); }).map(function (c) {
+          var e = codeEnds(c), t = e ? el('span', { class: 'pt-left' }) : null;
+          var n = el('span', null, [el('code', { text: c.code }), c.text ? ' ' + c.text : '', c.expires ? el('span', { class: 'eldr-muted eldr-small', text: ' until ' + dayS(c.expires) }) : null, t ? ' ' : null, t]);
+          if (e) timed.push({ ends: e, node: n, timer: t });
+          return n;
+        });
+        var card = grid.appendChild(el('article', { class: 'pt' }, [
           plate,
           row,
           el('div', { class: 'eldr-row' }, [
@@ -966,16 +1060,17 @@
             ])
           ]),
           p.via ? el('p', { class: 'eldr-small eldr-muted', text: 'via ' + p.via, style: { margin: 0 } }) : null,   // 13 Dec: the supplier who brought it
-          p.campaign && p.campaign.name ? el('div', null, el('span', { class: 'eldr-badge red', text: p.campaign.name + (p.campaign.end ? ' · until ' + day(p.campaign.end) : '') })) : null,   // 3 Dec: a running deal
+          dates,                                                                                                    // 16 Dec: its dates and time left
+          camp,                                                                                                     // 3 Dec: a running deal
           p.blurb ? el('p', { text: p.blurb, style: { margin: 0 } }) : null,
-          (p.codes || []).length ? el('div', { class: 'cd' }, p.codes.map(function (c) {
-            return el('span', null, [el('code', { text: c.code }), c.text ? ' ' + c.text : '', c.expires ? el('span', { class: 'eldr-muted eldr-small', text: ' until ' + day(c.expires) }) : null]);
-          })) : null,
+          codes.length ? el('div', { class: 'cd' }, codes) : null,
           (p.commands || []).length ? el('div', { class: 'eldr-small eldr-muted' }, ['In chat: '].concat(p.commands.map(function (c) { return el('code', { text: c }); }))) : null,
           /^https?:\/\//i.test(p.link || '') ? el('a', { href: p.link, target: '_blank', rel: 'sponsored noopener', text: 'Visit ' + p.name + ' →' }) : null
         ]));
+        if (pEnd) timed.push({ ends: pEnd, node: card, timer: dTimer });
       });
       out.push(grid, inquiry, foot(d.updated));
+      if (timed.length) ptClock(grid, timed, function () { if (!grid.querySelector('article.pt') && grid.parentNode) grid.parentNode.replaceChild(none, grid); });
       return out;
     });
   }
@@ -1124,7 +1219,8 @@
   }
   function charity(ctx) {
     return load('partners.json').then(function (d) {
-      var now = (d.partners || []).filter(isCause), before = d.causes || [];
+      var t0 = nowMs(), timed = [];   // 16 Dec: a cause past its end goes, and its time left ticks
+      var now = (d.partners || []).filter(isCause).filter(function (p) { return ptOn(p, t0); }), before = d.causes || [];
       var out = [head(ctx.opts, 'The Charity Ledger', 'What the congregation gives to',
         'Now and then the stream raises money for a cause instead of for itself. Gifts go straight to the cause, never through the stream, and what the congregation has given is kept here.')];
       if (!now.length) out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: 'No fundraiser right now' }),
@@ -1136,21 +1232,24 @@
           c.donors ? el('div', { class: 'eldr-stat' }, [el('b', { text: num(c.donors) }), el('span', { text: c.donors === 1 ? 'Giver' : 'Givers' })]) : null,
           c.donations ? el('div', { class: 'eldr-stat' }, [el('b', { text: num(c.donations) }), el('span', { text: c.donations === 1 ? 'Gift' : 'Gifts' })]) : null,
           c.matched ? el('div', { class: 'eldr-stat' }, [el('b', { text: c.matched }), el('span', { text: 'Matched' })]) : null]);
-        var dates = p.start && p.end ? 'Runs ' + day(p.start) + ' – ' + day(p.end) + '.' : p.start ? 'Running since ' + day(p.start) + '.' : p.end ? 'Runs until ' + day(p.end) + '.' : '';
-        out.push(el('section', { class: 'eldr-card ch-now' }, [
+        var dates = p.start && p.end ? 'Runs ' + dayS(p.start) + ' – ' + dayS(p.end) + '.' : p.start ? 'Running since ' + dayS(p.start) + '.' : p.end ? 'Runs until ' + dayS(p.end) + '.' : '';
+        var cEnd = ptEnds(p), cLeft = cEnd ? el('span', { class: 'pt-left' }) : null;
+        var sec = out[out.push(el('section', { class: 'eldr-card ch-now' }, [
           src ? el('div', { class: 'pt-plate ch-plate' }, logoImg(src, p.name + ' logo')) : null,
           el('div', { class: 'eldr-row' }, [el('h2', { text: p.name }), el('span', { class: 'eldr-badge gold', text: 'Raising now' })]),
           p.blurb ? el('p', { text: p.blurb }) : null,
           has ? el('div', { class: 'ch-goal' }, [bar(Math.min(100, c.pct)), el('div', { class: 'eldr-row eldr-small' }, [
             el('span', { text: c.raised + ' of ' + c.goal }), el('span', { class: 'n', text: c.pct + '%' + (c.pct >= 100 ? ', the goal is met!' : '') })])]) : null,
           stats,
-          dates ? el('div', { class: 'eldr-small eldr-muted', text: dates }) : null,
+          dates || cLeft ? el('div', { class: 'pt-dates eldr-small' }, [dates ? el('span', { class: 'eldr-muted', text: dates }) : null, cLeft]) : null,
           el('div', { class: 'ch-act' }, [
             /^https?:\/\//i.test(p.link || '') ? el('a', { class: 'eldr-chip', href: p.link, target: '_blank', rel: 'noopener', text: 'Give to ' + p.name + ' →' }) : null,
             el('span', { class: 'eldr-small eldr-muted' }, ['In chat: '].concat(['!charity'].concat(p.commands || []).filter(function (w, i, a) { return a.indexOf(w) === i; })
               .map(function (w, i) { return [i ? ' ' : '', el('code', { text: w })]; }).reduce(function (a, b) { return a.concat(b); }, [])))])
-        ]));
+        ])) - 1];
+        if (cEnd) timed.push({ ends: cEnd, node: sec, timer: cLeft });
       });
+      if (timed.length) ptClock(out[0], timed);
       if (before.length) {
         var given = {};
         before.forEach(function (b) { if (b.currency) given[b.currency] = (given[b.currency] || 0) + Number(b.raisedMinor || 0); });
@@ -3544,9 +3643,11 @@
         fwCall('/web/fw/unlink', { method: 'POST', headers: { 'X-Rift-Key': FW.token || '' } }).then(function () { location.reload(); });
       } })]);
   }
-  function fwWait(code, until) {
+  function fwWait(code, until, held) {
+    held = Number(held) || 0;   // 16 Dec: visits kept until the link, paid as XP when it's made
     fwBar('Link this membership to your character once: type <code>!forge ' + esc(code) + '</code> in Twitch chat (any time), or in YouTube chat while the stream is on. ' +
-      'Already linked in Discord? <code>/forge site ' + esc(code) + '</code> there works too. This page notices by itself. The code works for 15 minutes.');
+      'Already linked in Discord? <code>/forge site ' + esc(code) + '</code> there works too. This page notices by itself. The code works for 15 minutes.' +
+      (held ? ' <strong>' + held + (held === 1 ? ' visit is' : ' visits are') + ' kept for you</strong>: the XP lands on your character when you link.' : ''));
     var t = setInterval(function () {
       if (until && Date.now() / 1000 > until) { clearInterval(t); fwBar('The code ran out. Reload the page for a new one.'); return; }
       fwCall('/web/fw/state', { headers: { 'X-Rift-Key': FW.pending || '' } }).then(function (res) {
@@ -3584,7 +3685,7 @@
       return fwCall('/web/fw/session', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ params: params }) }).then(function (res) {
         if (!res.j.ok) { fwBar(esc(res.j.error || 'Signing in didn\u2019t work. Reload the page.')); return; }
         if (res.j.linked) { FW.token = res.j.token; fwSigned(res.j.name); }
-        else { FW.pending = res.j.token; fwWait(res.j.code, res.j.codeExpires); }
+        else { FW.pending = res.j.token; fwWait(res.j.code, res.j.codeExpires, res.j.heldVisits); }
       });
     }).catch(function () { fwBar('The forge can\u2019t be reached right now. Reload the page in a moment.'); });
   }
