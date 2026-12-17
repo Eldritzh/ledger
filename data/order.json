@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-17T19:39:43Z",
+  "updated": "2026-12-17T20:09:01Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -313,7 +313,7 @@
     },
     {
       "name": "Eldritzh",
-      "platform": "twitch",
+      "platform": "kick",
       "rank": 3,
       "rankName": "Dreamer",
       "circle": 1,
