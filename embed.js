@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.40.0';   // 1.40.0 (18 Dec): Past patrons on the Partners page (every partner, affiliate and ad from before, under the contact line, newest first, with their dates and link); the Charity page's Past causes under its contact line, a cause that raised nothing included; 1.39.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.38.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists; 1.37.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal; 1.36.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned; 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.41.0';   // 1.41.0 (18 Dec): Your shards: your collection (sets and how far along), your wishlist, the market (sell a shard for Madness, Pacts or another shard; buy one; take yours back) and offers to one person (accept, decline, take back); the Rift page: the congregation's stall and Most wished for; 1.40.0 (18 Dec): Past patrons on the Partners page (every partner, affiliate and ad from before, under the contact line, newest first, with their dates and link); the Charity page's Past causes under its contact line, a cause that raised nothing included; 1.39.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.38.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists; 1.37.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal; 1.36.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned; 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -291,6 +291,13 @@
     '.eldr-site .eldr-staffbar.off{justify-content:center;color:var(--muted)}',
     '.eldr-site .eldr-signin{margin-top:22px}',
     '.eldr-site .eldr-keyrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0 0}',
+    '.eldr-site .rm-row{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}',
+    '.eldr-site .rm-row > span:first-child{flex:1 1 240px}',
+    '.eldr-site .rm-row.wished{background:rgba(212,175,55,.06)}',
+    '.eldr-site .rm-set{margin:10px 0}',
+    '.eldr-site .rm-set .n{color:var(--gold)}',
+    '.eldr-site .rm-set.done .eldr-bar i{background:linear-gradient(90deg,#8a6d1f,var(--gold))}',
+    '.eldr-site .rm-wish{display:flex;flex-wrap:wrap;gap:6px}',
     '.eldr-site .eldr-keyrow input.eldr-keyin{flex:1 1 220px;margin:0;max-width:420px}',
     '.eldr-site .eldr-keymsg{color:#e08a7f;font-size:14px;margin:8px 0 0}',
     '.eldr-site .eldr-keymsg:empty{display:none}',
@@ -2014,7 +2021,8 @@
       '<strong>The odds are open</strong>: the list below shows how likely each effect is in a sealed shard right now.',
       '<strong>Dave\'s Dare</strong>: now and then Dave dares chat to wake one effect; whoever does gets double Madness. <strong>Convergence</strong>: three of you waking three different effects within half a minute pulls a fourth through for free, and pays you all.',
       '<strong>Seasonal effects</strong> only wake while their season runs (Yule, Moon Nights …); their shards wait for the season to come back.',
-      '<strong>Trade shards</strong> with each other: <code>!trade &lt;name&gt; 2 eye for eclipse</code> (or <code>!shard trade</code>, <code>/trade</code> in Discord).'
+      '<strong>Trade shards</strong> with each other: <code>!trade &lt;name&gt; 2 eye for eclipse</code> (or <code>!shard trade</code>, <code>/trade</code> in Discord), or on the market below: put a shard up for Madness, Pacts or another shard, and anyone can take it.',
+      '<strong>Collect them</strong>: every effect you have ever held a shard of counts. Hold every Pact effect, every Eldritch one, every effect of a season, and every effect there is (<em>Collector of the Rift</em>) for achievements.'
     ].map(function (h) { return el('li', { html: h }); }))]);
     top.push(how);
     // 1.39.0 (16 Dec): where to get shards: the shop (sealed packs and Bound shards), the members' page (Pacts), chat, Discord
@@ -2076,6 +2084,27 @@
             el('div', { class: 'eldr-small eldr-muted', text: 'Dave dares you' }),
             el('h2', { text: '😈 ' + d.dare.label, style: { marginTop: '2px' } }),
             el('p', { html: 'Whoever wakes it next gets double Madness. <code>!fx ' + esc(d.dare.id) + '</code>' + (d.dare.until ? ' · ends ' + ago(d.dare.until).replace(' ago', '') : '') })]));
+        }
+        // 1.41.0 (18 Dec): the congregation's stall (the market) and what people wish for
+        if (d.market && (d.market.listings || []).length) {
+          var ml = d.market.listings;
+          out.push(el('section', { class: 'eldr-card' }, [el('div', { class: 'eldr-row' }, [el('h2', { text: 'The congregation\'s stall' }),
+            el('span', { class: 'eldr-badge', text: ml.length + (ml.length === 1 ? ' shard' : ' shards') })]),
+            el('p', { class: 'eldr-small eldr-muted', text: 'Shards the congregation has put up. Buy them under Your shards (members\' page), or ask the seller in chat with !trade.' })]
+            .concat(ml.slice(0, 30).map(function (x) {
+              return el('div', { class: 'rm-row' }, [el('span', { html: '<strong>' + esc((x.qty > 1 ? x.qty + ' × ' : '') + x.label) + '</strong>' + (x.tier === 'eldritch' ? ' <span class="eldr-badge">Eldritch</span>' : '') + ' for ' + esc(x.priceText) }),
+                el('span', { class: 'eldr-small eldr-muted', text: [x.seller ? 'from ' + x.seller : '', x.wished ? x.wished + ' wish for it' : ''].filter(Boolean).join(' · ') })]);
+            }))));
+        }
+        if (d.market && d.market.wishes) {
+          var wl = Object.keys(d.market.wishes).map(function (k) { return { id: k, n: d.market.wishes[k].n, names: d.market.wishes[k].names }; })
+            .sort(function (a, b) { return b.n - a.n; }).slice(0, 10);
+          var lab = {}; (d.effects || []).forEach(function (e) { lab[e.id] = e.label; });
+          if (wl.length) out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: 'Most wished for' }),
+            el('p', { class: 'eldr-small eldr-muted', text: 'Have a spare? These people would trade for it.' }),
+            el('ol', { class: 'eldr-list' }, wl.map(function (w) {
+              return el('li', { html: '<strong>' + esc(lab[w.id] || w.id) + '</strong> · ' + num(w.n) + (w.n === 1 ? ' wish' : ' wishes') + (w.names.length ? ' <span class="eldr-muted eldr-small">(' + esc(w.names.slice(0, 6).join(', ')) + ')</span>' : '') });
+            }))]));
         }
         // 1.39.0 (16 Dec): the Rift's own numbers (the forge keeps every cast and seal)
         if (d.stats && d.stats.month) {
@@ -2260,6 +2289,9 @@
       if (d.shop) box.appendChild(buyBox(d));
       if (typeof d.autofuse === 'boolean') box.appendChild(fuseBox(d));
       if (d.history && d.history.length) box.appendChild(historyBox(d.history));
+      // 1.41.0 (18 Dec): sets, the wishlist, the market and offers (riftmarket.py)
+      if (d.collection) box.appendChild(setsBox(d.collection));
+      if (d.market || d.offers) box.appendChild(tradeBox(d));
       var list = d.shards || [];
       if (list.length) {
         var t = el('table', { class: 'stack' });
@@ -2373,6 +2405,148 @@
       sec.appendChild(el('h3', { text: 'Spares' }));
       sec.appendChild(el('label', { for: 'eldr-autofuse', style: { display: 'flex', gap: '8px', alignItems: 'center' } }, [cb,
         el('span', { text: 'Auto-fuse: keep one of each effect, and fuse the rest in threes into Onyx-Sealed shards as they arrive (they open from the darker pool).' })]));
+      sec.appendChild(note);
+      return sec;
+    }
+    // 1.41.0 (18 Dec): shard collections: every effect you've ever held a shard of counts, fired or not
+    function setsBox(c) {
+      var sets = (c.sets || []).slice().sort(function (a, b) { return (a.id.indexOf('season:') === 0) - (b.id.indexOf('season:') === 0); });
+      var rows = sets.map(function (x) {
+        var pct = x.need ? Math.min(100, 100 * x.have / x.need) : 0;
+        return el('div', { class: 'rm-set' + (x.done ? ' done' : '') }, [
+          el('div', { class: 'eldr-row eldr-small' }, [el('strong', { text: x.name }), el('span', { class: 'n', text: x.done ? 'Complete' : x.have + ' of ' + x.need })]),
+          bar(x.done ? 100 : pct),
+          !x.done && x.missing && x.missing.length ? el('div', { class: 'eldr-small eldr-muted', text: 'Still to find: ' + x.missing.join(', ') }) : null]);
+      });
+      return el('details', { class: 'eldr-about', style: { marginTop: '14px' }, open: true }, [el('summary', null, el('span', { class: 't', text: 'Your collection · ' + num(c.effects || 0) + ' effects held' })),
+        el('div', { class: 'ab' }, [el('p', { class: 'eldr-small eldr-muted', text: 'Every effect you have ever held a shard of counts, even once it\'s fired or traded. Each set completed is an achievement; every effect there is makes you Collector of the Rift.' })].concat(rows))]);
+    }
+    // 1.41.0 (18 Dec): the wishlist, the market and offers to one person
+    var pubCache = { at: 0, d: null };
+    function pub() {
+      if (pubCache.d && Date.now() - pubCache.at < 20000) return Promise.resolve(pubCache.d);
+      return fetch(base + '/web/rift', { cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.json(); })
+        .then(function (j) { pubCache = { at: Date.now(), d: j }; return j; }).catch(function () { return null; });
+    }
+    function itemOpts(d) {
+      var o = [];
+      if (d.sealed) o.push({ v: 'sealed', t: 'Sealed Rift Shard', n: d.sealed });
+      if (d.bound) o.push({ v: 'bound', t: 'Bound Rift Shard', n: d.bound });
+      if (d.boundEld) o.push({ v: 'bound_eld', t: 'Eldritch Bound Shard', n: d.boundEld });
+      (d.shards || []).forEach(function (x) { o.push({ v: x.id, t: x.label + (x.tier === 'eldritch' ? ' (Eldritch)' : ''), n: x.qty }); });
+      return o;
+    }
+    function tradeBox(d) {
+      var mk = d.market || {}, sec = el('div', { style: { margin: '14px 0 0' } }), note = el('p', { class: 'eldr-keymsg' });
+      function done(err, j) { if (err) { note.textContent = err; return; } st.riftLast = '🜏 ' + esc(j.text || 'Done.'); pubCache.d = null; show(j); }
+      sec.appendChild(el('h3', { text: 'Trade with the congregation' }));
+      if (!d.canTrade) {
+        var mu = navUrl(ctx, 'myshards');
+        sec.appendChild(el('p', { class: 'eldr-small', html: 'Selling, buying and trading here is on ' + (mu ? '<a href="' + esc(mu) + '">the members\' page</a>' : 'the members\' page') +
+          '. Everyone can trade in chat: <code>!trade &lt;name&gt; 2 eye for eclipse</code>. Your wishlist works here for everyone.' }));
+      }
+      // offers to and from one person
+      var offers = d.offers || [];
+      if (offers.length) {
+        sec.appendChild(el('h4', { text: 'Offers' }));
+        offers.forEach(function (o) {
+          var left = Math.max(0, o.expires * 1000 - Date.now());
+          var line = o.out ? 'To ' + o.with + ': ' + o.give + (o.want !== 'nothing' ? ' for ' + o.want : ' (a gift)')
+                           : 'From ' + o.with + ': ' + o.give + (o.want !== 'nothing' ? ' for your ' + o.want : ' (a gift)');
+          var btns = o.out ? [sure('Take back', 'Take it back?', function (b) { post('/web/rift/trade', { action: 'cancel', id: o.id }, b, done); })]
+            : [d.canTrade ? sure('Accept', o.want !== 'nothing' ? 'Pay ' + o.want + '?' : 'Take it?', function (b) { post('/web/rift/trade', { action: 'accept', id: o.id }, b, done); }) : null,
+               sure('Decline', 'Send it back?', function (b) { post('/web/rift/trade', { action: 'decline', id: o.id }, b, done); })];
+          sec.appendChild(el('div', { class: 'rm-row' }, [el('span', { text: line }), el('span', { class: 'eldr-small eldr-muted', text: 'ends in ' + leftText(left) })].concat(btns)));
+        });
+      }
+      if (d.canTrade) {
+        var to = el('input', { class: 'eldr-search', placeholder: 'Their name', 'aria-label': 'Who', style: { maxWidth: '160px' } });
+        var gv = el('input', { class: 'eldr-search', placeholder: 'You give: 2 eye, sealed shard', 'aria-label': 'You give' });
+        var wt = el('input', { class: 'eldr-search', placeholder: 'For (optional): eclipse, 500 madness', 'aria-label': 'For' });
+        var ob = sure('Offer', 'Send the offer?', function (b) {
+          if (!to.value.trim() || !gv.value.trim()) { note.textContent = 'Say who, and what you give.'; return; }
+          post('/web/rift/trade', { action: 'offer', to: to.value.trim(), give: gv.value.trim(), want: wt.value.trim() }, b, done);
+        });
+        sec.appendChild(el('details', { class: 'eldr-about' }, [el('summary', null, el('span', { class: 't', text: 'Offer something to one person' })),
+          el('div', { class: 'ab' }, [el('p', { class: 'eldr-small eldr-muted', text: 'The same as !trade in chat: what you give is held until they accept, decline or a day passes. Shards by name, items from your satchel, Madness.' }),
+            el('div', { class: 'eldr-keyrow' }, [to, gv, wt, ob])])]));
+      }
+      // your listings
+      var mine = mk.mine || [];
+      if (mine.length) {
+        sec.appendChild(el('h4', { text: 'Your shards on the market' }));
+        mine.forEach(function (x) {
+          sec.appendChild(el('div', { class: 'rm-row' }, [el('span', { html: '<strong>' + esc((x.qty > 1 ? x.qty + ' × ' : '') + x.label) + '</strong> for ' + esc(x.priceText) }),
+            el('span', { class: 'eldr-small eldr-muted', text: 'ends in ' + leftText(x.expires * 1000 - Date.now()) }),
+            sure('Take back', 'Take it back?', function (b) { post('/web/rift/market', { action: 'cancel', id: x.id }, b, done); })]));
+        });
+      }
+      // put one up
+      var items = itemOpts(d);
+      if (d.canTrade && mk.on !== false && items.length && mine.length < (mk.maxOpen || 5)) {
+        var isel = el('select', { class: 'eldr-search', 'aria-label': 'Shard' }, items.map(function (o) { return el('option', { value: o.v, text: o.t + ' (you hold ' + o.n + ')' }); }));
+        var q = el('input', { class: 'eldr-search', type: 'number', min: '1', max: String(mk.maxQty || 10), value: '1', 'aria-label': 'How many', style: { maxWidth: '80px' } });
+        var kind = el('select', { class: 'eldr-search', 'aria-label': 'For' }, [el('option', { value: 'madness', text: 'Madness' }), el('option', { value: 'pact', text: 'Pacts' }), el('option', { value: 'shard', text: 'A shard of…' })]);
+        var price = el('input', { class: 'eldr-search', type: 'number', min: '1', value: '500', 'aria-label': 'Price', style: { maxWidth: '110px' } });
+        var want = el('select', { class: 'eldr-search', 'aria-label': 'Wanted shard', style: { display: 'none' } });
+        kind.addEventListener('change', function () { var sh = kind.value === 'shard'; want.style.display = sh ? '' : 'none'; if (sh) price.value = '1'; });
+        pub().then(function (p) {
+          ((p && p.effects) || []).filter(function (e) { return !e.ritual && !e.cult; }).forEach(function (e) {
+            want.appendChild(el('option', { value: e.id, text: e.label + (e.tier === 'eldritch' ? ' (Eldritch)' : '') }));
+          });
+          ['sealed', 'bound', 'bound_eld'].forEach(function (v, i) { want.appendChild(el('option', { value: v, text: ['Sealed Rift Shard', 'Bound Rift Shard', 'Eldritch Bound Shard'][i] })); });
+        });
+        var lb = sure('Put it up', 'Hold it on the market?', function (b) {
+          post('/web/rift/market', { action: 'list', item: isel.value, qty: +q.value, kind: kind.value, price: +price.value, want: kind.value === 'shard' ? want.value : '' }, b, done);
+        });
+        sec.appendChild(el('details', { class: 'eldr-about' }, [el('summary', null, el('span', { class: 't', text: 'Sell a shard' })),
+          el('div', { class: 'ab' }, [el('p', { class: 'eldr-small eldr-muted', text: 'Anyone can take it for your price. It\'s held until someone does, you take it back, or ' + (mk.days || 7) + ' days pass.'
+            + (mk.taxPct ? ' ' + mk.taxPct + '% of Madness is lost to the dark.' : '') + (mk.pactTaxPct ? ' ' + mk.pactTaxPct + '% of Pacts too.' : '') }),
+            el('div', { class: 'eldr-keyrow' }, [isel, q, el('span', { text: 'for' }), price, kind, want, lb])])]));
+      }
+      // everything on the market, wished-for first
+      var shelf = el('div');
+      sec.appendChild(el('h4', { text: 'On the market' }));
+      sec.appendChild(shelf);
+      var wishes = {}; (d.wishes || []).forEach(function (w) { wishes[w] = 1; });
+      pub().then(function (p) {
+        var ls = ((p && p.market && p.market.listings) || []).filter(function (x) { return !x.mine && (mine.map(function (m) { return m.id; }).indexOf(x.id) < 0); });
+        ls.sort(function (a, b) { return (wishes[b.effect] ? 1 : 0) - (wishes[a.effect] ? 1 : 0) || b.id - a.id; });
+        if (!ls.length) { shelf.appendChild(el('p', { class: 'eldr-small eldr-muted', text: 'Nothing for sale right now.' })); return; }
+        ls.slice(0, 40).forEach(function (x) {
+          shelf.appendChild(el('div', { class: 'rm-row' + (wishes[x.effect] ? ' wished' : '') }, [
+            el('span', { html: (wishes[x.effect] ? '★ ' : '') + '<strong>' + esc((x.qty > 1 ? x.qty + ' × ' : '') + x.label) + '</strong>' + (x.tier === 'eldritch' ? ' <span class="eldr-badge">Eldritch</span>' : '') + ' for ' + esc(x.priceText) }),
+            el('span', { class: 'eldr-small eldr-muted', text: x.seller ? 'from ' + x.seller : '' }),
+            d.canTrade ? sure('Buy', 'Pay ' + x.priceText + '?', function (b) { post('/web/rift/market', { action: 'buy', id: x.id }, b, done); }) : null]));
+        });
+      });
+      // matches: who wishes for your spares
+      if ((mk.yourSpares || []).length) {
+        sec.appendChild(el('h4', { text: 'Wanted from you' }));
+        mk.yourSpares.forEach(function (x) {
+          sec.appendChild(el('p', { class: 'eldr-small', html: 'You have <strong>' + num(x.spare) + '</strong> spare <strong>' + esc(x.label) + '</strong>; ' + esc(x.wishers.join(', ')) + (x.wishers.length === 1 ? ' wishes' : ' wish') + ' for it.' }));
+        });
+      }
+      // the wishlist
+      var wl = el('div', { class: 'rm-wish' });
+      (d.wishes || []).forEach(function (w) {
+        var lab = w; (d.shards || []).forEach(function (s) { if (s.id === w) lab = s.label; });
+        var chip = el('button', { class: 'eldr-chip', type: 'button', text: '★ ' + lab + ' ×', title: 'Take it off your wishlist' });
+        chip.addEventListener('click', function () { post('/web/rift/wish', { effect: w, on: false }, chip, done); });
+        wl.appendChild(chip);
+        pub().then(function (p) { ((p && p.effects) || []).forEach(function (e) { if (e.id === w) chip.textContent = '★ ' + e.label + ' ×'; }); });
+      });
+      var add = el('select', { class: 'eldr-search', 'aria-label': 'Wish for' }, [el('option', { value: '', text: 'Wish for an effect…' })]);
+      pub().then(function (p) {
+        ((p && p.effects) || []).filter(function (e) { return !e.ritual && !e.cult && !wishes[e.id]; }).forEach(function (e) {
+          add.appendChild(el('option', { value: e.id, text: e.label + (e.tier === 'eldritch' ? ' (Eldritch)' : '') }));
+        });
+      });
+      add.addEventListener('change', function () { if (add.value) post('/web/rift/wish', { effect: add.value, on: true }, add, done); });
+      sec.appendChild(el('h4', { text: 'Your wishlist' }));
+      sec.appendChild(el('p', { class: 'eldr-small eldr-muted', text: 'Others see what you wish for (on the Rift page), and listings of it show first for you.' }));
+      sec.appendChild(wl);
+      sec.appendChild(el('div', { class: 'eldr-keyrow' }, [add]));
       sec.appendChild(note);
       return sec;
     }
