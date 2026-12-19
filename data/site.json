@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:39:03Z",
+  "updated": "2026-12-19T18:49:06Z",
   "version": "1.8.1",
   "reason": "routine",
   "files": {
@@ -8,8 +8,8 @@
     "pacts.json": "2026-12-17T18:59:49Z",
     "circles.json": "2026-12-17T21:00:50Z",
     "codex.json": "2026-12-19T18:39:03Z",
-    "partners.json": "2026-12-17T19:18:23Z",
-    "commands.md": "2026-12-19T18:39:03Z",
+    "partners.json": "2026-12-19T18:49:06Z",
+    "commands.md": "2026-12-19T18:49:06Z",
     "guide.md": "2026-12-03T19:18:47Z",
     "sounds.json": "2026-12-02T21:07:59Z",
     "bestiary.json": "2026-12-11T21:08:53Z",

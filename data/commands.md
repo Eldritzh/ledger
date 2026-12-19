@@ -513,7 +513,7 @@ Over a hundred fish in 25 waters, some straight from Booty Bay, Skyrim, the Lost
 ## 🎲 Odds and Ends
 | Command | What it does |
 |---|---|
-| `!watchtime` (`!wt`) | How long you've watched. `!watchtimeleaderboard` (`!wtleaderboard`, `!leaderboardwatchtime`, `!leaderboardwt`) for the top watchers |
+| `!watchtime` (`!wt`) | How long you've watched (`!wt <name>` for someone else). `!watchtimeleaderboard` (`!wtleaderboard`, `!leaderboardwatchtime`, `!leaderboardwt`) or `!wt top` for the top watchers |
 | `!deaths` | How often Dave has died in this game. `!totaldeaths` across every game, `!deathboard` the deadliest games |
 | `!followage` / `!accountage` | How long you've followed, how old your account is |
 | `!clip` | Clip the last moments of the stream and get the link |
