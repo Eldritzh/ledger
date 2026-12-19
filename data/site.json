@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T18:49:06Z",
+  "updated": "2026-12-19T19:04:07Z",
   "version": "1.8.1",
   "reason": "routine",
   "files": {
     "story_chapters.json": "2026-11-04T19:52:27Z",
     "story_state.json": "2026-12-19T18:34:10Z",
-    "pacts.json": "2026-12-17T18:59:49Z",
-    "circles.json": "2026-12-17T21:00:50Z",
+    "pacts.json": "2026-12-19T19:04:07Z",
+    "circles.json": "2026-12-19T19:04:07Z",
     "codex.json": "2026-12-19T18:39:03Z",
     "partners.json": "2026-12-19T18:49:06Z",
     "commands.md": "2026-12-19T18:49:06Z",
