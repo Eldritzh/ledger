@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:38:28.0093889Z",
+  "updated": "2026-12-19T22:03:44.0322643Z",
   "unlocked": [
     "toad",
     "margins",
@@ -16,11 +16,11 @@
     "goblins"
   ],
   "counters": {
-    "checkins": 179,
+    "checkins": 180,
     "fed": 1731676,
     "tsath_fills": 26,
-    "messages": 2600,
-    "banishes": 101,
+    "messages": 2625,
+    "banishes": 102,
     "delve_bottoms": 28,
     "sunwait_candles": 6,
     "deaths": 30,
@@ -34,23 +34,23 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 6,
+    "stream:checkins": 7,
     "sum:merchant_buys": 14,
     "@leng": 100,
     "sum:goblins_grabbed": 26,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 53,
-    "stream:messages": 175,
+    "stream:messages": 200,
     "sum:circle_top": 0,
-    "stream:banishes": 3,
-    "@moon": 75,
+    "stream:banishes": 4,
+    "@moon": 93,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
     "prophecies": 0,
     "bounties": 0,
     "@seers": 0,
-    "sum:raids_brought": 3,
+    "sum:raids_brought": 4,
     "sum:clip_wins": 0,
     "count:cults_joined": 2,
     "sum:haunts_sent": 0,
@@ -183,16 +183,16 @@
       "wait": ""
     },
     "moon": {
-      "pct": 75.0,
+      "pct": 93.8,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 6,
+          "have": 7,
           "need": 8
         },
         {
           "label": "Beings banished tonight",
-          "have": 3,
+          "have": 4,
           "need": 4
         }
       ],
@@ -237,11 +237,11 @@
       "wait": ""
     },
     "visitors": {
-      "pct": 30.0,
+      "pct": 40.0,
       "parts": [
         {
           "label": "Ten raids bring other congregations through the door",
-          "have": 3,
+          "have": 4,
           "need": 10
         }
       ],
@@ -356,12 +356,12 @@
       "parts": [
         {
           "label": "Signatures",
-          "have": 179,
+          "have": 180,
           "need": 2500
         },
         {
           "label": "Banishments",
-          "have": 101,
+          "have": 102,
           "need": 500
         },
         {
