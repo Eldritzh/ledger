@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-19T22:04:13Z",
+  "updated": "2026-12-19T22:33:05Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -268,7 +268,7 @@
       "rankName": "Novice of the Veil",
       "circle": 1,
       "days": 16,
-      "rep": 3301,
+      "rep": 3303,
       "astray": false
     },
     {
@@ -278,7 +278,7 @@
       "rankName": "Initiate",
       "circle": 1,
       "days": 16,
-      "rep": 2265,
+      "rep": 2279,
       "astray": false
     },
     {
@@ -312,8 +312,8 @@
       "astray": false
     },
     {
-      "name": "Eldritzh",
-      "platform": "twitch",
+      "name": "eldritzh",
+      "platform": "youtube",
       "rank": 3,
       "rankName": "Dreamer",
       "circle": 1,
@@ -328,7 +328,7 @@
       "rankName": "Dreamer",
       "circle": 1,
       "days": 7,
-      "rep": 1311,
+      "rep": 1350,
       "astray": false
     },
     {
@@ -338,7 +338,7 @@
       "rankName": "Listener",
       "circle": 1,
       "days": 6,
-      "rep": 851,
+      "rep": 866,
       "astray": false
     },
     {
@@ -718,7 +718,7 @@
       "rankName": "Seeker",
       "circle": 1,
       "days": 1,
-      "rep": 100,
+      "rep": 125,
       "astray": false
     },
     {
@@ -728,7 +728,7 @@
       "rankName": "Seeker",
       "circle": 1,
       "days": 1,
-      "rep": 100,
+      "rep": 136,
       "astray": false
     },
     {
@@ -738,7 +738,7 @@
       "rankName": "Seeker",
       "circle": 1,
       "days": 1,
-      "rep": 100,
+      "rep": 131,
       "astray": false
     }
   ]
