@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:18:29.8240305Z",
+  "updated": "2026-12-19T21:33:47.7752067Z",
   "unlocked": [
     "toad",
     "margins",
@@ -16,11 +16,11 @@
     "goblins"
   ],
   "counters": {
-    "checkins": 177,
+    "checkins": 178,
     "fed": 1731676,
     "tsath_fills": 26,
     "messages": 2575,
-    "banishes": 100,
+    "banishes": 101,
     "delve_bottoms": 28,
     "sunwait_candles": 6,
     "deaths": 30,
@@ -34,16 +34,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 4,
-    "sum:merchant_buys": 12,
+    "stream:checkins": 5,
+    "sum:merchant_buys": 14,
     "@leng": 100,
     "sum:goblins_grabbed": 26,
     "sum:hg_challenges_held": 0,
-    "count:streams_attended": 52,
+    "count:streams_attended": 53,
     "stream:messages": 150,
     "sum:circle_top": 0,
-    "stream:banishes": 2,
-    "@moon": 50,
+    "stream:banishes": 3,
+    "@moon": 68,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -161,11 +161,11 @@
       "wait": ""
     },
     "census": {
-      "pct": 52.0,
+      "pct": 53.0,
       "parts": [
         {
           "label": "One hundred different souls sign the Ledger",
-          "have": 52,
+          "have": 53,
           "need": 100
         }
       ],
@@ -183,16 +183,16 @@
       "wait": ""
     },
     "moon": {
-      "pct": 50.0,
+      "pct": 68.8,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 4,
+          "have": 5,
           "need": 8
         },
         {
           "label": "Beings banished tonight",
-          "have": 2,
+          "have": 3,
           "need": 4
         }
       ],
@@ -352,16 +352,16 @@
       "wait": ""
     },
     "hand": {
-      "pct": 13.3,
+      "pct": 13.5,
       "parts": [
         {
           "label": "Signatures",
-          "have": 177,
+          "have": 178,
           "need": 2500
         },
         {
           "label": "Banishments",
-          "have": 100,
+          "have": 101,
           "need": 500
         },
         {
@@ -371,7 +371,7 @@
         },
         {
           "label": "Souls",
-          "have": 52,
+          "have": 53,
           "need": 200
         }
       ],

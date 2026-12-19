@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-19T21:19:23Z",
+  "updated": "2026-12-19T21:34:21Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -713,6 +713,16 @@
     },
     {
       "name": "berryziekezuiden",
+      "platform": "twitch",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 1,
+      "rep": 100,
+      "astray": false
+    },
+    {
+      "name": "XvoTv",
       "platform": "twitch",
       "rank": 1,
       "rankName": "Seeker",
