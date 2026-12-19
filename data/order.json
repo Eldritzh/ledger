@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-17T20:31:55Z",
+  "updated": "2026-12-19T19:43:52Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -267,8 +267,18 @@
       "rank": 5,
       "rankName": "Novice of the Veil",
       "circle": 1,
-      "days": 15,
-      "rep": 3103,
+      "days": 16,
+      "rep": 3301,
+      "astray": false
+    },
+    {
+      "name": "PithyPlinth",
+      "platform": "twitch",
+      "rank": 4,
+      "rankName": "Initiate",
+      "circle": 1,
+      "days": 16,
+      "rep": 2265,
       "astray": false
     },
     {
@@ -279,16 +289,6 @@
       "circle": 1,
       "days": 15,
       "rep": 2072,
-      "astray": false
-    },
-    {
-      "name": "PithyPlinth",
-      "platform": "twitch",
-      "rank": 4,
-      "rankName": "Initiate",
-      "circle": 1,
-      "days": 15,
-      "rep": 2165,
       "astray": false
     },
     {
@@ -317,8 +317,8 @@
       "rank": 3,
       "rankName": "Dreamer",
       "circle": 1,
-      "days": 8,
-      "rep": 1537,
+      "days": 9,
+      "rep": 1737,
       "astray": false
     },
     {
