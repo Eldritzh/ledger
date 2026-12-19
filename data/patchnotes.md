@@ -2,6 +2,42 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.86: Every Minute Counts
+
+*19 December 2026.* Your watch time now lives with the rest of your character, and watching quietly counts for more.
+
+### Watch time
+- **`!watchtime` and `!wt` work as before**, and so does the leaderboard (`!wtleaderboard`). The time you watched before today is brought over.
+- **Lurking counts:** being here while the stream is live now earns a little Investigator XP and helps you dream, not only chatting.
+
+## Patch 0.85: The Congregation's Stall
+
+*19 December 2026.* Rift Shards get a market on the site, wishlists, and sets to collect.
+
+### Rift Shards
+- **The market:** under *Your shards* (on the members' page), put a shard up for Madness, Pacts or a shard of another effect, and anyone can take it. It's held for you until someone buys it, you take it back, or a week passes. 5% of the Madness is lost to the dark, as with `!trade`.
+- **The congregation's stall** on the Rift page shows everything for sale.
+- **Wishlists:** mark the effects you want. Listings of them show first for you, the Rift page shows what's most wished for, and you see who wishes for the spares you hold.
+- **Offers on the site:** offer shards, items or Madness to one person, and accept or decline theirs, the same as `!trade`. An offer made on the site waits a day.
+- **Collections:** every effect you've ever held a shard of counts, even after you fire it. Hold every Pact effect, every Eldritch effect, or every effect of one season for an achievement, and every effect there is to become *Collector of the Rift*. *Your shards* shows how far along you are, and what you've held before already counts.
+
+## Patch 0.84: Thanks for Everything
+
+*18 December 2026.* Everyone who has backed the stream stays on the site after their time with us is over.
+
+### The site
+- **Past patrons:** the Partners page now lists every partner and ad we've had, newest first, with the dates they ran and a link, under the current ones.
+- **Past causes:** the Charity page shows every cause we've raised for before, even one that got no gifts.
+
+## Patch 0.83: Everything at Once
+
+*18 December 2026.* Open the whole hoard in one go.
+
+### Coffers and Rift Shards
+- **`!open all`** opens every coffer you hold and every sealed Rift Shard, with one line for the whole lot. `!open coffers` or `!open shards` for one kind, and `/open` in Discord. Up to 100 of each at a time; the rest wait for your next `!open`.
+- **`!coffer open all`** opens all your coffers, commonest first, and `!coffer open leng all` all of one kind.
+- A big haul of shards still gets the rift's reveal on stream.
+
 ## Patch 0.82: A Quieter Congregation
 
 *17 December 2026.* A tune-up after Thursday's stream: achievements that could never be earned now can, your own results come back at once, and the bot talks a little less over you.
@@ -25,6 +61,7 @@
 
 ### Alerts
 - **No more waiting for the voice:** the sound and the banner for a sub, resub, gifted sub, gift bomb or cheer start as soon as Twitch tells us, and the thank-you in chat follows right after.
+- **The voice and the banner come with the alert:** the voice and the banner for a follow, sub, resub, gift, gift bomb, cheer or raid now play the moment its alert appears on stream, together with it.
 
 **Developers' notes:** the sound and the banner used to wait until every reward for the sub had been handed out (Madness, Pacts, shards, bait, the lure, a Black Key, achievements). On a busy night that was many seconds after Twitch's own notice in chat. Now the rewards are handed out beside the alert, and the slowest of them after the thank-you.
 
