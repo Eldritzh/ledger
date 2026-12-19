@@ -8,7 +8,7 @@
 
    Pages: hub · story · commands · pacts · circles · codex · partners · charity (or causes) · sounds · bestiary · congregation ·
           order (or esorder) · remembrance · rift · investigator (or talents, lineages, occupations) · covenant · fishing · fair ·
-          winners (or events) · patchnotes · about · deep (the Delve, Descend, raids, the Stars, the Wanted) · angling (fishing guide) · wall (the Wall of the Fallen)
+          winners (or events) · patchnotes · about · aboutme (About Dave: about-eldritzh) · voice · deep (the Delve, Descend, raids, the Stars, the Wanted) · angling (fishing guide) · wall (the Wall of the Fallen)
    Options on the div:
      data-eldr-game="hunt-showdown"   pacts: open on this game (default: the game on the wheel now)
      data-eldr-refresh="5"            minutes between quiet re-checks while the page is open (0 = off)
@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.42.0';   // 1.42.0 (18 Dec): the voice acting page (?page=voice): demos, what I voice, credits, stream clips, about, studio, kind words, booking and email on every section; edited on the page itself with Dave's staff key (Edit page), uploads to the forge; 1.41.0 (18 Dec): Your shards: your collection (sets and how far along), your wishlist, the market (sell a shard for Madness, Pacts or another shard; buy one; take yours back) and offers to one person (accept, decline, take back); the Rift page: the congregation's stall and Most wished for; 1.40.0 (18 Dec): Past patrons on the Partners page (every partner, affiliate and ad from before, under the contact line, newest first, with their dates and link); the Charity page's Past causes under its contact line, a cause that raised nothing included; 1.39.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.38.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists; 1.37.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal; 1.36.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned; 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.43.0';   // 1.43.0 (20 Dec): the About Dave page (aboutme: who Dave is, quick facts, links to Voice, Charity, Partners and the media kit, Worked with and Causes from partners.json, edited on the page with Dave's key like the voice page); Past patrons show what we did together (the game), Past causes from before the system show what was raised and link the fundraiser; 1.42.0 (18 Dec): the voice acting page (?page=voice): demos, what I voice, credits, stream clips, about, studio, kind words, booking and email on every section; edited on the page itself with Dave's staff key (Edit page), uploads to the forge; 1.41.0 (18 Dec): Your shards: your collection (sets and how far along), your wishlist, the market (sell a shard for Madness, Pacts or another shard; buy one; take yours back) and offers to one person (accept, decline, take back); the Rift page: the congregation's stall and Most wished for; 1.40.0 (18 Dec): Past patrons on the Partners page (every partner, affiliate and ad from before, under the contact line, newest first, with their dates and link); the Charity page's Past causes under its contact line, a cause that raised nothing included; 1.39.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.38.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists; 1.37.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal; 1.36.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned; 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -318,6 +318,19 @@
     '.eldr-site .vo-quote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--gold)}',
     '.eldr-site .vo-quote cite{display:block;font-size:.9em;opacity:.75;margin-top:4px}',
     '.eldr-site .vo-end{text-align:center}',
+    '.eldr-site .ab-facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:6px 0 4px}',
+    '.eldr-site .ab-facts dt{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;opacity:.65}',
+    '.eldr-site .ab-facts dd{margin:0;font-weight:600}',
+    '.eldr-site .ab-pages{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}',
+    '.eldr-site .ab-page{display:flex;flex-direction:column;gap:4px;padding:14px 16px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;text-decoration:none;transition:border-color .2s,transform .2s}',
+    '.eldr-site .ab-page:hover,.eldr-site .ab-page:focus-visible{border-color:var(--gold);transform:translateY(-1px)}',
+    '.eldr-site .ab-page strong{color:var(--gold)}',
+    '.eldr-site .ab-worked{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}',
+    '.eldr-site a.ab-co{text-decoration:none;color:inherit;transition:border-color .2s}',
+    '.eldr-site a.ab-co:hover,.eldr-site a.ab-co:focus-visible{border-color:var(--gold)}',
+    '.eldr-site .ab-causes{margin:.4em 0;padding-left:1.2em}',
+    '.eldr-site .ab-causes li{margin:.3em 0}',
+    '.eldr-site .ab-links{justify-content:center}',
     '.eldr-site .vo-end .vo-cta,.eldr-site .vo-end .vo-chips{justify-content:center}',
     '.eldr-site .vo-field{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:8px 0}',
     '.eldr-site .vo-field .vo-lab{flex:0 0 200px;font-size:.9em;opacity:.85}',
@@ -1094,6 +1107,7 @@
           el('div', { class: 'eldr-row' }, [el('h3', { text: p.name }),
             p.label && p.label.trim().toLowerCase() !== 'ad' ? el('span', { class: 'eldr-badge', text: p.label }) : null]),
           cos.length ? el('div', { class: 'eldr-small eldr-muted', text: 'With ' + cos.join(', ') }) : null,
+          p.note ? el('div', { class: 'eldr-small', text: p.note }) : null,
           p.via ? el('div', { class: 'eldr-small eldr-muted', text: 'via ' + p.via }) : null,
           when ? el('div', { class: 'eldr-small eldr-muted', text: when }) : null,
           /^https?:\/\//i.test(p.link || '') ? el('a', { href: p.link, target: '_blank', rel: 'sponsored noopener', text: 'Visit ' + p.name + ' →' }) : null]);
@@ -1518,6 +1532,166 @@
     return load().then(function (d) { show(d); return [root]; }).catch(function () { return [empty('The voice page could not be loaded right now.')]; });
   }
 
+  // ======================================================================= 1.43.0 (20 Dec): the About Dave page
+  // Content from the forge (GET /web/about, aboutweb.py), edited right here with Dave's staff key like the voice page.
+  // "Worked with" and "Causes" come from partners.json (the running ones and every one before), so they keep themselves
+  // up to date. Everything is plain text; until "published" is ticked only Dave's key sees the page.
+  function aboutMe(ctx) {
+    var api = ctx.site && ctx.site.staffApi;
+    if (!api) return Promise.resolve([empty('This page is not set up yet.')]);
+    var base = api.replace(/\/+$/, ''), key = stored(STAFF_KEY);
+    var root = el('div', { class: 'vo ab-me' }), pj = null;
+    function media(u) { return /^\/web\/voice\/media\//.test(u || '') ? base + u : u; }
+    function href(u) { return /^\/pages\//.test(u || '') && PREVIEW ? '?page=' + u.replace(/^\/pages\//, '').replace(/#.*$/, '') : u; }
+    function ext(u) { return /^https?:\/\//i.test(u || ''); }
+    function loadAll() {
+      return Promise.all([
+        fetch(base + '/web/about', { headers: key ? { 'X-Staff-Key': key } : {}, cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.json(); }),
+        load('partners.json').catch(function () { return null; })]);
+    }
+    function show(d) {
+      root.innerHTML = '';
+      if (!d || !d.ok) { root.appendChild(empty('This page could not be loaded right now.')); return; }
+      if (!d.published && !d.admin) {
+        root.appendChild(el('section', { class: 'eldr-card vo-soon' }, [el('h2', { text: 'About Eldritzh' }),
+          el('p', { class: 'eldr-muted', text: 'This page opens soon. Until then, reach me at dave@eldritzh.com.' })]));
+        return;
+      }
+      if (d.admin) {
+        root.appendChild(el('div', { class: 'eldr-staffbar' }, [
+          el('span', { text: d.published ? 'You can edit this page (only your key sees the button).' : 'Preview: only your key sees this page until you tick "Published".' }),
+          el('button', { class: 'eldr-btn', type: 'button', text: 'Edit page', onclick: function () { edit(d); } })]));
+      }
+      page(d).forEach(function (n) { if (n) root.appendChild(n); });
+    }
+    function cta(d) {
+      var c = d.contact || {}, kit = (d.pages || []).filter(function (p) { return /media ?kit/i.test(p.label); })[0], kids = [];
+      if (c.email) kids.push(el('a', { class: 'eldr-btn', href: 'mailto:' + c.email, text: 'Work with me' }));
+      if (kit) kids.push(el('a', { class: 'eldr-btn ghost', href: href(kit.url), target: ext(kit.url) ? '_blank' : null, rel: ext(kit.url) ? 'noopener' : null, text: kit.label }));
+      return kids.length ? el('div', { class: 'vo-cta' }, kids) : null;
+    }
+    function sec(title, kids, cls) { return el('section', { class: 'eldr-card vo-sec' + (cls ? ' ' + cls : '') }, [el('h2', { text: title })].concat(kids)); }
+    function page(d) {
+      var out = [], who = [d.name, d.handle].filter(Boolean).join(' · ');
+      out.push(el('section', { class: 'eldr-card vo-hero' }, [
+        d.photo ? el('img', { class: 'vo-photo', src: media(d.photo), alt: who, loading: 'lazy' }) : null,
+        el('div', { class: 'vo-id' }, [
+          d.title ? el('div', { class: 'eldr-small eldr-muted', text: d.title }) : null,
+          el('h1', { text: who || 'About' }),
+          d.tagline ? el('p', { class: 'vo-tag', text: d.tagline }) : null,
+          (d.facts || []).length ? el('dl', { class: 'ab-facts' }, d.facts.map(function (f) { return el('div', null, [el('dt', { text: f.label }), el('dd', { text: f.value })]); })) : null,
+          cta(d)])]));
+      if (d.intro) out.push(sec('About me', d.intro.split(/\n\s*\n/).map(function (p) { return el('p', { text: p.trim() }); })));
+      if ((d.pages || []).length) out.push(sec('Find me here', [el('div', { class: 'eldr-grid ab-pages' }, d.pages.map(function (p) {
+        return el('a', { class: 'ab-page', href: href(p.url), target: ext(p.url) ? '_blank' : null, rel: ext(p.url) ? 'noopener' : null }, [
+          el('strong', { text: p.label + (ext(p.url) ? ' ↗' : ' →') }), p.text ? el('span', { class: 'eldr-small eldr-muted', text: p.text }) : null]);
+      }))]));
+      var parts = pj ? (pj.partners || []).filter(function (p) { return !isCause(p); }).concat(pj.past || []) : [];
+      var seen = {}; parts = parts.filter(function (p) { var k = String(p.name || '').toLowerCase(); if (!k || seen[k]) return false; seen[k] = 1; return true; });
+      if (d.showWorked && parts.length) out.push(sec('Worked with', [
+        el('p', { class: 'eldr-small eldr-muted', text: 'Studios, publishers and brands I\'ve worked with, now and before.' }),
+        el('div', { class: 'eldr-grid ab-worked' }, parts.map(function (p) {
+          var u = logoUrl(p.logo), sub = p.note || (p.partners || []).map(function (m) { return m.name; }).filter(Boolean).join(', ');
+          var kids = [u ? el('div', { class: 'pt-plate' }, logoImg(u, p.name + ' logo')) : null, el('strong', { text: p.name }),
+            sub ? el('span', { class: 'eldr-small eldr-muted', text: sub }) : null];
+          return /^https?:\/\//i.test(p.link || '') ? el('a', { class: 'pt ab-co', href: p.link, target: '_blank', rel: 'noopener' }, kids) : el('div', { class: 'pt ab-co' }, kids);
+        })),
+        el('p', { class: 'eldr-small' }, [el('a', { href: href('/pages/partners'), text: 'The stream\'s partners now →' })])]));
+      var causes = pj ? (pj.partners || []).filter(isCause).concat(pj.causes || []) : [];
+      if (d.showCauses && causes.length) out.push(sec('Causes we\'ve raised for', [
+        el('ul', { class: 'ab-causes' }, causes.map(function (c) {
+          var r = c.charity ? c.charity.raised : (c.raisedMinor > 0 ? c.raised : c.raisedText || '');
+          return el('li', null, [el('strong', { text: c.name }), c.note ? ' · ' + c.note : '', r ? el('span', { class: 'eldr-muted', text: ' · ' + r + ' raised' }) : null]);
+        })),
+        el('p', { class: 'eldr-small' }, [el('a', { href: href('/pages/charity'), text: 'Every cause, with its fundraiser →' })])]));
+      if ((d.interests || []).length || (d.community || []).length) out.push(sec('Beyond the stream', [
+        (d.interests || []).length ? el('div', null, [el('h3', { text: 'Things I love' }), el('div', { class: 'vo-chips' }, d.interests.map(function (x) { return el('span', { class: 'eldr-chip', text: x }); }))]) : null,
+        (d.community || []).length ? el('div', null, [el('h3', { text: 'Communities I help run' }), el('ul', null, d.community.map(function (x) { return el('li', { text: x }); }))]) : null]));
+      var c = d.contact || {};
+      out.push(el('section', { class: 'eldr-card vo-sec vo-end' }, [el('h2', { text: 'Let\'s work together' }),
+        c.text ? el('p', { text: c.text }) : null,
+        c.email ? el('p', null, ['Business inquiries: ', el('a', { href: 'mailto:' + c.email, text: c.email })]) : null,
+        cta(d),
+        (d.links || []).length ? el('div', { class: 'vo-chips ab-links' }, d.links.map(function (l) { return el('a', { class: 'eldr-chip', href: href(l.url), target: ext(l.url) ? '_blank' : null, rel: ext(l.url) ? 'noopener' : null, text: l.label }); })) : null]));
+      return out;
+    }
+    // ---------------------------------------------------------------- the editor (Dave's key only)
+    function edit(d) {
+      var w = JSON.parse(JSON.stringify(d)), note = el('p', { class: 'eldr-keymsg' });
+      ['ok', 'admin', 'updated'].forEach(function (k) { delete w[k]; });
+      w.contact = w.contact || {};
+      ['facts', 'interests', 'community', 'pages', 'links'].forEach(function (k) { w[k] = w[k] || []; });
+      function input(obj, k, label, opt) {
+        opt = opt || {};
+        var i = el(opt.area ? 'textarea' : 'input', { class: 'eldr-search', placeholder: opt.ph || '', rows: opt.area ? (opt.rows || 5) : null });
+        i.value = obj[k] == null ? '' : (opt.lines ? (obj[k] || []).join('\n') : obj[k]);
+        i.addEventListener('input', function () { obj[k] = opt.lines ? i.value.split('\n').map(function (s) { return s.trim(); }).filter(Boolean) : i.value; });
+        var row = [el('span', { class: 'vo-lab', text: label }), i];
+        if (opt.upload) row.push(upBtn(opt.upload, function (url) { obj[k] = url; i.value = url; }));
+        return el('label', { class: 'vo-field' }, row);
+      }
+      function check(obj, k, label) {
+        var c = el('input', { type: 'checkbox' }); c.checked = obj[k] !== false;
+        c.addEventListener('change', function () { obj[k] = c.checked; });
+        return el('label', { class: 'vo-pub' }, [c, ' ' + label]);
+      }
+      function upBtn(accept, done) {
+        var f = el('input', { type: 'file', accept: accept, style: { display: 'none' } });
+        var b = el('button', { class: 'eldr-chip', type: 'button', text: 'Upload…', onclick: function () { f.click(); } });
+        f.addEventListener('change', function () {
+          var file = f.files && f.files[0]; if (!file) return;
+          b.disabled = true; b.textContent = 'Uploading…';
+          fetch(base + '/web/voice/upload?name=' + encodeURIComponent(file.name), { method: 'POST', headers: { 'X-Staff-Key': key }, body: file, credentials: 'omit' })
+            .then(function (r) { return r.json(); })
+            .then(function (j) { b.disabled = false; b.textContent = 'Upload…'; if (!j.ok) { note.textContent = j.error || 'Upload failed.'; return; } done(j.url); note.textContent = 'Uploaded. Remember to Save.'; })
+            .catch(function () { b.disabled = false; b.textContent = 'Upload…'; note.textContent = 'Upload failed.'; });
+        });
+        return el('span', null, [b, f]);
+      }
+      function list(arr, fields, title, blank) {
+        var box = el('div', { class: 'vo-list' });
+        function draw() {
+          box.innerHTML = '';
+          arr.forEach(function (it, i) {
+            var row = el('div', { class: 'vo-item' }, fields.map(function (f) { return input(it, f.k, f.label, f); }));
+            row.appendChild(el('div', { class: 'vo-itembtns' }, [
+              i > 0 ? el('button', { class: 'eldr-chip', type: 'button', text: '↑', title: 'Move up', onclick: function () { arr.splice(i - 1, 0, arr.splice(i, 1)[0]); draw(); } }) : null,
+              el('button', { class: 'eldr-chip', type: 'button', text: 'Remove', onclick: function () { arr.splice(i, 1); draw(); } })]));
+            box.appendChild(row);
+          });
+          box.appendChild(el('button', { class: 'eldr-chip', type: 'button', text: '+ Add', onclick: function () { arr.push(JSON.parse(JSON.stringify(blank))); draw(); } }));
+        }
+        draw();
+        return el('details', { class: 'eldr-about', open: true }, [el('summary', null, el('span', { class: 't', text: title })), el('div', { class: 'ab' }, box)]);
+      }
+      var pub = el('input', { type: 'checkbox' }); pub.checked = !!w.published;
+      pub.addEventListener('change', function () { w.published = pub.checked; });
+      var save = el('button', { class: 'eldr-btn', type: 'button', text: 'Save', onclick: function () {
+        save.disabled = true; note.textContent = 'Saving…';
+        fetch(base + '/web/about', { method: 'POST', headers: { 'X-Staff-Key': key, 'Content-Type': 'application/json' }, body: JSON.stringify({ data: w }), credentials: 'omit' })
+          .then(function (r) { return r.json(); })
+          .then(function (j) { save.disabled = false; if (!j.ok) { note.textContent = j.error || 'Not saved.'; return; } show(j); window.scrollTo(0, 0); })
+          .catch(function () { save.disabled = false; note.textContent = 'Not saved: the forge didn\'t answer.'; });
+      } });
+      root.innerHTML = '';
+      root.appendChild(el('section', { class: 'eldr-card vo-edit' }, [
+        el('div', { class: 'eldr-row' }, [el('h2', { text: 'Edit the About page' }), el('label', { class: 'vo-pub' }, [pub, ' Published (everyone can see it)'])]),
+        el('p', { class: 'eldr-small eldr-muted', text: 'Plain text only. Links start with https://, or /pages/<name> for a page on eldritzh.com. "Worked with" and "Causes" come from the Partners and Charity pages by themselves.' }),
+        input(w, 'name', 'Name'), input(w, 'handle', 'Also known as'), input(w, 'title', 'Title', { ph: 'Content creator · voice actor' }),
+        input(w, 'tagline', 'Tagline'), input(w, 'photo', 'Photo', { ph: 'https://… or upload', upload: 'image/jpeg,image/png,image/webp' }),
+        list(w.facts, [{ k: 'label', label: 'Label', ph: 'Based in' }, { k: 'value', label: 'Value', ph: 'Sweden' }], 'Quick facts', { label: '', value: '' }),
+        input(w, 'intro', 'About me (blank line = new paragraph)', { area: true, rows: 8 }),
+        list(w.pages, [{ k: 'label', label: 'Label' }, { k: 'url', label: 'Link', ph: '/pages/voice or https://…' }, { k: 'text', label: 'One line' }], 'Find me here (pages)', { label: '', url: '', text: '' }),
+        check(w, 'showWorked', 'Show "Worked with" (from the Partners page)'), check(w, 'showCauses', 'Show "Causes" (from the Charity page)'),
+        input(w, 'interests', 'Things I love (one a line)', { area: true, rows: 5, lines: true }),
+        input(w, 'community', 'Communities I help run (one a line)', { area: true, rows: 3, lines: true }),
+        input(w.contact, 'email', 'Business email'), input(w.contact, 'text', 'Contact line', { area: true, rows: 2 }),
+        list(w.links, [{ k: 'label', label: 'Label' }, { k: 'url', label: 'Link', ph: 'https://…' }], 'Links', { label: '', url: '' }),
+        el('div', { class: 'eldr-keyrow' }, [save, el('button', { class: 'eldr-chip', type: 'button', text: 'Cancel', onclick: function () { show(d); } })]), note]));
+    }
+    return loadAll().then(function (r) { pj = r[1]; show(r[0]); return [root]; }).catch(function () { return [empty('This page could not be loaded right now.')]; });
+  }
+
   function charity(ctx) {
     return load('partners.json').then(function (d) {
       var t0 = nowMs(), timed = [];   // 16 Dec: a cause past its end goes, and its time left ticks
@@ -1566,9 +1740,11 @@
             return el('article', { class: 'pt' }, [
               u ? el('div', { class: 'pt-plate' }, logoImg(u, b.name + ' logo')) : null,
               el('h3', { text: b.name }),
-              el('div', { class: 'eldr-row eldr-small' }, [el('b', { text: (b.raisedMinor > 0 ? b.raised : 'Raised with us') + (b.raisedMinor > 0 && b.goal ? ' of ' + b.goal : '') }),
+              b.note ? el('div', { class: 'eldr-small eldr-muted', text: b.note }) : null,
+              el('div', { class: 'eldr-row eldr-small' }, [el('b', { text: (b.raisedMinor > 0 ? b.raised : b.raisedText ? b.raisedText + ' raised' : 'Raised with us') + (b.raisedMinor > 0 && b.goal ? ' of ' + b.goal : '') }),
                 el('span', { class: 'eldr-muted', text: [b.donors ? num(b.donors) + (b.donors === 1 ? ' giver' : ' givers') : '', b.matched ? b.matched + ' matched' : ''].filter(Boolean).join(' · ') })]),
               when ? el('div', { class: 'eldr-small eldr-muted', text: when }) : null,
+              /^https:\/\//i.test(b.fundraiser || '') ? el('a', { href: b.fundraiser, target: '_blank', rel: 'noopener', text: 'The fundraiser →' }) : null,
               /^https?:\/\//i.test(b.link || '') ? el('a', { href: b.link, target: '_blank', rel: 'noopener', text: 'Visit ' + b.name + ' →' }) : null]);
           }))]));
       }
@@ -4270,7 +4446,7 @@
     return Promise.resolve(out);
   }
 
-  var PAGES = { hub: hub, rift: rift, shards: myShards, myshards: myShards, wall: wall, story: story, commands: commands, pacts: pacts, circles: circles, codex: codex, partners: partners, charity: charity, voice: voice, voiceacting: voice, causes: charity, sounds: sounds, bestiary: bestiary, congregation: congregation, order: order, esorder: order, remembrance: remembrance,
+  var PAGES = { hub: hub, rift: rift, shards: myShards, myshards: myShards, wall: wall, story: story, commands: commands, pacts: pacts, circles: circles, codex: codex, partners: partners, charity: charity, voice: voice, voiceacting: voice, aboutme: aboutMe, 'about-eldritzh': aboutMe, 'about-dave': aboutMe, causes: charity, sounds: sounds, bestiary: bestiary, congregation: congregation, order: order, esorder: order, remembrance: remembrance,
     investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: deep, delve: deep, mydelve: myDelve, 'my-delve': myDelve, angling: angling, anglers: angling, pyramid: pyramid, 'black-pyramid': pyramid, portal: portal, 'partner-portal': portal, handbook: handbook, 'staff-handbook': handbook };
 
   // ------------------------------------------------------------------ mount
