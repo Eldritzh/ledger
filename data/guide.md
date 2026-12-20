@@ -33,7 +33,10 @@ Everything that lives in the dark beneath the stream. **Beings** break through o
 The state of the congregation right now: which cult rules this month, how full Tsathoggua is and who feeds him most, the nemeses hunting the dark, and the Clipomania champions. Updated from the stream as it happens.
 
 ## Page: hub
-Everything the stream keeps, written down. Pick a page.
+Everything the stream keeps, written down.
+
+## Hub: streams
+Dave usually streams on **Mondays, Thursdays and Saturdays**.
 
 ## Page: investigator
 Everything you do earns XP: turning up on stream, playing the games, supporting, talking in the Discord (one message a minute counts, linked accounts), earning Onyx Tickets at the fair, and signing in here on eldritzh.com once a day. XP becomes levels, levels bring titles, talent points, a frame for your name and **rewards**: Madness every level, coffers every few levels, and shards, Pacts and an Eldritch Pact further up. Look anyone up by chat name below: their card shows the Investigator level in gold and, under **Skills**, the other things that level on their own, each in its own colour: Night Fishing (teal), the Delve (ember), the Discord rank (violet-blue) and standing at the Onyx Fair (lavender). The Talents tab is a tree you can click a build together in, and it writes the chat line that takes it. The Lineages and Occupations tabs say what each one is good and bad at. `!forget` in chat takes you off every page here.
