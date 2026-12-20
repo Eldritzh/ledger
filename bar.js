@@ -62,7 +62,7 @@
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
   var T0 = Date.now();
-  var VERSION = '1.12.0';   // 1.12.0 (20 Dec): the voice acting page's menu entry shines violet like the Ledger's green (data-eldr-voice-glow); 1.11.0 (16 Dec): a banner uses the partner's bannerLink (its counted /go link) when partners.json has one; 1.10.0 (16 Dec): a deal's "ends in" counts down (minutes in the last hour) and its banner goes the moment it's over; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
+  var VERSION = '1.13.0';   // 1.13.0 (20 Dec): no shine on links inside the Ledger's own pages (its new index); 1.12.0 (20 Dec): the voice acting page's menu entry shines violet like the Ledger's green (data-eldr-voice-glow); 1.11.0 (16 Dec): a banner uses the partner's bannerLink (its counted /go link) when partners.json has one; 1.10.0 (16 Dec): a deal's "ends in" counts down (minutes in the last hour) and its banner goes the moment it's over; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788', VIOLET = '#A78BFA';   // 1.12.0: violet for the voice page's menu entry
@@ -535,7 +535,7 @@
     var part = (opt === '1' ? 'ledger' : opt).toLowerCase();
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
-      if (a.classList.contains('eldr-glow') || (root && root.contains(a))) continue;
+      if (a.classList.contains('eldr-glow') || (root && root.contains(a)) || (a.closest && a.closest('.eldr-site'))) continue;
       var href = (a.getAttribute('href') || '').toLowerCase(), txt = (a.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase();
       var hit = (href.indexOf('/pages/') >= 0 && href.indexOf(part) >= 0) || txt === 'the ledger' || txt === 'the eldritch ledger';
       if (hit && txt.length < 40) { glowStyles(); a.classList.add('eldr-glow'); }
@@ -560,7 +560,7 @@
     var part = (opt === '1' ? '/pages/voice' : opt).toLowerCase();
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
-      if (a.classList.contains('eldr-vglow') || a.classList.contains('eldr-glow') || (root && root.contains(a))) continue;
+      if (a.classList.contains('eldr-vglow') || a.classList.contains('eldr-glow') || (root && root.contains(a)) || (a.closest && a.closest('.eldr-site'))) continue;
       var href = (a.getAttribute('href') || '').toLowerCase(), txt = (a.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase();
       if ((href.indexOf(part) >= 0 || txt === 'voice' || txt === 'voice acting' || txt === 'voiceover') && txt.length < 40) { voiceGlowStyles(); a.classList.add('eldr-vglow'); }
     }

@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.43.0';   // 1.43.0 (20 Dec): the About Dave page (aboutme: who Dave is, quick facts, links to Voice, Charity, Partners and the media kit, Worked with and Causes from partners.json, edited on the page with Dave's key like the voice page); Past patrons show what we did together (the game), Past causes from before the system show what was raised and link the fundraiser; 1.42.0 (18 Dec): the voice acting page (?page=voice): demos, what I voice, credits, stream clips, about, studio, kind words, booking and email on every section; edited on the page itself with Dave's staff key (Edit page), uploads to the forge; 1.41.0 (18 Dec): Your shards: your collection (sets and how far along), your wishlist, the market (sell a shard for Madness, Pacts or another shard; buy one; take yours back) and offers to one person (accept, decline, take back); the Rift page: the congregation's stall and Most wished for; 1.40.0 (18 Dec): Past patrons on the Partners page (every partner, affiliate and ad from before, under the contact line, newest first, with their dates and link); the Charity page's Past causes under its contact line, a cause that raised nothing included; 1.39.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.38.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists; 1.37.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal; 1.36.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned; 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.50.0';   // 1.50.0 (20 Dec): Dave's tentacles rise faintly from the bottom of the window behind every Ledger page (img/tentacle-*.webp; data-eldr-tentacles="0" turns them off); 1.49.0 (20 Dec): the Commands page's parts link the page that explains them; its own row of section links gives way to the index's On this page; 1.48.0 (20 Dec): The Congregation with Wall of the Fallen (the fallen, the Pyramid's week, bounties) as one page; the Onyx Fair in the index only while it runs; 1.47.0 (20 Dec): Play merged: The Delve (Into the Deep + the Black Pyramid), Night Fishing (+ the Angler's Guide), Pacts and Circles; the old addresses open the merged page at their part; 1.46.0 (20 Dec): My character: the Investigator, the Codex, the Order, your shards and your Delve as one page with tabs (the old addresses open their tab, #tab-<name> too); the members' page unchanged; 1.45.0 (20 Dec): The Ledger is Start here: what this is, find yourself, on now and next (live, events, the stream days), how to start, then every page by group (guide.md: Hub: start, Hub: streams); 1.44.0 (20 Dec): the index on the left of every page (nav.txt's groups and pages, a find box for pages, this page's parts and viewers, "On this page" under the page you're on, marked as you scroll); on phones one bar opens it as a drawer; pages with the group Footer go under the page; it replaces the row of links; 1.43.0 (20 Dec): the About Dave page (aboutme: who Dave is, quick facts, links to Voice, Charity, Partners and the media kit, Worked with and Causes from partners.json, edited on the page with Dave's key like the voice page); Past patrons show what we did together (the game), Past causes from before the system show what was raised and link the fundraiser; 1.42.0 (18 Dec): the voice acting page (?page=voice): demos, what I voice, credits, stream clips, about, studio, kind words, booking and email on every section; edited on the page itself with Dave's staff key (Edit page), uploads to the forge; 1.41.0 (18 Dec): Your shards: your collection (sets and how far along), your wishlist, the market (sell a shard for Madness, Pacts or another shard; buy one; take yours back) and offers to one person (accept, decline, take back); the Rift page: the congregation's stall and Most wished for; 1.40.0 (18 Dec): Past patrons on the Partners page (every partner, affiliate and ad from before, under the contact line, newest first, with their dates and link); the Charity page's Past causes under its contact line, a cause that raised nothing included; 1.39.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.38.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists; 1.37.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal; 1.36.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned; 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -350,6 +350,58 @@
     '.eldr-site section.eldr-staff h2{color:#e08a7f}',
     // 1.38.0: the Staff Handbook
     '.eldr-site .hb-wrap{display:grid;grid-template-columns:230px 1fr;gap:20px;align-items:start}',
+    /* 1.44.0 (20 Dec): the index on the left, the Staff Handbook's pattern for the whole site */
+    '.eldr-site .eldr-shell{display:grid;grid-template-columns:214px minmax(0,1fr);gap:28px;align-items:start;max-width:1240px;margin:0 auto}',
+    '.eldr-site .eldr-shell .eldr-wrap{max-width:960px}',
+    '.eldr-site div.eldr-idx{display:block;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;padding:4px 6px 12px 0;font-size:13.5px;scrollbar-width:thin}',
+    '.eldr-site .eldr-idx-find{display:block;width:100%;margin:0 0 14px;padding:7px 10px;font-size:13px;background:var(--panel);border:1px solid var(--line);border-radius:8px;color:var(--text)}',
+    '.eldr-site .eldr-idx-find:focus{outline:none;border-color:var(--gold-dim)}',
+    '.eldr-site .eldr-idx-grp{margin:0 0 14px}',
+    '.eldr-site .eldr-idx-gname{font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 4px 10px}',
+    '.eldr-site .eldr-idx-grp.work .eldr-idx-gname::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:#A78BFA;margin-right:6px;vertical-align:1px}',
+    '.eldr-site div.eldr-idx .eldr-idx-grp.work a.eldr-idx-page[aria-current="page"]{color:#A78BFA;background:rgba(167,139,250,.1);border-left-color:#A78BFA}',
+    '.eldr-site div.eldr-idx a{display:block;color:var(--text);background:none;text-decoration:none;text-transform:none;letter-spacing:normal;font-size:13.5px;font-weight:400;border:0;border-left:2px solid transparent;border-radius:0;padding:4px 10px;transition:color .15s,border-color .15s,background .15s}',
+    '.eldr-site div.eldr-idx a.eldr-idx-page{border-radius:0 6px 6px 0}',
+    '.eldr-site div.eldr-idx a.eldr-idx-page:hover,.eldr-site div.eldr-idx a.eldr-idx-page:focus-visible{background:var(--panel2);color:#fff;outline:none}',
+    '.eldr-site div.eldr-idx a.eldr-idx-page[aria-current="page"]{color:var(--gold);background:rgba(212,175,55,.08);font-weight:600;border-left-color:var(--gold)}',
+    '.eldr-site .eldr-idx-secs{margin:2px 0 6px 10px;border-left:1px solid var(--line)}',
+    '.eldr-site div.eldr-idx .eldr-idx-secs a{padding:2px 10px;font-size:12.5px;color:var(--muted);margin-left:-1px}',
+    '.eldr-site div.eldr-idx .eldr-idx-secs a:hover{color:var(--text);background:none}',
+    '.eldr-site div.eldr-idx .eldr-idx-secs a.on{color:var(--text);border-left-color:var(--gold-dim)}',
+    '.eldr-site div.eldr-idx .eldr-idx-hits a{padding:5px 10px;border-radius:6px}',
+    '.eldr-site div.eldr-idx .eldr-idx-hits a:hover{background:var(--panel2)}',
+    '.eldr-site div.eldr-idx .eldr-idx-hits a.eldr-idx-sec{color:var(--muted);font-size:12.5px}',
+    '.eldr-site div.eldr-idx .eldr-idx-hits a.eldr-idx-who{color:var(--gold)}',
+    '.eldr-site .eldr-idx-none{padding:5px 10px;color:var(--muted);font-size:12.5px}',
+    '.eldr-site .eldr-idx-bar,.eldr-site .eldr-idx-scrim{display:none}',
+    '.eldr-site .mc-tabs{margin:-8px 0 22px}',
+    '.eldr-site.eldr-has-tent>*:not(.eldr-tent){position:relative;z-index:1}',
+    '.eldr-site .eldr-tent{position:sticky;bottom:0;height:0;z-index:0;pointer-events:none;margin:0 -16px;clip-path:inset(-120vh 0 0 0)}',
+    '.eldr-site .eldr-tent i{position:absolute;bottom:0;display:block;opacity:.17;background:var(--green);-webkit-mask-image:var(--tent),linear-gradient(to top,#000 0%,#000 25%,transparent 92%);mask-image:var(--tent),linear-gradient(to top,#000 0%,#000 25%,transparent 92%);-webkit-mask-composite:source-in;mask-composite:intersect;-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}',
+    '.eldr-site .eldr-tent i.t1{left:-3%;height:min(62vh,600px);aspect-ratio:282/489;transform:translateY(16%)}',
+    '.eldr-site .eldr-tent i.t2{left:58%;height:min(74vh,720px);aspect-ratio:161/524;background:var(--gold);opacity:.13;transform:translateY(20%)}',
+    '.eldr-site .eldr-tent i.t3{right:-2%;height:min(56vh,540px);aspect-ratio:235/441;transform:translateY(14%) scaleX(-1)}',
+    '@media (max-width:700px){.eldr-site .eldr-tent i.t2{display:none}.eldr-site .eldr-tent i{opacity:.12}.eldr-site .eldr-tent i.t1{height:42vh}.eldr-site .eldr-tent i.t3{height:38vh}}',
+    '.eldr-site .eldr-shell nav.eldr-chips[aria-label="Sections"],.eldr-site .eldr-shell select.eldr-jump{display:none !important}',
+    '.eldr-site p.cmd-guide{margin:-4px 0 10px}',
+    '.eldr-site h2.mg-part{margin:44px 0 18px;padding:14px 0 0;border-top:1px solid var(--line);text-align:center;font-family:"Cinzel Decorative",Cinzel,serif;font-size:1.6em;color:var(--gold)}',
+    '.eldr-site .hub-now ul.hub-events{list-style:none;margin:8px 0}',
+    '.eldr-site .hub-now ul.hub-events li{margin:4px 0}',
+    '.eldr-site .hub-live{color:#e05252}',
+    '.eldr-site .hub-start ol{margin:4px 0 0 1.2em}',
+    '.eldr-site .hub-start li{margin:6px 0}',
+    '.eldr-site a.hub-card.work{border-color:rgba(167,139,250,.35)}',
+    '.eldr-site .eldr-idx-foot{display:flex;justify-content:center;gap:18px;margin:26px 0 0;font-size:12.5px}',
+    '.eldr-site div.eldr-idx-foot a{color:var(--muted);background:none;border:0;padding:0;font-size:12.5px;text-transform:none;letter-spacing:normal;text-decoration:underline;text-underline-offset:3px}',
+    '@media (max-width:900px){',
+    '  .eldr-site .eldr-shell{display:block}',
+    '  .eldr-site .eldr-idx-bar{display:flex;gap:2px;align-items:center;width:100%;margin:-14px 0 20px;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text);font:inherit;font-size:14px;font-weight:600;text-align:left;cursor:pointer}',
+    '  .eldr-site .eldr-idx-bar-here{color:var(--gold);font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
+    '  .eldr-site div.eldr-idx{position:fixed;z-index:2147483000;top:0;left:0;bottom:0;width:min(300px,86vw);max-height:none;padding:16px 14px 24px;background:var(--bg);border-right:1px solid var(--line);transform:translateX(-102%);transition:transform .22s ease;box-shadow:none}',
+    '  .eldr-site .eldr-shell.idx-open .eldr-idx{transform:none;box-shadow:0 0 40px rgba(0,0,0,.6)}',
+    '  .eldr-site .eldr-shell.idx-open .eldr-idx-scrim{display:block;position:fixed;inset:0;z-index:2147482999;background:rgba(0,0,0,.5)}',
+    '  .eldr-site div.eldr-idx a.eldr-idx-page{padding:7px 10px}',
+    '}',
     '@media (max-width:760px){.eldr-site .hb-wrap{grid-template-columns:1fr}.eldr-site .hb-nav{position:static}}',
     '.eldr-site .hb-nav{position:sticky;top:12px;display:flex;flex-direction:column;gap:4px;background:var(--panel);border:1px solid rgba(122,42,36,.6);border-radius:10px;padding:10px}',
     '.eldr-site .hb-nav a{display:block;padding:7px 10px;border-radius:7px;color:var(--text);text-decoration:none;font-size:14px}',
@@ -680,6 +732,20 @@
     t.appendChild(tb);
     return t;
   }
+  // 1.49.0 (20 Dec, step 6 of the page review): the Commands page's parts link to the page that explains them
+  var CMD_GUIDES = [[/your ledger/i, 'investigator', ''], [/the delve|the stars are right|pickman/i, 'deep', ''], [/night fishing/i, 'fishing', ''],
+    [/pact wheel/i, 'pacts', ''], [/summoning circles/i, 'pacts', '#part-circles'], [/^\W*sounds/i, 'sounds', ''], [/effects, support/i, 'rift', ''],
+    [/esoteric order/i, 'investigator', '#tab-order'], [/the cults|nemeses|feed tsathoggua/i, 'congregation', ''], [/miskatonic|treasure goblins/i, 'winners', ''],
+    [/remembrance/i, 'remembrance', ''], [/the merchant from leng/i, 'fair', '']];
+  function cmdGuide(ctx, title) {
+    for (var i = 0; i < CMD_GUIDES.length; i++) {
+      if (!CMD_GUIDES[i][0].test(title)) continue;
+      var p = navPages(ctx).filter(function (x) { return x.page === CMD_GUIDES[i][1]; })[0];
+      if (!p) return null;
+      return el('p', { class: 'eldr-small cmd-guide' }, [el('a', { href: navHref(p) + CMD_GUIDES[i][2], text: 'How it works: ' + p.label + ' →' })]);
+    }
+    return null;
+  }
   function commands(ctx) {
     return load('commands.md', true).then(function (md) {
       var doc = parseMd(md);
@@ -692,7 +758,8 @@
       nodes.push(h);
       var secs = doc.sections.map(function (s) {
         var id = 'eldr-' + slug(s.title.replace(/^[^\w]+/, ''));
-        var node = el('section', { class: 'eldr-card', id: id }, [el('h2', { html: inline(s.title) }), aboutBox(guideFor(ctx, s.title))]
+        var gl = cmdGuide(ctx, s.title);   // 1.49.0: each part links its own page on the Ledger
+        var node = el('section', { class: 'eldr-card', id: id }, [el('h2', { html: inline(s.title) }), gl, aboutBox(guideFor(ctx, s.title))]
           .concat(s.blocks.map(function (b) { return blockNode(b, 'sealed', s.off); })));
         if (s.off) foldOff(node, 'sealed');
         return { s: s, id: id, node: node };
@@ -2963,42 +3030,159 @@
     if (PREVIEW) return '?page=' + encodeURIComponent(p.page);
     return /^(\/(?!\/)|https:\/\/)/.test(p.url || '') ? p.url : '#';
   }
-  function navBar(ctx, page) {
-    var list = navPages(ctx);
-    if (list.length < 2 || page === 'hub') return null;
-    var here = list.filter(function (p) { return p.page === page || (page === 'esorder' && p.page === 'order'); })[0];
-    var hub = list.filter(function (p) { return p.page === 'hub'; })[0];
-    var near = here && here.group ? list.filter(function (p) { return p.group === here.group; }) : [];
-    var kids = [];
-    if (hub) kids.push(el('a', { class: 'eldr-chip hub', href: navHref(hub), text: '← ' + hub.label }));
-    near.forEach(function (p) {
-      kids.push(el('a', { class: 'eldr-chip near', href: navHref(p), text: p.label, 'aria-current': p === here ? 'page' : null }));
+  // ================================================================== 1.44.0 (20 Dec): the index on the left
+  // Dave, 20 Dec (the page review): "an easy to read but small index on the left kinda like the staff section". Every
+  // Ledger page sits beside one index of the whole site (nav.txt's groups and pages, in their order) with a find box;
+  // the page you're on opens to its own sections ("On this page", from its headings, marked as you scroll). Phones
+  // get one bar on top that opens the index as a drawer. Pages with the group "Footer" go under the page instead.
+  var IDX_SKIP = { handbook: 1, 'staff-handbook': 1, portal: 1, 'partner-portal': 1 };
+  var IDX_ALIAS = { wall: 'congregation', pyramid: 'deep', 'black-pyramid': 'deep', angling: 'fishing', anglers: 'fishing', circles: 'pacts', esorder: 'investigator', codex: 'investigator', order: 'investigator', character: 'investigator', me: 'investigator', talents: 'investigator', lineages: 'investigator', occupations: 'investigator', events: 'winners', delve: 'deep', causes: 'charity', voiceacting: 'voice', 'about-eldritzh': 'aboutme', 'about-dave': 'aboutme' };
+  function idxSections(main) {
+    var used = {}, out = [];
+    Array.prototype.forEach.call(main.querySelectorAll('h2'), function (h) {
+      if (out.length >= 34 || h.closest('.vo-edit, .eldr-staffbar, details:not([open]), .eldr-idx')) return;
+      var t = (h.textContent || '').replace(/\s+/g, ' ').trim();
+      if (!t || t.length > 60) return;
+      var id = h.id || ('s-' + (slug(t) || 'part'));
+      while (used[id]) id += '-2';
+      used[id] = 1; h.id = id; h.style.scrollMarginTop = '16px';
+      out.push({ id: id, title: t, node: h });
     });
-    var groups = [], by = {};
-    list.forEach(function (p) { if (p.page === 'hub') return; var g = p.group || ''; if (!by[g]) { by[g] = []; groups.push(g); } by[g].push(p); });
-    var sel = el('select', { class: 'eldr-select', 'aria-label': 'Go to another page',
-      onchange: function () { var v = sel.value; sel.selectedIndex = 0; if (v) location.href = v; } },
-      [el('option', { value: '', text: 'All pages…' })].concat(groups.map(function (g) {
-        var opts = by[g].map(function (p) { return el('option', { value: navHref(p), text: p.label }); });
-        return g ? el('optgroup', { label: g }, opts) : opts[0];
-      })));
-    kids.push(sel);
-    return el('nav', { class: 'eldr-nav', 'aria-label': 'The Ledger’s pages' }, kids);
+    return out;
   }
+  function shell(ctx, page, wrap) {
+    var list = navPages(ctx);
+    if (list.length < 2 || IDX_SKIP[page]) return null;
+    var cur = IDX_ALIAS[page] || page;
+    var here = list.filter(function (p) { return p.page === cur; })[0];
+    var foot = list.filter(function (p) { return /^footer$/i.test(p.group || ''); });
+    var groups = [], by = {};
+    // 1.48.0: the Onyx Fair is in the index only while it runs (events.json, kind "fair"), or when you're on it
+    var today = new Date().toISOString().slice(0, 10);
+    var fairOn = ((ctx.events && ctx.events.events) || []).some(function (e) { return e && e.kind === 'fair' && e.from <= today && today <= e.to; });
+    list = list.filter(function (p) { return p.page !== 'fair' || fairOn || cur === 'fair' || !ctx.events; });
+    list.forEach(function (p) {
+      if (/^footer$/i.test(p.group || '')) return;
+      var g = p.page === 'hub' && !p.group ? 'Start here' : (p.group || 'Pages');
+      if (!by[g]) { by[g] = []; groups.push(g); } by[g].push(p);
+    });
+    var secs = idxSections(wrap);
+    var idx = el('div', { class: 'eldr-idx', role: 'navigation', 'aria-label': 'The Ledger' });   // a div: host themes style <nav>
+    var find = el('input', { class: 'eldr-idx-find', type: 'search', placeholder: 'Find a page or a name', 'aria-label': 'Find a page, a part of this page or a viewer' });
+    var hits = el('div', { class: 'eldr-idx-hits', hidden: true });
+    var tree = el('div', { class: 'eldr-idx-tree' });
+    var secLinks = [];
+    groups.forEach(function (g) {
+      var box = el('div', { class: 'eldr-idx-grp' + (/work with me/i.test(g) ? ' work' : '') }, [el('div', { class: 'eldr-idx-gname', text: g })]);
+      by[g].forEach(function (p) {
+        var on = p === here;
+        box.appendChild(el('a', { class: 'eldr-idx-page', href: navHref(p), 'aria-current': on ? 'page' : null, title: p.text || null, text: p.label }));
+        if (on && secs.length > 1 && p.page !== 'hub') {   // the hub's parts are the index's own groups
+          var sub = el('div', { class: 'eldr-idx-secs' });
+          secs.forEach(function (s) {
+            var a = el('a', { href: '#' + s.id, text: s.title, onclick: function (e) { e.preventDefault(); s.node.scrollIntoView({ behavior: 'smooth', block: 'start' }); try { history.replaceState(null, '', '#' + s.id); } catch (x) {} closeDrawer(); } });
+            secLinks.push({ a: a, s: s }); sub.appendChild(a);
+          });
+          box.appendChild(sub);
+        }
+      });
+      tree.appendChild(box);
+    });
+    idx.appendChild(find); idx.appendChild(hits); idx.appendChild(tree);
+    // the find box: pages, this page's parts, and anyone by name (the Investigator's look-up)
+    var who = list.filter(function (p) { return p.page === 'investigator'; })[0];
+    function runFind() {
+      var q = find.value.trim().toLowerCase();
+      hits.innerHTML = '';
+      if (!q) { hits.hidden = true; tree.hidden = false; return; }
+      var found = [];
+      list.forEach(function (p) { if ((p.label + ' ' + (p.text || '')).toLowerCase().indexOf(q) >= 0) found.push(el('a', { class: 'eldr-idx-page', href: navHref(p), text: p.label })); });
+      secs.forEach(function (s) { if (s.title.toLowerCase().indexOf(q) >= 0) found.push(el('a', { class: 'eldr-idx-sec', href: '#' + s.id, text: '§ ' + s.title, onclick: function (e) { e.preventDefault(); s.node.scrollIntoView({ behavior: 'smooth' }); closeDrawer(); } })); });
+      if (who && /^[a-z0-9_]{2,25}$/i.test(find.value.trim())) {
+        var h = navHref(who); found.push(el('a', { class: 'eldr-idx-who', href: h + (h.indexOf('?') >= 0 ? '&' : '?') + 'who=' + encodeURIComponent(find.value.trim()), text: 'Look up “' + find.value.trim() + '”' }));
+      }
+      if (!found.length) found.push(el('div', { class: 'eldr-idx-none', text: 'Nothing by that name.' }));
+      found.forEach(function (n) { hits.appendChild(n); });
+      hits.hidden = false; tree.hidden = true;
+    }
+    find.addEventListener('input', runFind);
+    find.addEventListener('keydown', function (e) { if (e.key === 'Enter') { var a = hits.querySelector('a'); if (a) a.click(); } if (e.key === 'Escape') { find.value = ''; runFind(); } });
+    // phones: one bar that opens the index as a drawer
+    var shellEl = el('div', { class: 'eldr-shell' });
+    var bar = el('button', { class: 'eldr-idx-bar', type: 'button', 'aria-expanded': 'false', onclick: function () { var open = !shellEl.classList.contains('idx-open'); shellEl.classList.toggle('idx-open', open); bar.setAttribute('aria-expanded', String(open)); if (open) find.focus(); } },
+      [el('span', { text: '☰ The Ledger' }), here && here.page !== 'hub' ? el('span', { class: 'eldr-idx-bar-here', text: ' · ' + here.label }) : null]);
+    function closeDrawer() { shellEl.classList.remove('idx-open'); bar.setAttribute('aria-expanded', 'false'); }
+    var scrim = el('div', { class: 'eldr-idx-scrim', onclick: closeDrawer });
+    var main = el('div', { class: 'eldr-main' }, [wrap]);
+    if (foot.length) main.appendChild(el('div', { class: 'eldr-idx-foot', role: 'navigation', 'aria-label': 'More' }, foot.map(function (p) { return el('a', { href: navHref(p), text: p.label }); })));
+    shellEl.appendChild(bar); shellEl.appendChild(scrim); shellEl.appendChild(idx); shellEl.appendChild(main);
+    // "On this page": the part you're reading is marked as you scroll
+    if (secLinks.length && 'IntersectionObserver' in window) {
+      var seen = {};
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { seen[e.target.id] = e.isIntersecting ? e.boundingClientRect.top : null; });
+        var best = null;
+        secLinks.forEach(function (l) { var t = l.s.node.getBoundingClientRect().top; if (t < window.innerHeight * 0.35) best = l; });
+        secLinks.forEach(function (l) { l.a.classList.toggle('on', l === (best || secLinks[0])); });
+      }, { rootMargin: '0px 0px -60% 0px' });
+      secLinks.forEach(function (l) { io.observe(l.s.node); });
+    }
+    return shellEl;
+  }
+
+  // 1.45.0 (20 Dec, step 2 of the page review): The Ledger is "Start here": what this is, find yourself, what's on now
+  // and next, how to start, then every page by group. The guide's "Hub: start" and "Hub: streams" (guide.md) replace
+  // the default words of those two parts.
   function hub(ctx) {
-    var list = navPages(ctx).filter(function (p) { return p.page !== 'hub'; });
-    var out = [head(ctx.opts, 'The Ledger', 'Embrace the Tentacle', 'Everything the stream keeps, written down. Pick a page.')];
-    if (!list.length) { out.push(empty('The pages are not listed yet.')); return out; }
+    var list = navPages(ctx).filter(function (p) { return p.page !== 'hub' && !/^footer$/i.test(p.group || ''); });   // 1.44.0: footer pages stay in the footer
+    var out = [head(ctx.opts, 'The Ledger', 'Embrace the Tentacle', 'Everything the stream keeps, written down.')];
+    var link = function (page) { var p = navPages(ctx).filter(function (x) { return x.page === page; })[0]; return p ? navHref(p) : ''; };
+    var a = function (page, words) { var h = link(page); return h ? '<a href="' + esc(h) + '">' + esc(words) + '</a>' : esc(words); };
+    // ---- what this is
+    out.push(el('section', { class: 'eldr-card hub-what' }, [el('h2', { text: 'What this is' }),
+      el('p', { html: 'The stream is a game you play from chat: you have a character that levels as you watch and talk, games to play between moments (the ' + a('deep', 'Delve') + ', ' + a('fishing', 'Night Fishing') + ', ' + a('rift', 'Rift Shards') + '), and a story the whole chat writes together. The Ledger is where all of it is written down.' }),
+      el('p', { class: 'eldr-small eldr-muted', html: 'Nothing to sign up for: your name appears after your first XP on stream. ' + a('about', 'What the Ledger keeps') + ', and <code>!forget</code> takes you off it.' })]));
+    // ---- find yourself
+    out.push(lookup(ctx, null, { title: 'Find yourself', intro: 'Type your chat name to see your level, title, talents and catches. ' + (link('investigator') ? '<a href="' + esc(link('investigator')) + '">Your whole character →</a>' : '') }));
+    var later = el('div');
+    out.push(later);
+    // ---- how to start
+    var start = guideFor(ctx, 'Hub: start');
+    out.push(el('section', { class: 'eldr-card hub-start' }, [el('h2', { text: 'How to start' })].concat(start ? guideNodes(start) : [el('ol', null, [
+      el('li', { html: '<strong>Say hello in chat.</strong> Your first word gives you a character; watching and chatting level it up.' }),
+      el('li', { html: '<strong>Try a game:</strong> <code>!delve</code>, <code>!fish</code>, or a Rift effect with a shard. ' + a('commands', 'Every command') + '.' }),
+      el('li', { html: '<strong>Link your accounts</strong> with <code>!link</code> (Twitch and YouTube), and Discord with <code>/forge link</code>: one character everywhere, and a gift for each one you open.' }),
+      el('li', { html: '<strong>Shape your character:</strong> talents, lineage and occupation on ' + a('investigator', 'The Investigator') + '.' })
+    ])])));
+    // ---- every page, by group
     var groups = [], by = {};
     list.forEach(function (p) { var g = p.group || 'Pages'; if (!by[g]) { by[g] = []; groups.push(g); } by[g].push(p); });
     groups.forEach(function (g) {
       var grid = el('div', { class: 'eldr-grid' });
       by[g].forEach(function (p) {
-        grid.appendChild(el('a', { class: 'ci hub-card', href: navHref(p) }, [el('h3', { text: p.label }), p.text ? el('div', { class: 'eldr-small eldr-muted', text: p.text }) : null]));
+        grid.appendChild(el('a', { class: 'ci hub-card' + (/work with me/i.test(g) ? ' work' : ''), href: navHref(p) }, [el('h3', { text: p.label }), p.text ? el('div', { class: 'eldr-small eldr-muted', text: p.text }) : null]));
       });
       out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: g }), grid]));
     });
     out.push(foot(ctx.site && ctx.site.files && ctx.site.files['nav.json']));
+    // ---- on now and next (events.json, live.json): filled in when they arrive
+    Promise.all([loadOpt('events.json'), loadOpt('live.json')]).then(function (r) {
+      var ev = r[0] || {}, lv = (r[1] && r[1].live) || {}, today = new Date().toISOString().slice(0, 10), nowS = Date.now() / 1000;
+      var live = Object.keys(lv).some(function (k) { var t = +lv[k]; return t > 0 && nowS - t < 16 * 3600; });
+      var evs = (ev.events || []).filter(function (e) { return e && e.name && e.kind !== 'hidden'; });
+      var running = evs.filter(function (e) { return e.until ? e.until > nowS : (e.from <= today && today <= e.to); });
+      var coming = evs.filter(function (e) { return !e.until && e.from > today; }).sort(function (x, y) { return x.from < y.from ? -1 : 1; }).slice(0, 3);
+      var streams = guideFor(ctx, 'Hub: streams');
+      var rows = [];
+      rows.push(el('p', { html: live ? '<strong class="hub-live">● Live now.</strong> Come and say hello.' : (streams ? inline(streams) : 'Dave usually streams on <strong>Mondays, Thursdays and Saturdays</strong>.') }));
+      var item = function (e, on) {
+        var c = (e.look && /^#[0-9a-fA-F]{3,8}$/.test(e.look.accent || '')) ? e.look.accent : '#D4AF37';
+        return el('li', null, [el('strong', { text: e.name, style: { color: c } }), ' ', el('span', { class: 'eldr-badge' + (on ? ' green' : ''), text: on ? 'Now' : evWhen(e) })]);
+      };
+      if (running.length || coming.length) rows.push(el('ul', { class: 'hub-events' }, running.map(function (e) { return item(e, true); }).concat(coming.map(function (e) { return item(e, false); }))));
+      if (link('winners')) rows.push(el('p', { class: 'eldr-small', html: '<a href="' + esc(link('winners')) + '">Every event and who won →</a>' }));
+      later.replaceWith(el('section', { class: 'eldr-card hub-now' }, [el('h2', { text: 'On now and next' })].concat(rows)));
+    });
     return out;
   }
 
@@ -3066,7 +3250,8 @@
     if (more) kids.push(more);
     return el('article', { class: 'ci bound lk-card' }, kids);
   }
-  function lookup(ctx, extra) {
+  function lookup(ctx, extra, o) {
+    o = o || {};
     var st = ctx.state, people = null, busy = null;
     var input = el('input', { class: 'eldr-search', type: 'search', placeholder: 'A chat name…', 'aria-label': 'Look someone up by chat name', autocomplete: 'off', spellcheck: 'false', value: st.who || '' });
     var box = el('div', { 'aria-live': 'polite' });
@@ -3101,8 +3286,8 @@
     input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(function () { show(input.value); }, 180); });
     if (st.who == null) { try { var w = new URLSearchParams(location.search).get('who'); if (w) { st.who = w.slice(0, 40); input.value = st.who; } } catch (e) {} }
     if (st.who) show(st.who);
-    return el('section', { class: 'eldr-card' }, [el('h2', { text: 'Look someone up' }),
-      el('p', { class: 'eldr-muted eldr-small', html: 'Type a chat name to see that investigator: the same things <code>!level</code>, <code>!talent</code>, <code>!banished</code> and <code>!fishing</code> say in chat. <code>!forget</code> in chat takes you off every page here.' }),
+    return el('section', { class: 'eldr-card' }, [el('h2', { text: o.title || 'Look someone up' }),
+      el('p', { class: 'eldr-muted eldr-small', html: o.intro || 'Type a chat name to see that investigator: the same things <code>!level</code>, <code>!talent</code>, <code>!banished</code> and <code>!fishing</code> say in chat. <code>!forget</code> in chat takes you off every page here.' }),
       input, box]);
   }
 
@@ -4446,8 +4631,78 @@
     return Promise.resolve(out);
   }
 
-  var PAGES = { hub: hub, rift: rift, shards: myShards, myshards: myShards, wall: wall, story: story, commands: commands, pacts: pacts, circles: circles, codex: codex, partners: partners, charity: charity, voice: voice, voiceacting: voice, aboutme: aboutMe, 'about-eldritzh': aboutMe, 'about-dave': aboutMe, causes: charity, sounds: sounds, bestiary: bestiary, congregation: congregation, order: order, esorder: order, remembrance: remembrance,
-    investigator: investigator, talents: investigator, lineages: investigator, occupations: investigator, covenant: covenant, fishing: fishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: deep, delve: deep, mydelve: myDelve, 'my-delve': myDelve, angling: angling, anglers: angling, pyramid: pyramid, 'black-pyramid': pyramid, portal: portal, 'partner-portal': portal, handbook: handbook, 'staff-handbook': handbook };
+  // ================================================================== 1.47.0 (20 Dec, step 4 of the page review): Play, merged
+  // Pages of one game read together become one page: the first page whole, then a part heading and the second page's
+  // sections (no second title or footer). The old address of the second page opens the merged page at its part. The
+  // index's "On this page" lists both parts' sections.
+  function merged(a, b, partTitle, title, tag, intro) {
+    return function (ctx) {
+      var sub = {};
+      for (var k in ctx) if (ctx.hasOwnProperty(k)) sub[k] = ctx[k];
+      sub.opts = {}; for (var o in ctx.opts) if (ctx.opts.hasOwnProperty(o)) sub.opts[o] = ctx.opts[o];
+      sub.opts.noTitle = true;
+      sub.state = ctx.state.mg2 || (ctx.state.mg2 = {});
+      return Promise.all([Promise.resolve(a(ctx)), Promise.resolve(b(sub))]).then(function (r) {
+        var first = (r[0] || []).filter(function (n) { return n && !(n.matches && n.matches('footer.eldr-foot')); });
+        var hd = first[0] && first[0].matches && first[0].matches('header.eldr-head') ? first[0] : null;
+        if (hd && title) {
+          var h1 = hd.querySelector('h1'); if (h1) h1.textContent = title;
+          var tg = hd.querySelector('.eldr-tag'); if (tg && tag) tg.textContent = tag;
+          var ip = hd.querySelector('.eldr-intro'); if (ip && intro) ip.innerHTML = inline(intro);
+        }
+        var part = el('h2', { class: 'mg-part', id: 'part-' + slug(partTitle), text: partTitle });
+        if (ctx.page === b.__page || (b.__alias || []).indexOf(ctx.page) >= 0) setTimeout(function () { part.scrollIntoView(); }, 120);
+        return first.concat([part]).concat(r[1] || []);
+      });
+    };
+  }
+
+  // ================================================================== 1.46.0 (20 Dec, step 3 of the page review): My character
+  // The Investigator, the Codex, the Order and the members' own shards and Delve, as one page with tabs (a profile:
+  // the page review's "your character in one place instead of five"). Each tab is the old page, drawn under one title;
+  // the old addresses open their own tab (codex → Titles and feats, order/esorder → The Order). The members' page
+  // (member.html) keeps its pages as they were.
+  var MC_TABS = [['character', 'Character'], ['codex', 'Titles and feats'], ['order', 'The Order'], ['shards', 'Your shards'], ['delve', 'Your Delve']];
+  var MC_OPEN = { codex: 'codex', order: 'order', esorder: 'order' };
+  function character(ctx) {
+    if (FW.on) return investigator(ctx);
+    var st = ctx.state;
+    if (!st.mc) st.mc = {};
+    if (!st.mcTab) {
+      var h = (location.hash || '').replace(/^#tab-/, '');
+      st.mcTab = MC_TABS.some(function (t) { return t[0] === h; }) ? h : (MC_OPEN[ctx.page] || 'character');
+    }
+    var tab = st.mcTab;
+    var sub = {};
+    for (var k in ctx) if (ctx.hasOwnProperty(k)) sub[k] = ctx[k];
+    sub.opts = {}; for (var o in ctx.opts) if (ctx.opts.hasOwnProperty(o)) sub.opts[o] = ctx.opts[o];
+    sub.opts.noTitle = true;
+    sub.state = st.mc[tab] || (st.mc[tab] = {});
+    sub.page = tab === 'character' ? ctx.page : tab;
+    var fn = { character: investigator, codex: codex, order: order, shards: myShards, delve: myDelve }[tab];
+    var bar = el('div', { class: 'eldr-chips mc-tabs', role: 'tablist', 'aria-label': 'My character' }, MC_TABS.map(function (t) {
+      return el('button', { class: 'eldr-chip', type: 'button', role: 'tab', 'aria-selected': String(t[0] === tab), 'aria-pressed': String(t[0] === tab), text: t[1], onclick: function () {
+        if (st.mcTab === t[0]) return;
+        st.mcTab = t[0];
+        try { history.replaceState(null, '', location.pathname + location.search + (t[0] === 'character' ? '' : '#tab-' + t[0])); } catch (e) {}
+        ctx.sig = 'tab';   // the page is drawn again with the new tab (and the index's "On this page" follows it)
+        render(ctx.root, true);
+      } });
+    }));
+    return Promise.resolve(fn(sub)).then(function (nodes) {
+      return [head(ctx.opts, 'My character', 'Everything you do is written down',
+        'Your investigator in one place: level, talents, lineage and occupation, your titles and feats, your standing in the Order, and (signed in as a member) your shards and your Delve.'), bar].concat(nodes || []);
+    });
+  }
+
+  pyramid.__page = 'pyramid'; pyramid.__alias = ['black-pyramid']; angling.__page = 'angling'; angling.__alias = ['anglers']; circles.__page = 'circles';
+  var theDelve = merged(deep, pyramid, 'The Black Pyramid', 'The Delve', 'Into the deep, one push at a time', 'How the Delve, Descend, raids, the Stars and the Wanted play, every tool and piece of gear, and **the Black Pyramid**: one life, a new pyramid every week.');
+  var nightFishing = merged(fishing, angling, "The Angler's Guide");
+  var pactsCircles = merged(pacts, circles, 'Circles', 'Pacts and Circles', 'What chat puts on Dave', 'The Pact Wheel\'s challenges sealed right now, and the summoning circles where chat chooses what gets played.');
+  wall.__page = 'wall';
+  var theCongregation = merged(congregation, wall, 'The fallen', null, null, null);
+  var PAGES = { hub: hub, rift: rift, shards: myShards, myshards: myShards, wall: theCongregation, story: story, commands: commands, pacts: pactsCircles, circles: pactsCircles, codex: character, character: character, me: character, partners: partners, charity: charity, voice: voice, voiceacting: voice, aboutme: aboutMe, 'about-eldritzh': aboutMe, 'about-dave': aboutMe, causes: charity, sounds: sounds, bestiary: bestiary, congregation: theCongregation, order: character, esorder: character, remembrance: remembrance,
+    investigator: character, talents: character, lineages: character, occupations: character, covenant: covenant, fishing: nightFishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, deep: theDelve, delve: theDelve, mydelve: myDelve, 'my-delve': myDelve, angling: nightFishing, anglers: nightFishing, pyramid: theDelve, 'black-pyramid': theDelve, portal: portal, 'partner-portal': portal, handbook: handbook, 'staff-handbook': handbook };
 
   // ------------------------------------------------------------------ mount
   function render(root, quiet) {
@@ -4466,7 +4721,7 @@
     if (!quiet) { root.innerHTML = ''; root.appendChild(el('div', { class: 'eldr-loading', text: 'Opening the Ledger…' })); }
     return loadOpt('site.json').then(function (site) {
       ctx.site = site || {};
-      return Promise.all([loadOpt('guide.md', true), loadOpt('nav.json')]).then(function (r) { ctx.guide = parseGuide(r[0] || ''); ctx.nav = r[1] || null; return site; });
+      return Promise.all([loadOpt('guide.md', true), loadOpt('nav.json'), loadOpt('events.json')]).then(function (r) { ctx.guide = parseGuide(r[0] || ''); ctx.nav = r[1] || null; ctx.events = r[2] || null; return site; });
     }).then(function (site) {
       var sig = site ? JSON.stringify(site.files || site.updated || '') : String(Math.random());
       if (quiet && sig === ctx.sig && page !== 'rift') return;          // nothing new since the last look (the Rift page is live from the forge)
@@ -4474,18 +4729,19 @@
       return Promise.resolve(fn(ctx)).then(function (nodes) {
         var y = window.scrollY;
         var wrap = el('div', { class: 'eldr-wrap' });
-        var nb = ctx.opts.noNav ? null : navBar(ctx, page);
-        if (nb) wrap.appendChild(nb);
         nodes.forEach(function (n) { if (n) wrap.appendChild(n); });
-        var pg = (ctx.guide || {})[gkey('page:' + page)], hd = wrap.querySelector('header.eldr-head');
+        var pg = (ctx.guide || {})[gkey('page:' + (fn === character && !FW.on ? 'character' : page))], hd = wrap.querySelector('header.eldr-head');   // 1.46.0: My character has its own words
         if (pg && hd) {
           var old = hd.querySelector('.eldr-intro'); if (old) old.remove();
           var intro = el('div', { class: 'eldr-intro' }, guideNodes(pg));
           var count = hd.querySelector('.st-count'); if (count) hd.insertBefore(intro, count); else hd.appendChild(intro);
         }
+        var sh = ctx.opts.noNav ? null : shell(ctx, page, wrap);   // 1.44.0: the index on the left (it replaces the row of links)
         root.innerHTML = '';
-        root.appendChild(wrap);
+        root.appendChild(sh || wrap);
+        tentacles(root);
         if (quiet) window.scrollTo(0, y);
+        else if (location.hash && sh) { var tgt = document.getElementById(location.hash.slice(1)); if (tgt) setTimeout(function () { tgt.scrollIntoView(); }, 60); }
       });
     }).catch(function (e) {
       if (window.console) console.warn('[eldritzh] ' + page + ':', e);
@@ -4493,6 +4749,20 @@
     });
   }
 
+  // 1.50.0 (20 Dec, step 7 of the page review): Dave's tentacles (his own art, img/tentacle-*.webp) rise from below the
+  // window behind the pages: large, faint, green and gold, fading out before the middle of the screen. A sticky layer at
+  // the foot of the Ledger, so they sit on the window's bottom edge while you read and stop at the end of the Ledger
+  // (never over the shop's own footer). data-eldr-tentacles="0" on the div turns them off. They never move.
+  function tentacles(root) {
+    if (root.getAttribute('data-eldr-tentacles') === '0' || root.getAttribute('data-eldr-fw') === '1') return;
+    var layer = el('div', { class: 'eldr-tent', 'aria-hidden': 'true' }, [el('i', { class: 't1' }), el('i', { class: 't2' }), el('i', { class: 't3' })]);
+    ['left', 'tall', 'right'].forEach(function (n, i) {
+      var u = 'url("' + BASE + 'img/tentacle-' + n + '.webp")';
+      layer.children[i].style.setProperty('--tent', u);
+    });
+    root.classList.add('eldr-has-tent');
+    root.appendChild(layer);
+  }
   function mount(root) {
     if (root.__eldrMounted) return;
     root.__eldrMounted = true;
