@@ -4,7 +4,7 @@
 
 ## Patch 0.89: A Map of the Ledger
 
-*21 December 2026.* The Ledger's pages are easier to find your way around: one index of the whole site on the left of every page.
+*21 December 2026.* The Ledger's pages are easier to find your way around: one index of the whole site on the left of every page, and a tidier menu at the top of the shop.
 
 ### Finding your way
 - **The index:** every Ledger page has the same small index on its left, in six groups: Start here, You, Play, Community, The stream and Work with me.
@@ -12,6 +12,8 @@
 - **Find:** the box at the top of the index finds a page or a part of the page, or looks a viewer up by name.
 - **On phones:** one bar at the top opens the index as a drawer, instead of the screen full of buttons.
 - **About the Ledger** (what the site keeps, and how to be left off it) is now linked at the foot of every page.
+- **The shop's menu:** *Work with me* (violet) opens About, Voice Acting, Partners, Charity and the media kit. *The Ledger*'s dropdown opens My character, The Delve, Night Fishing and Commands.
+- **Links:** one page with every place to find us: Twitch, YouTube, TikTok, X, Discord, membership, merch, Ko-fi and the referral links. It replaces Links and Referrals.
 
 ### The pages
 - **The Ledger's front page** is now the place to start: what this all is, find yourself by name, what's on now and next, and how to start, then every page by group.
@@ -19,7 +21,7 @@
 - **One page per game:** the Delve guide and the Black Pyramid are now The Delve; Night Fishing and the Angler's Guide are one page; the Pact Wheel and Circles are Pacts and Circles. Old links open the right part.
 - **The Congregation** now holds the Wall of the Fallen too: the boards, the cults and who fell, in one place. The Onyx Fair shows in the index while it runs.
 - **Commands:** each part of the Commands page links the page that explains it, and the index lists every part.
-- **The look:** tentacles now rise faintly from the bottom of the window behind every Ledger page.
+- **The look:** tentacles now rise faintly from the bottom of the window behind every page of the site, the shop included. Membership shines gold in the menu.
 
 ## Patch 0.88: Every Gate Open
 

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:39:29Z",
+  "updated": "2026-12-20T17:17:24Z",
   "partners": [
     {
       "id": "goodfuncorp",
@@ -101,7 +101,98 @@
       "circles": []
     }
   ],
-  "causes": [],
+  "causes": [
+    {
+      "id": "eds-uk-awareness",
+      "name": "EDS UK",
+      "link": "https://www.ehlers-danlos.org/",
+      "logo": "",
+      "raised": "€0",
+      "raisedMinor": 0,
+      "currency": "EUR",
+      "goal": "",
+      "donors": 0,
+      "donations": 0,
+      "matched": "",
+      "first": "",
+      "last": "",
+      "raisedText": "£176.69",
+      "note": "EDS Awareness Month",
+      "fundraiser": "https://tiltify.com/@eldritzh/eds-awareness-month"
+    },
+    {
+      "id": "eds-uk-zebra",
+      "name": "EDS UK",
+      "link": "https://www.ehlers-danlos.org/",
+      "logo": "",
+      "raised": "€0",
+      "raisedMinor": 0,
+      "currency": "EUR",
+      "goal": "",
+      "donors": 0,
+      "donations": 0,
+      "matched": "",
+      "first": "",
+      "last": "",
+      "raisedText": "£351",
+      "note": "Zebra Masters",
+      "fundraiser": "https://www.justgiving.com/fundraising/eldritch"
+    },
+    {
+      "id": "reproductive-rights-fund",
+      "name": "Reproductive Rights Fund",
+      "link": "",
+      "logo": "",
+      "raised": "€0",
+      "raisedMinor": 0,
+      "currency": "EUR",
+      "goal": "",
+      "donors": 0,
+      "donations": 0,
+      "matched": "",
+      "first": "",
+      "last": "",
+      "raisedText": "US$180",
+      "note": "With SoftGiving",
+      "fundraiser": "https://events.softgiving.com/donate/EldritzhForReproductiveRightsFund"
+    },
+    {
+      "id": "save-the-children-bloodhunt",
+      "name": "Save the Children",
+      "link": "https://www.savethechildren.org/",
+      "logo": "",
+      "raised": "€0",
+      "raisedMinor": 0,
+      "currency": "EUR",
+      "goal": "",
+      "donors": 0,
+      "donations": 0,
+      "matched": "",
+      "first": "",
+      "last": "",
+      "raisedText": "US$220.69",
+      "note": "Bloodhunt x Save the Children",
+      "fundraiser": "https://tiltify.com/@eldritzh/bloodhunt-x-save-the-children"
+    },
+    {
+      "id": "shine-foundation",
+      "name": "Shine Foundation",
+      "link": "",
+      "logo": "",
+      "raised": "€0",
+      "raisedMinor": 0,
+      "currency": "EUR",
+      "goal": "",
+      "donors": 0,
+      "donations": 0,
+      "matched": "",
+      "first": "",
+      "last": "",
+      "raisedText": "CA$160.00",
+      "note": "Streams of Dreams",
+      "fundraiser": "https://tiltify.com/@eldritzh/eldritzh-for-shine"
+    }
+  ],
   "past": [
     {
       "id": "ashen-swarm",
@@ -150,6 +241,76 @@
       "last": "2026-11-30",
       "link": "https://store.steampowered.com/app/3629430/DREADMOOR/",
       "logo": "logos/dreadmoor-bc702a5d.png"
+    },
+    {
+      "id": "crytek",
+      "name": "Crytek",
+      "label": "Partner",
+      "type": "partner",
+      "rank": 0,
+      "first": "",
+      "last": "",
+      "link": "https://www.crytek.com/",
+      "logo": "",
+      "note": "Hunt: Showdown"
+    },
+    {
+      "id": "fatshark",
+      "name": "Fatshark",
+      "label": "Partner",
+      "type": "partner",
+      "rank": 0,
+      "first": "",
+      "last": "",
+      "link": "https://www.fatshark.se/",
+      "logo": "",
+      "note": "Warhammer 40,000: Darktide"
+    },
+    {
+      "id": "nordvpn",
+      "name": "NordVPN",
+      "label": "Partner",
+      "type": "partner",
+      "rank": 0,
+      "first": "",
+      "last": "",
+      "link": "https://nordvpn.com/",
+      "logo": ""
+    },
+    {
+      "id": "nzxt",
+      "name": "NZXT",
+      "label": "Partner",
+      "type": "partner",
+      "rank": 0,
+      "first": "",
+      "last": "",
+      "link": "https://nzxt.com/",
+      "logo": ""
+    },
+    {
+      "id": "sharkmob",
+      "name": "SharkMob",
+      "label": "Partner",
+      "type": "partner",
+      "rank": 0,
+      "first": "",
+      "last": "",
+      "link": "https://www.sharkmob.com/",
+      "logo": "",
+      "note": "Bloodhunt"
+    },
+    {
+      "id": "stunlock-studios",
+      "name": "Stunlock Studios",
+      "label": "Partner",
+      "type": "partner",
+      "rank": 0,
+      "first": "",
+      "last": "",
+      "link": "https://www.stunlock.com/",
+      "logo": "",
+      "note": "V Rising"
     }
   ]
 }
