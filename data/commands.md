@@ -37,7 +37,7 @@
 | `!codex` | Your achievements |
 | `!forget` | Take yourself off every public page on eldritzh.com: the Codex, the leaderboards and your own look-up entry. Nothing changes in the game, and `!forget undo` brings you back (`!codex hide` / `!codex show` do the same) |
 | `!title` | Show or pick a title you've earned (`!title <name>`, `!title off`). Slaying a nemesis adds its *Slayer of …* title here too |
-| `!link` | Link your Twitch and YouTube accounts into one ledger. `!unlink` splits them again. Your Madness, Pacts and relics gather on one main account when you link and after each stream; `!link main` makes the account you type it on the main one, `!link status` shows which it is |
+| `!link` | Link your Twitch and YouTube accounts into one ledger. `!unlink` splits them again. Your Madness, Pacts and relics gather on one main account when you link and after each stream; `!link main` makes the account you type it on the main one, `!link status` shows which it is **Gates:** every platform you link, and Discord (`/forge link` there), opens a gate. Two and three gates (Twitch, YouTube, Discord) each pay a one-off gift (Madness, Pacts, a Rift Shard), and every stream your first message brings 50 Madness per gate past the first. |
 | `!forge <code>` | Link your Discord account (get the code with `/forge link` in Discord) |
 
 Your first message each stream signs the ledger automatically. You get a check-in reward, a chance at an **omen** (a boon or a curse), and milestone rewards at check-in #10, #25, #50, #100 and #200.

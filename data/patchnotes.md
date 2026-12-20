@@ -2,6 +2,46 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.89: A Map of the Ledger
+
+*21 December 2026.* The Ledger's pages are easier to find your way around: one index of the whole site on the left of every page.
+
+### Finding your way
+- **The index:** every Ledger page has the same small index on its left, in six groups: Start here, You, Play, Community, The stream and Work with me.
+- **On this page:** the page you're on opens to its own parts in the index, and the part you're reading is marked as you scroll.
+- **Find:** the box at the top of the index finds a page or a part of the page, or looks a viewer up by name.
+- **On phones:** one bar at the top opens the index as a drawer, instead of the screen full of buttons.
+- **About the Ledger** (what the site keeps, and how to be left off it) is now linked at the foot of every page.
+
+### The pages
+- **The Ledger's front page** is now the place to start: what this all is, find yourself by name, what's on now and next, and how to start, then every page by group.
+- **My character:** The Investigator, the Codex and the Order are now one page with tabs, beside your shards and your Delve (for members). The old links open the right tab.
+- **One page per game:** the Delve guide and the Black Pyramid are now The Delve; Night Fishing and the Angler's Guide are one page; the Pact Wheel and Circles are Pacts and Circles. Old links open the right part.
+- **The Congregation** now holds the Wall of the Fallen too: the boards, the cults and who fell, in one place. The Onyx Fair shows in the index while it runs.
+- **Commands:** each part of the Commands page links the page that explains it, and the index lists every part.
+- **The look:** tentacles now rise faintly from the bottom of the window behind every Ledger page.
+
+## Patch 0.88: Every Gate Open
+
+*20 December 2026.* Linking your accounts now pays: Twitch, YouTube and Discord each open a gate.
+
+### The Union
+- **Gates:** your Twitch, YouTube and Discord accounts each count as a gate once linked with `!link` (Discord: `/forge link` there).
+- **Two gates** (Two Faces): 1,500 Madness and a Pact (was 150 Madness).
+- **Three gates** (The Union Ascendant): 4,000 Madness, two Pacts and a Rift Shard (was 750 Madness).
+- **Every stream**, your first message brings 50 Madness for each gate past the first (was nothing).
+- Already linked? The rest of your gifts arrive with your first message of the next stream.
+
+**Developers' notes:** linking keeps your Madness, Pacts and progress together, so we want it worth doing, without making a second account feel like a chore. Discord now counts as a gate, so everyone can reach all three.
+
+## Patch 0.87: Old Friends
+
+*20 December 2026.* The partners and causes from before the Ledger existed join the lists of everyone who has stood with the stream.
+
+### The site
+- **Past patrons** on the Partners page now include the studios and brands from before: Crytek, SharkMob, Fatshark, Stunlock Studios, NordVPN and NZXT, with the game we worked on together.
+- **Past causes** on the Charity page now include every fundraiser from before: Shine Foundation, EDS UK (twice), Save the Children with Bloodhunt and the Reproductive Rights Fund, with what we raised and a link to each fundraiser.
+
 ## Patch 0.86: Every Minute Counts
 
 *19 December 2026.* Your watch time now lives with the rest of your character, and watching quietly counts for more.
@@ -9,6 +49,9 @@
 ### Watch time
 - **`!watchtime` and `!wt` work as before**, and so does the leaderboard (`!wtleaderboard`). The time you watched before today is brought over.
 - **Lurking counts:** being here while the stream is live now earns a little Investigator XP and helps you dream, not only chatting.
+
+### Hotfixes
+- *19 December:* Fixed an issue where a riddle whose question named its own answer could be won by the stream's own announcement, before anyone had replied.
 
 ## Patch 0.85: The Congregation's Stall
 
