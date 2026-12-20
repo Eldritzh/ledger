@@ -54,6 +54,12 @@
    remembered on this browser). data-eldr-live-chat="0" drops it, "click" starts it hidden. And Twitch links get the
    LIVE tag too (the shop's own badge only sits in its header, so the button row and footer stayed plain); links inside
    the shop's header are left to its badge. data-eldr-live-twitch="0" turns the Twitch tags off again.
+   1.14.0 (20 Dec): Dave's tentacles behind every page of the shop (a layer fixed to the bottom of the window, under
+   everything the shop draws; data-eldr-tentacles="0" turns them off and the Ledger draws its own again). A violet
+   dropdown on "Work with me" in the shop's menu (found by its words, any address): nav.txt's Work with me pages with an
+   address and its "Links: Work with me" lines, then Every link (the Links page); data-eldr-work-menu="0" off, or a list
+   of page ids. With Work with me in the menu, the Ledger's dropdown holds My character, The Delve, Night Fishing and
+   Commands. Membership (/supporters/pricing) in a steady gold; data-eldr-member-glow="0" off.
    ===================================================================================== */
 (function () {
   'use strict';
@@ -62,7 +68,7 @@
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
   var T0 = Date.now();
-  var VERSION = '1.13.0';   // 1.13.0 (20 Dec): no shine on links inside the Ledger's own pages (its new index); 1.12.0 (20 Dec): the voice acting page's menu entry shines violet like the Ledger's green (data-eldr-voice-glow); 1.11.0 (16 Dec): a banner uses the partner's bannerLink (its counted /go link) when partners.json has one; 1.10.0 (16 Dec): a deal's "ends in" counts down (minutes in the last hour) and its banner goes the moment it's over; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
+  var VERSION = '1.14.0';   // 1.14.0 (20 Dec): Dave's tentacles behind every page of the shop (data-eldr-tentacles="0" off); a violet dropdown on "Work with me" in the shop's menu (About, Voice, Partners, Charity, the media kit, Every link; data-eldr-work-menu); the Ledger's dropdown then holds its games; Membership in a steady gold (data-eldr-member-glow="0" off); 1.13.0 (20 Dec): 1.13.0 (20 Dec): no shine on links inside the Ledger's own pages (its new index); 1.12.0 (20 Dec): the voice acting page's menu entry shines violet like the Ledger's green (data-eldr-voice-glow); 1.11.0 (16 Dec): a banner uses the partner's bannerLink (its counted /go link) when partners.json has one; 1.10.0 (16 Dec): a deal's "ends in" counts down (minutes in the last hour) and its banner goes the moment it's over; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788', VIOLET = '#A78BFA';   // 1.12.0: violet for the voice page's menu entry
@@ -531,7 +537,7 @@
   function markGlow() {
     var opt = OPT('glow', '1');
     var links = document.querySelectorAll('header a[href], nav a[href], [class*="header"] a[href], [class*="menu"] a[href], [class*="drawer"] a[href], [class*="nav"] a[href]');
-    if (opt === '0') { markVoiceGlow(links); return; }
+    if (opt === '0') { markVoiceGlow(links); markMemberGlow(links); return; }
     var part = (opt === '1' ? 'ledger' : opt).toLowerCase();
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
@@ -539,7 +545,9 @@
       var href = (a.getAttribute('href') || '').toLowerCase(), txt = (a.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase();
       var hit = (href.indexOf('/pages/') >= 0 && href.indexOf(part) >= 0) || txt === 'the ledger' || txt === 'the eldritch ledger';
       if (hit && txt.length < 40) { glowStyles(); a.classList.add('eldr-glow'); }
-    }    markVoiceGlow(links);
+    }
+    markVoiceGlow(links);
+    markMemberGlow(links);
   }
   // 1.12.0 (20 Dec): the same shine in violet on the voice acting page's menu entry (/pages/voice…, or "Voice"/"Voice acting");
   // data-eldr-voice-glow="0" turns it off, or names another part of the address
@@ -560,134 +568,171 @@
     var part = (opt === '1' ? '/pages/voice' : opt).toLowerCase();
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
-      if (a.classList.contains('eldr-vglow') || a.classList.contains('eldr-glow') || (root && root.contains(a)) || (a.closest && a.closest('.eldr-site'))) continue;
+      if (a.classList.contains('eldr-vglow') || a.classList.contains('eldr-glow') || (root && root.contains(a)) || (a.closest && a.closest('.eldr-site, .eldr-lm, .eldr-lm-sub'))) continue;
       var href = (a.getAttribute('href') || '').toLowerCase(), txt = (a.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase();
-      if ((href.indexOf(part) >= 0 || txt === 'voice' || txt === 'voice acting' || txt === 'voiceover') && txt.length < 40) { voiceGlowStyles(); a.classList.add('eldr-vglow'); }
+      if ((href.indexOf(part) >= 0 || txt === 'voice' || txt === 'voice acting' || txt === 'voiceover' || txt === 'work with me' || txt === 'work with eldritzh') && txt.length < 40) { voiceGlowStyles(); a.classList.add('eldr-vglow'); }
     }
   }
 
-  // 1.5.0: a small dropdown on "The Ledger" in the shop's menu with the pages people look for most
+  // 1.5.0: a small dropdown on "The Ledger" in the shop's menu with the pages people look for most.
+  // 1.14.0 (20 Dec): the same dropdown in violet on "Work with me" (Dave: "especially the work with me in purple"):
+  // nav.txt's Work with me pages that have an address and its "Links: Work with me" lines (the media kit), then
+  // "Every link" (the Links page). While the shop's menu has a Work with me entry, the Ledger's own dropdown holds its
+  // games (My character, The Delve, Night Fishing, Commands) and Partners and Charity live under Work with me.
   var LM_DEFAULT = {
     partners: { label: 'Partners', url: '/pages/partners', text: "The stream's partners, their links and codes" },
     charity: { label: 'Charity', url: '/pages/charity', text: "The cause we're raising for now" },
-    investigator: { label: 'The Investigator', url: '/pages/investigator', text: 'Look yourself up: levels, titles, talents' },
-    hub: { label: 'The Ledger', url: '/pages/ledger', text: '' }
+    investigator: { label: 'My character', url: '/pages/investigator', text: 'Look yourself up: levels, titles, talents' },
+    deep: { label: 'The Delve', url: '/pages/the-deep', text: 'Descend, raid and gear up' },
+    fishing: { label: 'Night Fishing', url: '/pages/night-fishing', text: 'The waters and the big catches' },
+    commands: { label: 'Commands', url: '/pages/commands', text: 'Everything you can type in chat' },
+    aboutme: { label: 'About Eldritzh', url: '', text: 'Who Dave is and what he does' },
+    voice: { label: 'Voice Acting', url: '', text: 'Characters, creatures and narration' },
+    mediakit: { label: 'Media kit', url: '', text: 'Audience, rates and past work' },
+    hub: { label: 'The Ledger', url: '/pages/ledger', text: '' },
+    links: { label: 'Links', url: '/pages/links', text: '' }
   };
-  var LM_MARK = { partners: '✦', charity: '♥', investigator: '⚲' };
-  var lmNav = null, lmPop = null, lmFor = null, lmCloseT = null, lmLoading = false, lmAt = 0;
-  function lmPages() {
-    var opt = String(OPT('ledger-menu', '1'));
-    var want = (opt === '1' ? 'partners,charity,investigator' : opt).toLowerCase().split(',')
-      .map(function (s) { return s.trim(); }).filter(Boolean);
+  var LM_MARK = { partners: '✦', charity: '♥', investigator: '⚲', deep: '⛧', fishing: '≈', commands: '›', aboutme: '❖', voice: '♪', mediakit: '◆' };
+  var lmNav = null, lmFor = null, lmCloseT = null, lmLoading = false, lmAt = 0, lmWork = false;
+  function lmById() {
     var byId = {};
     if (lmNav && Array.isArray(lmNav.pages)) lmNav.pages.forEach(function (p) { if (p && p.page) byId[String(p.page).toLowerCase()] = p; });
-    var pick = function (id) {
-      var n = byId[id] || {}, d = LM_DEFAULT[id] || {};
-      var url = String(n.url || d.url || '');
-      if (!/^(\/[^\/]|https?:\/\/)/i.test(url)) return null;   // own pages or full addresses only
-      return { id: id, label: n.label || d.label || id, url: url, text: d.text || n.text || '' };
-    };
-    return { items: want.map(pick).filter(Boolean), hub: pick('hub') };
+    return byId;
+  }
+  function lmPick(byId, id, ownText) {
+    var n = byId[id] || {}, d = LM_DEFAULT[id] || {};
+    var url = String(n.url || d.url || '');
+    if (!/^(\/[^\/]|https:\/\/)/i.test(url)) return null;   // own pages or full addresses only (a page without an address stays out)
+    return { id: id, label: n.label || d.label || id, url: url, text: d.text || (ownText ? String(n.text || '').split(/[.;]/)[0] : n.text) || '' };
+  }
+  var MENUS = {
+    ledger: { id: 'ledger', c: GREEN, rgb: '82,183,136', name: 'The Ledger', more: 'More Ledger pages', all: 'Every page', allId: 'hub',
+      want: function () {
+        var opt = String(OPT('ledger-menu', '1'));
+        return (opt === '1' ? (lmWork ? 'investigator,deep,fishing,commands' : 'partners,charity,investigator') : opt).toLowerCase().split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+      },
+      match: function (href, txt) { return href.indexOf('/pages/ledger') >= 0 || txt === 'the ledger' || txt === 'the eldritch ledger'; } },
+    work: { id: 'work', c: VIOLET, rgb: '167,139,250', name: 'Work with me', more: 'More ways to work with Dave', all: 'Every link', allId: 'links',
+      want: function () {
+        var opt = String(OPT('work-menu', '1'));
+        if (opt !== '1') return opt.toLowerCase().split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+        var ids = [];
+        ((lmNav && lmNav.pages) || []).forEach(function (p) { if (p && p.page && /^(work with me|links\s*:\s*work with me)$/i.test(p.group || '') && ids.indexOf(p.page) < 0) ids.push(String(p.page).toLowerCase()); });
+        return ids.length ? ids : ['partners', 'charity'];
+      },
+      match: function (href, txt) { return txt === 'work with me' || txt === 'work with eldritzh' || href.indexOf('/pages/work-with-me') >= 0; } }
+  };
+  function lmPages(M) {
+    var byId = lmById();
+    return { items: M.want().map(function (id) { return lmPick(byId, id, M.id === 'work'); }).filter(Boolean), hub: lmPick(byId, M.allId) };
   }
   function lmStyles() {
     if (document.getElementById('eldr-lm-style')) return;
     var st = document.createElement('style'); st.id = 'eldr-lm-style';
     st.textContent = [
       'a.eldr-lm-host{white-space:nowrap !important;display:inline-flex !important;align-items:center !important;flex-direction:row !important}',
-      '.eldr-lm-caret{all:initial;display:inline-flex;align-items:center;justify-content:center;flex:none;width:16px;height:16px;margin-left:6px;vertical-align:middle;cursor:pointer;border-radius:4px;color:' + GREEN + ';transition:transform .2s ease,background .2s ease}',
-      '.eldr-lm-caret:hover,.eldr-lm-caret:focus-visible{background:rgba(82,183,136,.12);outline:none}',
-      '.eldr-lm-caret svg{width:10px;height:10px;display:block;filter:drop-shadow(0 0 4px rgba(82,183,136,.6))}',
+      '.eldr-lm-caret{all:initial;display:inline-flex;align-items:center;justify-content:center;flex:none;width:16px;height:16px;margin-left:6px;vertical-align:middle;cursor:pointer;border-radius:4px;color:var(--lm-c);transition:transform .2s ease,background .2s ease}',
+      '.eldr-lm-caret:hover,.eldr-lm-caret:focus-visible{background:rgba(var(--lm-rgb),.12);outline:none}',
+      '.eldr-lm-caret svg{width:10px;height:10px;display:block;filter:drop-shadow(0 0 4px rgba(var(--lm-rgb),.6))}',
       '.eldr-lm-caret[aria-expanded="true"]{transform:rotate(180deg)}',
       '.eldr-lm{all:initial;position:fixed;z-index:2147483000;min-width:240px;max-width:300px;box-sizing:border-box;padding:6px;border-radius:10px;',
-      '  background:linear-gradient(180deg,#0d1210,#07080a);border:1px solid rgba(82,183,136,.35);',
-      '  box-shadow:0 14px 34px rgba(0,0,0,.65),0 0 18px rgba(82,183,136,.12);font:400 13px/1.35 Montserrat,system-ui,sans-serif;color:#d9d6cc;',
+      '  background:linear-gradient(180deg,#0e0d12,#07080a);border:1px solid rgba(var(--lm-rgb),.35);',
+      '  box-shadow:0 14px 34px rgba(0,0,0,.65),0 0 18px rgba(var(--lm-rgb),.12);font:400 13px/1.35 Montserrat,system-ui,sans-serif;color:#d9d6cc;',
       '  opacity:0;transform:translateY(-4px);pointer-events:none;transition:opacity .15s ease,transform .15s ease}',
       '.eldr-lm.eldr-lm-open{opacity:1;transform:none;pointer-events:auto}',
-      '.eldr-lm::before{content:"";position:absolute;top:-6px;left:var(--eldr-lm-x,24px);width:10px;height:10px;transform:rotate(45deg);background:#0d1210;border-left:1px solid rgba(82,183,136,.35);border-top:1px solid rgba(82,183,136,.35)}',
+      '.eldr-lm::before{content:"";position:absolute;top:-6px;left:var(--eldr-lm-x,24px);width:10px;height:10px;transform:rotate(45deg);background:#0e0d12;border-left:1px solid rgba(var(--lm-rgb),.35);border-top:1px solid rgba(var(--lm-rgb),.35)}',
       '.eldr-lm a,.eldr-lm-sub a{all:unset;box-sizing:border-box;display:flex;gap:10px;align-items:flex-start;cursor:pointer;text-decoration:none}',
       '.eldr-lm a{padding:8px 10px;border-radius:7px;color:#d9d6cc}',
-      '.eldr-lm a:hover,.eldr-lm a:focus-visible{background:rgba(82,183,136,.1);outline:none}',
-      '.eldr-lm a:hover b,.eldr-lm a:focus-visible b{color:' + GREEN + '}',
+      '.eldr-lm a:hover,.eldr-lm a:focus-visible{background:rgba(var(--lm-rgb),.1);outline:none}',
+      '.eldr-lm a:hover b,.eldr-lm a:focus-visible b{color:var(--lm-c)}',
       '.eldr-lm i{font-style:normal;width:16px;flex:none;text-align:center;color:' + GOLD + ';font-size:13px;line-height:18px}',
       '.eldr-lm b{display:block;font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#ece8dc;transition:color .15s ease}',
       '.eldr-lm small{display:block;margin-top:2px;font-size:11.5px;color:#9a968b;letter-spacing:0;text-transform:none}',
       '.eldr-lm hr{all:initial;display:block;height:1px;margin:4px 8px;background:#1f2328}',
       '.eldr-lm a.eldr-lm-all{padding:7px 10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9a968b;justify-content:space-between}',
-      '.eldr-lm a.eldr-lm-all:hover,.eldr-lm a.eldr-lm-all:focus-visible{color:' + GREEN + '}',
-      // the phone drawer: the same pages as a short indented list under "The Ledger"
-      '.eldr-lm-sub{display:flex;flex-direction:column;gap:2px;margin:2px 0 8px 14px;padding-left:10px;border-left:1px solid rgba(82,183,136,.35)}',
+      '.eldr-lm a.eldr-lm-all:hover,.eldr-lm a.eldr-lm-all:focus-visible{color:var(--lm-c)}',
+      // the phone drawer: the same pages as a short indented list under the entry
+      '.eldr-lm-sub{display:flex;flex-direction:column;gap:2px;margin:2px 0 8px 14px;padding-left:10px;border-left:1px solid rgba(var(--lm-rgb),.35)}',
       '.eldr-lm-sub a{display:flex !important;align-items:center !important;gap:8px !important;padding:6px 4px !important;font:600 12px/1.3 Montserrat,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:inherit;opacity:.85}',
-      '.eldr-lm-sub a:hover,.eldr-lm-sub a:focus-visible{opacity:1;color:' + GREEN + '}',
+      '.eldr-lm-sub a:hover,.eldr-lm-sub a:focus-visible{opacity:1;color:var(--lm-c)}',
       '.eldr-lm-sub i{font-style:normal;color:' + GOLD + ';width:14px;text-align:center}',
       '@media (prefers-reduced-motion:reduce){.eldr-lm,.eldr-lm-caret{transition:none}}'
     ].join('\n');
     document.head.appendChild(st);
   }
+  function lmVars(M) { return { '--lm-c': M.c, '--lm-rgb': M.rgb }; }
   function lmInDrawer(a) {
     if (!a.closest) return false;
     return !!a.closest('[class*="drawer"],[class*="Drawer"],[class*="mobile-menu"],[class*="MobileMenu"],[role="dialog"],aside');
   }
-  function lmBuildPop() {
-    var pg = lmPages();
-    var box = el('div', { class: 'eldr-lm', id: 'eldr-lm', role: 'menu', 'aria-label': 'The Ledger',
+  function lmExt(u) { return /^https:\/\//i.test(u) && !/^https:\/\/([^\/]+\.)?eldritzh\.com(\/|$)/i.test(u); }
+  function lmLink(p, kids, attrs) {
+    var a = el('a', attrs || {}, kids); a.href = p.url;
+    if (lmExt(p.url)) { a.target = '_blank'; a.rel = 'noopener'; }
+    return a;
+  }
+  function lmBuildPop(M) {
+    var pg = lmPages(M);
+    var box = el('div', { class: 'eldr-lm', id: 'eldr-lm-' + M.id, role: 'menu', 'aria-label': M.name, style: lmVars(M),
       onmouseenter: function () { clearTimeout(lmCloseT); }, onmouseleave: lmLater,
       onkeydown: function (e) { if (e.key === 'Escape') { var f = lmFor; lmClose(); if (f) f.caret.focus(); } },
       onfocusout: function (e) { if (!box.contains(e.relatedTarget) && (!lmFor || e.relatedTarget !== lmFor.caret)) lmLater(); } },
       pg.items.map(function (p) {
-        return el('a', { href: p.url, role: 'menuitem' }, [el('i', { 'aria-hidden': 'true', text: LM_MARK[p.id] || '•' }),
-          el('span', null, [el('b', { text: p.label }), p.text ? el('small', { text: p.text }) : null])]);
+        return lmLink(p, [el('i', { 'aria-hidden': 'true', text: LM_MARK[p.id] || '•' }),
+          el('span', null, [el('b', { text: p.label + (lmExt(p.url) ? ' ↗' : '') }), p.text ? el('small', { text: p.text }) : null])], { role: 'menuitem' });
       }));
-    if (pg.hub) { box.appendChild(el('hr')); box.appendChild(el('a', { class: 'eldr-lm-all', href: pg.hub.url, role: 'menuitem' }, ['Every page', el('span', { 'aria-hidden': 'true', text: '→' })])); }
+    if (pg.hub) { box.appendChild(el('hr')); box.appendChild(el('a', { class: 'eldr-lm-all', href: pg.hub.url, role: 'menuitem' }, [M.all, el('span', { 'aria-hidden': 'true', text: '→' })])); }
     return box;
   }
   function lmPlace() {
-    if (!lmPop || !lmFor) return;
-    var r = lmFor.link.getBoundingClientRect(), w = lmPop.offsetWidth || 260, vw = document.documentElement.clientWidth;
+    if (!lmFor || !lmFor.M.pop) return;
+    var pop = lmFor.M.pop;
+    var r = lmFor.link.getBoundingClientRect(), w = pop.offsetWidth || 260, vw = document.documentElement.clientWidth;
     var left = Math.max(8, Math.min(r.left - 8, vw - w - 8));
-    lmPop.style.top = Math.round(r.bottom + 10) + 'px';
-    lmPop.style.left = Math.round(left) + 'px';
-    lmPop.style.setProperty('--eldr-lm-x', Math.round(Math.max(12, Math.min(w - 22, r.left + Math.min(r.width, 60) / 2 - left))) + 'px');
+    pop.style.top = Math.round(r.bottom + 10) + 'px';
+    pop.style.left = Math.round(left) + 'px';
+    pop.style.setProperty('--eldr-lm-x', Math.round(Math.max(12, Math.min(w - 22, r.left + Math.min(r.width, 60) / 2 - left))) + 'px');
   }
   function lmOpen(entry) {
     clearTimeout(lmCloseT);
-    if (!lmPop || !lmPop.isConnected) { lmPop = lmBuildPop(); document.body.appendChild(lmPop); }
-    if (!lmPop.classList.contains('eldr-lm-open') || lmFor !== entry) lmAt = Date.now();
-    if (lmFor && lmFor !== entry) lmFor.caret.setAttribute('aria-expanded', 'false');
+    var M = entry.M;
+    if (!M.pop || !M.pop.isConnected) { M.pop = lmBuildPop(M); document.body.appendChild(M.pop); }
+    if (!M.pop.classList.contains('eldr-lm-open') || lmFor !== entry) lmAt = Date.now();
+    if (lmFor && lmFor !== entry) { lmFor.caret.setAttribute('aria-expanded', 'false'); if (lmFor.M.pop) lmFor.M.pop.classList.remove('eldr-lm-open'); }
     lmFor = entry;
     entry.caret.setAttribute('aria-expanded', 'true');
     lmPlace();
-    lmPop.classList.add('eldr-lm-open');
+    M.pop.classList.add('eldr-lm-open');
   }
   function lmClose() {
     clearTimeout(lmCloseT);
-    if (lmPop) lmPop.classList.remove('eldr-lm-open');
-    if (lmFor) lmFor.caret.setAttribute('aria-expanded', 'false');
+    if (lmFor) { lmFor.caret.setAttribute('aria-expanded', 'false'); if (lmFor.M.pop) lmFor.M.pop.classList.remove('eldr-lm-open'); }
     lmFor = null;
   }
   function lmLater() { clearTimeout(lmCloseT); lmCloseT = setTimeout(lmClose, 220); }
-  function lmAttach(a) {
+  function lmAttach(a, M) {
     if (a.getAttribute('data-eldr-lm')) return;
-    a.setAttribute('data-eldr-lm', '1');
+    a.setAttribute('data-eldr-lm', M.id);
     lmStyles();
-    var pg = lmPages();
+    var pg = lmPages(M);
     if (!pg.items.length) return;
     if (lmInDrawer(a)) {
       // phone drawer: always open, right under the link (after its list item when there is one)
-      var sub = el('div', { class: 'eldr-lm-sub', 'data-eldr-lm-sub': '1' }, pg.items.map(function (p) {
-        return el('a', { href: p.url }, [el('i', { 'aria-hidden': 'true', text: LM_MARK[p.id] || '•' }), p.label]);
+      var sub = el('div', { class: 'eldr-lm-sub', 'data-eldr-lm-sub': M.id, style: lmVars(M) }, pg.items.map(function (p) {
+        return lmLink(p, [el('i', { 'aria-hidden': 'true', text: LM_MARK[p.id] || '•' }), p.label]);
       }));
       var after = (a.parentNode && a.parentNode.tagName === 'LI') ? a.parentNode : a;
       if (after.tagName === 'LI') { var li = el('li', { class: 'eldr-lm-subli', style: { 'list-style': 'none' } }, sub); after.parentNode.insertBefore(li, after.nextSibling); }
       else after.parentNode.insertBefore(sub, after.nextSibling);
       return;
     }
-    var caret = el('span', { class: 'eldr-lm-caret', role: 'button', tabindex: '0', 'aria-haspopup': 'true', 'aria-expanded': 'false', 'aria-controls': 'eldr-lm',
-      'aria-label': 'More Ledger pages', title: 'More Ledger pages' });
+    var caret = el('span', { class: 'eldr-lm-caret', role: 'button', tabindex: '0', 'aria-haspopup': 'true', 'aria-expanded': 'false', 'aria-controls': 'eldr-lm-' + M.id,
+      'aria-label': M.more, title: M.more, style: lmVars(M) });
     caret.innerHTML = '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.2 5 6.8 8.5 3.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-    var entry = { link: a, caret: caret };
-    caret.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); if (lmFor === entry && lmPop && lmPop.classList.contains('eldr-lm-open')) { if (Date.now() - lmAt > 600) lmClose(); } else { lmOpen(entry); var f = lmPop.querySelector('a'); if (f && e.detail === 0) f.focus(); } });
-    caret.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowDown') { e.stopPropagation(); e.preventDefault(); lmOpen(entry); var f = lmPop.querySelector('a'); if (f) f.focus(); } else if (e.key === 'Escape') lmClose(); });
-    // hover opens it on a mouse, not on touch (a tap on the link should just go to the Ledger)
+    var entry = { link: a, caret: caret, M: M };
+    caret.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); if (lmFor === entry && M.pop && M.pop.classList.contains('eldr-lm-open')) { if (Date.now() - lmAt > 600) lmClose(); } else { lmOpen(entry); var f = M.pop.querySelector('a'); if (f && e.detail === 0) f.focus(); } });
+    caret.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowDown') { e.stopPropagation(); e.preventDefault(); lmOpen(entry); var f = M.pop.querySelector('a'); if (f) f.focus(); } else if (e.key === 'Escape') lmClose(); });
+    // hover opens it on a mouse, not on touch (a tap on the link should just go to its page)
     var hover = function (e) { if (e.pointerType && e.pointerType !== 'mouse') return; lmOpen(entry); };
     [a, caret].forEach(function (n) { n.addEventListener('pointerenter', hover); n.addEventListener('pointerleave', function (e) { if (!e.pointerType || e.pointerType === 'mouse') lmLater(); }); });
     // 1.5.1: the arrow sits inside the link, on the same line as its text (a sibling could wrap under it in the shop's menu)
@@ -695,24 +740,82 @@
     a.appendChild(caret);
   }
   function markLedgerMenu() {
-    if (OPT('ledger-menu', '1') === '0') return;
     var links = document.querySelectorAll('header a[href], nav a[href], [class*="header"] a[href], [class*="menu"] a[href], [class*="drawer"] a[href], [class*="nav"] a[href]');
     var found = [];
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
-      if (a.getAttribute('data-eldr-lm') || (root && root.contains(a)) || (a.closest && a.closest('.eldr-site, .eldr-lp, .eldr-lm, .eldr-lm-sub'))) continue;
+      if ((root && root.contains(a)) || (a.closest && a.closest('.eldr-site, .eldr-lp, .eldr-lm, .eldr-lm-sub'))) continue;
       var href = (a.getAttribute('href') || '').toLowerCase(), txt = (a.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase();
-      if (((href.indexOf('/pages/ledger') >= 0) || txt === 'the ledger' || txt === 'the eldritch ledger') && txt.length < 40) found.push(a);
+      if (txt.length >= 40) continue;
+      if (MENUS.work.match(href, txt)) { lmWork = true; if (OPT('work-menu', '1') !== '0' && !a.getAttribute('data-eldr-lm')) found.push([a, MENUS.work]); }
+      else if (MENUS.ledger.match(href, txt) && OPT('ledger-menu', '1') !== '0' && !a.getAttribute('data-eldr-lm')) found.push([a, MENUS.ledger]);
     }
     if (!found.length) return;
-    var go = function () { found.forEach(lmAttach); };
+    var go = function () { found.forEach(function (f) { lmAttach(f[0], f[1]); }); };
     if (lmNav || lmLoading) { if (lmNav) go(); return; }
     lmLoading = true;
     load('nav.json').then(function (d) { lmNav = d || {}; lmLoading = false; go(); });
   }
-  document.addEventListener('pointerdown', function (e) { if (lmFor && lmPop && !lmPop.contains(e.target) && e.target !== lmFor.caret && !lmFor.caret.contains(e.target)) lmClose(); }, true);
+  document.addEventListener('pointerdown', function (e) { if (lmFor && lmFor.M.pop && !lmFor.M.pop.contains(e.target) && e.target !== lmFor.caret && !lmFor.caret.contains(e.target)) lmClose(); }, true);
   window.addEventListener('scroll', function () { if (lmFor) lmPlace(); }, { passive: true });
   window.addEventListener('resize', function () { if (lmFor) lmClose(); });
+
+  // 1.14.0 (20 Dec): Membership in the shop's menu in a steady gold (no pulse: the Ledger and Work with me already
+  // breathe). /supporters/pricing or the words Membership / Memberships. data-eldr-member-glow="0" turns it off.
+  function markMemberGlow(links) {
+    if (OPT('member-glow', '1') === '0') return;
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i];
+      if (a.classList.contains('eldr-mglow') || (root && root.contains(a)) || (a.closest && a.closest('.eldr-site, .eldr-lm, .eldr-lm-sub, .eldr-lp'))) continue;
+      var href = (a.getAttribute('href') || '').toLowerCase(), txt = (a.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase();
+      if (!(/\/supporters\/pricing\/?$/.test(href.split('?')[0]) || txt === 'membership' || txt === 'memberships') || txt.length >= 40) continue;
+      if (!document.getElementById('eldr-mglow-style')) {
+        var st = document.createElement('style'); st.id = 'eldr-mglow-style';
+        st.textContent = 'a.eldr-mglow,a.eldr-mglow *{color:' + GOLD + ' !important;text-shadow:0 0 6px rgba(212,175,55,.45),0 0 14px rgba(212,175,55,.18);transition:text-shadow .3s ease}' +
+          'a.eldr-mglow:hover,a.eldr-mglow:focus-visible,a.eldr-mglow:hover *{text-shadow:0 0 8px rgba(212,175,55,.75),0 0 20px rgba(212,175,55,.35)}';
+        document.head.appendChild(st);
+      }
+      a.classList.add('eldr-mglow');
+    }
+  }
+
+  // 1.14.0 (20 Dec): Dave's tentacles behind every page of the shop, not only the Ledger's (Dave: "would be nice if we
+  // could have the tentacles in the background also be visible in the non ledger area"). One layer fixed to the bottom
+  // of the window, under everything the shop draws: the body becomes its own layer (isolation), and the tentacles sit
+  // just above its background. The same art and look as the Ledger's (img/tentacle-*.webp); the Ledger's pages let
+  // them show through. data-eldr-tentacles="0" on this script turns them off (the Ledger then draws its own again).
+  var tentOn = false;
+  function tentaclesBg() {
+    if (OPT('tentacles', '1') === '0' || tentOn) return;
+    tentOn = true;
+    if (window.__eldrBar) window.__eldrBar.tentacles = true;
+    var st = document.createElement('style'); st.id = 'eldr-tent-style';
+    st.textContent = [
+      'body.eldr-tent-body{isolation:isolate}',
+      '#eldr-tent-bg{all:initial;position:fixed;left:0;right:0;bottom:0;height:0;z-index:-1;pointer-events:none;display:block}',
+      '#eldr-tent-bg i{position:absolute;bottom:0;display:block;opacity:.16;background:' + GREEN + ';-webkit-mask-image:var(--tent),linear-gradient(to top,#000 0%,#000 25%,transparent 92%);mask-image:var(--tent),linear-gradient(to top,#000 0%,#000 25%,transparent 92%);-webkit-mask-composite:source-in;mask-composite:intersect;-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}',
+      '#eldr-tent-bg i.t1{left:-2%;height:min(62vh,600px);aspect-ratio:282/489;transform:translateY(16%)}',
+      '#eldr-tent-bg i.t2{left:56%;height:min(74vh,720px);aspect-ratio:161/524;background:' + GOLD + ';opacity:.12;transform:translateY(20%)}',
+      '#eldr-tent-bg i.t3{right:-2%;height:min(56vh,540px);aspect-ratio:235/441;transform:translateY(14%) scaleX(-1)}',
+      '@media (max-width:700px){#eldr-tent-bg i.t2{display:none}#eldr-tent-bg i{opacity:.11}#eldr-tent-bg i.t1{height:42vh}#eldr-tent-bg i.t3{height:38vh}}'
+    ].join('\n');
+    document.head.appendChild(st);
+    var layer = el('div', { id: 'eldr-tent-bg', 'aria-hidden': 'true' }, [el('i', { class: 't1' }), el('i', { class: 't2' }), el('i', { class: 't3' })]);
+    ['left', 'tall', 'right'].forEach(function (n, i) { layer.children[i].style.setProperty('--tent', 'url("' + BASE + 'img/tentacle-' + n + '.webp")'); });
+    document.body.classList.add('eldr-tent-body');
+    document.body.insertBefore(layer, document.body.firstChild);
+    // a Ledger page drawn before this script ran: it steps aside for these
+    Array.prototype.forEach.call(document.querySelectorAll('.eldr-site'), function (s) {
+      var own = s.querySelector(':scope > .eldr-tent'); if (own) own.remove();
+      s.classList.remove('eldr-has-tent'); s.classList.add('eldr-tent-global');
+    });
+  }
+  function keepTentacles() {
+    if (!tentOn) return;
+    var l = document.getElementById('eldr-tent-bg');
+    if (!l || l.parentNode !== document.body) { tentOn = false; var s = document.getElementById('eldr-tent-style'); if (s) s.remove(); if (l) l.remove(); tentaclesBg(); }
+    else if (!document.body.classList.contains('eldr-tent-body')) document.body.classList.add('eldr-tent-body');
+  }
 
   // 1.3.0: LIVE tags on the social links
   var LIVE_PLATS = [
@@ -941,6 +1044,7 @@
   function start() {
     refresh();
     refreshLive();
+    tentaclesBg();
     markGlow();
     markLedgerMenu();
     watchOverlays();
@@ -948,7 +1052,7 @@
     var t = null;
     var g = null;
     if (window.MutationObserver) new MutationObserver(function () {
-      if (!g) g = setTimeout(function () { g = null; markGlow(); markLedgerMenu(); markLive(); if (panel && !panel.isConnected) { panel = null; panelSig = ''; livePanel(); } }, 200);   // menus drawn or swapped later (the phone drawer)
+      if (!g) g = setTimeout(function () { g = null; keepTentacles(); markGlow(); markLedgerMenu(); markLive(); if (panel && !panel.isConnected) { panel = null; panelSig = ''; livePanel(); } }, 200);   // menus drawn or swapped later (the phone drawer)
       if (t || !lastData || (root && root.isConnected)) return;
       t = setTimeout(function () { t = null; if (root && !root.isConnected) { lastSig = ''; root = null; render(lastData[0], lastData[1], lastData[2]); } }, 150);
     }).observe(document.body, { childList: true, subtree: true });
@@ -958,6 +1062,6 @@
     setInterval(function () { if (!document.hidden) livePanel(); }, 60 * 1000);   // 1.4.0: the panel's clock
     document.addEventListener('visibilitychange', function () { if (!document.hidden) { refresh(); refreshLive(); } });
   }
-  window.__eldrBar = { refresh: refresh, version: VERSION, base: BASE };
+  window.__eldrBar = { refresh: refresh, version: VERSION, base: BASE, tentacles: OPT('tentacles', '1') !== '0' };   // 1.14.0: tentacles = this script draws them behind every page
   if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
 })();
