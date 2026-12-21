@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:37:30Z",
+  "updated": "2026-12-21T19:14:41Z",
   "partners": [
     {
       "id": "goodfuncorp",
@@ -57,25 +57,6 @@
         "!wehype",
         "!store",
         "!games"
-      ],
-      "banner": "",
-      "bannerLink": "",
-      "circles": []
-    },
-    {
-      "id": "grimkeep",
-      "name": "Grimkeep",
-      "label": "Ad",
-      "type": "ad",
-      "rank": 2,
-      "start": "2026-12-03",
-      "end": "2026-12-20",
-      "blurb": "Buy the game on Steam!",
-      "link": "https://store.steampowered.com/app/3509380/GrimKeep/",
-      "logo": "logos/grimkeep-42fa4b92.png",
-      "codes": [],
-      "commands": [
-        "!grimkeep"
       ],
       "banner": "",
       "bannerLink": "",
@@ -194,6 +175,17 @@
     }
   ],
   "past": [
+    {
+      "id": "grimkeep",
+      "name": "Grimkeep",
+      "label": "Ad",
+      "type": "ad",
+      "rank": 2,
+      "first": "2026-12-17",
+      "last": "2026-12-20",
+      "link": "https://store.steampowered.com/app/3509380/GrimKeep/",
+      "logo": "logos/grimkeep-42fa4b92.png"
+    },
     {
       "id": "ashen-swarm",
       "name": "Ashen Swarm",
