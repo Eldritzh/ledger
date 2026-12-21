@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:46:08.3407385Z",
+  "updated": "2026-12-21T21:08:21.9070942Z",
   "unlocked": [
     "toad",
     "margins",
@@ -19,8 +19,8 @@
     "checkins": 182,
     "fed": 1741565,
     "tsath_fills": 27,
-    "messages": 2775,
-    "banishes": 107,
+    "messages": 2800,
+    "banishes": 108,
     "delve_bottoms": 30,
     "sunwait_candles": 6,
     "deaths": 30,
@@ -37,12 +37,12 @@
     "stream:checkins": 2,
     "sum:merchant_buys": 14,
     "@leng": 100,
-    "sum:goblins_grabbed": 27,
+    "sum:goblins_grabbed": 28,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 53,
-    "stream:messages": 125,
+    "stream:messages": 150,
     "sum:circle_top": 0,
-    "stream:banishes": 5,
+    "stream:banishes": 6,
     "@moon": 62,
     "kinds:beings_seen": 15,
     "pacts": 0,
@@ -361,7 +361,7 @@
         },
         {
           "label": "Banishments",
-          "have": 107,
+          "have": 108,
           "need": 500
         },
         {
