@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-19T22:33:05Z",
+  "updated": "2026-12-21T19:30:36Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -317,8 +317,8 @@
       "rank": 3,
       "rankName": "Dreamer",
       "circle": 1,
-      "days": 9,
-      "rep": 1737,
+      "days": 10,
+      "rep": 1837,
       "astray": false
     },
     {
