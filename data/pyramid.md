@@ -120,35 +120,50 @@ Three of these wait at the gate each week.
 
 ## Finds
 
-| Slot | What turns up |
-|---|---|
-| Shield | Bronze Buckler, Temple Tower-Shield |
-| Helm | Horned Helm, Serpent Mask, Circlet of the Dead Queen |
-| Ring | Ring of Yig, Gold Ring of the Dead, Serpent-Ring of Set, Ring of Thoth-Amon |
-| Amulet | Ankh of Nephren-Ka, Scarab Charm, Heart of Ahriman, Gold Collar of a Priest |
-| Charm | Pot of Lotus Paste, Lamp of the Black Pharaoh, Jade Idol of the Apes, Black Lotus Blossom |
-| Feet | Sandals of the Dune-Runner, Bronze Greaves, Hob-Nailed War-Boots |
-| Cloak | Cloak of Desert Shadows, Lion-Pelt of a Champion |
+| Find | Slot | What it does |
+|---|---|---|
+| **Bronze Buckler** | Shield | +3% in fights, +5% to spot traps |
+| **Temple Tower-Shield** | Shield | +5% in fights |
+| **Horned Helm** | Helm | +2% in fights, +1❤ max |
+| **Serpent Mask** | Helm | +15% to spot traps |
+| **Circlet of the Dead Queen** | Helm | +5% to spot traps, +6% at the throne |
+| **Ring of Yig** | Ring | +4% in fights |
+| **Gold Ring of the Dead** | Ring | +40% gold |
+| **Serpent-Ring of Set** | Ring | +3% in fights, +5% to spot traps |
+| **Ring of Thoth-Amon** | Ring | +8% at the throne |
+| **Ankh of Nephren-Ka** | Amulet | +1❤ max |
+| **Scarab Charm** | Amulet | +10% to spot traps, +15% gold |
+| **Heart of Ahriman** | Amulet | +3% in fights, +1❤ max |
+| **Gold Collar of a Priest** | Amulet | +5% to spot traps, +30% gold |
+| **Pot of Lotus Paste** | Charm | +3% in fights, but -5% to spot traps |
+| **Lamp of the Black Pharaoh** | Charm | +2% in fights, +10% at the throne |
+| **Jade Idol of the Apes** | Charm | +4% in fights, +10% gold |
+| **Black Lotus Blossom** | Charm | +6% in fights, but -1❤ max |
+| **Sandals of the Dune-Runner** | Feet | +12% to spot traps |
+| **Bronze Greaves** | Feet | +2% in fights, +5% to spot traps |
+| **Hob-Nailed War-Boots** | Feet | +3% in fights |
+| **Cloak of Desert Shadows** | Cloak | +1% in fights, +10% to spot traps |
+| **Lion-Pelt of a Champion** | Cloak | +4% in fights |
 
 ## Blessings
 
-| Blessing | What it is |
-|---|---|
-| **Serpent's Blood** | Poison and pit alike pass you by. |
-| **Sun-Wrath** | Strength of the noon sun; you forget to look down. |
-| **Lotus Calm** | A wound's worth of calm, paid in greed. |
-| **The Ape's Strength** | The strength of the upper shafts' kings. |
-| **Gold-Fever** | Every glint calls; every step forgets. |
-| **The Hero's Step** | Light on the stair, heavy in the fight. |
-| **The Pharaoh's Gift** | A gift from the Black Pharaoh. It costs a wound you'll never get back. |
-| **Iron Hide** | Skin like old bronze. |
-| **Keen Eye** | You see the seams in the stone, and what glints between them. |
-| **War-Cry of the Sands** | Your shout fills the pyramid's halls. |
-| **Stygian Curse** | Your blows are terrible. Gold slides from your hands. |
-| **Sand-Sight** | You see the traps and nothing else. |
-| **The Crow's Favour** | Crows follow you; where they circle, gold lies. |
-| **Lion's Heart** | A heart that doesn't stop, and doesn't count coins. |
-| **The Touch of Set** | Set marks you for the throne, and for his traps. |
-| **The Ancestors Walk** | The old kings walk beside you. |
-| **Blood-Price** | Strength now, paid in blood forever. |
-| **The Quiet Step** | Nothing hears you; you hear everything. |
+| Blessing | What it does | What it is |
+|---|---|---|
+| **Serpent's Blood** | +20% to spot traps | Poison and pit alike pass you by. |
+| **Sun-Wrath** | +10% in fights, but -15% to spot traps | Strength of the noon sun; you forget to look down. |
+| **Lotus Calm** | +1❤ max, but -30% gold | A wound's worth of calm, paid in greed. |
+| **The Ape's Strength** | +8% in fights | The strength of the upper shafts' kings. |
+| **Gold-Fever** | +60% gold, but -10% to spot traps | Every glint calls; every step forgets. |
+| **The Hero's Step** | +4% in fights, +6% to spot traps | Light on the stair, heavy in the fight. |
+| **The Pharaoh's Gift** | +15% in fights, but -1❤ max | A gift from the Black Pharaoh. It costs a wound you'll never get back. |
+| **Iron Hide** | +1❤ max | Skin like old bronze. |
+| **Keen Eye** | +12% to spot traps, +15% gold | You see the seams in the stone, and what glints between them. |
+| **War-Cry of the Sands** | +6% in fights, +5% at the throne | Your shout fills the pyramid's halls. |
+| **Stygian Curse** | +12% in fights, but -40% gold | Your blows are terrible. Gold slides from your hands. |
+| **Sand-Sight** | +25% to spot traps, but -3% in fights | You see the traps and nothing else. |
+| **The Crow's Favour** | +2% in fights, +35% gold | Crows follow you; where they circle, gold lies. |
+| **Lion's Heart** | +6% in fights, +1❤ max, but -25% gold | A heart that doesn't stop, and doesn't count coins. |
+| **The Touch of Set** | +15% at the throne, but -8% to spot traps | Set marks you for the throne, and for his traps. |
+| **The Ancestors Walk** | +3% in fights, +8% to spot traps | The old kings walk beside you. |
+| **Blood-Price** | +18% in fights, but -1❤ max | Strength now, paid in blood forever. |
+| **The Quiet Step** | +15% to spot traps, +10% gold | Nothing hears you; you hear everything. |

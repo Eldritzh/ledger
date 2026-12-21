@@ -2,6 +2,16 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.90: Read the Runes
+
+*21 December 2026.* Everything you find in the Black Pyramid now says what it does, side effects included.
+
+### The Black Pyramid
+- **Finds** say what they do when you pick them up, e.g. "Serpent-Ring of Set (+3% in fights, +5% to spot traps)". Costs come after "but": "Black Lotus Blossom (+6% in fights, but -1❤ max)".
+- **Blessings** on offer, and the Faceless Herald's bargains, show their effects the same way before you pick.
+- **The Discord card** lists your finds and blessings with their effects, one per line.
+- **The Pyramid page** on the site lists every find and blessing with what it does.
+
 ## Patch 0.89: A Map of the Ledger
 
 *21 December 2026.* The Ledger's pages are easier to find your way around: one index of the whole site on the left of every page, and a tidier menu at the top of the shop.
