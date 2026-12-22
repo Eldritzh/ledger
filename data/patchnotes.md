@@ -11,6 +11,9 @@
 - **Terms of Service:** the rules for the games, giveaways and the site, and what Madness, Pacts and shards are (and aren't) worth.
 - **Signing in** now says that it means agreeing to both; with YouTube, to YouTube's terms too.
 
+### Hotfixes
+- *22 December:* Fixed an issue where achievements, levels and replies could arrive several seconds late on busy streams.
+
 ## Patch 0.94: What the Tentacle Gives
 
 *23 December 2026.* A page that lists what every membership and sub tier gets, and a chosen Rift Shard each month for tier 2 and up.
