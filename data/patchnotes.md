@@ -2,6 +2,15 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.95: The Small Print
+
+*24 December 2026.* The site now has a Privacy Policy and Terms of Service, written plainly.
+
+### The site
+- **Privacy Policy:** what the stream, Discord and this site keep about you, for how long, and how to get a copy or have it deleted.
+- **Terms of Service:** the rules for the games, giveaways and the site, and what Madness, Pacts and shards are (and aren't) worth.
+- **Signing in** now says that it means agreeing to both; with YouTube, to YouTube's terms too.
+
 ## Patch 0.94: What the Tentacle Gives
 
 *23 December 2026.* A page that lists what every membership and sub tier gets, and a chosen Rift Shard each month for tier 2 and up.
