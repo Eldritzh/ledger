@@ -74,6 +74,7 @@ A run into the dark that lasts: push deeper five depths at a time, carry your ha
 |---|---|
 | `!delve shallow 500` | Start a run on the Shallow ladder (also `deep` and `abyss`; Deep opens at Shallow 50, the Abyss at Deep 50). The dark takes 5% at the entrance |
 | `!delve nameless 6500` | Below the Abyss lie three more ladders: `nameless` (the Nameless City), `knyan` (K'n-yan) and `yuggoth`. Each opens once you've broken the Bottom of the one before, needs a bigger stake (6,500 / 9,750 / 13,000) and pays more for the risk. Their Bottom is always the ladder's own lord *(new)* |
+| `!delve shallow 500 bare` | Go in bare-handed: no gear of your own and no weapon, only your fists. A delve with no gear of your own counts as naked, and both have their own achievements *(new)* |
 | `!delve fight` / `flee` / `sneak` | When an encounter stops you: fight the monster, run (you drop 15% of the haul; a Ward helps) or creep past (1 Lantern Oil). A plain `!push` fights it *(new)* |
 | `!delve look` / `pray` / `take` / `leave` | An oddity, a shrine or a strange object: look closer, pray, take it, or walk on. A plain `!push` leaves it *(new)* |
 | `!delve rest` | Sit in the dark for a while: 1 Lantern Oil, +2 Nerve, twice a run *(new)* |

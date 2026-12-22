@@ -2,6 +2,46 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.94: What the Tentacle Gives
+
+*23 December 2026.* A page that lists what every membership and sub tier gets, and a chosen Rift Shard each month for tier 2 and up.
+
+### Members and subs
+- **What members get:** a new page with every eldritzh.com membership and every Twitch sub and YouTube membership tier, and what each gets every week and month.
+- **A chosen Rift Shard every month:** Twitch Tier 2 subs, YouTube level 2 members and Generous and VIP Tentacles get a Bound shard; Tier 3, YouTube level 3+ and Legendary Tentacles a Bound Eldritch shard. You pick its effect on Your shards or with `!shard bind`.
+- **Your own arrival greeting** is now for tier 2 and up (was tier 3 only), and Generous Tentacles count as tier 2. Write it on the new page, or with `!greeting` as before.
+
+## Patch 0.93: Faces at the Window
+
+*23 December 2026.* You can sign in on the Ledger with Twitch or YouTube.
+
+### The site
+- **Sign in with Twitch or YouTube:** the box at the top of the index on every Ledger page. Signed in, the site knows you: My character shows your own, and the Rift, the Fair and the Covenant work without a key.
+- **Members' perks stay members':** saving talents, pledging and voting from the site still need an eldritzh.com membership.
+
+## Patch 0.92: Jewels in the Deep
+
+*22 December 2026.* YouTube Jewels now count like any other support, and the first-message bonus is Twitch's only.
+
+### YouTube
+- **Jewels count:** gifting Jewels on YouTube now earns Madness, Pacts, Rift Shards and achievements like a Super Chat, with its own thank-you line (100 Jewels = 1 USD).
+- **The first-message bonus is Twitch only now:** on YouTube your first message here is paid like any other (it was 5,000 Madness).
+
+**Developers' notes:** YouTube started marking messages as "first" for regulars it simply hadn't seen before, so the bonus went to people who'd been here for months. On Twitch it still marks a real first message.
+
+## Patch 0.91: Stripped Bare
+
+*22 December 2026.* Delve without gear for new achievements, Discord votes with buttons, and the Delve card explains your Nerve.
+
+### The Delve
+- **Naked delves:** go down with no gear of your own (the weapon you find at the start doesn't count) for a new line of achievements, a title or two among them.
+- **`!delve shallow 500 bare`:** go in bare-handed: no gear and no weapon, only your fists (Bare Knuckles, +0). Harder, and with achievements of its own.
+- **Your Nerve explained:** the Delve card shows where it came from, e.g. "started at 6, −1 Professor".
+
+### Discord
+- **Votes use buttons:** click an option to vote, another to switch, the same one again to take it back. Only you see what you voted.
+- **Closed votes are cleaned up:** when a vote ends, its buttons go and the final count stays. Older reaction votes get their reactions cleared.
+
 ## Patch 0.90: Read the Runes
 
 *21 December 2026.* Everything you find in the Black Pyramid now says what it does, side effects included.
