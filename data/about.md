@@ -7,6 +7,8 @@ Everything here comes from the stream: chat names, levels, achievements, lineage
 
 Most pages have no sign-in and nothing to fill in. They don't know who is reading them.
 
+The full details, and how to have anything removed, are in the [Privacy Policy](https://eldritzh.com/pages/privacy). The rules for taking part are in the [Terms of Service](https://eldritzh.com/pages/terms).
+
 ## The members' page
 eldritzh.com members can open the members' page and link it to their chat account once (a code typed in chat). The forge then keeps which member goes with which chat account, and a scrambled fingerprint of the member's e-mail address (never the address itself), so shop orders reach the right person without a claim code. Unlinking on the members' page removes both.
 
