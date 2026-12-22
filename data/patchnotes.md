@@ -4,7 +4,7 @@
 
 ## Patch 0.95: The Small Print
 
-*24 December 2026.* The site now has a Privacy Policy and Terms of Service, written plainly.
+*22 December 2026.* The site now has a Privacy Policy and Terms of Service, written plainly.
 
 ### The site
 - **Privacy Policy:** what the stream, Discord and this site keep about you, for how long, and how to get a copy or have it deleted.
@@ -16,7 +16,7 @@
 
 ## Patch 0.94: What the Tentacle Gives
 
-*23 December 2026.* A page that lists what every membership and sub tier gets, and a chosen Rift Shard each month for tier 2 and up.
+*22 December 2026.* A page that lists what every membership and sub tier gets, and a chosen Rift Shard each month for tier 2 and up.
 
 ### Members and subs
 - **What members get:** a new page with every eldritzh.com membership and every Twitch sub and YouTube membership tier, and what each gets every week and month.
@@ -25,10 +25,11 @@
 
 ## Patch 0.93: Faces at the Window
 
-*23 December 2026.* You can sign in on the Ledger with Twitch or YouTube.
+*22 December 2026.* You can sign in on the Ledger with Twitch, YouTube or Discord.
 
 ### The site
-- **Sign in with Twitch or YouTube:** the box at the top of the index on every Ledger page. Signed in, the site knows you: My character shows your own, and the Rift, the Fair and the Covenant work without a key.
+- **Sign in with Twitch, YouTube or Discord:** the box at the top of the index on every Ledger page. Signed in, the site knows you: My character shows your own, and the Rift, the Fair and the Covenant work without a key.
+- **Discord** works once your Discord is linked to your stream name (`/forge link` in our Discord).
 - **Members' perks stay members':** saving talents, pledging and voting from the site still need an eldritzh.com membership.
 
 ## Patch 0.92: Jewels in the Deep
