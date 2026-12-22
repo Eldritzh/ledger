@@ -1,6 +1,6 @@
 # Terms of Service
 
-*The rules for taking part in the Eldritzh stream's games, its Discord and this site. Last updated 24 December 2026.*
+*The rules for taking part in the Eldritzh stream's games, its Discord and this site. Last updated 22 December 2026.*
 
 ## Who we are, and agreeing to these terms
 Eldritzh is a stream community run by Dave in Sweden. Contact: **dave@eldritzh.com**.

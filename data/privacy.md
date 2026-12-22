@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*What the Eldritzh stream, its Discord and this site keep about you, why, for how long, and how to have it removed. Last updated 24 December 2026.*
+*What the Eldritzh stream, its Discord and this site keep about you, why, for how long, and how to have it removed. Last updated 22 December 2026.*
 
 ## Who we are
 Eldritzh is a stream community run by Dave in Sweden. "We" means Dave and the stream's staff. We decide what is kept and why, so under the EU's data protection law (GDPR) we are responsible for it.
@@ -34,17 +34,26 @@ This policy covers the stream on Twitch and YouTube and its chat games, the Eldr
 
 **Giveaway prizes.** If you win something that has to be sent to you, we ask privately for what's needed to deliver it. We use it only for that and delete it once the prize has arrived.
 
-## Signing in with Twitch or YouTube
-You can sign in on the Ledger with Twitch or YouTube. Doing so is your choice. The pages also work without it.
+## Signing in with Twitch, YouTube or Discord
+You can sign in on the Ledger (ledger.eldritzh.com and the community pages on eldritzh.com) with Twitch, YouTube or Discord. Signing in is optional: every page also works without it. Signing in lets the site show your own character, achievements and Rift Shards, and lets you use the games' buttons from the site instead of chat.
 
-- **Twitch:** we ask for no permissions. Twitch tells us your user ID, login and display name, and nothing else.
-- **YouTube:** we ask only for read-only access (`youtube.readonly`) to find which YouTube channel is yours: its ID and name. **This site uses YouTube API Services.** We can't post, upload, comment or change anything on your account. We don't see your e-mail address or your Google password, and we don't read your videos, subscriptions or watch history.
-- The access Twitch or Google gives us is used once, at sign-in, and then thrown away.
-- We keep which stream account you signed in as and a sign-in session for 30 days. The session key is kept in your browser. Our server keeps only a scrambled fingerprint of it. Signing out ends the session.
-- You can take back the access at any time. On Twitch, go to Settings → Connections. On Google, go to [your Google Account's permissions](https://security.google.com/settings/security/permissions).
-- How Google handles your data is described in the [Google Privacy Policy](https://policies.google.com/privacy). Using the YouTube sign-in also means you agree to the [YouTube Terms of Service](https://www.youtube.com/t/terms).
+- **Twitch:** we ask for no permissions. Twitch tells us your Twitch user ID, login name and display name.
+- **YouTube:** see *Google user data* below.
+- **Discord:** we ask only for the `identify` permission. Discord tells us your Discord user ID and username. We don't get your e-mail address, your servers or your messages. Discord sign-in works once your Discord is linked to your stream name (`/forge link` in our Discord server).
+- In every case we never see your password, and the access the platform gives us is used once, at sign-in, and then thrown away. It is not stored.
+- We keep which stream account you signed in as, the name to show, and a sign-in session that lasts 30 days. The session key is kept in your browser; our server keeps only a scrambled fingerprint (a one-way hash) of it. Signing out ends the session at once.
+- You can take back the access at any time: on Twitch under Settings → Connections; on Discord under User Settings → Authorized Apps; on Google at [your Google Account's permissions page](https://security.google.com/settings/security/permissions).
 
-We use what we receive from Google and Twitch only to sign you in and link you to your stream account. We don't share it, sell it, use it for ads, or use it to train AI models.
+## Google user data (signing in with YouTube)
+**This site uses YouTube API Services.** When you choose to sign in with YouTube:
+
+- **What we access:** with the read-only permission `https://www.googleapis.com/auth/youtube.readonly`, we request your own YouTube channel's ID and channel name (title), once, at sign-in. Nothing else: not your e-mail address, contacts, videos, playlists, subscriptions, comments, watch history or any other Google data.
+- **How we use it:** only to know which YouTube channel is yours, so the site can show you the same character, achievements and items you earn in the stream's YouTube chat, and let you use them from the site. We never post, upload, comment, change or delete anything on your account.
+- **How we store it:** the channel ID and channel name are kept with your stream account on our own server in Sweden, the same as when you chat on stream. The Google access token is used for that one request and then discarded; we don't keep access or refresh tokens.
+- **Who we share it with:** nobody. We don't sell it, share it, transfer it to others, use it for advertising, or use it to train AI or machine-learning models. Your chat name and game results may appear on the public pages (see *What is public*), as they do for anyone who takes part in the stream.
+- **How long, and how to delete it:** while you take part, or until you ask us to delete it. E-mail dave@eldritzh.com and we delete your account data within 30 days. Revoking the access in your Google Account stops any further use.
+- Our use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+- How Google handles your data is described in the [Google Privacy Policy](https://policies.google.com/privacy). By signing in with YouTube you also agree to the [YouTube Terms of Service](https://www.youtube.com/t/terms).
 
 ## What's stored in your browser
 The pages keep a few small settings in your browser's own storage:
@@ -80,7 +89,7 @@ We never sell or rent personal data.
 
 ## How long
 - **Game records:** while the community runs, or until you ask us to delete them.
-- **Sign-in sessions:** 30 days.
+- **Sign-in sessions:** 30 days. Access tokens from Twitch, Google and Discord: not kept at all.
 - **Partner link totals:** about 400 days.
 - **Server logs:** a short time.
 - **Payment records:** as long as the law requires.
