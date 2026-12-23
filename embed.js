@@ -401,6 +401,9 @@
     '.eldr-site .eldr-door.opened{border-color:var(--line);opacity:.95}',
     '.eldr-site .eldr-door.missed,.eldr-site .eldr-door.later{opacity:.5}',
     '.eldr-site .eldr-door.bonus .eldr-door-n{font-size:13px}',
+    '.eldr-site .eldr-codes{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}',
+    '.eldr-site .eldr-codes li{display:flex;flex-wrap:wrap;align-items:center;gap:8px}',
+    '.eldr-site .eldr-codes code{font:600 15px/1.2 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;padding:4px 8px;border:1px dashed #D4AF37;border-radius:8px;color:#D4AF37;user-select:all}',
     '.eldr-site textarea.pk-greet{display:block;width:100%;box-sizing:border-box;margin:6px 0 10px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;line-height:1.5;resize:vertical}',
     '.eldr-site a.lk .lk-t{display:flex;flex-direction:column;flex:1;min-width:0;white-space:normal}',
     '.eldr-site a.lk .lk-t span{white-space:normal;overflow-wrap:anywhere}',
@@ -1668,10 +1671,34 @@
           if (can) b.addEventListener('click', function () { openDoor(c.id, d.door, b); });
           grid.appendChild(b);
         });
-        box.appendChild(el('section', { class: 'eldr-card' }, [el('h2', { text: c.name }), c.intro ? el('p', { text: c.intro }) : null, grid,
+        // 23 Dec: shop codes from your doors (only ever sent to you, signed in): copy and use at checkout on eldritzh.com
+        var codes = [];
+        c.list.forEach(function (d) {
+          (d.codes || []).forEach(function (x) {
+            var lab = d.bonus ? d.name : 'Door ' + d.n;
+            if (x.state === 'ready' && x.code) {
+              var btn = el('button', { type: 'button', class: 'eldr-btn', text: 'Copy' });
+              btn.addEventListener('click', function () { copyText(x.code, btn); });
+              codes.push(el('li', null, [el('span', { text: lab + ': ' + x.what }), el('code', { text: x.code }), btn]));
+            } else {
+              codes.push(el('li', null, [el('span', { text: lab + ': ' + x.what + (x.state === 'pending' ? ' (being made: look again in a minute)' : ' (the shop wouldn\u2019t make it: tell Dave)') })]));
+            }
+          });
+        });
+        if (c.list.some(function (d) { return (d.codes || []).some(function (x) { return x.state === 'pending'; }); }) && !box._again) {
+          box._again = setTimeout(function () { box._again = null; load(); }, 20000);   // a code still being made: look again once
+        }
+        var codeBox = codes.length ? el('div', null, [el('h3', { text: 'Your shop codes' }),
+          el('p', { class: 'eldr-small eldr-muted', text: 'One use each, at checkout on eldritzh.com. Only you can see them.' }), el('ul', { class: 'eldr-codes' }, codes)]) : null;
+        box.appendChild(el('section', { class: 'eldr-card' }, [el('h2', { text: c.name }), c.intro ? el('p', { text: c.intro }) : null, grid, codeBox,
           el('p', { class: 'eldr-small eldr-muted', text: o.signedIn ? '\ud83c\udf81 open today \u00b7 \ud83d\udcfa opens while the stream is live \u00b7 \ud83d\udd12 later \u00b7 \u2716 missed'
             : 'Sign in at the top of the page (Twitch, YouTube or Discord) to open your doors.' })]));
       });
+    }
+    function copyText(text, btn) {
+      function done() { var old = btn.textContent; btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = old; }, 1400); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () {});
+      else { var ta = el('textarea', { style: { position: 'fixed', opacity: '0' } }); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (e) {} document.body.removeChild(ta); }
     }
     function load(note) {
       var key = stored(RIFT_KEY);
@@ -1684,7 +1711,7 @@
       fetch(api + '/web/advent/open', { method: 'POST', headers: { 'X-Rift-Key': stored(RIFT_KEY) || '', 'Content-Type': 'application/json' },
         body: JSON.stringify({ calendar: cal, door: door, nonce: nonce() }), credentials: 'omit' })
         .then(function (r) { return r.json(); }).then(function (j) {
-          if (j && j.calendars) draw({ ok: true, signedIn: true, calendars: j.calendars }, j.ok ? j.text : (j.error || 'That didn\u2019t work. Try again.'));
+          if (j && j.calendars) draw({ ok: true, signedIn: true, calendars: j.calendars }, j.ok ? j.text + (j.codes ? ' ' + j.codes : '') : (j.error || 'That didn\u2019t work. Try again.'));
           else load((j && j.error) || 'That didn\u2019t work. Try again.');
         }).catch(function () { btn.disabled = false; load('That didn\u2019t work. Try again.'); });
     }
