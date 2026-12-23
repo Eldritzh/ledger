@@ -9,6 +9,9 @@
 ### The site
 - **Book a call:** a button on About Eldritzh and the voice page, a link on the Partners and Charity pages, and an entry under Work with me and on the Links page. Pick a time that suits you; you get a confirmation by email.
 
+### Hotfixes
+- *23 December:* Fixed an issue where the stream's games and replies could stall for many seconds while people chatted.
+
 ## Patch 0.95: The Small Print
 
 *22 December 2026.* The site now has a Privacy Policy and Terms of Service, written plainly.

@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T00:39:34Z",
+  "updated": "2026-12-23T01:01:57Z",
   "version": "1.8.1",
-  "reason": "!web push",
+  "reason": "routine",
   "files": {
     "story_chapters.json": "2026-11-04T19:52:27Z",
     "story_state.json": "2026-12-22T20:56:40Z",
@@ -18,7 +18,7 @@
     "remembrance.json": "2026-12-03T20:03:51Z",
     "investigator.json": "2026-12-22T23:16:49Z",
     "fishing.json": "2026-12-22T20:56:40Z",
-    "patchnotes.md": "2026-12-23T00:39:34Z",
+    "patchnotes.md": "2026-12-23T01:01:57Z",
     "about.md": "2026-12-22T22:26:44Z",
     "nav.json": "2026-12-23T00:39:34Z",
     "covenant.json": "2026-12-22T23:16:49Z",
