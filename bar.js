@@ -8,6 +8,10 @@
                                  It also lists the calendar's next 60 days, so the bar turns over on the
                                  right day even while Streamer.bot is off. Weekly things (derbies, tides,
                                  Dares, candles on their own) are never shown as events.
+     hosted   1.16.0 (23 Dec): the forge's /web/hosted, the events Dave and the mods host (community nights, mod nights,
+                                 others): a banner while one runs and from a few hours before (siteHours), first in the
+                                 row, in the event's own hue (violet community, moon blue mod nights, ember the rest), so
+                                 it reads apart from the partners' gold. data-eldr-hosted="0" turns them off.
      banners  data/partners.json written by Partners :: Core. A banner is shown for every charity, every
                                  campaign with an end date, and every running sponsored giveaway. A partner
                                  file's "banner": true / false forces it on or off (!partner set <id> banner=on|off|auto).
@@ -68,7 +72,7 @@
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
   var T0 = Date.now();
-  var VERSION = '1.15.0';   // 1.15.0 (23 Dec): a running partner campaign's own chat commands on its banner card; 1.14.0 (20 Dec): Dave's tentacles behind every page of the shop (data-eldr-tentacles="0" off); a violet dropdown on "Work with me" in the shop's menu (About, Voice, Partners, Charity, the media kit, Every link; data-eldr-work-menu); the Ledger's dropdown then holds its games; Membership in a steady gold (data-eldr-member-glow="0" off); 1.13.0 (20 Dec): 1.13.0 (20 Dec): no shine on links inside the Ledger's own pages (its new index); 1.12.0 (20 Dec): the voice acting page's menu entry shines violet like the Ledger's green (data-eldr-voice-glow); 1.11.0 (16 Dec): a banner uses the partner's bannerLink (its counted /go link) when partners.json has one; 1.10.0 (16 Dec): a deal's "ends in" counts down (minutes in the last hour) and its banner goes the moment it's over; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
+  var VERSION = '1.16.0';   // 1.16.0 (23 Dec): the events Dave hosts (community nights, mod nights ...) as banners in their own hue, from the forge's /web/hosted; 1.15.0 (23 Dec): a running partner campaign's own chat commands on its banner card; 1.14.0 (20 Dec): Dave's tentacles behind every page of the shop (data-eldr-tentacles="0" off); a violet dropdown on "Work with me" in the shop's menu (About, Voice, Partners, Charity, the media kit, Every link; data-eldr-work-menu); the Ledger's dropdown then holds its games; Membership in a steady gold (data-eldr-member-glow="0" off); 1.13.0 (20 Dec): 1.13.0 (20 Dec): no shine on links inside the Ledger's own pages (its new index); 1.12.0 (20 Dec): the voice acting page's menu entry shines violet like the Ledger's green (data-eldr-voice-glow); 1.11.0 (16 Dec): a banner uses the partner's bannerLink (its counted /go link) when partners.json has one; 1.10.0 (16 Dec): a deal's "ends in" counts down (minutes in the last hour) and its banner goes the moment it's over; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788', VIOLET = '#A78BFA';   // 1.12.0: violet for the voice page's menu entry
@@ -256,6 +260,11 @@
       '@media (prefers-reduced-motion:no-preference){.eldr-tb-prog.eldr-grow i{animation:eldr-tb-grow 1.6s cubic-bezier(.25,.8,.25,1)}}',
       '.eldr-tb-go{flex:none;align-self:center;font:600 11px/1 Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:#07080a;background:var(--k);border-radius:999px;padding:8px 13px;white-space:nowrap;transition:filter .15s,box-shadow .15s}',
       '.eldr-tb-go:hover,.eldr-tb-go:focus-visible{filter:brightness(1.12);box-shadow:0 0 14px var(--kg2);outline:none}',
+      '.eldr-tb-hosted{border-color:rgba(255,255,255,.07);border-left:4px solid var(--k);background:linear-gradient(90deg,var(--kg),rgba(14,16,19,.92) 60%),radial-gradient(120% 140% at 0% 0%,var(--kg),transparent 60%)}',   // 1.16.0
+      '.eldr-tb-hosted .eldr-tb-title{color:#f4efff}',
+      '.eldr-tb-hosted.eldr-tb-on{box-shadow:0 0 0 1px var(--kg2),0 0 18px -4px var(--kg2)}',
+      '@keyframes eldr-tb-hpulse{0%,100%{box-shadow:0 0 0 1px var(--kg2),0 0 12px -6px var(--kg2)}50%{box-shadow:0 0 0 1px var(--kg2),0 0 22px -2px var(--kg2)}}',
+      '@media (prefers-reduced-motion:no-preference){.eldr-tb-hosted.eldr-tb-on{animation:eldr-tb-hpulse 3.2s ease-in-out infinite}}',
       '.eldr-tb-x{position:absolute;top:6px;right:6px;width:24px;height:24px;border:0;border-radius:50%;background:none;color:#6f6b62;font:16px/1 system-ui,sans-serif;cursor:pointer}',
       '.eldr-tb-x:hover,.eldr-tb-x:focus-visible{color:#d9d6cc;background:rgba(255,255,255,.06);outline:none}',
       '.eldr-tb a{color:inherit}',
@@ -439,6 +448,46 @@
   }
   function load_hidden(k) { try { return localStorage.getItem(k) === '1'; } catch (e) { return false; } }
   var siteInfo = null;
+  // 1.16.0: the events Dave hosts, from the forge
+  function loadHosted() {
+    if (OPT('hosted', '1') === '0' || OPT('banners', '1') === '0') return Promise.resolve(null);
+    var p = siteInfo ? Promise.resolve(siteInfo) : load('site.json').then(function (s) { siteInfo = s || {}; return siteInfo; });
+    return p.then(function (s) {
+      var api = s && s.staffApi ? String(s.staffApi).replace(/\/+$/, '') : '';
+      if (!api) return null;
+      return fetch(api + '/web/hosted', { cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    }).catch(function () { return null; });
+  }
+  function hostedWhen(h) {
+    var now = nowUnix();
+    function hm(u) { var d = new Date(u * 1000); return ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2); }
+    if (h.start <= now) return 'now, until ' + hm(h.end);
+    var mins = Math.round((h.start - now) / 60);
+    return mins < 60 ? 'starts in ' + Math.max(1, mins) + ' min' : 'starts ' + hm(h.start);
+  }
+  function drawHosted(h) {
+    var hideKey = 'eldrTbHide:hosted:' + h.occ;
+    if (load_hidden(hideKey)) return null;
+    var k = /^#[0-9a-fA-F]{6}$/.test(h.hue || '') ? h.hue : VIOLET;
+    var link = safeUrl(h.link);
+    var bits = [h.where, h.host ? 'hosted by ' + h.host : ''].filter(Boolean).join(' \u00b7 ');
+    var card = el('div', { class: 'eldr-tb-card eldr-tb-hosted' + (h.running ? ' eldr-tb-on' : ''), style: { '--k': k, '--kg': hexA(k, .16), '--kg2': hexA(k, .45) } }, [
+      el('div', { class: 'eldr-tb-body' }, [
+        el('div', { class: 'eldr-tb-top' }, [
+          el('span', { class: 'eldr-tb-label', text: h.label || 'Event' }),
+          el('span', { class: 'eldr-tb-title', text: h.name }),
+          el('span', { class: 'eldr-tb-end', 'data-hosted': h.occ, text: hostedWhen(h) })
+        ]),
+        h.blurb ? el('div', { class: 'eldr-tb-blurb', text: h.blurb }) : null,
+        bits ? el('div', { class: 'eldr-tb-extra', text: bits }) : null
+      ]),
+      link ? el('a', { class: 'eldr-tb-go', href: link, target: '_blank', rel: 'noopener', text: h.linkText || 'Join' }) : null,
+      el('button', { class: 'eldr-tb-x', type: 'button', 'aria-label': 'Hide ' + h.name, title: 'Hide', text: '\u00d7',
+        onclick: function () { store(hideKey, '1'); var w = card.parentNode; card.remove(); if (w && !w.children.length && w.parentNode) w.parentNode.remove(); } })
+    ]);
+    return card;
+  }
+
   function loadGiveaway() {
     if (OPT('giveaway', '1') === '0') return Promise.resolve(null);
     var p = siteInfo ? Promise.resolve(siteInfo) : load('site.json').then(function (s) { siteInfo = s || {}; return siteInfo; });
@@ -464,25 +513,27 @@
     return root;
   }
 
-  function render(evData, ptData, gwData) {
-    lastData = [evData, ptData, gwData];
+  function render(evData, ptData, gwData, hsData) {
+    lastData = [evData, ptData, gwData, hsData];
+    var hs = hsData && hsData.events ? hsData.events.filter(function (h) { return h && h.name && h.end > nowUnix(); }) : [];
     var gw = gwData && gwData.running ? gwData : null;
     var today = todayStr();
     var evs = OPT('events', '1') === '0' ? [] : runningEvents(evData, today);
     var nxt = evs.length ? nextEvent(evData, today, evs) : null;
     var bns = OPT('banners', '1') === '0' ? [] : bannerPartners(ptData, today);
-    var sig = JSON.stringify([today, gw && [gw.name, gw.status, gw.entrants, gw.cost], evs, nxt && nxt.id, bns.map(function (b) { return [b.id, b.charity && b.charity.raised, b.giveaway && b.giveaway.status, b.blurb, campLive(b) && b.campaign.name]; })]);
+    var sig = JSON.stringify([today, gw && [gw.name, gw.status, gw.entrants, gw.cost], evs, nxt && nxt.id, bns.map(function (b) { return [b.id, b.charity && b.charity.raised, b.giveaway && b.giveaway.status, b.blurb, campLive(b) && b.campaign.name]; }), hs.map(function (h) { return [h.occ, h.running, h.name, h.blurb]; })]);
     if (sig === lastSig && root && root.isConnected) return;
     lastSig = sig;
     var r = mountPoint();
     while (r.firstChild) r.removeChild(r.firstChild);
     var gwCard = gw ? drawGiveaway(gw, siteInfo) : null;
-    if (!evs.length && !bns.length && !gwCard) { r.style.display = 'none'; return; }
+    var hsCards = hs.map(drawHosted).filter(Boolean);
+    if (!evs.length && !bns.length && !gwCard && !hsCards.length) { r.style.display = 'none'; return; }
     r.style.display = '';
     r.classList.toggle('eldr-tb-under', overlayOpen());
     if (evs.length) r.appendChild(drawEvents(evs, nxt, today));
-    if (bns.length || gwCard) r.appendChild(el('div', { class: 'eldr-tb-bnwrap', role: 'region', 'aria-label': 'Giveaway, charity and sponsors' },
-      el('div', { class: 'eldr-tb-bn' }, (gwCard ? [gwCard] : []).concat(bns.map(function (b) { return drawBanner(b, today); })))));
+    if (bns.length || gwCard || hsCards.length) r.appendChild(el('div', { class: 'eldr-tb-bnwrap', role: 'region', 'aria-label': 'Our events, giveaway, charity and sponsors' },
+      el('div', { class: 'eldr-tb-bn' }, hsCards.concat(gwCard ? [gwCard] : []).concat(bns.map(function (b) { return drawBanner(b, today); })))));
   }
 
   // 1.10.0 (16 Dec): the banners' "ends in" keeps counting, and a deal that runs out goes without a reload
@@ -495,13 +546,22 @@
       if (at <= nowUnix()) { over = true; return; }
       var t = endsIn({ endsAt: at }, today); if (t && n.textContent !== t) n.textContent = t;
     });
-    if (over) { lastSig = ''; render(lastData[0], lastData[1], lastData[2]); }
+    var hs = lastData[3] && lastData[3].events ? lastData[3].events : [];
+    Array.prototype.forEach.call(root.querySelectorAll('.eldr-tb-end[data-hosted]'), function (n) {   // 1.16.0: "starts in 12 min"
+      var h = hs.filter(function (x) { return x.occ === n.getAttribute('data-hosted'); })[0];
+      if (h) { var t = hostedWhen(h); if (n.textContent !== t) n.textContent = t; }
+    });
+    if (hs.some(function (h) { return h.end <= nowUnix() || (h.start <= nowUnix() && !h.running); })) {
+      hs.forEach(function (h) { h.running = h.start <= nowUnix(); });
+      over = true;
+    }
+    if (over) { lastSig = ''; render(lastData[0], lastData[1], lastData[2], lastData[3]); }
   }
 
   function refresh() {
     if (document.hidden) return;
-    Promise.all([OPT('events', '1') === '0' ? null : load('events.json'), OPT('banners', '1') === '0' ? null : load('partners.json'), loadGiveaway()])
-      .then(function (d) { injectStyles(); render(d[0], d[1], d[2]); })
+    Promise.all([OPT('events', '1') === '0' ? null : load('events.json'), OPT('banners', '1') === '0' ? null : load('partners.json'), loadGiveaway(), loadHosted()])
+      .then(function (d) { injectStyles(); render(d[0], d[1], d[2], d[3]); })
       .catch(function (e) { if (window.console) console.warn('[eldr bar]', e); });
   }
 
