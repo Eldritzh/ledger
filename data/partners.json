@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:14:41Z",
+  "updated": "2026-12-23T00:33:13Z",
   "partners": [
     {
       "id": "goodfuncorp",
@@ -10,7 +10,7 @@
       "start": "",
       "end": "",
       "blurb": "HUNGER Partner, buy the game following the link!",
-      "link": "https://store.steampowered.com/app/1752080/HUNGER/",
+      "link": "https://go.eldritzh.com/go/goodfuncorp/site",
       "logo": "logos/goodfuncorp-f17359c4.png",
       "codes": [],
       "commands": [
@@ -18,7 +18,7 @@
         "!goodfuncorp"
       ],
       "banner": "",
-      "bannerLink": "",
+      "bannerLink": "https://go.eldritzh.com/go/goodfuncorp/banner",
       "circles": []
     },
     {
@@ -30,7 +30,7 @@
       "start": "",
       "end": "",
       "blurb": "Save 10% on game servers and support the stream!",
-      "link": "https://www.g-portal.com/?ref=Eldritzh",
+      "link": "https://go.eldritzh.com/go/g-portal/site",
       "logo": "logos/g-portal-435e9c9c.png",
       "codes": [],
       "commands": [
@@ -38,7 +38,7 @@
         "!g-portal"
       ],
       "banner": "",
-      "bannerLink": "",
+      "bannerLink": "https://go.eldritzh.com/go/g-portal/banner",
       "circles": []
     },
     {
@@ -50,7 +50,7 @@
       "start": "",
       "end": "",
       "blurb": "Buy games and DLCs at great prices while supporting the stream!",
-      "link": "https://wehype.app/eldritzh/store",
+      "link": "https://go.eldritzh.com/go/wehype/site",
       "logo": "logos/wehype-01e2609d.png",
       "codes": [],
       "commands": [
@@ -59,7 +59,7 @@
         "!games"
       ],
       "banner": "",
-      "bannerLink": "",
+      "bannerLink": "https://go.eldritzh.com/go/wehype/banner",
       "circles": []
     },
     {
@@ -71,14 +71,14 @@
       "start": "2026-12-03",
       "end": "2027-03-01",
       "blurb": "Buy the game on Steam!",
-      "link": "https://store.steampowered.com/app/4643550/Madness_Survivors_A_Case_Gone_Dark/",
+      "link": "https://go.eldritzh.com/go/madness/site",
       "logo": "logos/madness-b35aa9ff.png",
       "codes": [],
       "commands": [
         "!madsur"
       ],
       "banner": "",
-      "bannerLink": "",
+      "bannerLink": "https://go.eldritzh.com/go/madness/banner",
       "circles": []
     }
   ],
@@ -86,7 +86,7 @@
     {
       "id": "eds-uk-awareness",
       "name": "EDS UK",
-      "link": "https://www.ehlers-danlos.org/",
+      "link": "https://go.eldritzh.com/go/eds-uk-awareness/site",
       "logo": "",
       "raised": "€0",
       "raisedMinor": 0,
@@ -104,7 +104,7 @@
     {
       "id": "eds-uk-zebra",
       "name": "EDS UK",
-      "link": "https://www.ehlers-danlos.org/",
+      "link": "https://go.eldritzh.com/go/eds-uk-zebra/site",
       "logo": "",
       "raised": "€0",
       "raisedMinor": 0,
@@ -140,7 +140,7 @@
     {
       "id": "save-the-children-bloodhunt",
       "name": "Save the Children",
-      "link": "https://www.savethechildren.org/",
+      "link": "https://go.eldritzh.com/go/save-the-children-bloodhunt/site",
       "logo": "",
       "raised": "€0",
       "raisedMinor": 0,
@@ -183,7 +183,7 @@
       "rank": 2,
       "first": "2026-12-17",
       "last": "2026-12-20",
-      "link": "https://store.steampowered.com/app/3509380/GrimKeep/",
+      "link": "https://go.eldritzh.com/go/grimkeep/site",
       "logo": "logos/grimkeep-42fa4b92.png"
     },
     {
@@ -194,7 +194,7 @@
       "rank": 2,
       "first": "2026-12-11",
       "last": "2026-12-14",
-      "link": "https://store.steampowered.com/app/4303930/Ashen_Swarm/",
+      "link": "https://go.eldritzh.com/go/ashen-swarm/site",
       "logo": ""
     },
     {
@@ -205,7 +205,7 @@
       "rank": 2,
       "first": "2026-12-13",
       "last": "2026-12-14",
-      "link": "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/",
+      "link": "https://go.eldritzh.com/go/gunseschaton/site",
       "logo": "",
       "partners": [
         {
@@ -231,7 +231,7 @@
       "rank": 2,
       "first": "2026-11-09",
       "last": "2026-11-30",
-      "link": "https://store.steampowered.com/app/3629430/DREADMOOR/",
+      "link": "https://go.eldritzh.com/go/dreadmoor/site",
       "logo": "logos/dreadmoor-bc702a5d.png"
     },
     {
@@ -242,7 +242,7 @@
       "rank": 2,
       "first": "",
       "last": "",
-      "link": "https://www.crytek.com/",
+      "link": "https://go.eldritzh.com/go/crytek/site",
       "logo": "",
       "note": "Hunt: Showdown"
     },
@@ -254,7 +254,7 @@
       "rank": 2,
       "first": "",
       "last": "",
-      "link": "https://www.fatshark.se/",
+      "link": "https://go.eldritzh.com/go/fatshark/site",
       "logo": "",
       "note": "Warhammer 40,000: Darktide"
     },
@@ -266,7 +266,7 @@
       "rank": 1,
       "first": "",
       "last": "",
-      "link": "https://nordvpn.com/",
+      "link": "https://go.eldritzh.com/go/nordvpn/site",
       "logo": ""
     },
     {
@@ -277,7 +277,7 @@
       "rank": 2,
       "first": "",
       "last": "",
-      "link": "https://nzxt.com/",
+      "link": "https://go.eldritzh.com/go/nzxt/site",
       "logo": ""
     },
     {
@@ -288,7 +288,7 @@
       "rank": 2,
       "first": "",
       "last": "",
-      "link": "https://www.sharkmob.com/",
+      "link": "https://go.eldritzh.com/go/sharkmob/site",
       "logo": "",
       "note": "Bloodhunt"
     },
@@ -300,7 +300,7 @@
       "rank": 2,
       "first": "",
       "last": "",
-      "link": "https://www.stunlock.com/",
+      "link": "https://go.eldritzh.com/go/stunlock-studios/site",
       "logo": "",
       "note": "V Rising"
     }
