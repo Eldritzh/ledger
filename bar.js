@@ -9,7 +9,8 @@
                                  right day even while Streamer.bot is off. Weekly things (derbies, tides,
                                  Dares, candles on their own) are never shown as events.
      hosted   1.16.0 (23 Dec): the forge's /web/hosted, the events Dave and the mods host (community nights, mod nights,
-                                 others): a banner while one runs and from a few hours before (siteHours), first in the
+                                 others): a banner from the moment the event is added until its evening ends (its next
+                                 evening: "Fri 9 Jan, 19:00", "tomorrow 19:00", "starts in 20 min", "now"), first in the
                                  row, in the event's own hue (violet community, moon blue mod nights, ember the rest), so
                                  it reads apart from the partners' gold. data-eldr-hosted="0" turns them off.
      banners  data/partners.json written by Partners :: Core. A banner is shown for every charity, every
@@ -463,7 +464,13 @@
     function hm(u) { var d = new Date(u * 1000); return ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2); }
     if (h.start <= now) return 'now, until ' + hm(h.end);
     var mins = Math.round((h.start - now) / 60);
-    return mins < 60 ? 'starts in ' + Math.max(1, mins) + ' min' : 'starts ' + hm(h.start);
+    if (mins < 60) return 'starts in ' + Math.max(1, mins) + ' min';
+    var d = new Date(h.start * 1000), td = new Date(now * 1000), tm = new Date((now + 86400) * 1000);
+    var same = function (x, y) { return x.getFullYear() === y.getFullYear() && x.getMonth() === y.getMonth() && x.getDate() === y.getDate(); };
+    if (same(d, td)) return 'today ' + hm(h.start);
+    if (same(d, tm)) return 'tomorrow ' + hm(h.start);
+    var wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][d.getDay()], mo = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][d.getMonth()];
+    return wd + ' ' + d.getDate() + ' ' + mo + ', ' + hm(h.start);
   }
   function drawHosted(h) {
     var hideKey = 'eldrTbHide:hosted:' + h.occ;
