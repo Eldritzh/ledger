@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:05:04Z",
+  "updated": "2026-12-25T10:25:10Z",
   "partners": [
     {
       "id": "goodfuncorp",
@@ -200,7 +200,7 @@
     {
       "id": "gunseschaton",
       "name": "Guns of Eschaton",
-      "label": "Ad",
+      "label": "ad",
       "type": "ad",
       "rank": 2,
       "first": "2026-12-13",
@@ -237,7 +237,7 @@
     {
       "id": "crytek",
       "name": "Crytek",
-      "label": "Ad",
+      "label": "ad",
       "type": "ad",
       "rank": 2,
       "first": "2020-01-03",
@@ -249,7 +249,7 @@
     {
       "id": "fatshark",
       "name": "Fatshark",
-      "label": "Ad",
+      "label": "ad",
       "type": "ad",
       "rank": 2,
       "first": "",
@@ -261,8 +261,8 @@
     {
       "id": "nordvpn",
       "name": "NordVPN",
-      "label": "Affiliate",
-      "type": "affiliate",
+      "label": "affiliate",
+      "type": "ad",
       "rank": 1,
       "first": "",
       "last": "",
@@ -272,7 +272,7 @@
     {
       "id": "nzxt",
       "name": "NZXT",
-      "label": "Ad",
+      "label": "ad",
       "type": "ad",
       "rank": 2,
       "first": "",
@@ -283,7 +283,7 @@
     {
       "id": "sharkmob",
       "name": "SharkMob",
-      "label": "Ad",
+      "label": "ad",
       "type": "ad",
       "rank": 2,
       "first": "",
@@ -295,9 +295,9 @@
     {
       "id": "stunlock-studios",
       "name": "Stunlock Studios",
-      "label": "Ad",
+      "label": "partner",
       "type": "ad",
-      "rank": 2,
+      "rank": 0,
       "first": "",
       "last": "",
       "link": "https://go.eldritzh.com/go/stunlock-studios/site",
