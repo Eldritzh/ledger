@@ -2,6 +2,46 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.104: Summoned
+
+*25 December 2026.* The week's streams now have one place in Discord, in your own time zone, and a ping for anyone who wants one.
+
+### The schedule
+- The Discord's schedule channel shows **the week's streams**: day, time and what's played. Times show in **your own time zone**.
+- A stream's line says 🔴 **Live now** while it runs.
+- The same week is on the **Twitch channel's schedule**.
+- **Summoned:** `/notify` in Discord, or the *Summon me* button on the post, pings you the moment Dave goes live, with the YouTube link too when he's live there. `/notify` again to stop.
+
+## Patch 0.103: Who Goes There
+
+*25 December 2026.* Stream nights get formats, every match gets a bet, and the dark starts choosing: a free shard for someone watching, omens chat picks, a Rift that hungers, and monsters that carry your names.
+
+### Stream nights
+- Some nights now have a **format**: the Bounty Bash, the Séance, Chat's loadout night, New game night, a cozy night and more. `!format` says what tonight is.
+- Every match or run opens a **bet for that game**: extract or die in Hunt, how far a roguelite run gets, who comes home in Darkest Dungeon, who escapes in co-op horror.
+- **The Bounty Bash:** the top-backed bounty is the match's contract. The board holds 8 contracts that night (was 5), and a kept contract pays its backers 175% (was 150%).
+
+### The Herald's Chosen
+- Now and then the Herald picks **someone who's watching right now**, lurkers included, everyone with the same odds, and hands them a free **Faint Rift Shard**.
+- Nobody is chosen twice in a stream while others are still waiting. `!fx <effect>` spends it on any Pact-tier effect.
+
+### The Omen at the gate
+- At the start of some runs chat gets a **free vote** between two Rift effects that work in this game, or sparing Dave for a 5-minute happy hour.
+- The winner doesn't fire at once: it waits in the dark and finds Dave on its own, a little later.
+
+### The Rift's Hunger
+- Every paid Rift effect (Pacts, Eldritch Pacts, bought shards, bits) and every Crowd Control spend during a run **feeds the Rift's Hunger**. Faint shards don't.
+- At 9 Pacts' worth it's full and chat votes: a **blessing** (Madness back to everyone who fed it, or a happy hour) or a **curse** (a Rift effect on Dave, free).
+- It shows on the Rift Heat card on stream, and empties when a new run starts.
+
+### Named monsters
+- Some monsters in the Delve and the Descend now carry **a name chat gave them**, with who named it. They can turn up on any ladder and drop what their kind drops.
+- Names are earned, never bought: Dave hands them out for the big moments. `!named` lists them.
+- When a named monster takes someone down, the one who named it gets 50 Madness and a line in chat.
+- The site's Wall of the Fallen and Bestiary show every named monster: who named it, where it turns up and how many delvers it has taken.
+
+**Developers' notes:** All of this is free on purpose. It gives people who only watch a reason to stay and a way in that costs nothing. Every part can be switched off on its own.
+
 ## Patch 0.102: The Rift's Tithe
 
 *24 December 2026.* Watching the stream now earns free Rift Shards: the Rift takes its tithe from everyone who stays a while.

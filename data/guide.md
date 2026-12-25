@@ -27,16 +27,16 @@ Sometimes the stream raises money for a cause instead of for itself. The card at
 Sounds you can play on stream by typing their name in chat, like `!steven`. Each sound has its own price, cooldown and audience: some are for everyone, some for subscribers and members, some for the special folks (others can still unlock those for a Pact). Cheering bits or a Super Chat with `!name` in the message plays it too, and happy hour makes Madness prices cheaper. One sound plays at a time.
 
 ## Page: bestiary
-Everything that lives in the dark beneath the stream. **Beings** break through onto the stream itself: type a Being's name in chat to banish it for Madness and Ichor. **The families** are what you meet when you `!descend`, raid or `!delve`: every enemy, the depth it lurks at, the lord at the bottom and the materials it drops for the Gibbering Forge. **Legendary horrors** turn up rarely in the deep and the abyss, or as raid bosses. How the Delve, Descend and raids play: [Into the Deep](/pages/the-deep).
+Everything that lives in the dark beneath the stream. **Beings** break through onto the stream itself: type a Being's name in chat to banish it for Madness and Ichor. **The families** are what you meet when you `!descend`, raid or `!delve`: every enemy, the depth it lurks at, the lord at the bottom and the materials it drops for the Gibbering Forge. **Legendary horrors** turn up rarely in the deep and the abyss, or as raid bosses. **Named in the deep** are the monsters chat has named: who named each one, and how many delvers it has taken. How the Delve, Descend and raids play: [Into the Deep](/pages/the-deep).
 
 ## Page: congregation
-The state of the congregation right now: which cult rules this month, how full Tsathoggua is and who feeds him most, the nemeses hunting the dark, and the Clipomania champions. Updated from the stream as it happens.
+The state of the congregation right now: which cult rules this month, how full Tsathoggua is and who feeds him most, the nemeses hunting the dark, the Clipomania champions, the Wall of the Fallen and the monsters chat has named. Updated from the stream as it happens.
 
 ## Page: hub
 Everything the stream keeps, written down.
 
 ## Hub: streams
-Dave usually streams on **Mondays, Thursdays and Saturdays**.
+Dave usually streams on **Mondays, Thursdays and Saturdays**. The week's exact times and games are in the Discord's schedule channel (shown in your own time zone) and on the Twitch channel's schedule; `/notify` in Discord pings you when Dave goes live.
 
 ## Page: investigator
 Everything you do earns XP: turning up on stream, playing the games, supporting, talking in the Discord (one message a minute counts, linked accounts), earning Onyx Tickets at the fair, and signing in here on eldritzh.com once a day. XP becomes levels, levels bring titles, talent points, a frame for your name and **rewards**: Madness every level, coffers every few levels, and shards, Pacts and an Eldritch Pact further up. Look anyone up by chat name below: their card shows the Investigator level in gold and, under **Skills**, the other things that level on their own, each in its own colour: Night Fishing (teal), the Delve (ember), the Discord rank (violet-blue) and standing at the Onyx Fair (lavender). The Talents tab is a tree you can click a build together in, and it writes the chat line that takes it. The Lineages and Occupations tabs say what each one is good and bad at. `!forget` in chat takes you off every page here.
@@ -48,7 +48,7 @@ All the XP everyone earns wakes Eldritzh, level by level. Every Awakening level 
 Cast a line with `!fish` or the *Go Fishing* reward. There are waters from Innsmouth Harbour to the Sea of Stars, each with its own fish and one legendary. `!water` tells you where your skill grows fastest, `!fish craft` makes bait from what the Delve brings up, and every derby hands its top three a coffer. Nothing is written in the journal below until somebody catches it. How it all works, waters, bait and ranks: [the Angler's Guide](/pages/anglers-guide).
 
 ## Page: rift
-Rift Shards are effects you keep for later: get one now and fire it on stream when you like. Shards also come out of coffers, level rewards and the Benison.
+Rift Shards are effects you keep for later: get one now and fire it on stream when you like. Shards also come out of coffers, level rewards and the Benison. Two kinds are free: everyone who watches 30 minutes of a stream gets a **Faint Rift Shard** (members more), and now and then the **Herald's Chosen**, someone watching picked with equal odds, gets one too. Faint shards fade when the stream ends. Every paid effect also feeds **the Rift's Hunger**: when it's full, chat votes a blessing or a curse.
 
 ## Page: fair
 The Onyx Fair of Inquanok comes to town the first week of every month. Turning up, staying, supporting, raids and the Litany earn **Onyx Tickets**, and so does chatting in the Discord and signing in here: one a day each while the fair is in town; spend them on the booth's prizes (they play on stream), at the Merchant from Leng's stall (bait, Delve tools, relics, Pacts, now and then an Eldritch Pact), or let the Veiled Priest read your fortune for a timed boon. Everything you do at the fair raises your **standing**, from *Stranger at the Gate* through *Familiar Face* and *Friend of Inquanok* to *Trusted of the Merchant from Leng*, and each step brings a perk: more tickets from fortunes, an extra ticket for turning up, cheaper wares, one more trade a day. Signing in on eldritzh.com while the fair is in town counts too. `!fair` shows your tickets and standing.
@@ -92,6 +92,18 @@ The viewer queue is how you get to play with Dave: `!join` costs Madness (free f
 ## Omens & Curses
 Every check-in rolls an omen: usually a small boon, sometimes a minor curse. Curses can be lifted by paying Madness, a Pact, by someone else cleansing you, or by chanting together.
 
+## Stream nights
+Some nights have a **format**: the Bounty Bash (chat sets the contracts), the Séance (lights out, a horror game chat picked, the Omen every run), Chat's loadout night, New game night, a cozy night, viewer games and the Month of the Deep in October. `!format` says what tonight is. Every format, and every ordinary night, does three things on its own:
+
+- **A bet every match or run**, made for the game.
+- **The Herald's Chosen:** someone who's watching right now, lurkers too, everyone with the same odds, gets a free Faint Rift Shard. Nobody is chosen twice in a stream while others wait. Spend it with `!fx <effect>` on any Pact-tier effect before the stream ends.
+- **The Omen at the gate:** at the start of some runs, a free vote between two Rift effects that work in this game, or sparing Dave (a short happy hour for everyone). The winner waits in the dark and finds Dave on its own, a little later.
+
+And the **Rift's Hunger** fills with every paid Rift effect and Crowd Control spend during a run (Faint shards don't count). At 9 Pacts' worth chat votes: a **blessing** (Madness back to everyone who fed it, or a happy hour) or a **curse** (a free Rift effect on Dave). You'll see it on the Rift Heat card on stream.
+
+## Named monsters
+Some monsters in the Delve and the Descend carry **a name chat gave them**. They turn up on every ladder, drop what their family drops, and when one takes a delver down, the one who named it gets a little Madness. Names are earned, never bought: Dave hands them out for the big moments, like winning a Bounty Bash. `!named` lists them; the Wall of the Fallen and the Bestiary show them all, with who named them and how many they've taken.
+
 ## Effects, Support & Patrons
 `!fx` spends Pacts on effects that hit the stream and Dave's game live: eyes, ichor, tentacles and worse on screen, sounds, and the hands of the void that move Dave in-game. The disruptive ones cost an Eldritch Pact, and chat gets a few seconds to `!seal` them with an Elder Sign. Some effects need three of you to open a ritual circle together, some belong to one cult's faithful, and `!fx roll` lets the rift choose (it sometimes bites back). Every effect makes the rift more unstable; push it far enough and a Rift Storm brings everything through at once. Ko-fi and Fourthwall support is bound to your account with `!claim`, so it counts toward your rewards like bits and subs do.
 
@@ -105,7 +117,7 @@ When Dave dies in-game, chat can mourn him within 20 seconds for a little Madnes
 Join one of eight cults with `!cult join`. Each has a small boon of its own. Everything you do earns glory for your cult, and the cult with the most glory at the end of the month is crowned and its faithful are rewarded.
 
 ## Prophecies & Bounties
-**Prophecies** are bets on what happens next on stream; winners split the losers' stakes. **Bounties** are challenges you post for Dave with Madness behind them; if he pulls it off, every backer gets 150% back.
+**Prophecies** are bets on what happens next on stream; winners split the losers' stakes. Most matches and runs open one by themselves, made for the game Dave is playing: extract or die in Hunt, how far a roguelite run gets, who comes home from a Darkest Dungeon expedition. Type the number to bet 100 Madness, or `!foresee` to bet more. **Votes** are free: type the number of your pick. **Bounties** are challenges you post for Dave with Madness behind them; if he pulls it off, every backer gets 150% back (175% on a Bounty Bash night, when the top-backed bounty becomes the match's contract).
 
 ## Dreams, Haunts & the Old Words
 Send your dreamer on an expedition into the Dreamlands and hear what they found half a day later. Haunt someone with a whisper that finds them the next time they speak. And when enough voices chant the old words together, something answers.

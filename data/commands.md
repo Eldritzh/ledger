@@ -367,6 +367,7 @@ Every stream day you chat on climbs you through **25 ranks in 5 circles**, from 
 ## 🕯 Our events
 | Command | What it does |
 |---|---|
+| `/notify` (Discord) | Become **Summoned**: a ping when Dave goes live (with the Twitch link, and YouTube's when he's live there too) (`/notify` again to stop). The schedule channel's weekly post has a *Summon me* button too, and shows every stream in your own time zone |
 | `/events` (Discord) | Community nights, mod nights and the other evenings we host: what runs now and what's coming in the next two weeks. They're also on a banner on eldritzh.com until they've run |
 
 ## 🎄 The Calendar
@@ -452,6 +453,26 @@ Send effects into Dave's game through Crowd Control. Every coin you spend on an 
 | `!cc` | Your effects and coins so far, and how many paid coins until your next Pact (`!cc <name>` for someone else's) |
 | `!cc top` | The five who've spent the most coins |
 
+## 📜 Stream nights
+Some nights have a format: the Bounty Bash, the Séance, Chat's loadout night and more. Every match or run opens a bet on the game, and now and then two other things happen:
+
+- **The Herald's Chosen:** someone who's watching right now (lurkers too, everyone with the same odds) is handed a free Faint Rift Shard: `!fx <effect>` wakes any Pact-tier effect.
+- **The Omen at the gate:** a free vote between two Rift effects (or sparing Dave for a short happy hour). The winner waits in the dark and finds Dave on its own, a little later.
+- **The Rift's Hunger:** every paid Rift effect and Crowd Control spend during a run feeds it. When it's full (9 Pacts' worth), chat votes: a blessing (Madness back to everyone who fed it, or a happy hour) or a curse (a Rift effect on Dave, free).
+
+| Command | What it does |
+|---|---|
+| `!format` | Tonight's format and what it is |
+| `1` / `2` … | Bet on the match (100 Madness) or vote, whichever is open |
+| `!fx <effect>` | Spend a Faint Rift Shard from the Herald (or the tithe for watching) on any Pact-tier effect |
+
+## 🩸 Named monsters
+Some monsters in the Delve and the Descend carry a name chat gave them. Names are earned, never bought: Dave hands them out for the big moments. When a named monster takes someone down, the one who named it gets a little Madness.
+
+| Command | What it does |
+|---|---|
+| `!named` | The named monsters and who named them |
+
 ## 🐫 The Merchant from Leng
 | Command | What it does |
 |---|---|
@@ -480,7 +501,7 @@ Everything you do earns glory for your cult: chatting, check-ins, banishes, feed
 ## 🔮 Prophecies & Bounties
 | Command | What it does |
 |---|---|
-| `1` / `2` … | While a prophecy takes bets, typing the number bets 100 Madness on it. During a free vote, it's your (free) vote |
+| `1` / `2` … | While a prophecy takes bets, typing the number bets 100 Madness on it. During a free vote (the Omen at the gate, the Rift's Hunger and the rest), it's your free vote |
 | `!foresee 1 500` | Bet any amount on a prophecy's outcome. Winners split the losers' stakes |
 | `!foresee 1 vision` | Spend a vision from a Dreamland Seek: a free bet (300 Madness) that wins a share if you're right |
 | `!vote` | The running vote and its count. `!vote 2` also votes |

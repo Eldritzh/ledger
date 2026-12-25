@@ -302,6 +302,9 @@ These work across the stream, not only below it. Relics you forge arrive in your
 | **Void Dust** | Goes into Charms, Infusions, Banes, Gate Keys, bait and spells | settles on those who linger in chat; duels shed it; the Merchant sells it |
 | **Black Wax** | Goes into Ritual Candles and Shoggoth Jelly | Cultists drop it now and then; the Merchant sells it |
 
+## Named monsters
+Some enemies carry **a name chat gave them**: a lasting mark for the big moments, like winning a Bounty Bash. A named monster belongs to a family, so it drops that family's materials, and it can turn up on every ladder and branch of the Delve, in every Descend depth and in raids (a few keep to the depths they were named for). When one takes a delver down, the one who named it gets a little Madness and chat hears of it. `!named` lists them; the [Wall of the Fallen](/pages/congregation) and the [Bestiary](/pages/bestiary) show who named each one and how many it has taken.
+
 ## The families and their materials
 Every enemy below belongs to a **family**. Each family drops its commons, a rare, and from its lord a boss material; twelve commons press into one rare at the forge. Its **lure** steers the Delve and Descend toward it, and its **Gate Key** (forged from three of its rares, ten of its commons and five Void Dust) opens its lord's vault. Legendary horrors have families of their own. The [Bestiary](/pages/bestiary) lists every enemy, the depth it lurks at and exactly what it drops.
 
