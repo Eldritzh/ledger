@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:52:33.1236389Z",
+  "updated": "2026-12-25T09:45:20.8258739Z",
   "unlocked": [
     "toad",
     "margins",
@@ -21,7 +21,7 @@
     "tsath_fills": 27,
     "messages": 2825,
     "banishes": 108,
-    "delve_bottoms": 31,
+    "delve_bottoms": 32,
     "sunwait_candles": 6,
     "deaths": 30,
     "gilded_merchants": 1,
@@ -196,7 +196,7 @@
           "need": 4
         }
       ],
-      "wait": "only during a Moon Night"
+      "wait": ""
     },
     "wheel": {
       "pct": 0.0,
