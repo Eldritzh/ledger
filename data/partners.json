@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:33:13Z",
+  "updated": "2026-12-25T10:05:04Z",
   "partners": [
     {
       "id": "goodfuncorp",
@@ -240,10 +240,10 @@
       "label": "Ad",
       "type": "ad",
       "rank": 2,
-      "first": "",
-      "last": "",
+      "first": "2020-01-03",
+      "last": "2026-08-30",
       "link": "https://go.eldritzh.com/go/crytek/site",
-      "logo": "",
+      "logo": "logos/crytek-ffa3afda.jpg",
       "note": "Hunt: Showdown"
     },
     {
