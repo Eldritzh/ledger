@@ -421,6 +421,7 @@ Some sounds are cheaper (or free) for subs, members and the special folk. Happy 
 |---|---|
 | *A partner's sale* | While a partner runs a sale or an event (Black Week, say), it may bring its own chat command, like `!blackweek` for the code. It shows on the partner's card on the Partners page and in its Discord post while it runs |
 | `!fx heat` | Which Rift effects run hot right now (they rest longer for a while after a lot of use) and when they cool |
+| `!fx faint` | Your Faint Rift Shards this stream: watch 30 minutes of a stream and the Rift's tithe gives you one (members more). Each pays one Pact-tier `!fx` before any Pact; they fade when the stream ends |
 | `!fx <name>` | Fire an effect on stream: uses a Rift Shard you hold for it, otherwise a Pact. If the dark is busy, it waits its turn |
 | `!fx <name> pact` | Pay with a Pact even if you hold that shard |
 | *Cheer / tip / Super Chat* | Name an effect in the message (`Cheer500 !fx eye`, `fx eye`, `#eye`) and it comes through once the amount reaches its price (300 bits for most, 1000 for the Eldritch ones), or cheer an effect's own number (666 bits: The Watching Eye) |
@@ -442,6 +443,14 @@ Some sounds are cheaper (or free) for subs, members and the special folk. Happy 
 | `!partners` | The stream's current partners and their commands |
 | `!charity` | The cause we're raising for right now: how much is in, the goal and where to give |
 | `!stirring` | How close the stars are to a hype train |
+
+## 🎮 Crowd Control
+Send effects into Dave's game through Crowd Control. Every coin you spend on an effect that goes through earns Madness, and paid coins add up to Pacts.
+
+| Command | What it does |
+|---|---|
+| `!cc` | Your effects and coins so far, and how many paid coins until your next Pact (`!cc <name>` for someone else's) |
+| `!cc top` | The five who've spent the most coins |
 
 ## 🐫 The Merchant from Leng
 | Command | What it does |

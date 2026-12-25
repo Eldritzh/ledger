@@ -2,6 +2,18 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.102: The Rift's Tithe
+
+*24 December 2026.* Watching the stream now earns free Rift Shards: the Rift takes its tithe from everyone who stays a while.
+
+### The Rift
+- Watch 30 minutes of a stream (chatting or not) and you get a **Faint Rift Shard**. Subs, YouTube members and eldritzh.com members get one more per tier.
+- `!fx <effect>` spends a Faint shard on a Pact-tier effect before it takes a Pact. Eldritch effects still need Eldritch Pacts.
+- Faint shards fade when the stream ends: use them while it's live. `!fx faint` shows how many you hold.
+- An effect that gets sealed or refunded gives the Faint shard back.
+
+**Developers' notes:** Free shards for being here, not for paying: a reason to stay for the whole stream and try an effect you'd never spend a Pact on. They fade at the end so they never compete with the shards people buy.
+
 ## Patch 0.101: Standing in the Dark
 
 *23 December 2026.* See where you stand on the Madness board, on stream and in Discord.
