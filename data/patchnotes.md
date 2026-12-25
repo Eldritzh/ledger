@@ -15,6 +15,10 @@
 
 **Developers' notes:** A few favourites could be fired again and again while the rest sat unused. Heat spreads the fun across more effects without raising any price.
 
+### Hotfixes
+- *25 December:* Past patrons on the Partners page now always show their tag (Partner, Affiliate or Ad).
+
+
 ## Patch 0.99: Our Own Nights
 
 *23 December 2026.* Community nights, mod nights and the other evenings we host now show in Discord and on the site.
