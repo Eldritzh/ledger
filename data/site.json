@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25T10:54:26Z",
+  "updated": "2026-12-25T11:15:44Z",
   "version": "1.8.1",
-  "reason": "routine",
+  "reason": "!web push",
   "files": {
     "story_chapters.json": "2026-11-04T19:52:27Z",
     "story_state.json": "2026-12-25T09:49:24Z",
@@ -30,7 +30,8 @@
     "live.json": "2026-12-21T21:39:23Z",
     "deep.md": "2026-12-13T18:49:52Z",
     "angling.md": "2026-12-13T18:49:52Z",
-    "pyramid.md": "2026-12-21T19:29:17Z"
+    "pyramid.md": "2026-12-21T19:29:17Z",
+    "systems.json": "2026-12-25T11:15:44Z"
   },
   "staffApi": "https://forge-web.warden.se",
   "membersPage": "https://eldritzh.com/pages/sanctum"
