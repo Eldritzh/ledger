@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.63.0';   // 1.63.0 (25 Dec): a switched-off part of a merged page (the Pyramid in the Delve, the Angler's Guide, Circles, the fallen) or of My character (a tab) is left out; 1.62.0 (25 Dec): a page of a part Dave has switched off (data/systems.json) says it's resting, and leaves the index; 1.61.0 (25 Dec): Past patrons' cards have no link any more (only the running patrons link out); 1.60.0 (25 Dec): Past patrons show every one's tag, Ad included (Partner, Affiliate, Ad: from its file's label or type); 1.59.0 (23 Dec): Auditions (page auditions): Dave's own list of voice auditions with due dates, only with his staff key (nobody else sees anything, not even that it exists): overdue, this week, later, done; add, edit, change status and remove on the page; 1.58.0 (23 Dec): the calendar (page advent, also calendar): every running calendar's doors from the forge; signed in, today's door opens with a click and shows its gift, a missed day stays locked, the same doors as /advent in Discord; a running partner campaign's own chat commands on its card; 1.57.0 (23 Dec): the Partner portal's link clicks from a place it has no name for count as 'elsewhere'; 1.56.0 (23 Dec): Book a call: a button on About Eldritzh and the voice page (unless it names its own booking page), and in the Partners and Charity pages' contact lines (site.json bookingUrl, else https://book.eldritzh.com); 1.55.0 (23 Dec): sign in with Discord too (a Discord linked to a stream name; an unlinked one is told to /link first); 1.54.0 (24 Dec): the Privacy Policy and Terms of Service pages (privacy.md, terms.md); the sign-in box says that signing in agrees to them (and to YouTube's terms); 1.53.0 (22 Dec): What members get (page perks): every tier's weekly and monthly gifts and the other perks, from the live settings; signed in: your tier, your own arrival greeting (tier 2 and up) and this month's chosen Rift Shard; 1.52.0 (22 Dec): Sign in with Twitch or YouTube at the top of the index (the forge's /web/auth): the sign-in becomes the page's key, so the Codex, the Rift, the Fair and the rest know you; Sign out; 1.51.0 (20 Dec): 1.51.0 (20 Dec): the Links page (page links, also referrals): every place to find Eldritzh in groups, from nav.txt's "Links: …" lines and the Work with me pages, with the referral links; the tentacles come from bar.js on every page of the shop when it draws them (the Ledger's own layer steps aside); 1.50.0 (20 Dec): 1.50.0 (20 Dec): Dave's tentacles rise faintly from the bottom of the window behind every Ledger page (img/tentacle-*.webp; data-eldr-tentacles="0" turns them off); 1.49.0 (20 Dec): the Commands page's parts link the page that explains them; its own row of section links gives way to the index's On this page; 1.48.0 (20 Dec): The Congregation with Wall of the Fallen (the fallen, the Pyramid's week, bounties) as one page; the Onyx Fair in the index only while it runs; 1.47.0 (20 Dec): Play merged: The Delve (Into the Deep + the Black Pyramid), Night Fishing (+ the Angler's Guide), Pacts and Circles; the old addresses open the merged page at their part; 1.46.0 (20 Dec): My character: the Investigator, the Codex, the Order, your shards and your Delve as one page with tabs (the old addresses open their tab, #tab-<name> too); the members' page unchanged; 1.45.0 (20 Dec): The Ledger is Start here: what this is, find yourself, on now and next (live, events, the stream days), how to start, then every page by group (guide.md: Hub: start, Hub: streams); 1.44.0 (20 Dec): the index on the left of every page (nav.txt's groups and pages, a find box for pages, this page's parts and viewers, "On this page" under the page you're on, marked as you scroll); on phones one bar opens it as a drawer; pages with the group Footer go under the page; it replaces the row of links; 1.43.0 (20 Dec): the About Dave page (aboutme: who Dave is, quick facts, links to Voice, Charity, Partners and the media kit, Worked with and Causes from partners.json, edited on the page with Dave's key like the voice page); Past patrons show what we did together (the game), Past causes from before the system show what was raised and link the fundraiser; 1.42.0 (18 Dec): the voice acting page (?page=voice): demos, what I voice, credits, stream clips, about, studio, kind words, booking and email on every section; edited on the page itself with Dave's staff key (Edit page), uploads to the forge; 1.41.0 (18 Dec): Your shards: your collection (sets and how far along), your wishlist, the market (sell a shard for Madness, Pacts or another shard; buy one; take yours back) and offers to one person (accept, decline, take back); the Rift page: the congregation's stall and Most wished for; 1.40.0 (18 Dec): Past patrons on the Partners page (every partner, affiliate and ad from before, under the contact line, newest first, with their dates and link); the Charity page's Past causes under its contact line, a cause that raised nothing included; 1.39.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.38.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists; 1.37.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal; 1.36.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned; 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.64.0';   // 1.64.0 (25 Dec): the media kit (page mediakit, also media-kit): who Eldritzh is, followers per platform (Twitch and YouTube live from the forge), the numbers Dave picks, audience, games, how partners are shown, what he's available for, a card of example rates (each one negotiable), worked with and causes from partners.json, contact; edited on the page with Dave's key; prints as a one-page PDF; 1.63.0 (25 Dec): a switched-off part of a merged page (the Pyramid in the Delve, the Angler's Guide, Circles, the fallen) or of My character (a tab) is left out; 1.62.0 (25 Dec): a page of a part Dave has switched off (data/systems.json) says it's resting, and leaves the index; 1.61.0 (25 Dec): Past patrons' cards have no link any more (only the running patrons link out); 1.60.0 (25 Dec): Past patrons show every one's tag, Ad included (Partner, Affiliate, Ad: from its file's label or type); 1.59.0 (23 Dec): Auditions (page auditions): Dave's own list of voice auditions with due dates, only with his staff key (nobody else sees anything, not even that it exists): overdue, this week, later, done; add, edit, change status and remove on the page; 1.58.0 (23 Dec): the calendar (page advent, also calendar): every running calendar's doors from the forge; signed in, today's door opens with a click and shows its gift, a missed day stays locked, the same doors as /advent in Discord; a running partner campaign's own chat commands on its card; 1.57.0 (23 Dec): the Partner portal's link clicks from a place it has no name for count as 'elsewhere'; 1.56.0 (23 Dec): Book a call: a button on About Eldritzh and the voice page (unless it names its own booking page), and in the Partners and Charity pages' contact lines (site.json bookingUrl, else https://book.eldritzh.com); 1.55.0 (23 Dec): sign in with Discord too (a Discord linked to a stream name; an unlinked one is told to /link first); 1.54.0 (24 Dec): the Privacy Policy and Terms of Service pages (privacy.md, terms.md); the sign-in box says that signing in agrees to them (and to YouTube's terms); 1.53.0 (22 Dec): What members get (page perks): every tier's weekly and monthly gifts and the other perks, from the live settings; signed in: your tier, your own arrival greeting (tier 2 and up) and this month's chosen Rift Shard; 1.52.0 (22 Dec): Sign in with Twitch or YouTube at the top of the index (the forge's /web/auth): the sign-in becomes the page's key, so the Codex, the Rift, the Fair and the rest know you; Sign out; 1.51.0 (20 Dec): 1.51.0 (20 Dec): the Links page (page links, also referrals): every place to find Eldritzh in groups, from nav.txt's "Links: …" lines and the Work with me pages, with the referral links; the tentacles come from bar.js on every page of the shop when it draws them (the Ledger's own layer steps aside); 1.50.0 (20 Dec): 1.50.0 (20 Dec): Dave's tentacles rise faintly from the bottom of the window behind every Ledger page (img/tentacle-*.webp; data-eldr-tentacles="0" turns them off); 1.49.0 (20 Dec): the Commands page's parts link the page that explains them; its own row of section links gives way to the index's On this page; 1.48.0 (20 Dec): The Congregation with Wall of the Fallen (the fallen, the Pyramid's week, bounties) as one page; the Onyx Fair in the index only while it runs; 1.47.0 (20 Dec): Play merged: The Delve (Into the Deep + the Black Pyramid), Night Fishing (+ the Angler's Guide), Pacts and Circles; the old addresses open the merged page at their part; 1.46.0 (20 Dec): My character: the Investigator, the Codex, the Order, your shards and your Delve as one page with tabs (the old addresses open their tab, #tab-<name> too); the members' page unchanged; 1.45.0 (20 Dec): The Ledger is Start here: what this is, find yourself, on now and next (live, events, the stream days), how to start, then every page by group (guide.md: Hub: start, Hub: streams); 1.44.0 (20 Dec): the index on the left of every page (nav.txt's groups and pages, a find box for pages, this page's parts and viewers, "On this page" under the page you're on, marked as you scroll); on phones one bar opens it as a drawer; pages with the group Footer go under the page; it replaces the row of links; 1.43.0 (20 Dec): the About Dave page (aboutme: who Dave is, quick facts, links to Voice, Charity, Partners and the media kit, Worked with and Causes from partners.json, edited on the page with Dave's key like the voice page); Past patrons show what we did together (the game), Past causes from before the system show what was raised and link the fundraiser; 1.42.0 (18 Dec): the voice acting page (?page=voice): demos, what I voice, credits, stream clips, about, studio, kind words, booking and email on every section; edited on the page itself with Dave's staff key (Edit page), uploads to the forge; 1.41.0 (18 Dec): Your shards: your collection (sets and how far along), your wishlist, the market (sell a shard for Madness, Pacts or another shard; buy one; take yours back) and offers to one person (accept, decline, take back); the Rift page: the congregation's stall and Most wished for; 1.40.0 (18 Dec): Past patrons on the Partners page (every partner, affiliate and ad from before, under the contact line, newest first, with their dates and link); the Charity page's Past causes under its contact line, a cause that raised nothing included; 1.39.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.38.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists; 1.37.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal; 1.36.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned; 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -2097,6 +2097,185 @@
         el('div', { class: 'eldr-keyrow' }, [save, el('button', { class: 'eldr-chip', type: 'button', text: 'Cancel', onclick: function () { show(d); } })]), note]));
     }
     return loadAll().then(function (r) { pj = r[1]; show(r[0]); return [root]; }).catch(function () { return [empty('This page could not be loaded right now.')]; });
+  }
+
+  // ======================================================================= 1.64.0 (25 Dec): the media kit
+  // Content from the forge (GET /web/mediakit, mediakit.py), edited right here with Dave's key like the About page.
+  // Twitch followers and YouTube subscribers come from the forge itself; the rest Dave types with the date it was true.
+  // The rates card shows example prices, every one "negotiable" (Dave: example prices, explicitly negotiable).
+  var MK_NAMES = { twitch: 'Twitch', youtube: 'YouTube', instagram: 'Instagram', tiktok: 'TikTok', facebook: 'Facebook', x: 'X', discord: 'Discord', other: 'Other' };
+  function mkStyles() {
+    if (document.getElementById('eldr-mk-style')) return;
+    var st = document.createElement('style'); st.id = 'eldr-mk-style';
+    st.textContent = [
+      '.eldr-site .mk-plats{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}',
+      '.eldr-site .mk-plat{border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:14px}',
+      '.eldr-site .mk-big{font-size:2rem;font-family:Cinzel,serif;line-height:1.1}',
+      '.eldr-site .mk-stat{display:flex;justify-content:space-between;gap:8px;font-size:.9rem;border-top:1px solid rgba(255,255,255,.08);padding-top:4px;margin-top:4px}',
+      '.eldr-site .mk-total{font-size:1.1rem;margin-top:6px}',
+      '.eldr-site .mk-rates{width:100%;border-collapse:collapse}',
+      '.eldr-site .mk-rates td{padding:8px 6px;border-top:1px solid rgba(255,255,255,.1)}',
+      '.eldr-site .mk-rates td.p{text-align:right;white-space:nowrap;font-weight:600}',
+      '.eldr-site .mk-neg{font-size:.75rem;opacity:.75;font-weight:400;margin-left:6px}',
+      '@media print{body *{visibility:hidden}.eldr-site.mk-print,.eldr-site.mk-print *{visibility:visible}.eldr-site.mk-print{position:absolute;left:0;top:0;width:100%;color:#111;background:#fff}' +
+        '.eldr-site.mk-print .eldr-card{background:#fff!important;border:1px solid #ccc!important;box-shadow:none!important;break-inside:avoid;margin:6px 0;padding:10px}' +
+        '.eldr-site.mk-print .eldr-staffbar,.eldr-site.mk-print .mk-noprint,.eldr-site.mk-print .eldr-index,.eldr-site.mk-print .eldr-tentacles{display:none!important}' +
+        '.eldr-site.mk-print a{color:#111!important;text-decoration:none}.eldr-site.mk-print .mk-plat{border-color:#ccc}}'
+    ].join('\n');
+    document.head.appendChild(st);
+  }
+  function mediaKit(ctx) {
+    var api = ctx.site && ctx.site.staffApi;
+    if (!api) return Promise.resolve([empty('The media kit is not set up yet.')]);
+    mkStyles();
+    var base = api.replace(/\/+$/, ''), key = stored(STAFF_KEY);
+    var root = el('div', { class: 'vo mk' }), pj = null;
+    if (ctx.root) ctx.root.classList.add('mk-print');
+    function media(u) { return /^\/web\/voice\/media\//.test(u || '') ? base + u : u; }
+    function n(v) { return Number(v || 0).toLocaleString('en-US'); }
+    function short(v) { v = Number(v || 0); return v >= 10000 ? (Math.round(v / 100) / 10) + 'k' : n(v); }
+    function sec(title, kids, cls) { return el('section', { class: 'eldr-card vo-sec' + (cls ? ' ' + cls : '') }, [el('h2', { text: title })].concat(kids)); }
+    function loadAll() {
+      return Promise.all([
+        fetch(base + '/web/mediakit', { headers: key ? { 'X-Staff-Key': key } : {}, cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.json(); }),
+        load('partners.json').catch(function () { return null; })]);
+    }
+    function show(d) {
+      root.innerHTML = '';
+      if (!d || !d.ok) { root.appendChild(empty('The media kit could not be loaded right now.')); return; }
+      if (!d.published && !d.admin) {
+        root.appendChild(el('section', { class: 'eldr-card vo-soon' }, [el('h2', { text: 'Media kit' }),
+          el('p', { class: 'eldr-muted', text: 'The media kit opens soon. Until then, reach me at dave@eldritzh.com.' })]));
+        return;
+      }
+      if (d.admin) root.appendChild(el('div', { class: 'eldr-staffbar' }, [
+        el('span', { text: d.published ? 'You can edit the kit (only your key sees the button).' : 'Preview: only your key sees the kit until you tick "Published".' }),
+        el('button', { class: 'eldr-btn', type: 'button', text: 'Edit kit', onclick: function () { edit(d); } })]));
+      page(d).forEach(function (x) { if (x) root.appendChild(x); });
+    }
+    function page(d) {
+      var out = [], c = d.contact || {};
+      out.push(el('section', { class: 'eldr-card vo-hero' }, [
+        d.photo ? el('img', { class: 'vo-photo', src: media(d.photo), alt: d.name, loading: 'lazy' }) : null,
+        el('div', { class: 'vo-id' }, [
+          d.category ? el('div', { class: 'eldr-small eldr-muted', text: d.category }) : null,
+          el('h1', { text: d.name || 'Media kit' }),
+          d.tagline ? el('p', { class: 'vo-tag', text: d.tagline }) : null,
+          d.total ? (function () { var on = (d.platforms || []).filter(function (p) { return p.followers > 0; });
+            return el('div', { class: 'mk-total' }, [el('strong', { text: short(d.total) }), on.length === 1 ? ' followers on ' + (MK_NAMES[on[0].platform] || on[0].platform) : ' followers across ' + on.length + ' platforms']); })() : null,
+          el('div', { class: 'vo-cta mk-noprint' }, [
+            c.email ? el('a', { class: 'eldr-btn', href: 'mailto:' + c.email, text: 'Work with me' }) : null, ' ',
+            el('a', { class: 'eldr-btn ghost', href: bookUrl(ctx), target: '_blank', rel: 'noopener', text: 'Book a call' }), ' ',
+            el('button', { class: 'eldr-btn ghost', type: 'button', text: 'Save as PDF', onclick: function () { window.print(); } })])])]));
+      if (d.about) out.push(sec('About', d.about.split(/\n\s*\n/).map(function (p) { return el('p', { text: p.trim() }); }).concat([
+        el('dl', { class: 'ab-facts' }, [d.schedule ? el('div', null, [el('dt', { text: 'Live' }), el('dd', { text: d.schedule })]) : null,
+          d.languages ? el('div', null, [el('dt', { text: 'Languages' }), el('dd', { text: d.languages })]) : null,
+          (d.games || []).length ? el('div', null, [el('dt', { text: 'Plays' }), el('dd', { text: d.games.join(' · ') })]) : null])])));
+      var plats = (d.platforms || []).filter(function (p) { return p.followers > 0 || (p.stats || []).some(function (s) { return s.value; }); });
+      if (plats.length) out.push(sec('Platforms', [el('div', { class: 'mk-plats' }, plats.map(function (p) {
+        var stats = (p.stats || []).filter(function (s) { return s.value; });
+        return el('div', { class: 'mk-plat' }, [
+          el('div', { class: 'eldr-small eldr-muted' }, [p.url ? el('a', { href: p.url, target: '_blank', rel: 'noopener', text: MK_NAMES[p.platform] || p.platform }) : (MK_NAMES[p.platform] || p.platform)]),
+          p.followers ? el('div', { class: 'mk-big', text: short(p.followers) }) : null,
+          p.followers ? el('div', { class: 'eldr-small eldr-muted', text: (p.platform === 'youtube' ? 'subscribers' : 'followers') + (p.asOf ? ' · ' + (p.live ? 'updated ' : 'as of ') + p.asOf : '') }) : null
+        ].concat(stats.map(function (s) { return el('div', { class: 'mk-stat' }, [el('span', { text: s.label }), el('strong', { text: s.value })]); })));
+      }))]));
+      if ((d.audience || []).length) out.push(sec('Audience', [el('dl', { class: 'ab-facts' }, d.audience.map(function (a) { return el('div', null, [el('dt', { text: a.label }), el('dd', { text: a.value })]); })),
+        d.audienceAsOf ? el('p', { class: 'eldr-small eldr-muted', text: 'As of ' + d.audienceAsOf + '.' }) : null]));
+      if ((d.available || []).length || (d.shows || []).length) out.push(sec('Working together', [
+        (d.available || []).length ? el('div', null, [el('h3', { text: 'Available for' }), el('div', { class: 'vo-chips' }, d.available.map(function (x) { return el('span', { class: 'eldr-chip', text: x }); }))]) : null,
+        (d.shows || []).length ? el('div', null, [el('h3', { text: 'How partners are shown' }), el('ul', null, d.shows.map(function (x) { return el('li', { text: x }); }))]) : null]));
+      if (d.showRates !== false && (d.rates || []).length) out.push(sec(d.ratesTitle || 'Example rates, open to discussion', [
+        d.ratesNote ? el('p', { class: 'eldr-small eldr-muted', text: d.ratesNote }) : null,
+        el('table', { class: 'mk-rates' }, d.rates.map(function (r) {
+          return el('tr', null, [el('td', null, [el('strong', { text: r.label }), r.unit ? el('span', { class: 'eldr-small eldr-muted', text: ' · ' + r.unit }) : null]),
+            el('td', { class: 'p' }, [r.price ? r.price + ' ' + (d.currency || 'USD') : 'Ask', el('span', { class: 'mk-neg', text: 'negotiable' })])]);
+        }))], 'mk-rate'));
+      var parts = pj ? (pj.partners || []).filter(function (p) { return !isCause(p); }).concat(pj.past || []) : [];
+      var seen = {}; parts = parts.filter(function (p) { var k = String(p.name || '').toLowerCase(); if (!k || seen[k]) return false; seen[k] = 1; return true; });
+      if (d.showWorked && parts.length) out.push(sec('Worked with', [el('div', { class: 'eldr-grid ab-worked' }, parts.map(function (p) {
+        var u = logoUrl(p.logo);
+        return el('div', { class: 'pt ab-co' }, [u ? el('div', { class: 'pt-plate' }, logoImg(u, p.name + ' logo')) : null, el('strong', { text: p.name })]);
+      }))]));
+      var causes = pj ? (pj.partners || []).filter(isCause).concat(pj.causes || []) : [];
+      if (d.showCauses && causes.length) out.push(sec('Causes we\'ve raised for', [el('ul', { class: 'ab-causes' }, causes.map(function (x) {
+        var r = x.charity ? x.charity.raised : (x.raisedMinor > 0 ? x.raised : x.raisedText || '');
+        return el('li', null, [el('strong', { text: x.name }), r ? el('span', { class: 'eldr-muted', text: ' · ' + r + ' raised' }) : null]);
+      }))]));
+      out.push(el('section', { class: 'eldr-card vo-sec vo-end' }, [el('h2', { text: 'Let\'s work together' }),
+        c.text ? el('p', { text: c.text }) : null,
+        c.email ? el('p', null, ['Business inquiries: ', el('a', { href: 'mailto:' + c.email, text: c.email })]) : null]));
+      return out;
+    }
+    // ---------------------------------------------------------------- the editor (Dave's key only)
+    function edit(d) {
+      var w = JSON.parse(JSON.stringify(d)), note = el('p', { class: 'eldr-keymsg' });
+      ['ok', 'admin', 'updated', 'total'].forEach(function (k) { delete w[k]; });
+      (w.platforms || []).forEach(function (p) { delete p.live; });
+      w.contact = w.contact || {};
+      ['games', 'platforms', 'audience', 'shows', 'available', 'rates'].forEach(function (k) { w[k] = w[k] || []; });
+      function input(obj, k, label, opt) {
+        opt = opt || {};
+        var i = el(opt.area ? 'textarea' : 'input', { class: 'eldr-search', placeholder: opt.ph || '', rows: opt.area ? (opt.rows || 4) : null });
+        i.value = obj[k] == null ? '' : (opt.lines ? (obj[k] || []).join('\n') : obj[k]);
+        i.addEventListener('input', function () { obj[k] = opt.lines ? i.value.split('\n').map(function (x) { return x.trim(); }).filter(Boolean) : i.value; });
+        return el('label', { class: 'vo-field' }, [el('span', { class: 'vo-lab', text: label }), i]);
+      }
+      function check(obj, k, label) {
+        var c = el('input', { type: 'checkbox' }); c.checked = obj[k] !== false;
+        c.addEventListener('change', function () { obj[k] = c.checked; });
+        return el('label', { class: 'vo-pub' }, [c, ' ' + label]);
+      }
+      function list(arr, fields, title, blank) {
+        var box = el('div', { class: 'vo-list' });
+        function draw() {
+          box.innerHTML = '';
+          arr.forEach(function (it, i) {
+            var row = el('div', { class: 'vo-item' }, fields.map(function (f) { return f.sub ? list(it[f.k] = it[f.k] || [], f.sub, f.label, f.blank) : input(it, f.k, f.label, f); }));
+            row.appendChild(el('div', { class: 'vo-itembtns' }, [
+              i > 0 ? el('button', { class: 'eldr-chip', type: 'button', text: '↑', onclick: function () { arr.splice(i - 1, 0, arr.splice(i, 1)[0]); draw(); } }) : null,
+              el('button', { class: 'eldr-chip', type: 'button', text: 'Remove', onclick: function () { arr.splice(i, 1); draw(); } })]));
+            box.appendChild(row);
+          });
+          box.appendChild(el('button', { class: 'eldr-chip', type: 'button', text: '+ Add', onclick: function () { arr.push(JSON.parse(JSON.stringify(blank))); draw(); } }));
+        }
+        draw();
+        return el('details', { class: 'eldr-about', open: true }, [el('summary', null, el('span', { class: 't', text: title })), el('div', { class: 'ab' }, box)]);
+      }
+      var pub = el('input', { type: 'checkbox' }); pub.checked = !!w.published;
+      pub.addEventListener('change', function () { w.published = pub.checked; });
+      var save = el('button', { class: 'eldr-btn', type: 'button', text: 'Save', onclick: function () {
+        save.disabled = true; note.textContent = 'Saving…';
+        (w.platforms || []).forEach(function (p) { p.followers = Number(String(p.followers || 0).replace(/[^\d]/g, '')) || 0; });
+        fetch(base + '/web/mediakit', { method: 'POST', headers: { 'X-Staff-Key': key, 'Content-Type': 'application/json' }, body: JSON.stringify({ data: w }), credentials: 'omit' })
+          .then(function (r) { return r.json(); })
+          .then(function (j) { save.disabled = false; if (!j.ok) { note.textContent = j.error || 'Not saved.'; return; } show(j); window.scrollTo(0, 0); })
+          .catch(function () { save.disabled = false; note.textContent = 'Not saved: the forge didn\'t answer.'; });
+      } });
+      root.innerHTML = '';
+      root.appendChild(el('section', { class: 'eldr-card vo-edit' }, [
+        el('div', { class: 'eldr-row' }, [el('h2', { text: 'Edit the media kit' }), el('label', { class: 'vo-pub' }, [pub, ' Published (everyone can see it)'])]),
+        el('p', { class: 'eldr-small eldr-muted', text: 'Plain text. Twitch followers and YouTube subscribers fill in by themselves once the forge reads them; type the rest with the date they were true (YYYY-MM-DD). Leave a number empty to hide it. Rates: a number only, the card adds the currency and "negotiable".' }),
+        input(w, 'name', 'Name'), input(w, 'category', 'Category', { ph: 'Gaming · horror · FPS' }), input(w, 'tagline', 'One line'),
+        input(w, 'photo', 'Photo', { ph: 'https://… (or the About page\'s upload)' }),
+        input(w, 'about', 'About (blank line = new paragraph)', { area: true, rows: 6 }),
+        input(w, 'schedule', 'When you\'re live'), input(w, 'languages', 'Languages'), input(w, 'games', 'Games (one a line)', { area: true, lines: true }),
+        list(w.platforms, [{ k: 'platform', label: 'Platform', ph: 'twitch, youtube, tiktok, instagram, facebook, x' }, { k: 'url', label: 'Link', ph: 'https://…' },
+          { k: 'followers', label: 'Followers', ph: '4200' }, { k: 'asOf', label: 'As of', ph: '2026-12-20' },
+          { k: 'stats', label: 'Numbers', sub: [{ k: 'label', label: 'Label', ph: 'Average viewers (30 days)' }, { k: 'value', label: 'Value', ph: '35' }], blank: { label: '', value: '' } }],
+          'Platforms', { platform: '', url: '', followers: 0, asOf: '', stats: [] }),
+        list(w.audience, [{ k: 'label', label: 'Label', ph: 'Age 25–34' }, { k: 'value', label: 'Value', ph: '41%' }], 'Audience', { label: '', value: '' }),
+        input(w, 'audienceAsOf', 'Audience as of', { ph: '2026-12-20' }),
+        input(w, 'available', 'Available for (one a line)', { area: true, lines: true }),
+        input(w, 'shows', 'How partners are shown (one a line)', { area: true, lines: true }),
+        check(w, 'showRates', 'Show the rates card'), input(w, 'ratesTitle', 'Rates heading'), input(w, 'ratesNote', 'Rates note', { area: true, rows: 2 }),
+        input(w, 'currency', 'Currency', { ph: 'USD' }),
+        list(w.rates, [{ k: 'label', label: 'What' }, { k: 'price', label: 'Example price', ph: '90' }, { k: 'unit', label: 'Per', ph: 'per hour' }], 'Example rates', { label: '', price: '', unit: '' }),
+        check(w, 'showWorked', 'Show "Worked with" (from the Partners page)'), check(w, 'showCauses', 'Show "Causes" (from the Charity page)'),
+        input(w.contact, 'email', 'Business email'), input(w.contact, 'text', 'Contact line', { area: true, rows: 2 }),
+        el('div', { class: 'eldr-keyrow' }, [save, el('button', { class: 'eldr-chip', type: 'button', text: 'Cancel', onclick: function () { show(d); } })]), note]));
+    }
+    return loadAll().then(function (r) { pj = r[1]; show(r[0]); return [root]; }).catch(function () { return [empty('The media kit could not be loaded right now.')]; });
   }
 
   function charity(ctx) {
@@ -5110,7 +5289,7 @@
   wall.__page = 'wall';
   deep.__page = 'deep'; fishing.__page = 'fishing'; pacts.__page = 'pacts'; congregation.__page = 'congregation';   // 1.63.0: for restingPart
   var theCongregation = merged(congregation, wall, 'The fallen', null, null, null);
-  var PAGES = { hub: hub, rift: rift, shards: myShards, myshards: myShards, wall: theCongregation, story: story, commands: commands, pacts: pactsCircles, circles: pactsCircles, codex: character, character: character, me: character, partners: partners, charity: charity, voice: voice, voiceacting: voice, aboutme: aboutMe, perks: perksPage, 'what-members-get': perksPage, advent: adventPage, calendar: adventPage, auditions: auditionsPage, links: linksPage, referrals: linksPage, 'about-eldritzh': aboutMe, 'about-dave': aboutMe, causes: charity, sounds: sounds, bestiary: bestiary, congregation: theCongregation, order: character, esorder: character, remembrance: remembrance,
+  var PAGES = { hub: hub, rift: rift, shards: myShards, myshards: myShards, wall: theCongregation, story: story, commands: commands, pacts: pactsCircles, circles: pactsCircles, codex: character, character: character, me: character, partners: partners, charity: charity, voice: voice, voiceacting: voice, aboutme: aboutMe, mediakit: mediaKit, 'media-kit': mediaKit, perks: perksPage, 'what-members-get': perksPage, advent: adventPage, calendar: adventPage, auditions: auditionsPage, links: linksPage, referrals: linksPage, 'about-eldritzh': aboutMe, 'about-dave': aboutMe, causes: charity, sounds: sounds, bestiary: bestiary, congregation: theCongregation, order: character, esorder: character, remembrance: remembrance,
     investigator: character, talents: character, lineages: character, occupations: character, covenant: covenant, fishing: nightFishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, privacy: privacy, 'privacy-policy': privacy, terms: terms, 'terms-of-service': terms, tos: terms, deep: theDelve, delve: theDelve, mydelve: myDelve, 'my-delve': myDelve, angling: nightFishing, anglers: nightFishing, pyramid: theDelve, 'black-pyramid': theDelve, portal: portal, 'partner-portal': portal, handbook: handbook, 'staff-handbook': handbook };
 
   // 1.62.0 (25 Dec): the page of a part that is switched off for now
