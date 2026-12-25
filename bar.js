@@ -73,7 +73,7 @@
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
   var T0 = Date.now();
-  var VERSION = '1.16.0';   // 1.16.0 (23 Dec): the events Dave hosts (community nights, mod nights ...) as banners in their own hue, from the forge's /web/hosted; 1.15.0 (23 Dec): a running partner campaign's own chat commands on its banner card; 1.14.0 (20 Dec): Dave's tentacles behind every page of the shop (data-eldr-tentacles="0" off); a violet dropdown on "Work with me" in the shop's menu (About, Voice, Partners, Charity, the media kit, Every link; data-eldr-work-menu); the Ledger's dropdown then holds its games; Membership in a steady gold (data-eldr-member-glow="0" off); 1.13.0 (20 Dec): 1.13.0 (20 Dec): no shine on links inside the Ledger's own pages (its new index); 1.12.0 (20 Dec): the voice acting page's menu entry shines violet like the Ledger's green (data-eldr-voice-glow); 1.11.0 (16 Dec): a banner uses the partner's bannerLink (its counted /go link) when partners.json has one; 1.10.0 (16 Dec): a deal's "ends in" counts down (minutes in the last hour) and its banner goes the moment it's over; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
+  var VERSION = '1.17.0';   // 1.17.0 (25 Dec): the shop's menu leaves out the pages of a part Dave has switched off (data/systems.json urls); 1.16.0 (23 Dec): the events Dave hosts (community nights, mod nights ...) as banners in their own hue, from the forge's /web/hosted; 1.15.0 (23 Dec): a running partner campaign's own chat commands on its banner card; 1.14.0 (20 Dec): Dave's tentacles behind every page of the shop (data-eldr-tentacles="0" off); a violet dropdown on "Work with me" in the shop's menu (About, Voice, Partners, Charity, the media kit, Every link; data-eldr-work-menu); the Ledger's dropdown then holds its games; Membership in a steady gold (data-eldr-member-glow="0" off); 1.13.0 (20 Dec): 1.13.0 (20 Dec): no shine on links inside the Ledger's own pages (its new index); 1.12.0 (20 Dec): the voice acting page's menu entry shines violet like the Ledger's green (data-eldr-voice-glow); 1.11.0 (16 Dec): a banner uses the partner's bannerLink (its counted /go link) when partners.json has one; 1.10.0 (16 Dec): a deal's "ends in" counts down (minutes in the last hour) and its banner goes the moment it's over; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788', VIOLET = '#A78BFA';   // 1.12.0: violet for the voice page's menu entry
@@ -1110,8 +1110,30 @@
     load('live.json').then(setLive);
   }
 
+  // 1.17.0 (25 Dec): a part switched off with !sys: its pages leave the shop's menu (data/systems.json "urls")
+  var restingUrls = null;
+  function hideResting() {
+    if (!restingUrls || !restingUrls.length) return;
+    var links = document.querySelectorAll('header a[href], nav a[href], [class*="header"] a[href], [class*="menu"] a[href], [class*="drawer"] a[href], [class*="nav"] a[href], [class*="footer"] a[href]');
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i], path;
+      if ((root && root.contains(a)) || (a.closest && a.closest('.eldr-site'))) continue;
+      try { var u = new URL(a.getAttribute('href'), location.href); if (u.host !== location.host) continue; path = u.pathname.replace(/\/+$/, '').toLowerCase(); } catch (e) { continue; }
+      if (restingUrls.indexOf(path) < 0) continue;
+      var li = a.closest && a.closest('li');
+      (li && li.querySelectorAll('a[href]').length === 1 ? li : a).style.display = 'none';
+    }
+  }
+  function loadResting() {
+    load('systems.json').then(function (d) {
+      restingUrls = ((d && d.urls) || []).map(function (x) { return String(x).replace(/\/+$/, '').toLowerCase(); });
+      hideResting();
+    }).catch(function () {});
+  }
+
   function start() {
     refresh();
+    loadResting();
     refreshLive();
     tentaclesBg();
     markGlow();
@@ -1121,7 +1143,7 @@
     var t = null;
     var g = null;
     if (window.MutationObserver) new MutationObserver(function () {
-      if (!g) g = setTimeout(function () { g = null; keepTentacles(); markGlow(); markLedgerMenu(); markLive(); if (panel && !panel.isConnected) { panel = null; panelSig = ''; livePanel(); } }, 200);   // menus drawn or swapped later (the phone drawer)
+      if (!g) g = setTimeout(function () { g = null; keepTentacles(); markGlow(); markLedgerMenu(); markLive(); hideResting(); if (panel && !panel.isConnected) { panel = null; panelSig = ''; livePanel(); } }, 200);   // menus drawn or swapped later (the phone drawer)
       if (t || !lastData || (root && root.isConnected)) return;
       t = setTimeout(function () { t = null; if (root && !root.isConnected) { lastSig = ''; root = null; render(lastData[0], lastData[1], lastData[2]); } }, 150);
     }).observe(document.body, { childList: true, subtree: true });
