@@ -2,6 +2,45 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.100: Rift Heat
+
+*23 December 2026.* Rift effects now run hot when they're used a lot, and the stream shows which ones and for how long.
+
+### The Rift
+- Every paid effect warms up when it's used, and cools down again over a few minutes. Each effect has its own heat, never a person's.
+- A hot effect rests longer before it can come back: 1.5× its usual wait at the first level, 2× at the second, 2.5× at most (was always 1×). The price stays the same.
+- Happy hour heats effects half as much.
+- Shards, surges, Rift Storms and gift packs never add heat, and a sealed effect adds none either.
+- `!fx heat` says which effects run hot and when they cool. On stream, the *Rift Heat* card shows the same.
+
+**Developers' notes:** A few favourites could be fired again and again while the rest sat unused. Heat spreads the fun across more effects without raising any price.
+
+## Patch 0.99: Our Own Nights
+
+*23 December 2026.* Community nights, mod nights and the other evenings we host now show in Discord and on the site.
+
+### Our events
+- When one of our evenings is coming, it gets its own post in Discord's events channel, with a link to join.
+- `/events` in Discord shows what runs now and what's coming in the next two weeks.
+- On eldritzh.com a banner shows our next evenings and the one running now, in their own colour, with a button to join.
+
+## Patch 0.98: Doors in the Dark
+
+*23 December 2026.* A calendar of doors in Discord and on the site, and partner sales that bring their own commands.
+
+### The Calendar
+- `/advent` in Discord and the new Calendar page on the site show the calendar's doors. Open today's with a click.
+- In Discord the calendar is drawn as a picture of its doors, yours in `/advent` and today's in the daily post.
+- Your doors are yours alone: opening one never opens it for anyone else. A missed day stays locked.
+- Some bonus doors only open while the stream is live. Madness, Pacts and relics from a door arrive on the next stream.
+- Each door's day gets a post in Discord with a button to open yours.
+- A door can hold a one-use code for the shop on eldritzh.com. Only you see it, in Discord and on the Calendar page with a Copy button.
+
+### Partners
+- A partner's sale or event can bring its own chat command (like `!blackweek` for the code), working only while it runs.
+- The command shows on the partner's card on the Partners page, on the site's banner and in the partner's Discord post.
+- A sale's last day gets a reminder in Discord.
+
 ## Patch 0.96: An Open Door
 
 *23 December 2026.* You can now book a call with Eldritzh straight from the site.
@@ -336,7 +375,7 @@
 *12 December 2026.* Supporters get the same small thanks wherever they support from, the Litany learns a few offerings, duels get teeth, the biggest supporters can claim Feats no one else ever will, and your page shows where your XP came from.
 
 ### Supporters
-- **One rank for all supporters:** Twitch and Kick subs, YouTube members and members of eldritzh.com get a fourth rite in the Litany (on top of the extra swap they already had), 10% more XP to their own level from playing and turning up, and a ✦ by their name when the Codex speaks of them.
+- **One rank for all supporters:** Twitch subs, YouTube members and members of eldritzh.com get a fourth rite in the Litany (on top of the extra swap they already had), 10% more XP to their own level from playing and turning up, and a ✦ by their name when the Codex speaks of them.
 
 ### The Litany
 - **Offerings:** now and then one of your rites is an offering: cheer some bits (a power-up counts), gift a sub, subscribe or resub, or leave a tip. Never more than one, never required: `!litany swap` it away like any other.
@@ -647,7 +686,7 @@
 ### Ultra-rares
 - An ultra-rare found before linking could go missing in the same way, and with it the effect of the Lamp of Alhazred. It now comes with the link too.
 
-**Developers' notes:** the forge keeps fishing and ultra-rares per linked group, and a new link gives the group a new id. Dave linked his Kick account and his fishing showed level 1. Group moves are now recorded, and anything kept under an old id is moved over the first time it's needed.
+**Developers' notes:** the forge keeps fishing and ultra-rares per linked group, and a new link gives the group a new id. Dave linked another of his stream accounts and his fishing showed level 1. Group moves are now recorded, and anything kept under an old id is moved over the first time it's needed.
 
 ## Patch 0.49: Measure Twice
 

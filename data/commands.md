@@ -363,6 +363,18 @@ Subs, YouTube members and eldritzh.com members get Pacts and Rift Shards every w
 
 Every stream day you chat on climbs you through **25 ranks in 5 circles**, from *Seeker* to *Hierarch of the Esoteric Order*. Your own sub adds a bonus day once a month. Rank never drops, but from the Lantern Circle on you need **3 stream days in the last 30** to keep your perks; otherwise you're *astray* until you return. At rank 13, *Oathsworn*, you swear the Oath and the Order tithes you **a Pact every week** you show up; in the last circle, an **Eldritch Pact** every month as well. Your rank shows on your check-in line.
 
+## 🕯 Our events
+| Command | What it does |
+|---|---|
+| `/events` (Discord) | Community nights, mod nights and the other evenings we host: what runs now and what's coming in the next two weeks. They're also on a banner on eldritzh.com until they've run |
+
+## 🎄 The Calendar
+| Command | What it does |
+|---|---|
+| `/advent` (Discord) | The calendar that's running: your doors, today's to open with a click, and what you've found. The same doors on the Calendar page of the site (sign in at the top) |
+
+One door a day, opened by you alone: opening yours never opens it for anyone else, and a linked Twitch, YouTube or Discord counts as one person. A door opens on its own day only; a missed day stays locked. A bonus door may only open while the stream is live. Gifts that are Madness, Pacts or relics arrive in your satchel on the next stream. A door may hold a one-use code for the shop on eldritzh.com: only you see it (privately in Discord, and on the Calendar page with a Copy button).
+
 ## 🕯 Seasons & the Sunwait
 | Command | What it does |
 |---|---|
@@ -406,6 +418,8 @@ Some sounds are cheaper (or free) for subs, members and the special folk. Happy 
 ## 🌀 Effects, Support & Patrons
 | Command | What it does |
 |---|---|
+| *A partner's sale* | While a partner runs a sale or an event (Black Week, say), it may bring its own chat command, like `!blackweek` for the code. It shows on the partner's card on the Partners page and in its Discord post while it runs |
+| `!fx heat` | Which Rift effects run hot right now (they rest longer for a while after a lot of use) and when they cool |
 | `!fx <name>` | Fire an effect on stream: uses a Rift Shard you hold for it, otherwise a Pact. If the dark is busy, it waits its turn |
 | `!fx <name> pact` | Pay with a Pact even if you hold that shard |
 | *Cheer / tip / Super Chat* | Name an effect in the message (`Cheer500 !fx eye`, `fx eye`, `#eye`) and it comes through once the amount reaches its price (300 bits for most, 1000 for the Eldritch ones), or cheer an effect's own number (666 bits: The Watching Eye) |
