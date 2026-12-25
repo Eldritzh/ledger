@@ -2,6 +2,15 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.101: Standing in the Dark
+
+*23 December 2026.* See where you stand on the Madness board, on stream and in Discord.
+
+### Madness
+- `!rank` now says your place out of everyone on the board and your Madness: "#12 of 340 with 98,000 Madness". Bots aren't counted.
+- `!rank top` shows the top five.
+- Discord's `/rank` shows your Madness place too, even while the stream is off.
+
 ## Patch 0.100: Rift Heat
 
 *23 December 2026.* Rift effects now run hot when they're used a lot, and the stream shows which ones and for how long.
@@ -54,6 +63,7 @@
 
 ### Hotfixes
 - *23 December:* Fixed an issue where the stream's games and replies could stall for many seconds while people chatted.
+- *23 December:* Commands that use Madness, Pacts or relics answer faster.
 
 ## Patch 0.95: The Small Print
 

@@ -8,7 +8,8 @@
 | `!madness` (`!points`) | Your Madness, Pacts, Eldritch Pacts and rank |
 | `!pacts` | Your Pacts and Eldritch Pacts |
 | `!buypact` | Buy Pacts with Madness (`!buypact 3` for three) |
-| `!rank` | Your place on the Madness leaderboard |
+| `!rank` | Your place on the Madness leaderboard (out of how many) and your Madness |
+| `!rank top` | The top five on the Madness leaderboard |
 | `!relics` | Every relic you carry: Wards, Elder Signs, Pages, Keys and more |
 | `!satchel` | Your forge materials, lures, keys, charms and infusions |
 | `!level` (`!lvl`) | Your investigator level, title and XP to the next level (everything you do earns XP); `!level <name>` for someone else's |
@@ -335,7 +336,7 @@ Miskatonic University posts one horror at a time, from the cultists and Ghouls o
 | `/nemesis` (Discord) | The nemeses that hunt you, your trophies and titles, and the Warchief |
 | `/deaths` (Discord) | Eldritzh's deaths this stream and in all, and the longest life |
 | `/relics` (Discord) | Everything you carry: Wards, Elder Signs, pages, Ichor, Candles, Silver Keys, Tsathoggua's Favour and nemesis trophies |
-| `/rank` (Discord) | All your ranks in one place: Delver Rank, angler rank and Fishing skill, Discord rank, the Order and your standing at the fair |
+| `/rank` (Discord) | All your ranks in one place: Delver Rank, angler rank and Fishing skill, Discord rank, your place on the Madness leaderboard, the Order and your standing at the fair |
 | `/sunwait` (Discord) | The Sunwait candles before Yule's longest night: how many are lit, this week's rune, the next candle |
 | `/cults` / `/cults join` (Discord) | The cults' glory this month, who reigns, and your own cult and glory; `join:` swears your oath to a cult from Discord (one oath a month). The pinned **Cult Board** in the forge's channel keeps the standings, each cult's champion and past winners |
 | `/rites` (Discord) | Your Discord rites: two daily and one weekly challenge done in the Discord (talk, fish, Delve, the fair). Each pays Madness and XP |
