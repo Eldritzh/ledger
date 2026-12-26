@@ -2,6 +2,30 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.108: Clearer Cards
+
+*26 December 2026.* The cards on stream are easier to read over the game: a darker see-through backing, bigger text and fewer words.
+
+### On stream
+- Every card has a dark see-through backing with a thin gold edge, and its text a dark outline, so it reads over bright scenes. No blur over the game.
+- Small text on the cards is bigger, and the dimmest grey lines are brighter.
+- At most two pop-ups show at once (unlocks, toasts and community cards share the limit); the rest wait their turn.
+- The italic flavour line now shows only on rare unlocks.
+- The Workings card shows the two closest to done, then "and N more" (`!workings` lists them all).
+- Tsathoggua's meter has a big percentage, and asks for `!feed` only while he's hungry.
+
+**Developers' notes:** the cards were drawn with no backing at all, which made the small ones hard to read on the 26 December stream.
+
+## Patch 0.107: A Room of Your Own
+
+*26 December 2026.* My character is now the one place for everything about you, with its parts in the index on the left like the rest of the Ledger.
+
+### The site
+- **My character is your hub:** Character and Titles and feats, Your shards, Your Delve and Your calendar doors, The Order and Your chat record, What members get, and Account and data, grouped in the index.
+- **Account and data** is new: who you're signed in as, the accounts linked to you, signing out, and how to hide yourself (`!forget`) or ask for what we keep.
+- **Your chat record** lives in the hub too; the sign-in box links straight to it and to your account.
+- Old links to Your shards, Your Delve and your chat record open the right part of the hub.
+
 ## Patch 0.106: Under One Roof
 
 *26 December 2026.* Things that did the same job in different places now work together: one week of streams and events, one fair rule for every draw, votes from Discord, and every challenge for Dave on one board.
@@ -29,6 +53,11 @@
 - A spam bot whose first message is removed no longer gets a welcome, a first-message bonus or an Omen.
 - During a lockdown the stream's games go quiet: no spawns or flavour lines until it's over, so a raid has less to spam on.
 - Our partners' and friends' links are allowed by themselves, and their names are protected from look-alikes.
+
+### Hotfixes
+- *26 December:* Fixed an issue where `!rank top` and Discord's `/rank` showed nobody on the Madness board.
+- *26 December:* Fixed an issue where subs and resubs showed no alert on stream.
+- *26 December:* Fixed an issue where level-ups, rewards and replies could take several seconds in a busy chat.
 
 ## Patch 0.105: The Night Watch
 
