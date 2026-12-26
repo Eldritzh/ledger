@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-26T22:01:02Z",
+  "updated": "2026-12-26T22:24:16Z",
   "version": "1.8.1",
-  "reason": "stream end",
+  "reason": "routine",
   "files": {
     "story_chapters.json": "2026-11-04T19:52:27Z",
     "story_state.json": "2026-12-26T22:01:02Z",
     "pacts.json": "2026-12-19T22:33:35Z",
     "circles.json": "2026-12-26T22:01:02Z",
     "codex.json": "2026-12-26T22:01:02Z",
-    "partners.json": "2026-12-25T12:59:41Z",
+    "partners.json": "2026-12-26T22:24:16Z",
     "commands.md": "2026-12-26T19:23:56Z",
     "guide.md": "2026-12-25T18:30:18Z",
     "sounds.json": "2026-12-02T21:07:59Z",
