@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:45:20.8258739Z",
+  "updated": "2026-12-26T19:50:15.2756304Z",
   "unlocked": [
     "toad",
     "margins",
@@ -16,9 +16,9 @@
     "goblins"
   ],
   "counters": {
-    "checkins": 183,
-    "fed": 1741565,
-    "tsath_fills": 27,
+    "checkins": 187,
+    "fed": 1751948,
+    "tsath_fills": 28,
     "messages": 2825,
     "banishes": 108,
     "delve_bottoms": 32,
@@ -34,16 +34,16 @@
     "tomes": 0,
     "nemeses_slain": 0,
     "warchiefs": 0,
-    "stream:checkins": 3,
+    "stream:checkins": 4,
     "sum:merchant_buys": 14,
     "@leng": 100,
     "sum:goblins_grabbed": 28,
     "sum:hg_challenges_held": 0,
     "count:streams_attended": 53,
-    "stream:messages": 175,
+    "stream:messages": 0,
     "sum:circle_top": 0,
-    "stream:banishes": 6,
-    "@moon": 68,
+    "stream:banishes": 0,
+    "@moon": 25,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -183,20 +183,20 @@
       "wait": ""
     },
     "moon": {
-      "pct": 68.8,
+      "pct": 25.0,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 3,
+          "have": 4,
           "need": 8
         },
         {
           "label": "Beings banished tonight",
-          "have": 4,
+          "have": 0,
           "need": 4
         }
       ],
-      "wait": ""
+      "wait": "only during a Moon Night"
     },
     "wheel": {
       "pct": 0.0,
@@ -356,7 +356,7 @@
       "parts": [
         {
           "label": "Signatures",
-          "have": 183,
+          "have": 187,
           "need": 2500
         },
         {
