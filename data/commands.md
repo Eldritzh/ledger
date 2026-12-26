@@ -478,8 +478,8 @@ The channel's rules, in chat whenever you need them. The bot keeps chat tidy on 
 
 | Command | What it does |
 |---|---|
-| `!rules` | The rules in short |
-| `!rule 6` | One rule in full |
+| {off} `!rules` | The rules in short |
+| {off} `!rule 6` | One rule in full |
 
 Signed in on the site? **Your chat record** (in the sign-in box) shows your strikes, why you got them and what comes next. Only you see it.
 
