@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-26T19:48:54Z",
+  "updated": "2026-12-26T20:55:43Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -402,6 +402,16 @@
       "astray": false
     },
     {
+      "name": "vikingbear89",
+      "platform": "twitch",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 2,
+      "rep": 231,
+      "astray": false
+    },
+    {
       "name": "NalleVonSlampa",
       "platform": "twitch",
       "rank": 1,
@@ -459,16 +469,6 @@
       "circle": 1,
       "days": 1,
       "rep": 130,
-      "astray": false
-    },
-    {
-      "name": "vikingbear89",
-      "platform": "twitch",
-      "rank": 1,
-      "rankName": "Seeker",
-      "circle": 1,
-      "days": 1,
-      "rep": 131,
       "astray": false
     },
     {
