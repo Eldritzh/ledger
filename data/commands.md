@@ -30,7 +30,7 @@
 | `!open all` · `!open coffers` · `!open shards` | Open everything at once: every coffer you hold (commonest first) and every sealed Rift Shard, with one line for the lot. Up to 100 of each a go; the rest wait for the next. `!coffer open all` opens only the coffers. Discord `/open` |
 | `!fair` (`!onyx`) | The Onyx Fair of Inquanok (the first week of each month): your Onyx Tickets, earned by turning up, staying, supporting and raids, and one a day each for chatting in the Discord and signing in on eldritzh.com while the fair is in town. `!fair booth` shows the prizes, `!fair buy <prize>` sets one off on stream in turn (also on the Ledger's Fair page). `!fair wares` shows the Merchant from Leng's stall (bait, Delve tools, relics, Pacts, the fair-only Onyx Lure, Inquanok Glow-Worms, Onyx Lamp-Oil and Onyx Whetstone, now and then an Eldritch Pact; new wares every day of the fair) and `!fair trade <#>` buys with tickets (`!fair trade <#> madness` pays a ware's Madness price instead). Next to the stall, a **rare-goods shelf** turns over every six hours (`!fair shelf`): Pnakotic Fragments and Folios (read for XP), the Inquanok Balm, the Night-Gaunt Waystone (die in the Delve and keep it all), the Kadath Memory-Stone (keep a death's XP), the Onyx-Sealed Rift Shard, keys and leaves from Celephaïs, curios, an Onyx Key for Friends of Inquanok; one of each per person a turn. Hold an **Onyx Key**? `!fair key` opens the booth for you before the fair, or buys a second fortune during it. Your **standing** at the fair (Stranger at the Gate … Trusted of the Merchant from Leng) rises with every ticket earned or spent and every fortune, and brings perks |
 | `/wanted` (Discord) | The Miskatonic's Wanted from Discord: `/wanted poster`, `/wanted next`, `/wanted pay <Madness>` (goes through when the stream's bot next runs) |
-| `/circles`, `/prophecy`, `/vote` (Discord) | Summoning circles (`/circles board`, `/circles offer <#> <Madness>`), the open prophecy (`/prophecy view`, `/prophecy bet <#> <Madness>`) and the running vote (`/vote view`, `/vote cast <#>`) from Discord |
+| `/circles`, `/prophecy`, `/vote` (Discord) | Summoning circles (`/circles board`, `/circles offer <#> <Madness>`), the open prophecy (`/prophecy view`, `/prophecy bet <#> <Madness>`) and the running vote (`/vote view`, `/vote cast <#>`) from Discord. While Dave is live a vote also gets a post with buttons; linked accounts vote once |
 | `/happyhour`, `/stirring` (Discord) | The happy hours running now, and the hype train (or when the gate opens again) |
 | `/fair` (Discord) | The Onyx Fair from Discord: `/fair tickets`, `/fair booth`, `/fair buy`, `/fair fortune` (the two answers as choices), `/fair wares`, `/fair trade`. `/fish train` too |
 | {off} `!fortune` | While the Onyx Fair is in town: the Veiled Priest asks two questions (answer `!fortune a` or `b`, or `!fortune a b` at once) and grants a boon for a while. Once a stream |
@@ -367,8 +367,8 @@ Every stream day you chat on climbs you through **25 ranks in 5 circles**, from 
 ## 🕯 Our events
 | Command | What it does |
 |---|---|
-| `/notify` (Discord) | Become **Summoned**: a ping when Dave goes live (with the Twitch link, and YouTube's when he's live there too) (`/notify` again to stop). The schedule channel's weekly post has a *Summon me* button too, and shows every stream in your own time zone |
-| `/events` (Discord) | Community nights, mod nights and the other evenings we host: what runs now and what's coming in the next two weeks. They're also on a banner on eldritzh.com until they've run |
+| `/notify` (Discord) | Become **Summoned**: a ping when Dave goes live (with the Twitch link, and YouTube's when he's live there too) (`/notify` again to stop). `/notify ping:` offers our events' pings too (community nights, mod nights). The schedule channel's weekly post has a *Summon me* button too, and shows every stream in your own time zone |
+| `/events` (Discord) | This week's streams (with the night's format and contests), then community nights, mod nights and the other evenings we host: what runs now and what's coming in the next two weeks. They're also on a banner on eldritzh.com until they've run, and on *This week* on the Winners & Special Events page |
 
 ## 🎄 The Calendar
 | Command | What it does |
@@ -472,6 +472,16 @@ Some monsters in the Delve and the Descend carry a name chat gave them. Names ar
 | Command | What it does |
 |---|---|
 | `!named` | The named monsters and who named them |
+
+## 📜 The rules
+The channel's rules, in chat whenever you need them. The bot keeps chat tidy on Twitch and YouTube: links need a permit (subs, members, VIPs and regulars may post them), chat is in English or Swedish (Nordic languages are fine too), and spam gets a friendly note first. The same thing again soon after is a warning; warnings add up to a timeout, and they're forgotten after 30 days.
+
+| Command | What it does |
+|---|---|
+| `!rules` | The rules in short |
+| `!rule 6` | One rule in full |
+
+Signed in on the site? **Your chat record** (in the sign-in box) shows your strikes, why you got them and what comes next. Only you see it.
 
 ## 🐫 The Merchant from Leng
 | Command | What it does |

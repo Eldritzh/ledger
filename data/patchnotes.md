@@ -2,6 +2,55 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.106: Under One Roof
+
+*26 December 2026.* Things that did the same job in different places now work together: one week of streams and events, one fair rule for every draw, votes from Discord, and every challenge for Dave on one board.
+
+### The week
+- **This week** on the Winners & Special Events page: each stream day with its game, the night's format, our events that day and the derbies and contests planned for it, in your own time zone.
+- `/events` in Discord shows **this week's streams** first, then our community and mod nights.
+- `/notify ping:` now also offers **our events' pings** (community nights, mod nights …) beside the go-live ping.
+- A night's **format starts by itself** when Dave goes live, if the schedule or one of our events names one.
+
+### Draws
+- **One rule for every draw** (giveaways, partner giveaways, the Herald's Chosen, the Remembrance): nobody who is banned, timed out right now or on a final warning can win. Linked accounts count as one person.
+- The Herald's Chosen and the Remembrance's winners are now on the Winners & Special Events page too, under **Chosen and remembered**.
+
+**Developers' notes:** each draw used to check this on its own, or not at all. Now one place decides, so a rule never applies to one draw and not another.
+
+### Votes
+- While Dave is live, a stream vote also gets **a post in Discord with buttons**. Press one to vote; it counts with chat's votes and Twitch's poll.
+- **One vote per person:** with linked accounts, voting again from another one changes your vote instead of adding one. The same goes for `/vote cast` and the site.
+
+### Tonight's board
+- **Every open challenge for Dave in one place:** bounties, Tormentor bounties, Hourglass challenges, pacts, banned items and the Wanted poster. On stream as a card, and on the Winners & Special Events page.
+
+### Moderation
+- A spam bot whose first message is removed no longer gets a welcome, a first-message bonus or an Omen.
+- During a lockdown the stream's games go quiet: no spawns or flavour lines until it's over, so a raid has less to spam on.
+- Our partners' and friends' links are allowed by themselves, and their names are protected from look-alikes.
+
+## Patch 0.105: The Night Watch
+
+*29 November 2026.* Chat gets the channel's rules at hand and a watcher of its own on Twitch and YouTube: gentle notes first, warnings only when something keeps happening.
+
+### The rules
+- `!rules` shows the channel's rules in short, `!rule 6` one rule in full.
+- Breaking a rule can earn a **warning**. Two warnings, then a final one, then a 10-minute timeout, then an hour. Warnings are **forgotten after 30 days**.
+- On Twitch a warning also shows Twitch's own warning screen. Mods can take a warning back.
+- Signed in on the site, **Your chat record** shows your own strikes, why you got them and what comes next. Only you see it.
+
+### Links
+- **Links need a permit** unless you're a sub, member, VIP or a regular (Codex level 10 and up). Dave's own links are always fine.
+- The first time you get a friendly note and the link is removed; again soon after, it's a warning. Need to share something? Ask a mod for a `!permit`.
+- On clip nights mods can open links for everyone for a while, and a mod can trust a long-time viewer with links for good.
+
+### Chat
+- Chat is in **English or Swedish** (Nordic languages are fine too). A message in another language gets a friendly note in that language; the second time, a warning.
+- Shouting in caps, walls of emotes or symbols, the same word over and over, very long messages and flooding get a note first, then a warning.
+- Phone numbers and e-mail addresses are removed, to keep you safe.
+- After a raid the first few minutes are calm: no notes for caps, emotes or language.
+
 ## Patch 0.104: Summoned
 
 *25 December 2026.* The week's streams now have one place in Discord, in your own time zone, and a ping for anyone who wants one.
