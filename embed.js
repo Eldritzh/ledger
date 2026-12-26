@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.66.0';   // 1.66.0 (25 Dec): Named in the deep: the monsters chat has named (family, where they turn up, who named them, how many delvers they've taken) on the Wall of the Fallen and the Bestiary, from the forge's /web/wall; 1.65.0 (25 Dec): the media kit's stream numbers (chat per hour, people per stream, how long they stay, returning viewers, follows) as 30- and 90-day averages from the Codex, each switched on or off in the editor; saving says plainly whether the kit is published; 1.64.0 (25 Dec): the media kit (page mediakit, also media-kit): who Eldritzh is, followers per platform (Twitch and YouTube live from the forge), the numbers Dave picks, audience, games, how partners are shown, what he's available for, a card of example rates (each one negotiable), worked with and causes from partners.json, contact; edited on the page with Dave's key; prints as a one-page PDF; 1.63.0 (25 Dec): a switched-off part of a merged page (the Pyramid in the Delve, the Angler's Guide, Circles, the fallen) or of My character (a tab) is left out; 1.62.0 (25 Dec): a page of a part Dave has switched off (data/systems.json) says it's resting, and leaves the index; 1.61.0 (25 Dec): Past patrons' cards have no link any more (only the running patrons link out); 1.60.0 (25 Dec): Past patrons show every one's tag, Ad included (Partner, Affiliate, Ad: from its file's label or type); 1.59.0 (23 Dec): Auditions (page auditions): Dave's own list of voice auditions with due dates, only with his staff key (nobody else sees anything, not even that it exists): overdue, this week, later, done; add, edit, change status and remove on the page; 1.58.0 (23 Dec): the calendar (page advent, also calendar): every running calendar's doors from the forge; signed in, today's door opens with a click and shows its gift, a missed day stays locked, the same doors as /advent in Discord; a running partner campaign's own chat commands on its card; 1.57.0 (23 Dec): the Partner portal's link clicks from a place it has no name for count as 'elsewhere'; 1.56.0 (23 Dec): Book a call: a button on About Eldritzh and the voice page (unless it names its own booking page), and in the Partners and Charity pages' contact lines (site.json bookingUrl, else https://book.eldritzh.com); 1.55.0 (23 Dec): sign in with Discord too (a Discord linked to a stream name; an unlinked one is told to /link first); 1.54.0 (24 Dec): the Privacy Policy and Terms of Service pages (privacy.md, terms.md); the sign-in box says that signing in agrees to them (and to YouTube's terms); 1.53.0 (22 Dec): What members get (page perks): every tier's weekly and monthly gifts and the other perks, from the live settings; signed in: your tier, your own arrival greeting (tier 2 and up) and this month's chosen Rift Shard; 1.52.0 (22 Dec): Sign in with Twitch or YouTube at the top of the index (the forge's /web/auth): the sign-in becomes the page's key, so the Codex, the Rift, the Fair and the rest know you; Sign out; 1.51.0 (20 Dec): 1.51.0 (20 Dec): the Links page (page links, also referrals): every place to find Eldritzh in groups, from nav.txt's "Links: …" lines and the Work with me pages, with the referral links; the tentacles come from bar.js on every page of the shop when it draws them (the Ledger's own layer steps aside); 1.50.0 (20 Dec): 1.50.0 (20 Dec): Dave's tentacles rise faintly from the bottom of the window behind every Ledger page (img/tentacle-*.webp; data-eldr-tentacles="0" turns them off); 1.49.0 (20 Dec): the Commands page's parts link the page that explains them; its own row of section links gives way to the index's On this page; 1.48.0 (20 Dec): The Congregation with Wall of the Fallen (the fallen, the Pyramid's week, bounties) as one page; the Onyx Fair in the index only while it runs; 1.47.0 (20 Dec): Play merged: The Delve (Into the Deep + the Black Pyramid), Night Fishing (+ the Angler's Guide), Pacts and Circles; the old addresses open the merged page at their part; 1.46.0 (20 Dec): My character: the Investigator, the Codex, the Order, your shards and your Delve as one page with tabs (the old addresses open their tab, #tab-<name> too); the members' page unchanged; 1.45.0 (20 Dec): The Ledger is Start here: what this is, find yourself, on now and next (live, events, the stream days), how to start, then every page by group (guide.md: Hub: start, Hub: streams); 1.44.0 (20 Dec): the index on the left of every page (nav.txt's groups and pages, a find box for pages, this page's parts and viewers, "On this page" under the page you're on, marked as you scroll); on phones one bar opens it as a drawer; pages with the group Footer go under the page; it replaces the row of links; 1.43.0 (20 Dec): the About Dave page (aboutme: who Dave is, quick facts, links to Voice, Charity, Partners and the media kit, Worked with and Causes from partners.json, edited on the page with Dave's key like the voice page); Past patrons show what we did together (the game), Past causes from before the system show what was raised and link the fundraiser; 1.42.0 (18 Dec): the voice acting page (?page=voice): demos, what I voice, credits, stream clips, about, studio, kind words, booking and email on every section; edited on the page itself with Dave's staff key (Edit page), uploads to the forge; 1.41.0 (18 Dec): Your shards: your collection (sets and how far along), your wishlist, the market (sell a shard for Madness, Pacts or another shard; buy one; take yours back) and offers to one person (accept, decline, take back); the Rift page: the congregation's stall and Most wished for; 1.40.0 (18 Dec): Past patrons on the Partners page (every partner, affiliate and ad from before, under the contact line, newest first, with their dates and link); the Charity page's Past causes under its contact line, a cause that raised nothing included; 1.39.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.38.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists; 1.37.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal; 1.36.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned; 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.67.0';   // 1.67.0 (26 Dec): Your chat record (page my-record, also record): a signed-in viewer's own strikes, notes, warnings and timeouts with the reasons, linked from the sign-in box; Moderation (page moderation, also mod-log): for staff only, the forge's mod log: who is timed out or permitted now and who is one step from a timeout, everyone warned and for what (a person's whole record, with Undo, Timeout, Permit, Clear, a mod note and, for Dave, Forget), stats (by day, top reasons, who acted, what the filters caught), and the settings and files (rules, reasons, filters, allowed links, blocked phrases, languages) that Dave edits on the page; any chat command can be sent from it; staff may use their site sign-in instead of a /modkey key (the handbook, the Commands page's staff part, the editable pages); 1.66.0 (25 Dec): Named in the deep: the monsters chat has named (family, where they turn up, who named them, how many delvers they've taken) on the Wall of the Fallen and the Bestiary, from the forge's /web/wall; 1.65.0 (25 Dec): the media kit's stream numbers (chat per hour, people per stream, how long they stay, returning viewers, follows) as 30- and 90-day averages from the Codex, each switched on or off in the editor; saving says plainly whether the kit is published; 1.64.0 (25 Dec): the media kit (page mediakit, also media-kit): who Eldritzh is, followers per platform (Twitch and YouTube live from the forge), the numbers Dave picks, audience, games, how partners are shown, what he's available for, a card of example rates (each one negotiable), worked with and causes from partners.json, contact; edited on the page with Dave's key; prints as a one-page PDF; 1.63.0 (25 Dec): a switched-off part of a merged page (the Pyramid in the Delve, the Angler's Guide, Circles, the fallen) or of My character (a tab) is left out; 1.62.0 (25 Dec): a page of a part Dave has switched off (data/systems.json) says it's resting, and leaves the index; 1.61.0 (25 Dec): Past patrons' cards have no link any more (only the running patrons link out); 1.60.0 (25 Dec): Past patrons show every one's tag, Ad included (Partner, Affiliate, Ad: from its file's label or type); 1.59.0 (23 Dec): Auditions (page auditions): Dave's own list of voice auditions with due dates, only with his staff key (nobody else sees anything, not even that it exists): overdue, this week, later, done; add, edit, change status and remove on the page; 1.58.0 (23 Dec): the calendar (page advent, also calendar): every running calendar's doors from the forge; signed in, today's door opens with a click and shows its gift, a missed day stays locked, the same doors as /advent in Discord; a running partner campaign's own chat commands on its card; 1.57.0 (23 Dec): the Partner portal's link clicks from a place it has no name for count as 'elsewhere'; 1.56.0 (23 Dec): Book a call: a button on About Eldritzh and the voice page (unless it names its own booking page), and in the Partners and Charity pages' contact lines (site.json bookingUrl, else https://book.eldritzh.com); 1.55.0 (23 Dec): sign in with Discord too (a Discord linked to a stream name; an unlinked one is told to /link first); 1.54.0 (24 Dec): the Privacy Policy and Terms of Service pages (privacy.md, terms.md); the sign-in box says that signing in agrees to them (and to YouTube's terms); 1.53.0 (22 Dec): What members get (page perks): every tier's weekly and monthly gifts and the other perks, from the live settings; signed in: your tier, your own arrival greeting (tier 2 and up) and this month's chosen Rift Shard; 1.52.0 (22 Dec): Sign in with Twitch or YouTube at the top of the index (the forge's /web/auth): the sign-in becomes the page's key, so the Codex, the Rift, the Fair and the rest know you; Sign out; 1.51.0 (20 Dec): 1.51.0 (20 Dec): the Links page (page links, also referrals): every place to find Eldritzh in groups, from nav.txt's "Links: …" lines and the Work with me pages, with the referral links; the tentacles come from bar.js on every page of the shop when it draws them (the Ledger's own layer steps aside); 1.50.0 (20 Dec): 1.50.0 (20 Dec): Dave's tentacles rise faintly from the bottom of the window behind every Ledger page (img/tentacle-*.webp; data-eldr-tentacles="0" turns them off); 1.49.0 (20 Dec): the Commands page's parts link the page that explains them; its own row of section links gives way to the index's On this page; 1.48.0 (20 Dec): The Congregation with Wall of the Fallen (the fallen, the Pyramid's week, bounties) as one page; the Onyx Fair in the index only while it runs; 1.47.0 (20 Dec): Play merged: The Delve (Into the Deep + the Black Pyramid), Night Fishing (+ the Angler's Guide), Pacts and Circles; the old addresses open the merged page at their part; 1.46.0 (20 Dec): My character: the Investigator, the Codex, the Order, your shards and your Delve as one page with tabs (the old addresses open their tab, #tab-<name> too); the members' page unchanged; 1.45.0 (20 Dec): The Ledger is Start here: what this is, find yourself, on now and next (live, events, the stream days), how to start, then every page by group (guide.md: Hub: start, Hub: streams); 1.44.0 (20 Dec): the index on the left of every page (nav.txt's groups and pages, a find box for pages, this page's parts and viewers, "On this page" under the page you're on, marked as you scroll); on phones one bar opens it as a drawer; pages with the group Footer go under the page; it replaces the row of links; 1.43.0 (20 Dec): the About Dave page (aboutme: who Dave is, quick facts, links to Voice, Charity, Partners and the media kit, Worked with and Causes from partners.json, edited on the page with Dave's key like the voice page); Past patrons show what we did together (the game), Past causes from before the system show what was raised and link the fundraiser; 1.42.0 (18 Dec): the voice acting page (?page=voice): demos, what I voice, credits, stream clips, about, studio, kind words, booking and email on every section; edited on the page itself with Dave's staff key (Edit page), uploads to the forge; 1.41.0 (18 Dec): Your shards: your collection (sets and how far along), your wishlist, the market (sell a shard for Madness, Pacts or another shard; buy one; take yours back) and offers to one person (accept, decline, take back); the Rift page: the congregation's stall and Most wished for; 1.40.0 (18 Dec): Past patrons on the Partners page (every partner, affiliate and ad from before, under the contact line, newest first, with their dates and link); the Charity page's Past causes under its contact line, a cause that raised nothing included; 1.39.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.38.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists; 1.37.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal; 1.36.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned; 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -289,6 +289,8 @@
     '.eldr-site details .ab{padding:4px 2px 14px}',
     '.eldr-site .eldr-staffbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:rgba(122,42,36,.25);border:1px solid rgba(122,42,36,.8);border-radius:10px;padding:10px 14px;margin:0 0 22px;font-size:14px}',
     '.eldr-site .eldr-staffbar.off{justify-content:center;color:var(--muted)}',
+    '.eldr-site .mod-bar{display:inline-block;height:10px;border-radius:5px;background:linear-gradient(90deg,#7a2a24,#c9a45c);margin:0 10px;vertical-align:middle}',
+    '.eldr-site textarea.mod-file{width:100%;box-sizing:border-box;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:10px;margin:6px 0 10px;white-space:pre;overflow:auto}',
     '.eldr-site .eldr-signin{margin-top:22px}',
     '.eldr-site .eldr-keyrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0 0}',
     '.eldr-site .rm-row{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}',
@@ -850,7 +852,7 @@
       nodes.push(foot(ctx.site && ctx.site.files && ctx.site.files['commands.md']));
       return staffSections(ctx).then(function (staff) {
         if (staff.length) nodes.splice(1, 0, staff[0]); if (staff.length > 1) nodes.splice(4, 0, el('div', null, staff.slice(1)));
-        if (!stored(STAFF_KEY) && ctx.site && ctx.site.staffApi) nodes.push(staffSignIn());
+        if (!staffCan() && ctx.site && ctx.site.staffApi) nodes.push(staffSignIn());
         return nodes;
       });
     });
@@ -1501,7 +1503,7 @@
     var root = el('div', { class: 'vo' });
     function media(u) { return /^\/web\/voice\/media\//.test(u || '') ? base + u : u; }
     function load() {
-      return fetch(base + '/web/voice', { headers: key ? { 'X-Staff-Key': key } : {}, cache: 'no-store', credentials: 'omit' })
+      return fetch(base + '/web/voice', { headers: staffHdr(), cache: 'no-store', credentials: 'omit' })
         .then(function (r) { return r.json(); });
     }
     function show(d) {
@@ -1595,7 +1597,7 @@
         f.addEventListener('change', function () {
           var file = f.files && f.files[0]; if (!file) return;
           b.disabled = true; b.textContent = 'Uploading…';
-          fetch(base + '/web/voice/upload?name=' + encodeURIComponent(file.name), { method: 'POST', headers: { 'X-Staff-Key': key }, body: file, credentials: 'omit' })
+          fetch(base + '/web/voice/upload?name=' + encodeURIComponent(file.name), { method: 'POST', headers: staffHdr(), body: file, credentials: 'omit' })
             .then(function (r) { return r.json(); })
             .then(function (j) { b.disabled = false; b.textContent = 'Upload…'; if (!j.ok) { note.textContent = j.error || 'Upload failed.'; return; } done(j.url); note.textContent = 'Uploaded. Remember to Save.'; })
             .catch(function () { b.disabled = false; b.textContent = 'Upload…'; note.textContent = 'Upload failed.'; });
@@ -1624,7 +1626,7 @@
       pub.addEventListener('change', function () { w.published = pub.checked; });
       var save = el('button', { class: 'eldr-btn', type: 'button', text: 'Save', onclick: function () {
         save.disabled = true; note.textContent = 'Saving…';
-        fetch(base + '/web/voice', { method: 'POST', headers: { 'X-Staff-Key': key, 'Content-Type': 'application/json' }, body: JSON.stringify({ data: w }), credentials: 'omit' })
+        fetch(base + '/web/voice', { method: 'POST', headers: staffHdr({ 'Content-Type': 'application/json' }), body: JSON.stringify({ data: w }), credentials: 'omit' })
           .then(function (r) { return r.json(); })
           .then(function (j) { save.disabled = false; if (!j.ok) { note.textContent = j.error || 'Not saved.'; return; } show(j); window.scrollTo(0, 0); })
           .catch(function () { save.disabled = false; note.textContent = 'Not saved: the forge didn\'t answer.'; });
@@ -1673,11 +1675,11 @@
     if (!api) return Promise.resolve([empty('Not here.')]);
     var base = api.replace(/\/+$/, '');
     var root = el('div', { class: 'aud-page' });
-    if (!key) return Promise.resolve([el('section', { class: 'eldr-card' }, [el('h2', { text: 'Nothing here' }),
+    if (!staffCan()) return Promise.resolve([el('section', { class: 'eldr-card' }, [el('h2', { text: 'Nothing here' }),
       el('p', { class: 'eldr-muted', text: 'This page is private.' }), staffSignIn()])]);
     var STAT = {}, editing = null;
     function call(method, body) {
-      return fetch(base + '/web/auditions', { method: method, headers: method === 'POST' ? { 'X-Staff-Key': key, 'Content-Type': 'application/json' } : { 'X-Staff-Key': key },
+      return fetch(base + '/web/auditions', { method: method, headers: method === 'POST' ? staffHdr({ 'Content-Type': 'application/json' }) : staffHdr(),
         body: body ? JSON.stringify(body) : undefined, cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.json(); });
     }
     function rel(due, now) {
@@ -1952,7 +1954,7 @@
     function ext(u) { return /^https?:\/\//i.test(u || ''); }
     function loadAll() {
       return Promise.all([
-        fetch(base + '/web/about', { headers: key ? { 'X-Staff-Key': key } : {}, cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.json(); }),
+        fetch(base + '/web/about', { headers: staffHdr(), cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.json(); }),
         load('partners.json').catch(function () { return null; })]);
     }
     function show(d) {
@@ -2048,7 +2050,7 @@
         f.addEventListener('change', function () {
           var file = f.files && f.files[0]; if (!file) return;
           b.disabled = true; b.textContent = 'Uploading…';
-          fetch(base + '/web/voice/upload?name=' + encodeURIComponent(file.name), { method: 'POST', headers: { 'X-Staff-Key': key }, body: file, credentials: 'omit' })
+          fetch(base + '/web/voice/upload?name=' + encodeURIComponent(file.name), { method: 'POST', headers: staffHdr(), body: file, credentials: 'omit' })
             .then(function (r) { return r.json(); })
             .then(function (j) { b.disabled = false; b.textContent = 'Upload…'; if (!j.ok) { note.textContent = j.error || 'Upload failed.'; return; } done(j.url); note.textContent = 'Uploaded. Remember to Save.'; })
             .catch(function () { b.disabled = false; b.textContent = 'Upload…'; note.textContent = 'Upload failed.'; });
@@ -2075,7 +2077,7 @@
       pub.addEventListener('change', function () { w.published = pub.checked; });
       var save = el('button', { class: 'eldr-btn', type: 'button', text: 'Save', onclick: function () {
         save.disabled = true; note.textContent = 'Saving…';
-        fetch(base + '/web/about', { method: 'POST', headers: { 'X-Staff-Key': key, 'Content-Type': 'application/json' }, body: JSON.stringify({ data: w }), credentials: 'omit' })
+        fetch(base + '/web/about', { method: 'POST', headers: staffHdr({ 'Content-Type': 'application/json' }), body: JSON.stringify({ data: w }), credentials: 'omit' })
           .then(function (r) { return r.json(); })
           .then(function (j) { save.disabled = false; if (!j.ok) { note.textContent = j.error || 'Not saved.'; return; } show(j); window.scrollTo(0, 0); })
           .catch(function () { save.disabled = false; note.textContent = 'Not saved: the forge didn\'t answer.'; });
@@ -2137,7 +2139,7 @@
     function sec(title, kids, cls) { return el('section', { class: 'eldr-card vo-sec' + (cls ? ' ' + cls : '') }, [el('h2', { text: title })].concat(kids)); }
     function loadAll() {
       return Promise.all([
-        fetch(base + '/web/mediakit', { headers: key ? { 'X-Staff-Key': key } : {}, cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.json(); }),
+        fetch(base + '/web/mediakit', { headers: staffHdr(), cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.json(); }),
         load('partners.json').catch(function () { return null; })]);
     }
     function flash(t) { root.insertBefore(el('p', { class: 'eldr-keymsg', text: t }), root.firstChild); }
@@ -2263,7 +2265,7 @@
       var save = el('button', { class: 'eldr-btn', type: 'button', text: 'Save', onclick: function () {
         save.disabled = true; note.textContent = 'Saving…';
         (w.platforms || []).forEach(function (p) { p.followers = Number(String(p.followers || 0).replace(/[^\d]/g, '')) || 0; });
-        fetch(base + '/web/mediakit', { method: 'POST', headers: { 'X-Staff-Key': key, 'Content-Type': 'application/json' }, body: JSON.stringify({ data: w }), credentials: 'omit' })
+        fetch(base + '/web/mediakit', { method: 'POST', headers: staffHdr({ 'Content-Type': 'application/json' }), body: JSON.stringify({ data: w }), credentials: 'omit' })
           .then(function (r) { return r.json(); })
           .then(function (j) { save.disabled = false; if (!j.ok) { note.textContent = 'Not saved: ' + (j.error || 'the forge refused it.'); return; }
             show(j); flash(j.published ? 'Saved. The kit is published: everyone can see it.' : 'Saved, but not published: only your key sees the kit. Tick "Published" to open it.'); window.scrollTo(0, 0); })
@@ -2389,6 +2391,21 @@
   // is kept and used there too: the shop's owner never gets a membership session, so before this no key was sent at all
   function store(k, v) { if (k === 'eldr_rift_key' && FW.on) { if (v == null && FW.token) { FW.token = null; fwBar('This visit has run out. Reload the page to sign in again.'); return; } if (v && String(v).indexOf('fws_') === 0) { FW.token = v; return; } } try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { try { if (v == null) sessionStorage.removeItem(k); else sessionStorage.setItem(k, v); } catch (e2) {} } }
   function stored(k) { if (k === 'eldr_rift_key' && FW.on && FW.token) return FW.token; try { var v = localStorage.getItem(k); if (v) return v; } catch (e) {} try { return sessionStorage.getItem(k); } catch (e2) { return null; } }
+  // 1.67.0 (26 Dec): staff by their site sign-in: a mod whose signed-in account is linked to their Discord (with the staff
+  // role) or who chats as a mod reads the staff pages without a /modkey key. The forge decides; the page only asks.
+  function staffHdr(extra) {
+    var h = {}, k = stored(STAFF_KEY), s = stored('eldr_rift_key');
+    if (k) h['X-Staff-Key'] = k; else if (s && s.indexOf('sas_') === 0) h['X-Rift-Key'] = s;
+    if (extra) Object.keys(extra).forEach(function (x) { h[x] = extra[x]; });
+    return h;
+  }
+  function staffCan() { var s = stored('eldr_rift_key'); return !!stored(STAFF_KEY) || !!(s && s.indexOf('sas_') === 0); }
+  function staffWho(j) { return j.via === 'sign-in' ? 'signed in as ' + (j.name || 'staff') : (j.name || 'staff') + ' · key valid until ' + day(j.expires); }
+  function staffGone(res) {
+    // a 401: a key that ran out is forgotten; a signed-in account that isn't staff just isn't
+    if (stored(STAFF_KEY)) { store(STAFF_KEY, null); return 'Your staff key has expired or was revoked. Get a new one in Discord with /modkey get.'; }
+    return 'Your signed-in account isn\'t a staff account. Mods: link your Discord to your stream name (/link in Discord), or use /modkey get.';
+  }
   function takeKeyFromUrl() {
     // #eldr-key=... (never sent to any server) or the old ?key=...; either way it is removed from the address bar
     var key = null, h = location.hash || '', m = h.match(/(?:^#|&)eldr-key=([A-Za-z0-9_\-]+)/);
@@ -2416,21 +2433,22 @@
     return el('details', { class: 'eldr-about eldr-signin' }, [
       el('summary', null, el('span', { class: 't', text: 'Staff sign-in' })),
       el('form', { class: 'ab', onsubmit: go }, [
-        el('p', { text: 'Staff: run /modkey get in Discord and paste the key here. This browser remembers it until you sign out.' }),
+        el('p', { text: 'Staff: sign in at the top with your stream account (linked to your Discord), or run /modkey get in Discord and paste the key here. This browser remembers it until you sign out.' }),
         el('div', { class: 'eldr-keyrow' }, [input, el('button', { class: 'eldr-chip', type: 'submit', text: 'Sign in' })]),
         msg])]);
   }
   function staffSections(ctx) {
     var key = stored(STAFF_KEY), api = ctx.site && ctx.site.staffApi;
-    if (!key || !api) return Promise.resolve([]);
-    return fetch(api.replace(/\/+$/, '') + '/web/staff', { headers: { 'X-Staff-Key': key }, cache: 'no-store', credentials: 'omit' })
+    if (!staffCan() || !api) return Promise.resolve([]);
+    return fetch(api.replace(/\/+$/, '') + '/web/staff', { headers: staffHdr(), cache: 'no-store', credentials: 'omit' })
       .then(function (r) { return r.json().then(function (j) { return { status: r.status, j: j }; }); })
       .then(function (res) {
-        if (res.status === 401) { store(STAFF_KEY, null); return [el('div', { class: 'eldr-staffbar off', text: 'Your staff key has expired or was revoked. Get a new one in Discord with /modkey get.' })]; }
+        if (res.status === 401) { if (!key) return []; return [el('div', { class: 'eldr-staffbar off', text: staffGone(res) })]; }
         if (!res.j || !res.j.ok) return [el('div', { class: 'eldr-staffbar off', text: (res.j && res.j.error) || 'The staff view could not be loaded.' })];
         var out = [el('div', { class: 'eldr-staffbar' }, [
-          el('span', { text: 'Staff view · ' + (res.j.name || 'staff') + ' · key valid until ' + day(res.j.expires) }),
-          el('button', { class: 'eldr-chip', type: 'button', text: 'Sign out', onclick: function () { store(STAFF_KEY, null); location.reload(); } })])];
+          el('span', { text: 'Staff view · ' + staffWho(res.j) }),
+          key ? el('button', { class: 'eldr-chip', type: 'button', text: 'Sign out', onclick: function () { store(STAFF_KEY, null); location.reload(); } }) : el('span')])];
+        out[0].insertBefore(el('a', { class: 'eldr-chip', href: modPageUrl(ctx), text: '🛡 Moderation' }), out[0].lastChild);
         var doc = parseMd(res.j.markdown || '');
         // 1.38.0: the handbook's chapters live on their own page; here only the command lists, and a way there
         var hbs = doc.sections.filter(function (s) { return s.handbook; });
@@ -2462,16 +2480,17 @@
     var out = [head(ctx.opts, 'Staff Handbook', 'For the crew', 'What to do on stream night, with partners, and when something breaks.')];
     var key = stored(STAFF_KEY), api = ctx.site && ctx.site.staffApi;
     if (!api) { out.push(empty('The handbook is closed right now.')); return out; }
-    if (!key) { out.push(el('p', { class: 'eldr-note', text: 'Only for staff. Run /modkey get in Discord and paste the key below.' }), staffSignIn()); return out; }
-    return fetch(api.replace(/\/+$/, '') + '/web/staff', { headers: { 'X-Staff-Key': key }, cache: 'no-store', credentials: 'omit' })
+    if (!staffCan()) { out.push(el('p', { class: 'eldr-note', text: 'Only for staff. Sign in at the top with your stream account (linked to your Discord), or run /modkey get in Discord and paste the key below.' }), staffSignIn()); return out; }
+    return fetch(api.replace(/\/+$/, '') + '/web/staff', { headers: staffHdr(), cache: 'no-store', credentials: 'omit' })
       .then(function (r) { return r.json().then(function (j) { return { status: r.status, j: j }; }); })
       .then(function (res) {
-        if (res.status === 401) { store(STAFF_KEY, null); out.push(el('div', { class: 'eldr-staffbar off', text: 'Your staff key has expired or was revoked. Get a new one in Discord with /modkey get.' }), staffSignIn()); return out; }
+        if (res.status === 401) { out.push(el('div', { class: 'eldr-staffbar off', text: staffGone(res) }), staffSignIn()); return out; }
         if (!res.j || !res.j.ok) { out.push(el('div', { class: 'eldr-staffbar off', text: (res.j && res.j.error) || 'The handbook could not be loaded.' })); return out; }
         var j = res.j, doc = parseMd(j.markdown || '');
         out.push(el('div', { class: 'eldr-staffbar' }, [
-          el('span', { html: 'Staff Handbook · ' + esc(j.name || 'staff') + (j.admin ? '<span class="hb-badge">Admin</span>' : '') + ' · key valid until ' + esc(day(j.expires)) }),
-          el('button', { class: 'eldr-chip', type: 'button', text: 'Sign out', onclick: function () { store(STAFF_KEY, null); location.reload(); } })]));
+          el('span', { html: 'Staff Handbook · ' + esc(staffWho(j)) + (j.admin ? '<span class="hb-badge">Admin</span>' : '') }),
+          el('a', { class: 'eldr-chip', href: modPageUrl(ctx), text: '🛡 Moderation' }),
+          key ? el('button', { class: 'eldr-chip', type: 'button', text: 'Sign out', onclick: function () { store(STAFF_KEY, null); location.reload(); } }) : el('span')]));
         var chapters = doc.sections.filter(function (s) { return s.handbook; }).map(function (s) { return { id: slug(s.title.replace(/^[^\w]+/, '')), title: s.title, admin: s.admin, secs: [s] }; });
         chapters = chapters.filter(function (c) { return !c.admin; }).concat(chapters.filter(function (c) { return c.admin; }));   // Dave's chapters together, after the crew's
         var cmds = doc.sections.filter(function (s) { return !s.handbook; });
@@ -2523,6 +2542,201 @@
         return out;
       })
       .catch(function () { out.push(el('div', { class: 'eldr-staffbar off', text: 'The handbook is out of reach right now (the forge may be offline).' })); return out; });
+  }
+
+  // ================================================================== 1.67.0 (26 Dec): YOUR CHAT RECORD (signed-in viewers)
+  // Dave, 26 Dec: viewers see their own warnings. Strikes now, what comes next, and every note, warning and timeout with its
+  // reason (no mods' notes, no names of who acted). The forge: /web/mod/mine. Off when Dave switches mod_showOwn off.
+  function chatRecord(ctx) {
+    var out = [head(ctx.opts, 'Your chat record', 'Just you', 'Your strikes and every note or warning the stream gave you, and why. Only you see this.')];
+    var api = ctx.site && ctx.site.staffApi, key = stored(RIFT_KEY) || '';
+    if (!api) { out.push(empty('This page is closed right now.')); return out; }
+    if (key.indexOf('sas_') !== 0) { out.push(el('p', { class: 'eldr-note', text: 'Sign in at the top with your Twitch or YouTube account to see your record.' })); var sb = signBox(ctx); if (sb) out.push(sb); return out; }
+    return fetch(api.replace(/\/+$/, '') + '/web/mod/mine', { headers: { 'X-Rift-Key': key }, cache: 'no-store', credentials: 'omit' })
+      .then(function (r) { return r.json().then(function (j) { return { status: r.status, j: j }; }); })
+      .then(function (res) {
+        var j = res.j || {};
+        if (res.status === 401) { out.push(el('p', { class: 'eldr-note', text: 'Your sign-in ran out. Sign in again at the top.' })); return out; }
+        if (j.off) { out.push(empty('This page is switched off right now.')); return out; }
+        if (!j.ok) { out.push(empty(j.error || 'Your record could not be loaded.')); return out; }
+        var nxt = j.next === 'final' ? 'a final warning' : j.next === 'warn' ? 'a warning' : /^\d+$/.test(j.next || '') ? 'a ' + Math.round(+j.next / 60) + ' minute timeout' : 'a warning';
+        out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: j.strikes ? j.strikes + (j.strikes === 1 ? ' strike' : ' strikes') : 'All clear' }),
+          el('p', { text: j.strikes ? 'The next one would be ' + nxt + '. Strikes are forgotten after ' + j.resetDays + ' days without a new one.' : 'No strikes. Keep it up.' }),
+          el('p', { class: 'eldr-small eldr-muted', html: 'The rules: <code>!rules</code> in chat. Think something was a mistake? Talk to a mod or Dave in Discord. We keep this ' + Math.round((j.keepDays || 182) / 30) + ' months after your last entry, then delete it (<a href="' + POLICY.privacy + '">privacy</a>).' })]));
+        var KIND = { warn: '⚠ Warning', final: '⚠ Final warning', timeout: '⏳ Timeout', note: '🐙 A friendly note', 'delete': '🗑 A message removed', unwarn: '↩ A strike taken back',
+          clear: '🧹 Strikes cleared', permit: '🔗 Allowed to post links', platformwarn: '⚠ Warning', platformtimeout: '⏳ Timeout', ban: '🔨 Ban', unban: '🕊 Ban lifted',
+          untimeout: '🕊 Timeout lifted', vouch: '🤝 Trusted with links', unvouch: '🤝 No longer trusted with links' };
+        if (!(j.events || []).length) { out.push(empty('Nothing on your record.')); return out; }
+        out.push(el('section', { class: 'eldr-card' }, [el('h2', { text: 'What happened' })].concat(j.events.map(function (e) {
+          return el('div', { class: 'eldr-row' }, [el('div', null, [el('b', { text: (KIND[e.kind] || e.kind) + (e.seconds && /timeout|permit/.test(e.kind) ? ' (' + Math.max(1, Math.round(e.seconds / 60)) + ' min)' : '') }),
+            el('span', { class: 'eldr-small eldr-muted', text: ' · ' + day(e.at) + ' · by ' + e.by })]),
+            e.reason ? el('div', { class: 'eldr-small', text: e.reason }) : null, e.text ? el('div', { class: 'eldr-small eldr-muted', text: '“' + e.text + '”' }) : null].filter(Boolean));
+        }))));
+        return out;
+      }).catch(function () { out.push(empty('Your record is out of reach right now.')); return out; });
+  }
+
+  // ================================================================== 1.67.0 (26 Dec): MODERATION (staff only)
+  // The forge's mod log (modlog.py, filled by Moderation :: Core): who is timed out or permitted now, everyone warned and
+  // for what, stats, and the settings (rules, reasons, filters, allowed links, blocked phrases, languages, steps). Mods
+  // send the same commands as in chat; only Dave (an admin) edits the settings or forgets a person. A /modkey key or a
+  // signed-in staff account.
+  function modPageUrl(ctx) { return (ctx.site && ctx.site.moderationPage) || 'https://eldritzh.com/pages/moderation'; }
+  var MOD_KIND = { warn: '⚠ Warning', final: '⚠ Final warning', timeout: '⏳ Timeout', note: '🐙 Note', 'delete': '🗑 Removed',
+    unwarn: '↩ Strike taken back', modnote: '📝 Mod note', clear: '🧹 Cleared', permit: '🔗 Link permit', endpermit: '🔗 Permit ended',
+    linksopen: '🔗 Links open', linksclose: '🔗 Links closed', lockdown: '🛡 Lockdown', unlock: '🛡 Lockdown over', wave: '🌊 Wave alarm',
+    alert: '👁 For the mods', raid: '🐙 Raid', ban: '🔨 Ban', unban: '🕊 Unban', platformtimeout: '⏳ Timeout (by hand)', untimeout: '🕊 Timeout lifted',
+    platformwarn: '⚠ Warning (by hand)', deleted: '🗑 Message removed', automod: '🤖 AutoMod held', automodallow: '🤖 AutoMod allowed',
+    automoddeny: '🤖 AutoMod denied', shield: '🛡 Shield Mode on', shieldend: '🛡 Shield Mode off', test: '🧪 Would have (test mode)',
+    vouch: '🤝 Vouched for', unvouch: '🤝 Vouch taken back' };
+  var MOD_FILES = [['rules', 'Rules', 'N|short|full: !rules shows the shorts, !rule N the full one.'],
+    ['reasons', 'Reasons', 'id|words|rule|weight|line: what !warn takes. weight 1, 2 or timeout.'],
+    ['filters', 'Filters', '[name] then key=value lines: on, action (note, warn, delete, silent, alert, timeout:N), exempt (none, sub, regular, vip, mod).'],
+    ['domains', 'Allowed links', 'One per line: example.com (and its subdomains) or example.com/path/*'],
+    ['blocked', 'Blocked phrases', 'pattern|reason|action: a phrase, or re:<regex>.'],
+    ['languages', 'Languages', 'code|name|allowed|words|line: yes = fine in chat; no = a note in that language, then a warning.'],
+    ['presets', 'Format presets', '[format id] then filter.key=value, block=…, allow=…: used while that format runs (with the presets setting on).']];
+  function moderation(ctx) {
+    var out = [head(ctx.opts, 'Moderation', 'For the crew', 'Who is warned and for what, what is happening now, and the rules the bot keeps.')];
+    var api = ctx.site && ctx.site.staffApi;
+    if (!api) { out.push(empty('The moderation page is closed right now.')); return out; }
+    if (!staffCan()) { out.push(el('p', { class: 'eldr-note', text: 'Only for staff. Sign in at the top with your stream account (linked to your Discord), or run /modkey get in Discord and paste the key below.' }), staffSignIn()); return out; }
+    var base = api.replace(/\/+$/, ''), st = { tab: (location.hash || '').replace(/^#/, '') || 'now', q: '', key: '', days: 30 };
+    if (['now', 'people', 'stats', 'settings'].indexOf(st.tab) < 0) st.tab = 'now';
+    var bar = el('div', { class: 'eldr-staffbar' }), main = el('div'), msg = el('p', { class: 'eldr-keymsg', 'aria-live': 'polite' });
+    var me = { admin: false };
+    function get(q) {
+      return fetch(base + '/web/mod?' + new URLSearchParams(q).toString(), { headers: staffHdr(), cache: 'no-store', credentials: 'omit' })
+        .then(function (r) { return r.json().then(function (j) { return { status: r.status, j: j }; }); });
+    }
+    function op(cmd, done) {
+      msg.textContent = 'Sending…';
+      return fetch(base + '/web/mod/op', { method: 'POST', headers: staffHdr({ 'Content-Type': 'application/json' }), body: JSON.stringify({ op: cmd }), credentials: 'omit' })
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          if (!j.ok) { msg.textContent = j.error || 'That didn\'t go through.'; return; }
+          if (j.done) { msg.textContent = 'Done' + (j.removed != null ? ': ' + j.removed + ' entries removed' + (j.kept ? ' (' + j.kept + ' kept)' : '') : '') + '.'; if (done) done(); return; }
+          msg.textContent = 'Sent to Streamer.bot…';
+          var tries = 0;
+          (function poll() {
+            fetch(base + '/web/mod/op?id=' + j.id, { headers: staffHdr(), cache: 'no-store', credentials: 'omit' }).then(function (r) { return r.json(); }).then(function (s) {
+              if (s.done) { msg.textContent = '✓ ' + (s.answer || 'Done.'); if (done) setTimeout(done, 800); return; }
+              if (++tries > 25) { msg.textContent = 'Waiting for Streamer.bot (it runs this when it\'s on, within 10 minutes).'; return; }
+              setTimeout(poll, 2000);
+            }).catch(function () { setTimeout(poll, 3000); });
+          })();
+        }).catch(function () { msg.textContent = 'The forge is out of reach right now.'; });
+    }
+    function who(e) { return (e.display || e.user || '') + (e.platform && e.platform !== 'twitch' ? ' (' + e.platform + ')' : ''); }
+    function target(e) { return (e.platform || 'twitch') + ':' + (e.user || (e.key || '').split(':').pop()); }
+    function reasonOf(e) { return (e.rule && e.rule !== '-' ? 'Rule ' + e.rule + ': ' : '') + (e.reasonText || e.reason || ''); }
+    function mins(s) { return s >= 3600 ? Math.round(s / 360) / 10 + ' h' : Math.max(1, Math.round(s / 60)) + ' min'; }
+    function card(title, kids) { return el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { text: title })].concat(kids)); }
+    function table(headr, rows) {
+      if (!rows.length) return el('p', { class: 'eldr-muted', text: 'Nobody.' });
+      var t = el('table', { class: 'stack' });
+      t.appendChild(el('thead', null, el('tr', null, headr.map(function (h) { return el('th', { text: h }); }))));
+      t.appendChild(el('tbody', null, rows.map(function (r) { return el('tr', null, r.map(function (c, i) { return el('td', { 'data-label': headr[i] }, typeof c === 'string' || typeof c === 'number' ? String(c) : c); })); })));
+      return t;
+    }
+    function personLink(key, text) { return el('a', { href: '#people', text: text, onclick: function (ev) { ev.preventDefault(); st.key = key; st.tab = 'people'; tabRow.pick('people'); } }); }
+    function cmdBox() {
+      var input = el('input', { class: 'eldr-search', type: 'text', placeholder: '!warn twitch:name 6 · !permit name 5m · !vouch name · !mod why <message> · !lockdown', 'aria-label': 'Command' });
+      return el('form', { class: 'eldr-keyrow', onsubmit: function (ev) { ev.preventDefault(); var v = input.value.trim(); if (v) op(v, draw); input.value = ''; } },
+        [input, el('button', { class: 'eldr-chip', type: 'submit', text: 'Send' })]);
+    }
+    function drawNow(j) {
+      var n = j.now || {};
+      var state = [n.lockdown ? '🛡 Chat is locked down (since ' + ago(n.lockdownSince) + ')' : '🛡 No lockdown', n.linksOpen ? '🔗 Links open for ' + mins(n.linksOpen) : '🔗 Links need a permit'];
+      main.appendChild(card('Right now', [el('p', { text: state.join(' · ') }),
+        el('div', { class: 'eldr-chips' }, [
+          el('button', { class: 'eldr-chip', type: 'button', text: n.lockdown ? 'End the lockdown' : 'Lock down', onclick: function () { op(n.lockdown ? '!lockdown off' : '!lockdown', draw); } }),
+          el('button', { class: 'eldr-chip', type: 'button', text: n.linksOpen ? 'Close links' : 'Open links 10 min', onclick: function () { op(n.linksOpen ? '!links close' : '!links open 10m', draw); } })]),
+        el('p', { class: 'eldr-small eldr-muted', text: j.summary ? 'The last 24 hours: ' + j.summary : 'Nothing in the last 24 hours.' }),
+        el('h3', { text: 'Send a command' }), el('p', { class: 'eldr-small eldr-muted', text: 'The same as in chat; it runs as you. Name people as platform:name (twitch:nyx, youtube:…) when they aren\'t in chat right now.' }), cmdBox()]));
+      main.appendChild(card('Timed out', [table(['Who', 'Left', 'Why', 'By'], (n.timeouts || []).map(function (e) { return [personLink(e.key, who(e)), mins(e.left), reasonOf(e) || e.note, e.by]; }))]));
+      main.appendChild(card('Link permits', [table(['Who', 'Left', 'Given by'], (n.permits || []).map(function (e) { return [personLink(e.key, who(e)), mins(e.left), e.by]; }))]));
+      main.appendChild(card('One step from a timeout', [table(['Who', 'Strikes', 'Last reason', 'Last'], (n.near || []).map(function (p) { return [personLink(p.key, p.display), p.strikes, p.lastReason, ago(p.last)]; }))]));
+    }
+    function drawPeople(j) {
+      var search = el('input', { class: 'eldr-search', type: 'search', placeholder: 'Find a name…', value: st.q, 'aria-label': 'Find a name' });
+      search.addEventListener('change', function () { st.q = search.value; st.key = ''; draw(); });
+      main.appendChild(search);
+      if (st.key) return get({ view: 'person', key: st.key }).then(function (r) {
+        var p = (r.j && r.j.person) || { events: [] }, first = p.events[0] || {};
+        var name = first.display || st.key, t = target(first);
+        var note = el('input', { class: 'eldr-search', type: 'text', placeholder: 'A note for the other mods', 'aria-label': 'Mod note' });
+        var acts = [el('button', { class: 'eldr-chip', type: 'button', text: '← Everyone', onclick: function () { st.key = ''; draw(); } }),
+          el('button', { class: 'eldr-chip', type: 'button', text: 'Undo a strike', onclick: function () { op('!unwarn ' + t, draw); } }),
+          el('button', { class: 'eldr-chip', type: 'button', text: 'Timeout 10 min', onclick: function () { op('!mod timeout ' + t + ' 600', draw); } }),
+          el('button', { class: 'eldr-chip', type: 'button', text: 'Permit links 5 min', onclick: function () { op('!permit ' + t + ' 5m', draw); } }),
+          el('button', { class: 'eldr-chip', type: 'button', text: 'Vouch (a regular)', onclick: function () { op('!vouch ' + t, draw); } }),
+          el('button', { class: 'eldr-chip', type: 'button', text: 'Clear strikes', onclick: function () { if (confirm('Clear ' + name + '\'s strikes and notes?')) op('!mod clear ' + t, draw); } })];
+        if (me.admin) acts.push(el('button', { class: 'eldr-chip', type: 'button', text: 'Forget this person', onclick: function () { if (confirm('Delete everything about ' + name + ' from the log? A ban that still stands keeps one line.')) op('forget ' + st.key, function () { st.key = ''; draw(); }); } }));
+        main.appendChild(card(name + ' · ' + p.strikes + (p.strikes === 1 ? ' strike' : ' strikes') + (p.banned ? ' · banned' : ''), [
+          el('div', { class: 'eldr-chips' }, acts),
+          el('form', { class: 'eldr-keyrow', onsubmit: function (ev) { ev.preventDefault(); if (note.value.trim()) op('!modnote ' + t + ' ' + note.value.trim(), draw); } }, [note, el('button', { class: 'eldr-chip', type: 'submit', text: 'Add note' })]),
+          table(['When', 'What', 'Why', 'By', 'Message'], p.events.map(function (e) {
+            return [day(e.at) + ' ' + new Date(e.at * 1000).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }), (MOD_KIND[e.kind] || e.kind) + (e.seconds && /timeout|permit/.test(e.kind) ? ' ' + mins(e.seconds) : '') + (e.count && /warn|final|timeout/.test(e.kind) ? ' · strike ' + e.count : ''),
+              reasonOf(e) || e.note, e.by, e.text]; }))]));
+      });
+      main.appendChild(card('Everyone in the log', [el('p', { class: 'eldr-small eldr-muted', text: 'Kept six months after a person\'s last entry, then deleted (a ban that still stands keeps one line).' }),
+        table(['Who', 'Strikes', 'Warnings', 'Timeouts', 'Notes', 'Last reason', 'Last'], (j.people || []).map(function (p) {
+          return [personLink(p.key, p.display + (p.platform !== 'twitch' ? ' (' + p.platform + ')' : '') + (p.banned ? ' 🔨' : '')), p.strikes, p.warns, p.timeouts, p.notes, p.lastReason, ago(p.last)]; }))]));
+    }
+    function drawStats(j) {
+      var s = j.stats || {}, k = s.kinds || {};
+      var pick = el('div', { class: 'eldr-chips' }, [7, 30, 90].map(function (d) { return el('button', { class: 'eldr-chip', type: 'button', 'aria-pressed': String(st.days === d), text: d + ' days', onclick: function () { st.days = d; draw(); } }); }));
+      var sum = function (a) { return a.reduce(function (t, x) { return t + (k[x] || 0); }, 0); };
+      main.appendChild(card('The last ' + s.days + ' days', [pick, el('p', { text: [sum(['warn', 'platformwarn']) + ' warnings', (k.final || 0) + ' final warnings', sum(['timeout', 'platformtimeout']) + ' timeouts', (k.ban || 0) + ' bans', (k.note || 0) + ' notes', (k['delete'] || 0) + ' removed quietly', (s.people || 0) + ' people with a strike'].join(' · ') })]));
+      var mx = Math.max.apply(null, (s.byDay || []).map(function (d) { var x = d.kinds; return (x.warn || 0) + (x.final || 0) + (x.timeout || 0) + (x.note || 0) + (x.platformtimeout || 0); }).concat([1]));
+      main.appendChild(card('Day by day', (s.byDay || []).length ? (s.byDay || []).map(function (d) {
+        var x = d.kinds, n = (x.warn || 0) + (x.final || 0) + (x.timeout || 0) + (x.note || 0) + (x.platformtimeout || 0);
+        return el('div', { class: 'eldr-row' }, [el('span', { class: 'eldr-small', text: d.day }), el('span', { class: 'mod-bar', style: { width: Math.max(2, Math.round(60 * n / mx)) + '%' } }), el('span', { class: 'eldr-small eldr-muted', text: n + ' (' + ((x.warn || 0) + (x.final || 0)) + ' warnings, ' + ((x.timeout || 0) + (x.platformtimeout || 0)) + ' timeouts, ' + (x.note || 0) + ' notes)' })]);
+      }) : [el('p', { class: 'eldr-muted', text: 'Nothing yet.' })]));
+      if ((s.misfires || []).length) main.appendChild(card('Misfires: the bot\'s strikes taken back within a day', [el('p', { class: 'eldr-small eldr-muted', text: 'A filter with many taken back is too strict: loosen it or switch it off.' }),
+        table(['Filter', 'Strikes', 'Taken back', ''], s.misfires.map(function (m) { return [m.name, m.strikes, m.undone, m.pct + '%']; }))]));
+      if ((s.tests || []).length) main.appendChild(card('Test mode: would have', [table(['Filter', 'Times'], s.tests.map(function (x) { return [x.name, x.n]; }))]));
+      [['Top reasons', s.reasons], ['Who acted', s.by], ['What the filters caught', s.filters]].forEach(function (c) {
+        main.appendChild(card(c[0], [table(['', 'Times'], (c[1] || []).map(function (x) { return [x.name, x.n]; }))]));
+      });
+    }
+    function drawSettings(j) {
+      var files = j.files || {}, set = j.settings || {};
+      main.appendChild(el('p', { class: 'eldr-note', text: (j.editable ? 'You can change these; Streamer.bot saves them in a few seconds. ' : 'Only Dave can change these. ') + 'The same files as in Streamer.bot\'s moderation folder, and the same as !mod in chat.' + (j.updated ? ' Last sent ' + ago(j.updated) + '.' : ' Streamer.bot hasn\'t sent them yet.') }));
+      var rows = Object.keys(set).sort().map(function (k) {
+        var inp = el('input', { class: 'eldr-search', type: 'text', value: set[k] || '', 'aria-label': k, disabled: j.editable ? null : 'disabled' });
+        return [k, j.editable ? el('form', { class: 'eldr-keyrow', onsubmit: function (ev) { ev.preventDefault(); op('!mod set ' + k + ' ' + inp.value.trim(), draw); } }, [inp, el('button', { class: 'eldr-chip', type: 'submit', text: 'Save' })]) : (set[k] || '—')];
+      });
+      main.appendChild(card('Settings', [el('p', { class: 'eldr-small eldr-muted', text: 'steps: what each strike does (warn, final, or a timeout in seconds) · trustLevel: the Codex level from which people may post links · editors: broadcaster or mods.' }), table(['Setting', 'Value'], rows)]));
+      MOD_FILES.forEach(function (f) {
+        var ta = el('textarea', { class: 'mod-file', rows: Math.min(24, Math.max(6, (files[f[0]] || '').split('\n').length + 1)), spellcheck: 'false', 'aria-label': f[1] });
+        ta.value = files[f[0]] || ''; if (!j.editable) ta.readOnly = true;
+        main.appendChild(card(f[1], [el('p', { class: 'eldr-small eldr-muted', text: f[2] }), ta].concat(j.editable ? [el('button', { class: 'eldr-chip', type: 'button', text: 'Save ' + f[1].toLowerCase(), onclick: function () { op('!mod file ' + f[0] + '\n' + ta.value, draw); } })] : [])));
+      });
+    }
+    function draw() {
+      try { history.replaceState(null, '', '#' + st.tab); } catch (e) {}
+      main.innerHTML = '';
+      var q = { view: st.tab };
+      if (st.tab === 'people') q.q = st.q;
+      if (st.tab === 'stats') q.days = st.days;
+      return get(q).then(function (res) {
+        if (res.status === 401) { main.appendChild(el('div', { class: 'eldr-staffbar off', text: staffGone(res) })); main.appendChild(staffSignIn()); return; }
+        if (!res.j || !res.j.ok) { main.appendChild(empty((res.j && res.j.error) || 'The moderation page could not be loaded.')); return; }
+        me.admin = !!res.j.admin;
+        bar.innerHTML = '';
+        bar.appendChild(el('span', { html: 'Moderation · ' + esc(res.j.via === 'sign-in' ? 'signed in as ' + res.j.name : res.j.name) + (res.j.admin ? '<span class="hb-badge">Admin</span>' : '') }));
+        bar.appendChild(el('a', { class: 'eldr-chip', href: handbookUrl(ctx) + '#moderation', text: '📖 How it works' }));
+        if (res.j.test) main.appendChild(el('div', { class: 'eldr-staffbar off', text: '🧪 Test mode is on: the filters only log what they would have done. Nobody is noted, warned or removed by the bot.' }));
+        if (res.j.presets) main.appendChild(el('p', { class: 'eldr-small eldr-muted', text: 'Format presets are on: a running format may change the filters for the night.' }));
+        var r = st.tab === 'people' ? drawPeople(res.j) : st.tab === 'stats' ? drawStats(res.j) : st.tab === 'settings' ? drawSettings(res.j) : drawNow(res.j);
+        return r;
+      }).catch(function () { main.appendChild(empty('The moderation page is out of reach right now (the forge may be offline).')); });
+    }
+    var tabRow = tabs(st, [['now', 'Now'], ['people', 'People'], ['stats', 'Stats'], ['settings', 'Settings']], function () { st.key = st.tab === 'people' ? st.key : ''; draw(); });
+    out.push(bar, tabRow, msg, main);
+    return draw().then(function () { return out; });
   }
 
   // ================================================================== SOUNDS (sounds.txt)
@@ -3241,7 +3455,7 @@
       box.style.display = '';
       if (SIGN.me && SIGN.me.ok) {
         box.appendChild(el('div', null, ['Signed in as ', el('b', { text: SIGN.me.name || SIGN.me.login }), ' (' + (SIGN.me.kind === 'youtube' ? 'YouTube' : SIGN.me.kind === 'discord' ? 'Discord' : 'Twitch') + ')']));
-        box.appendChild(el('div', { class: 'row' }, [el('button', { type: 'button', text: 'Sign out', onclick: function () {
+        box.appendChild(el('div', { class: 'row' }, [el('a', { class: 'btn', href: (ctx.site && ctx.site.recordPage) || 'https://eldritzh.com/pages/my-record', text: 'Your chat record' }), el('button', { type: 'button', text: 'Sign out', onclick: function () {
           fetch(api + '/web/auth/logout', { method: 'POST', headers: { 'X-Rift-Key': stored(RIFT_KEY) || '' }, credentials: 'omit' }).catch(function () {});
           store(RIFT_KEY, null); SIGN.me = null; location.reload();
         } })]));
@@ -3652,7 +3866,7 @@
   // Ledger page sits beside one index of the whole site (nav.txt's groups and pages, in their order) with a find box;
   // the page you're on opens to its own sections ("On this page", from its headings, marked as you scroll). Phones
   // get one bar on top that opens the index as a drawer. Pages with the group "Footer" go under the page instead.
-  var IDX_SKIP = { handbook: 1, 'staff-handbook': 1, portal: 1, 'partner-portal': 1 };
+  var IDX_SKIP = { handbook: 1, 'staff-handbook': 1, portal: 1, 'partner-portal': 1, moderation: 1, 'mod-log': 1, modlog: 1, record: 1, 'my-record': 1, 'chat-record': 1 };
   var IDX_ALIAS = { wall: 'congregation', pyramid: 'deep', 'black-pyramid': 'deep', angling: 'fishing', anglers: 'fishing', circles: 'pacts', esorder: 'investigator', codex: 'investigator', order: 'investigator', character: 'investigator', me: 'investigator', talents: 'investigator', lineages: 'investigator', occupations: 'investigator', events: 'winners', delve: 'deep', causes: 'charity', referrals: 'links', voiceacting: 'voice', 'about-eldritzh': 'aboutme', 'about-dave': 'aboutme' };
   function idxSections(main) {
     var used = {}, out = [];
@@ -5334,7 +5548,7 @@
   deep.__page = 'deep'; fishing.__page = 'fishing'; pacts.__page = 'pacts'; congregation.__page = 'congregation';   // 1.63.0: for restingPart
   var theCongregation = merged(congregation, wall, 'The fallen', null, null, null);
   var PAGES = { hub: hub, rift: rift, shards: myShards, myshards: myShards, wall: theCongregation, story: story, commands: commands, pacts: pactsCircles, circles: pactsCircles, codex: character, character: character, me: character, partners: partners, charity: charity, voice: voice, voiceacting: voice, aboutme: aboutMe, mediakit: mediaKit, 'media-kit': mediaKit, perks: perksPage, 'what-members-get': perksPage, advent: adventPage, calendar: adventPage, auditions: auditionsPage, links: linksPage, referrals: linksPage, 'about-eldritzh': aboutMe, 'about-dave': aboutMe, causes: charity, sounds: sounds, bestiary: bestiary, congregation: theCongregation, order: character, esorder: character, remembrance: remembrance,
-    investigator: character, talents: character, lineages: character, occupations: character, covenant: covenant, fishing: nightFishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, privacy: privacy, 'privacy-policy': privacy, terms: terms, 'terms-of-service': terms, tos: terms, deep: theDelve, delve: theDelve, mydelve: myDelve, 'my-delve': myDelve, angling: nightFishing, anglers: nightFishing, pyramid: theDelve, 'black-pyramid': theDelve, portal: portal, 'partner-portal': portal, handbook: handbook, 'staff-handbook': handbook };
+    investigator: character, talents: character, lineages: character, occupations: character, covenant: covenant, fishing: nightFishing, fair: fair, winners: winners, events: winners, patchnotes: patchnotes, about: about, privacy: privacy, 'privacy-policy': privacy, terms: terms, 'terms-of-service': terms, tos: terms, deep: theDelve, delve: theDelve, mydelve: myDelve, 'my-delve': myDelve, angling: nightFishing, anglers: nightFishing, pyramid: theDelve, 'black-pyramid': theDelve, portal: portal, 'partner-portal': portal, handbook: handbook, 'staff-handbook': handbook, moderation: moderation, 'mod-log': moderation, modlog: moderation, record: chatRecord, 'my-record': chatRecord, 'chat-record': chatRecord };
 
   // 1.62.0 (25 Dec): the page of a part that is switched off for now
   function restingPage() {
