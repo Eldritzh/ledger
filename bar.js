@@ -13,6 +13,7 @@
                                  evening: "Fri 9 Jan, 19:00", "tomorrow 19:00", "starts in 20 min", "now"), first in the
                                  row, in the event's own hue (violet community, moon blue mod nights, ember the rest), so
                                  it reads apart from the partners' gold. data-eldr-hosted="0" turns them off.
+                                 1.18.0: from 90 days before its evening (data-eldr-ahead-days), not further ahead.
      banners  data/partners.json written by Partners :: Core. A banner is shown for every charity, every
                                  campaign with an end date, and every running sponsored giveaway. A partner
                                  file's "banner": true / false forces it on or off (!partner set <id> banner=on|off|auto).
@@ -24,7 +25,9 @@
      data-eldr-events="0"        no event strip          data-eldr-banners="0"   no banners
      data-eldr-giveaway="0"      no giveaway banner (1.8.0: while any giveaway runs, from the forge's /web/giveaway)
      data-eldr-mount="#id"       draw inside that element instead of at the top of the page
-     data-eldr-next="0"          no "Next: ..." teaser for an event starting within 7 days
+     data-eldr-next="0"          no "Next: ..." teaser for an event starting within 7 days, and no "Coming" strip
+     data-eldr-next-days="7"     1.18.0: how many days ahead a season or the fair shows (Next: / the Coming strip)
+     data-eldr-ahead-days="90"   1.18.0: how many days ahead a partner's, a charity's or a community event's banner shows
    Test a date: add ?eldrbar=2026-12-13 to any page address (Lucia), ?eldrbar=2026-11-24 (Yule + Moon Night).
    1.1.0 (19 Nov): the stream's own events from Website :: Publish next to the seasons: the Onyx Fair (kind "fair",
    a violet onyx diamond and little flares), Happy Hour and the Stars Are Right (kind "timed", with "until"), each with
@@ -73,7 +76,7 @@
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
   var T0 = Date.now();
-  var VERSION = '1.17.0';   // 1.17.0 (25 Dec): the shop's menu leaves out the pages of a part Dave has switched off (data/systems.json urls); 1.16.0 (23 Dec): the events Dave hosts (community nights, mod nights ...) as banners in their own hue, from the forge's /web/hosted; 1.15.0 (23 Dec): a running partner campaign's own chat commands on its banner card; 1.14.0 (20 Dec): Dave's tentacles behind every page of the shop (data-eldr-tentacles="0" off); a violet dropdown on "Work with me" in the shop's menu (About, Voice, Partners, Charity, the media kit, Every link; data-eldr-work-menu); the Ledger's dropdown then holds its games; Membership in a steady gold (data-eldr-member-glow="0" off); 1.13.0 (20 Dec): 1.13.0 (20 Dec): no shine on links inside the Ledger's own pages (its new index); 1.12.0 (20 Dec): the voice acting page's menu entry shines violet like the Ledger's green (data-eldr-voice-glow); 1.11.0 (16 Dec): a banner uses the partner's bannerLink (its counted /go link) when partners.json has one; 1.10.0 (16 Dec): a deal's "ends in" counts down (minutes in the last hour) and its banner goes the moment it's over; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
+  var VERSION = '1.18.0';   // 1.18.0 (27 Dec): what's coming shows when nothing runs (a season or the fair within 7 days: a "Coming" strip), and partner, charity and community events from 90 days before they start (data-eldr-ahead-days); 1.17.0 (25 Dec): the shop's menu leaves out the pages of a part Dave has switched off (data/systems.json urls); 1.16.0 (23 Dec): the events Dave hosts (community nights, mod nights ...) as banners in their own hue, from the forge's /web/hosted; 1.15.0 (23 Dec): a running partner campaign's own chat commands on its banner card; 1.14.0 (20 Dec): Dave's tentacles behind every page of the shop (data-eldr-tentacles="0" off); a violet dropdown on "Work with me" in the shop's menu (About, Voice, Partners, Charity, the media kit, Every link; data-eldr-work-menu); the Ledger's dropdown then holds its games; Membership in a steady gold (data-eldr-member-glow="0" off); 1.13.0 (20 Dec): 1.13.0 (20 Dec): no shine on links inside the Ledger's own pages (its new index); 1.12.0 (20 Dec): the voice acting page's menu entry shines violet like the Ledger's green (data-eldr-voice-glow); 1.11.0 (16 Dec): a banner uses the partner's bannerLink (its counted /go link) when partners.json has one; 1.10.0 (16 Dec): a deal's "ends in" counts down (minutes in the last hour) and its banner goes the moment it's over; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788', VIOLET = '#A78BFA';   // 1.12.0: violet for the voice page's menu entry
@@ -151,10 +154,15 @@
       return !!(e.held && e.now && today <= addDays(e.to, 1));   // a stream that ran past midnight keeps its season
     }).sort(function (a, b) { return (b.priority || 0) - (a.priority || 0); });
   }
+  // 1.18.0 (27 Dec, Dave: "if something is within a week it should show, or if it's a partner/charity/community event ... within
+  // 2 or maybe 3 months"): how far ahead each kind shows
+  function nextDays() { var n = parseInt(OPT('next-days', '7'), 10); return isNaN(n) ? 7 : Math.max(0, Math.min(60, n)); }
+  function aheadDays() { var n = parseInt(OPT('ahead-days', '90'), 10); return isNaN(n) ? 90 : Math.max(0, Math.min(370, n)); }
+  function soonText(from, today) { var d = daysBetween(today, from); return d <= 0 ? 'today' : d === 1 ? 'tomorrow · ' + short(from) : 'in ' + d + ' days · ' + short(from); }
   function nextEvent(data, today, running) {
     if (!data || data.enabled === false || !Array.isArray(data.events)) return null;
     var ids = running.map(function (e) { return e.id; });
-    var up = data.events.filter(function (e) { return e.kind !== 'omen' && e.kind !== 'timed' && e.from > today && daysBetween(today, e.from) <= 7 && ids.indexOf(e.id) < 0; });
+    var up = data.events.filter(function (e) { return e.kind !== 'omen' && e.kind !== 'timed' && e.from > today && daysBetween(today, e.from) <= nextDays() && ids.indexOf(e.id) < 0; });
     up.sort(function (a, b) { return a.from < b.from ? -1 : a.from > b.from ? 1 : (b.priority || 0) - (a.priority || 0); });
     return up[0] || null;
   }
@@ -163,7 +171,7 @@
     if (!data || !Array.isArray(data.partners)) return [];
     return data.partners.filter(function (p) {
       if (!p || !p.name) return false;
-      if (p.start && today < p.start) return false;
+      if (p.start && today < p.start && daysBetween(today, p.start) > aheadDays()) return false;   // 1.18.0: up to 90 days ahead
       if (p.end && today > p.end) return false;
       if (p.banner === false || p.banner === 'off') return false;
       if (p.banner === true || p.banner === 'on') return true;
@@ -198,6 +206,7 @@
       '.eldr-tb *,.eldr-tb *::before,.eldr-tb *::after{box-sizing:border-box}',
       // the event strip
       '.eldr-tb-ev{position:relative;overflow:hidden;background:#07080a;border-bottom:1px solid #1f2328}',
+      '.eldr-tb-soon .eldr-tb-name{opacity:.92}.eldr-tb-soon .eldr-tb-sig{opacity:.75}',   // 1.18.0: the Coming strip, a little quieter
       '.eldr-tb-ev::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--eldr-tb-line)}',
       '.eldr-tb-glow{position:absolute;inset:0;background:var(--eldr-tb-glow);opacity:.55;pointer-events:none;animation:eldrTbBreathe 9s ease-in-out infinite}',
       '.eldr-tb-row{position:relative;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 18px;max-width:1280px;margin:0 auto;padding:8px 44px 8px 16px;min-height:40px}',
@@ -335,6 +344,23 @@
     return bits;
   }
 
+  // 1.18.0 (27 Dec): nothing runs, but a season or the fair starts within data-eldr-next-days (7): a quieter strip saying so
+  function drawComing(e, today) {
+    var a = color(e.look && e.look.accent, GOLD), g = color(e.look && e.look.glow, a);
+    var wrap = el('div', { class: 'eldr-tb-ev eldr-tb-soon', role: 'region', 'aria-label': 'Coming up',
+      style: { '--eldr-tb-glow': 'radial-gradient(ellipse 55% 160% at 50% 50%,' + hexA(g, .22) + ',transparent 70%)',
+               '--eldr-tb-line': 'linear-gradient(90deg,transparent,' + hexA(a, .6) + ',transparent)' } });
+    wrap.appendChild(el('div', { class: 'eldr-tb-glow' }));
+    var seg = el('div', { class: 'eldr-tb-seg', style: { '--a': a, '--g': hexA(g, .5) } }, [
+      el('span', { class: 'eldr-tb-sig' + (/^(diamond|ring|star)$/.test(e.look && e.look.sig || '') ? ' ' + e.look.sig : '') }),
+      el('span', { class: 'eldr-tb-when', text: 'Coming · ' }),
+      el('span', { class: 'eldr-tb-name', text: e.name }),
+      el('span', { class: 'eldr-tb-when', text: (e.kind === 'fair' ? 'Fair · ' : '') + soonText(e.from, today) })
+    ]);
+    if (e.text) seg.appendChild(el('span', { class: 'eldr-tb-text', title: e.text, text: e.text }));
+    wrap.appendChild(el('div', { class: 'eldr-tb-row' }, [seg]));
+    return wrap;
+  }
   function drawEvents(evs, nxt, today) {
     var glows = evs.map(function (e) { return color(e.look && e.look.glow, color(e.look && e.look.accent, GOLD)); });
     var accents = evs.map(function (e) { return color(e.look && e.look.accent, GOLD); });
@@ -411,7 +437,8 @@
           el('span', { class: 'eldr-tb-label', text: lbl }),   // the disclosure label always shows
           adToo ? el('span', { class: 'eldr-tb-label', text: 'Ad' }) : null,
           el('span', { class: 'eldr-tb-title', text: camp ? p.name + ' · ' + camp.name : p.name }),
-          camp && camp.end ? el('span', { class: 'eldr-tb-end', 'data-ends': String(camp.endsAt || ''), text: endsIn(camp, today) || 'until ' + short(camp.end) })
+          p.start && today < p.start ? el('span', { class: 'eldr-tb-end', text: 'starts ' + soonText(p.start, today) })   // 1.18.0
+            : camp && camp.end ? el('span', { class: 'eldr-tb-end', 'data-ends': String(camp.endsAt || ''), text: endsIn(camp, today) || 'until ' + short(camp.end) })
             : p.end ? el('span', { class: 'eldr-tb-end', text: (p.end === today ? 'last day' : 'until ' + short(p.end)) }) : null
         ]),
         p.blurb ? el('div', { class: 'eldr-tb-blurb', text: p.blurb }) : null
@@ -522,11 +549,12 @@
 
   function render(evData, ptData, gwData, hsData) {
     lastData = [evData, ptData, gwData, hsData];
-    var hs = hsData && hsData.events ? hsData.events.filter(function (h) { return h && h.name && h.end > nowUnix(); }) : [];
+    var hs = hsData && hsData.events ? hsData.events.filter(function (h) { return h && h.name && h.end > nowUnix() && h.start - nowUnix() <= aheadDays() * 86400; }) : [];
     var gw = gwData && gwData.running ? gwData : null;
     var today = todayStr();
     var evs = OPT('events', '1') === '0' ? [] : runningEvents(evData, today);
-    var nxt = evs.length ? nextEvent(evData, today, evs) : null;
+    var nxt = OPT('events', '1') === '0' ? null : nextEvent(evData, today, evs);   // 1.18.0: also when nothing runs (the Coming strip)
+    if (OPT('next', '1') === '0') nxt = null;
     var bns = OPT('banners', '1') === '0' ? [] : bannerPartners(ptData, today);
     var sig = JSON.stringify([today, gw && [gw.name, gw.status, gw.entrants, gw.cost], evs, nxt && nxt.id, bns.map(function (b) { return [b.id, b.charity && b.charity.raised, b.giveaway && b.giveaway.status, b.blurb, campLive(b) && b.campaign.name]; }), hs.map(function (h) { return [h.occ, h.running, h.name, h.blurb]; })]);
     if (sig === lastSig && root && root.isConnected) return;
@@ -535,10 +563,11 @@
     while (r.firstChild) r.removeChild(r.firstChild);
     var gwCard = gw ? drawGiveaway(gw, siteInfo) : null;
     var hsCards = hs.map(drawHosted).filter(Boolean);
-    if (!evs.length && !bns.length && !gwCard && !hsCards.length) { r.style.display = 'none'; return; }
+    if (!evs.length && !nxt && !bns.length && !gwCard && !hsCards.length) { r.style.display = 'none'; return; }
     r.style.display = '';
     r.classList.toggle('eldr-tb-under', overlayOpen());
     if (evs.length) r.appendChild(drawEvents(evs, nxt, today));
+    else if (nxt) r.appendChild(drawComing(nxt, today));
     if (bns.length || gwCard || hsCards.length) r.appendChild(el('div', { class: 'eldr-tb-bnwrap', role: 'region', 'aria-label': 'Our events, giveaway, charity and sponsors' },
       el('div', { class: 'eldr-tb-bn' }, hsCards.concat(gwCard ? [gwCard] : []).concat(bns.map(function (b) { return drawBanner(b, today); })))));
   }
