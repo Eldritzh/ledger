@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-27T20:31:15Z",
+  "updated": "2026-12-27T21:34:49Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -268,7 +268,7 @@
       "rankName": "Novice of the Veil",
       "circle": 1,
       "days": 19,
-      "rep": 3855,
+      "rep": 3903,
       "astray": false
     },
     {
@@ -278,7 +278,7 @@
       "rankName": "Initiate",
       "circle": 1,
       "days": 18,
-      "rep": 2499,
+      "rep": 2549,
       "astray": false
     },
     {
@@ -408,7 +408,7 @@
       "rankName": "Seeker",
       "circle": 1,
       "days": 2,
-      "rep": 230,
+      "rep": 271,
       "astray": false
     },
     {
@@ -448,7 +448,7 @@
       "rankName": "Seeker",
       "circle": 1,
       "days": 2,
-      "rep": 231,
+      "rep": 248,
       "astray": false
     },
     {
