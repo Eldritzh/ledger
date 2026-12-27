@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-27T20:30:20Z",
+  "updated": "2026-12-27T20:31:15Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -402,6 +402,16 @@
       "astray": false
     },
     {
+      "name": "AstarteTheMoon",
+      "platform": "twitch",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 2,
+      "rep": 230,
+      "astray": false
+    },
+    {
       "name": "vikingbear89",
       "platform": "twitch",
       "rank": 1,
@@ -469,16 +479,6 @@
       "circle": 1,
       "days": 1,
       "rep": 136,
-      "astray": false
-    },
-    {
-      "name": "AstarteTheMoon",
-      "platform": "twitch",
-      "rank": 1,
-      "rankName": "Seeker",
-      "circle": 1,
-      "days": 1,
-      "rep": 130,
       "astray": false
     },
     {
