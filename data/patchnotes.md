@@ -2,6 +2,42 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.112: Stay Dead
+
+*27 December 2026.* A slain nemesis now stays dead sooner, and the ones you beat in the Delve stop hunting you at once.
+
+### Nemeses
+- A nemesis can crawl back scarred **three times at most**. The kill after that is final, whatever its traits (Many-Lived included). Before, there was no limit.
+
+### Fixes
+- Fixed an issue where a nemesis you beat in the Delve could keep finding you, sometimes for hours, before its death caught up with it.
+
+## Patch 0.111: How It Works
+
+*27 December 2026.* Every part of the Commands page now explains itself.
+
+### The site
+- The last sections without one got a **What is this?**: Loadout Requests, Trackers, the Miskatonic's Wanted, the Benison, Our events, the Calendar, Crowd Control, the rules and Odds and Ends.
+
+## Patch 0.110: From Discord
+
+*27 December 2026.* The queue, prophecies, giveaways and community nights now have buttons in Discord, so you can join in without typing in chat.
+
+### The viewer queue
+- While the queue is open it has a post in Discord: **Join**, **Join with a Pact**, **Leave** and **Where am I**. Same prices as `!join`.
+- You join as your linked stream account, so `/link` first. When you're called, Discord sends you a DM.
+
+### Prophecies
+- An open prophecy gets a post in Discord with a button per outcome. Press one, say how much Madness, and your bet counts with chat's.
+
+### Giveaways
+- When tickets cost Madness, the giveaway's card has a **Max tickets** button: the most tickets you can hold in one press.
+
+### Community nights
+- A community night's post comes up a week ahead with an **I'm coming** button. Everyone who pressed it gets a DM when it starts.
+- The banner on eldritzh.com shows how many are coming.
+- Some nights open the games queue by themselves when they start.
+
 ## Patch 0.109: What Comes Next
 
 *27 December 2026.* The bar at the top of eldritzh.com now shows what's coming, not only what's running.

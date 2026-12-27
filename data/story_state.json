@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:54:59.3593757Z",
+  "updated": "2026-12-27T18:31:58.1290350Z",
   "unlocked": [
     "toad",
     "margins",
@@ -27,12 +27,12 @@
     "gilded_merchants": 1,
     "gates_sealed": 1,
     "gates_failed": 1,
+    "nemeses_slain": 1,
     "chants": 0,
     "rituals": 0,
     "expeditions": 0,
     "great_ones": 0,
     "tomes": 0,
-    "nemeses_slain": 0,
     "warchiefs": 0,
     "stream:checkins": 5,
     "sum:merchant_buys": 14,
@@ -128,11 +128,11 @@
       "wait": ""
     },
     "grudges": {
-      "pct": 0.0,
+      "pct": 10.0,
       "parts": [
         {
           "label": "Slay 10 nemeses in the deep",
-          "have": 0,
+          "have": 1,
           "need": 10
         }
       ],
