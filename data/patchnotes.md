@@ -2,6 +2,14 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.109: What Comes Next
+
+*27 December 2026.* The bar at the top of eldritzh.com now shows what's coming, not only what's running.
+
+### The site
+- When nothing is running, the bar shows what starts within a week: a season, a Moon Night, the Onyx Fair.
+- Partner deals, charity drives and community nights show up to three months before they start, with when they begin.
+
 ## Patch 0.108: Clearer Cards
 
 *26 December 2026.* The cards on stream are easier to read over the game: a darker see-through backing, bigger text and fewer words.
