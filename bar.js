@@ -77,7 +77,7 @@
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
   var T0 = Date.now();
-  var VERSION = '1.19.0';   // 1.19.0 (27 Dec): a community night's banner says how many said they're coming (the "I'm coming" button in Discord); 1.18.0 (27 Dec): what's coming shows when nothing runs (a season or the fair within 7 days: a "Coming" strip), and partner, charity and community events from 90 days before they start (data-eldr-ahead-days); 1.17.0 (25 Dec): the shop's menu leaves out the pages of a part Dave has switched off (data/systems.json urls); 1.16.0 (23 Dec): the events Dave hosts (community nights, mod nights ...) as banners in their own hue, from the forge's /web/hosted; 1.15.0 (23 Dec): a running partner campaign's own chat commands on its banner card; 1.14.0 (20 Dec): Dave's tentacles behind every page of the shop (data-eldr-tentacles="0" off); a violet dropdown on "Work with me" in the shop's menu (About, Voice, Partners, Charity, the media kit, Every link; data-eldr-work-menu); the Ledger's dropdown then holds its games; Membership in a steady gold (data-eldr-member-glow="0" off); 1.13.0 (20 Dec): 1.13.0 (20 Dec): no shine on links inside the Ledger's own pages (its new index); 1.12.0 (20 Dec): the voice acting page's menu entry shines violet like the Ledger's green (data-eldr-voice-glow); 1.11.0 (16 Dec): a banner uses the partner's bannerLink (its counted /go link) when partners.json has one; 1.10.0 (16 Dec): a deal's "ends in" counts down (minutes in the last hour) and its banner goes the moment it's over; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
+  var VERSION = '1.20.0';   // 1.20.0 (29 Dec): the live panel's player starts on a click only (no autoplay), Twitch's player and chat load only once the visitor clicks Watch here (Twitch's cookies; the choice is kept on this browser, eldr_twitch_ok), and a window too narrow for Twitch's 400x300 minimum gets a Watch on Twitch link instead; 1.19.0 (27 Dec): a community night's banner says how many said they're coming (the "I'm coming" button in Discord); 1.18.0 (27 Dec): what's coming shows when nothing runs (a season or the fair within 7 days: a "Coming" strip), and partner, charity and community events from 90 days before they start (data-eldr-ahead-days); 1.17.0 (25 Dec): the shop's menu leaves out the pages of a part Dave has switched off (data/systems.json urls); 1.16.0 (23 Dec): the events Dave hosts (community nights, mod nights ...) as banners in their own hue, from the forge's /web/hosted; 1.15.0 (23 Dec): a running partner campaign's own chat commands on its banner card; 1.14.0 (20 Dec): Dave's tentacles behind every page of the shop (data-eldr-tentacles="0" off); a violet dropdown on "Work with me" in the shop's menu (About, Voice, Partners, Charity, the media kit, Every link; data-eldr-work-menu); the Ledger's dropdown then holds its games; Membership in a steady gold (data-eldr-member-glow="0" off); 1.13.0 (20 Dec): 1.13.0 (20 Dec): no shine on links inside the Ledger's own pages (its new index); 1.12.0 (20 Dec): the voice acting page's menu entry shines violet like the Ledger's green (data-eldr-voice-glow); 1.11.0 (16 Dec): a banner uses the partner's bannerLink (its counted /go link) when partners.json has one; 1.10.0 (16 Dec): a deal's "ends in" counts down (minutes in the last hour) and its banner goes the moment it's over; 1.9.0 (9 Dec): the live panel only on eldritzh.com's main page (data-eldr-live-panel="all" for every page); 1.8.0 (4 Dec): the giveaway banner (gold and green) while any giveaway runs, from the forge's /web/giveaway, with a link to the members' page. 1.7.0 (3 Dec): Twitch chat beside the live player; Twitch links get the LIVE tag (not in the shop's header, which has its own badge). 1.6.0 (3 Dec): a banner for a partner's running deal (partners.json campaign) with its countdown; the label and Ad side by side, as on the Partners page
   var OPT = function (k, d) { var v = me && me.getAttribute('data-eldr-' + k); return v == null || v === '' ? d : v; };
   var TZ = 'Europe/Stockholm';
   var GOLD = '#D4AF37', GREEN = '#52B788', VIOLET = '#A78BFA';   // 1.12.0: violet for the voice page's menu entry
@@ -1016,6 +1016,8 @@
       '.eldr-lp-player{display:flex;align-items:stretch;border-top:1px solid rgba(212,175,55,.3);background:#000}',
       '.eldr-lp-video{flex:1 1 auto;min-width:0}',
       '.eldr-lp-player iframe.eldr-lp-tv{display:block;width:100%;aspect-ratio:16/9;max-height:62vh;border:0}',
+      '.eldr-lp-wide{display:flex;align-items:center;justify-content:center;min-height:90px;padding:16px;color:#D4AF37;font:600 14px/1.3 Montserrat,system-ui,sans-serif;text-decoration:none;text-align:center}',
+      '.eldr-lp-note{flex-basis:100%;margin:2px 0 0;color:#8b8573;font-size:11.5px}',
       '.eldr-lp-chat{flex:0 0 340px;display:flex;border-left:1px solid rgba(212,175,55,.3);background:#0e0e10}',
       '.eldr-lp-chat iframe{display:block;width:100%;height:100%;min-height:300px;border:0}',
       '@media (max-width:899px){.eldr-lp-player{flex-direction:column}.eldr-lp-chat{flex:0 0 auto;height:380px;border-left:0;border-top:1px solid rgba(212,175,55,.3)}}',
@@ -1046,7 +1048,9 @@
     }
     var plats = LIVE_PLATS.filter(function (p) { return liveNow[p.id]; });
     var twitchHere = liveNow.twitch && OPT('live-player', '1') !== '0';
-    if (playerOpen === null) playerOpen = !!twitchHere && OPT('live-player', '1') !== 'click' && window.innerWidth >= 700;   // phones: on a tap
+    // 1.20.0 (29 Dec): never on by itself. A click on Watch here is the visitor's choice to watch, and to load Twitch (its
+    // cookies; Fourthwall's cookie banner doesn't cover our code). Kept on this browser for the chat (eldr_twitch_ok).
+    if (playerOpen === null) playerOpen = false;
     var chatOpt = OPT('live-chat', '1'), chatHere = twitchHere && chatOpt !== '0';
     if (chatOpen === null) { var cs = store('eldr_lp_chat'); chatOpen = cs === '1' ? true : cs === '0' ? false : chatOpt !== 'click'; }
     var sig = plats.map(function (p) { return p.id; }).join(',') + '|' + (liveData.game || '') + '|' + (liveData.title || '') + '|' + since(start) + '|' + playerOpen + '|' + (chatHere && chatOpen);
@@ -1062,9 +1066,11 @@
     var player = null;
     if (playerOpen && twitchHere) {
       var ch = (platUrl('twitch').match(/twitch\.tv\/([A-Za-z0-9_]+)/) || [])[1] || 'eldritzh';
+      // 1.20.0: Twitch's minimum is 400x300, 534 px wide at 16:9; narrower (phones, the chat beside it) gets a link instead
+      var roomy = Math.min(window.innerWidth, document.documentElement.clientWidth || window.innerWidth) - (window.innerWidth >= 900 && chatHere && chatOpen ? 340 : 0) >= 534;
       player = el('div', { class: 'eldr-lp-player' }, [
-        el('div', { class: 'eldr-lp-video' }, el('iframe', { class: 'eldr-lp-tv', src: 'https://player.twitch.tv/?channel=' + encodeURIComponent(ch) + '&parent=' + encodeURIComponent(location.hostname) + '&muted=true',
-          allowfullscreen: true, title: 'Eldritzh on Twitch', loading: 'lazy' })),
+        el('div', { class: 'eldr-lp-video' }, roomy ? el('iframe', { class: 'eldr-lp-tv', src: 'https://player.twitch.tv/?channel=' + encodeURIComponent(ch) + '&parent=' + encodeURIComponent(location.hostname) + '&autoplay=true&muted=false',
+          allowfullscreen: true, title: 'Eldritzh on Twitch' }) : el('a', { class: 'eldr-lp-wide', href: platUrl('twitch') || 'https://www.twitch.tv/' + ch, target: '_blank', rel: 'noopener', text: 'Watch on Twitch \u2197 (the player needs a wider window)' })),
         // 1.7.0: the chat beside it (Twitch's own embed: read by anyone, typing for people signed in to Twitch in this browser)
         chatHere && chatOpen ? el('div', { class: 'eldr-lp-chat' }, el('iframe', { src: 'https://www.twitch.tv/embed/' + encodeURIComponent(ch) + '/chat?darkpopout&parent=' + encodeURIComponent(location.hostname),
           title: 'Twitch chat', loading: 'lazy' })) : null
@@ -1080,9 +1086,10 @@
           el('span', { class: 'eldr-lp-sub' }, game ? ['Playing ', el('strong', { text: game }), ' \u00b7 live for ' + since(start)] : ['Live for ' + since(start)])
         ]),
         el('div', { class: 'eldr-lp-go' }, btns.concat([OPT('live-commands', '/pages/commands') !== '0' ? el('a', { class: 'eldr-lp-here', href: OPT('live-commands', '/pages/commands'), text: 'Chat commands' }) : null, twitchHere ? el('button', { class: 'eldr-lp-here', type: 'button', 'aria-expanded': String(playerOpen),
-          text: playerOpen ? 'Close the player' : 'Watch here', onclick: function () { playerOpen = !playerOpen; livePanel(); } }) : null,
+          text: playerOpen ? 'Close the player' : 'Watch here', onclick: function () { playerOpen = !playerOpen; if (playerOpen) store('eldr_twitch_ok', '1'); livePanel(); } }) : null,
           chatHere && playerOpen ? el('button', { class: 'eldr-lp-here', type: 'button', 'aria-expanded': String(chatOpen), text: chatOpen ? 'Hide chat' : 'Show chat',
-            onclick: function () { chatOpen = !chatOpen; store('eldr_lp_chat', chatOpen ? '1' : '0'); livePanel(); } }) : null]))
+            onclick: function () { chatOpen = !chatOpen; store('eldr_lp_chat', chatOpen ? '1' : '0'); livePanel(); } }) : null,
+          twitchHere && !playerOpen && store('eldr_twitch_ok') !== '1' ? el('p', { class: 'eldr-lp-note', text: 'Watch here loads Twitch\u2019s player and chat, which use Twitch\u2019s cookies.' }) : null]))
       ]),
       player,
       el('button', { class: 'eldr-lp-x', type: 'button', 'aria-label': 'Hide until the next stream', title: 'Hide until the next stream', text: '\u00d7',
