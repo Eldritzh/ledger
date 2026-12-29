@@ -377,16 +377,6 @@ Every stream day you chat on climbs you through **25 ranks in 5 circles**, from 
 
 One door a day, opened by you alone: opening yours never opens it for anyone else, and a linked Twitch, YouTube or Discord counts as one person. A door opens on its own day only; a missed day stays locked. A bonus door may only open while the stream is live. Gifts that are Madness, Pacts or relics arrive in your satchel on the next stream. A door may hold a one-use code for the shop on eldritzh.com: only you see it (privately in Discord, and on the Calendar page with a Copy button).
 
-## 🗄 The Archive
-| Command | What it does |
-|---|---|
-| `!unearth CODE` | Puts one of Eldritzh's past streams into the Archive's next vote (500 Madness, one waiting at a time). Works here, in the Archive's own chat, and in Discord (`/unearth`). The codes are on the Archive page of the site |
-| `1` · `2` · `3` (in the Archive's chat) | Vote for what plays next on the Archive. Change your mind until the recording ends |
-| `!archive` (in the Archive's chat) | What's playing, the vote, and how to take part |
-| `/archive` (Discord) | What's playing on the Archive, with the vote as buttons |
-
-The Archive is Eldritzh's past streams, day and night, on its own channel: twitch.tv/eldritzharchive. You choose what plays. It rests while Eldritzh is live here.
-
 ## 🕯 Seasons & the Sunwait
 | Command | What it does |
 |---|---|
