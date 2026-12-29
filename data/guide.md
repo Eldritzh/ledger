@@ -184,3 +184,4 @@ The channel's rules, in short with `!rules` or one at a time with `!rule 6`. The
 
 ## Odds and Ends
 The small stuff that doesn't belong anywhere else: how long you've watched (`!wt`) and the top watchers, how often Dave has died in this game (`!deaths`), your follow age, clipping the last moments of the stream (`!clip`), Dave's newest video, the time in Sweden, a translation into English, and a few toys like the eight-ball, a coin flip and Russian roulette.
+

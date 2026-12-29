@@ -2,6 +2,19 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.113: Signed In Everywhere
+
+*28 December 2026.* Signing in on eldritzh.com is easier to find on a phone, and members can sign in from the members' page.
+
+### The site
+- On a phone, the bar at the top of every Ledger page now says **Sign in** (or your name). Tap it, and the sign-in is right at the top.
+- Signed in with a linked membership, the sign-in now says **Member**, whichever of your linked accounts you used.
+- On the members' page, **Sign in on the whole site** signs you in on every other page too, no Twitch, YouTube or Discord needed.
+- A device that still holds an old `/shard` key now offers the sign-in as well.
+
+### Fixes
+- Fixed an issue where the Staff Handbook's chapter list covered the page on phones. On a phone the chapters now fold out under **Chapters**.
+
 ## Patch 0.112: Stay Dead
 
 *27 December 2026.* A slain nemesis now stays dead sooner, and the ones you beat in the Delve stop hunting you at once.
