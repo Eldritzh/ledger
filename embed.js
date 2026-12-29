@@ -26,7 +26,7 @@
 
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*(\?.*)?$/, '') : 'https://ledger.eldritzh.com/';
-  var VERSION = '1.74.3';   // 1.74.3 (29 Dec): Mark done on the Archive dashboard's open alerts (control; quiet for a day). 1.74.2 (29 Dec): the Archive dashboard's alerts newest first, the ones fixed this week ticked. 1.74.1 (29 Dec): the Archive dashboard's player and chat load once (they reloaded with every 30 s refresh); the dashboard refreshes every minute. 1.74.0 (29 Dec): the Archive's dashboard (page archive-dash): Dave and the people he names (view or control), by the site's sign-in: what's playing with the channel's player and chat, skip / pause / play next, the library (edit, hide), the player (downloads, preparing, disk, alerts), the numbers (by hour, week by week, what holds viewers), the moderation, the settings, who gets in. 1.73.0 (28 Dec): the Moderation page's Archive tab (the 24/7 channel's weekly numbers and moderation, counts only); the media kit's Archive card (hidden until ticked in the editor). 1.72.1 (28 Dec): the Archive page's Watch on YouTube, while the YouTube copy is on. 1.72.0 (28 Dec): the Archive page votes and unearths with the sign-in. 1.71.0 (28 Dec): the Archive page (data-eldr-page="archive"): the 24/7 channel's library with codes, what's playing and the vote. 1.70.1 (28 Dec): the Staff Handbook on phones: the chapters no longer stick over the page, they fold out under "Chapters". 1.70.0 (28 Dec): on phones the top bar says "Sign in" (or who you are); a device with an old /shard key still offers the sign-in; "Member" on the sign-in when a membership is linked; the members' page signs in the whole site. 1.69.0 (26 Dec): My character is the personal hub: its sections in the Ledger's index, grouped (You, Your things, Your standing, Membership, Your account), your chat record and a new Account and data section inside it; the old addresses (shards, mydelve, my-record …) open their section; 1.68.0 (26 Dec): Tonight's board on Winners & Special Events (every open challenge for Dave: bounties, Tormentor bounties, Hourglass challenges, pacts, banned items, the Wanted, from the forge's /web/tonight); Chosen and remembered on Winners & Special Events (the Herald's Chosen and the Remembrance beside the giveaways, from winners.json draws); This week on Winners & Special Events: each stream day of the week with its game, format, the events we host that day and the contests, from the forge's /web/whatson; 1.67.0 (26 Dec): Your chat record (page my-record, also record): a signed-in viewer's own strikes, notes, warnings and timeouts with the reasons, linked from the sign-in box; Moderation (page moderation, also mod-log): for staff only, the forge's mod log: who is timed out or permitted now and who is one step from a timeout, everyone warned and for what (a person's whole record, with Undo, Timeout, Permit, Clear, a mod note and, for Dave, Forget), stats (by day, top reasons, who acted, what the filters caught), and the settings and files (rules, reasons, filters, allowed links, blocked phrases, languages) that Dave edits on the page; any chat command can be sent from it; staff may use their site sign-in instead of a /modkey key (the handbook, the Commands page's staff part, the editable pages); 1.66.0 (25 Dec): Named in the deep: the monsters chat has named (family, where they turn up, who named them, how many delvers they've taken) on the Wall of the Fallen and the Bestiary, from the forge's /web/wall; 1.65.0 (25 Dec): the media kit's stream numbers (chat per hour, people per stream, how long they stay, returning viewers, follows) as 30- and 90-day averages from the Codex, each switched on or off in the editor; saving says plainly whether the kit is published; 1.64.0 (25 Dec): the media kit (page mediakit, also media-kit): who Eldritzh is, followers per platform (Twitch and YouTube live from the forge), the numbers Dave picks, audience, games, how partners are shown, what he's available for, a card of example rates (each one negotiable), worked with and causes from partners.json, contact; edited on the page with Dave's key; prints as a one-page PDF; 1.63.0 (25 Dec): a switched-off part of a merged page (the Pyramid in the Delve, the Angler's Guide, Circles, the fallen) or of My character (a tab) is left out; 1.62.0 (25 Dec): a page of a part Dave has switched off (data/systems.json) says it's resting, and leaves the index; 1.61.0 (25 Dec): Past patrons' cards have no link any more (only the running patrons link out); 1.60.0 (25 Dec): Past patrons show every one's tag, Ad included (Partner, Affiliate, Ad: from its file's label or type); 1.59.0 (23 Dec): Auditions (page auditions): Dave's own list of voice auditions with due dates, only with his staff key (nobody else sees anything, not even that it exists): overdue, this week, later, done; add, edit, change status and remove on the page; 1.58.0 (23 Dec): the calendar (page advent, also calendar): every running calendar's doors from the forge; signed in, today's door opens with a click and shows its gift, a missed day stays locked, the same doors as /advent in Discord; a running partner campaign's own chat commands on its card; 1.57.0 (23 Dec): the Partner portal's link clicks from a place it has no name for count as 'elsewhere'; 1.56.0 (23 Dec): Book a call: a button on About Eldritzh and the voice page (unless it names its own booking page), and in the Partners and Charity pages' contact lines (site.json bookingUrl, else https://book.eldritzh.com); 1.55.0 (23 Dec): sign in with Discord too (a Discord linked to a stream name; an unlinked one is told to /link first); 1.54.0 (24 Dec): the Privacy Policy and Terms of Service pages (privacy.md, terms.md); the sign-in box says that signing in agrees to them (and to YouTube's terms); 1.53.0 (22 Dec): What members get (page perks): every tier's weekly and monthly gifts and the other perks, from the live settings; signed in: your tier, your own arrival greeting (tier 2 and up) and this month's chosen Rift Shard; 1.52.0 (22 Dec): Sign in with Twitch or YouTube at the top of the index (the forge's /web/auth): the sign-in becomes the page's key, so the Codex, the Rift, the Fair and the rest know you; Sign out; 1.51.0 (20 Dec): 1.51.0 (20 Dec): the Links page (page links, also referrals): every place to find Eldritzh in groups, from nav.txt's "Links: …" lines and the Work with me pages, with the referral links; the tentacles come from bar.js on every page of the shop when it draws them (the Ledger's own layer steps aside); 1.50.0 (20 Dec): 1.50.0 (20 Dec): Dave's tentacles rise faintly from the bottom of the window behind every Ledger page (img/tentacle-*.webp; data-eldr-tentacles="0" turns them off); 1.49.0 (20 Dec): the Commands page's parts link the page that explains them; its own row of section links gives way to the index's On this page; 1.48.0 (20 Dec): The Congregation with Wall of the Fallen (the fallen, the Pyramid's week, bounties) as one page; the Onyx Fair in the index only while it runs; 1.47.0 (20 Dec): Play merged: The Delve (Into the Deep + the Black Pyramid), Night Fishing (+ the Angler's Guide), Pacts and Circles; the old addresses open the merged page at their part; 1.46.0 (20 Dec): My character: the Investigator, the Codex, the Order, your shards and your Delve as one page with tabs (the old addresses open their tab, #tab-<name> too); the members' page unchanged; 1.45.0 (20 Dec): The Ledger is Start here: what this is, find yourself, on now and next (live, events, the stream days), how to start, then every page by group (guide.md: Hub: start, Hub: streams); 1.44.0 (20 Dec): the index on the left of every page (nav.txt's groups and pages, a find box for pages, this page's parts and viewers, "On this page" under the page you're on, marked as you scroll); on phones one bar opens it as a drawer; pages with the group Footer go under the page; it replaces the row of links; 1.43.0 (20 Dec): the About Dave page (aboutme: who Dave is, quick facts, links to Voice, Charity, Partners and the media kit, Worked with and Causes from partners.json, edited on the page with Dave's key like the voice page); Past patrons show what we did together (the game), Past causes from before the system show what was raised and link the fundraiser; 1.42.0 (18 Dec): the voice acting page (?page=voice): demos, what I voice, credits, stream clips, about, studio, kind words, booking and email on every section; edited on the page itself with Dave's staff key (Edit page), uploads to the forge; 1.41.0 (18 Dec): Your shards: your collection (sets and how far along), your wishlist, the market (sell a shard for Madness, Pacts or another shard; buy one; take yours back) and offers to one person (accept, decline, take back); the Rift page: the congregation's stall and Most wished for; 1.40.0 (18 Dec): Past patrons on the Partners page (every partner, affiliate and ad from before, under the contact line, newest first, with their dates and link); the Charity page's Past causes under its contact line, a cause that raised nothing included; 1.39.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.38.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists; 1.37.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal; 1.36.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned; 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
+  var VERSION = '1.75.0';   // 1.75.0 (29 Dec): the Archive's dashboard and the Moderation page in a stream-manager layout (a status bar, a rail of views, panels, quick-action tiles and stat tiles; Dave: "more like Twitch's creator dashboard, but with all the functionality we have"); nothing taken away, the Archive's player and chat still load once, the Moderation page's status bar keeps itself up to date. 1.74.3 (29 Dec): Mark done on the Archive dashboard's open alerts (control; quiet for a day). 1.74.2 (29 Dec): the Archive dashboard's alerts newest first, the ones fixed this week ticked. 1.74.1 (29 Dec): the Archive dashboard's player and chat load once (they reloaded with every 30 s refresh); the dashboard refreshes every minute. 1.74.0 (29 Dec): the Archive's dashboard (page archive-dash): Dave and the people he names (view or control), by the site's sign-in: what's playing with the channel's player and chat, skip / pause / play next, the library (edit, hide), the player (downloads, preparing, disk, alerts), the numbers (by hour, week by week, what holds viewers), the moderation, the settings, who gets in. 1.73.0 (28 Dec): the Moderation page's Archive tab (the 24/7 channel's weekly numbers and moderation, counts only); the media kit's Archive card (hidden until ticked in the editor). 1.72.1 (28 Dec): the Archive page's Watch on YouTube, while the YouTube copy is on. 1.72.0 (28 Dec): the Archive page votes and unearths with the sign-in. 1.71.0 (28 Dec): the Archive page (data-eldr-page="archive"): the 24/7 channel's library with codes, what's playing and the vote. 1.70.1 (28 Dec): the Staff Handbook on phones: the chapters no longer stick over the page, they fold out under "Chapters". 1.70.0 (28 Dec): on phones the top bar says "Sign in" (or who you are); a device with an old /shard key still offers the sign-in; "Member" on the sign-in when a membership is linked; the members' page signs in the whole site. 1.69.0 (26 Dec): My character is the personal hub: its sections in the Ledger's index, grouped (You, Your things, Your standing, Membership, Your account), your chat record and a new Account and data section inside it; the old addresses (shards, mydelve, my-record …) open their section; 1.68.0 (26 Dec): Tonight's board on Winners & Special Events (every open challenge for Dave: bounties, Tormentor bounties, Hourglass challenges, pacts, banned items, the Wanted, from the forge's /web/tonight); Chosen and remembered on Winners & Special Events (the Herald's Chosen and the Remembrance beside the giveaways, from winners.json draws); This week on Winners & Special Events: each stream day of the week with its game, format, the events we host that day and the contests, from the forge's /web/whatson; 1.67.0 (26 Dec): Your chat record (page my-record, also record): a signed-in viewer's own strikes, notes, warnings and timeouts with the reasons, linked from the sign-in box; Moderation (page moderation, also mod-log): for staff only, the forge's mod log: who is timed out or permitted now and who is one step from a timeout, everyone warned and for what (a person's whole record, with Undo, Timeout, Permit, Clear, a mod note and, for Dave, Forget), stats (by day, top reasons, who acted, what the filters caught), and the settings and files (rules, reasons, filters, allowed links, blocked phrases, languages) that Dave edits on the page; any chat command can be sent from it; staff may use their site sign-in instead of a /modkey key (the handbook, the Commands page's staff part, the editable pages); 1.66.0 (25 Dec): Named in the deep: the monsters chat has named (family, where they turn up, who named them, how many delvers they've taken) on the Wall of the Fallen and the Bestiary, from the forge's /web/wall; 1.65.0 (25 Dec): the media kit's stream numbers (chat per hour, people per stream, how long they stay, returning viewers, follows) as 30- and 90-day averages from the Codex, each switched on or off in the editor; saving says plainly whether the kit is published; 1.64.0 (25 Dec): the media kit (page mediakit, also media-kit): who Eldritzh is, followers per platform (Twitch and YouTube live from the forge), the numbers Dave picks, audience, games, how partners are shown, what he's available for, a card of example rates (each one negotiable), worked with and causes from partners.json, contact; edited on the page with Dave's key; prints as a one-page PDF; 1.63.0 (25 Dec): a switched-off part of a merged page (the Pyramid in the Delve, the Angler's Guide, Circles, the fallen) or of My character (a tab) is left out; 1.62.0 (25 Dec): a page of a part Dave has switched off (data/systems.json) says it's resting, and leaves the index; 1.61.0 (25 Dec): Past patrons' cards have no link any more (only the running patrons link out); 1.60.0 (25 Dec): Past patrons show every one's tag, Ad included (Partner, Affiliate, Ad: from its file's label or type); 1.59.0 (23 Dec): Auditions (page auditions): Dave's own list of voice auditions with due dates, only with his staff key (nobody else sees anything, not even that it exists): overdue, this week, later, done; add, edit, change status and remove on the page; 1.58.0 (23 Dec): the calendar (page advent, also calendar): every running calendar's doors from the forge; signed in, today's door opens with a click and shows its gift, a missed day stays locked, the same doors as /advent in Discord; a running partner campaign's own chat commands on its card; 1.57.0 (23 Dec): the Partner portal's link clicks from a place it has no name for count as 'elsewhere'; 1.56.0 (23 Dec): Book a call: a button on About Eldritzh and the voice page (unless it names its own booking page), and in the Partners and Charity pages' contact lines (site.json bookingUrl, else https://book.eldritzh.com); 1.55.0 (23 Dec): sign in with Discord too (a Discord linked to a stream name; an unlinked one is told to /link first); 1.54.0 (24 Dec): the Privacy Policy and Terms of Service pages (privacy.md, terms.md); the sign-in box says that signing in agrees to them (and to YouTube's terms); 1.53.0 (22 Dec): What members get (page perks): every tier's weekly and monthly gifts and the other perks, from the live settings; signed in: your tier, your own arrival greeting (tier 2 and up) and this month's chosen Rift Shard; 1.52.0 (22 Dec): Sign in with Twitch or YouTube at the top of the index (the forge's /web/auth): the sign-in becomes the page's key, so the Codex, the Rift, the Fair and the rest know you; Sign out; 1.51.0 (20 Dec): 1.51.0 (20 Dec): the Links page (page links, also referrals): every place to find Eldritzh in groups, from nav.txt's "Links: …" lines and the Work with me pages, with the referral links; the tentacles come from bar.js on every page of the shop when it draws them (the Ledger's own layer steps aside); 1.50.0 (20 Dec): 1.50.0 (20 Dec): Dave's tentacles rise faintly from the bottom of the window behind every Ledger page (img/tentacle-*.webp; data-eldr-tentacles="0" turns them off); 1.49.0 (20 Dec): the Commands page's parts link the page that explains them; its own row of section links gives way to the index's On this page; 1.48.0 (20 Dec): The Congregation with Wall of the Fallen (the fallen, the Pyramid's week, bounties) as one page; the Onyx Fair in the index only while it runs; 1.47.0 (20 Dec): Play merged: The Delve (Into the Deep + the Black Pyramid), Night Fishing (+ the Angler's Guide), Pacts and Circles; the old addresses open the merged page at their part; 1.46.0 (20 Dec): My character: the Investigator, the Codex, the Order, your shards and your Delve as one page with tabs (the old addresses open their tab, #tab-<name> too); the members' page unchanged; 1.45.0 (20 Dec): The Ledger is Start here: what this is, find yourself, on now and next (live, events, the stream days), how to start, then every page by group (guide.md: Hub: start, Hub: streams); 1.44.0 (20 Dec): the index on the left of every page (nav.txt's groups and pages, a find box for pages, this page's parts and viewers, "On this page" under the page you're on, marked as you scroll); on phones one bar opens it as a drawer; pages with the group Footer go under the page; it replaces the row of links; 1.43.0 (20 Dec): the About Dave page (aboutme: who Dave is, quick facts, links to Voice, Charity, Partners and the media kit, Worked with and Causes from partners.json, edited on the page with Dave's key like the voice page); Past patrons show what we did together (the game), Past causes from before the system show what was raised and link the fundraiser; 1.42.0 (18 Dec): the voice acting page (?page=voice): demos, what I voice, credits, stream clips, about, studio, kind words, booking and email on every section; edited on the page itself with Dave's staff key (Edit page), uploads to the forge; 1.41.0 (18 Dec): Your shards: your collection (sets and how far along), your wishlist, the market (sell a shard for Madness, Pacts or another shard; buy one; take yours back) and offers to one person (accept, decline, take back); the Rift page: the congregation's stall and Most wished for; 1.40.0 (18 Dec): Past patrons on the Partners page (every partner, affiliate and ad from before, under the contact line, newest first, with their dates and link); the Charity page's Past causes under its contact line, a cause that raised nothing included; 1.39.0 (16 Dec): the Rift page shows the drop odds, the Rift in numbers (stats), Dave's Dare, seasonal effects; Your shards has auto-fuse and your shard history; and where to get shards (the shop's packs arrive opened, the members' page); Bound shards (bought in the shop) are bound to an effect in 'Your shards'; the members' page (member.html?page=shards) buys shards with Pacts; nav.txt lines shardshop / myshards are links, not menu entries; 1.38.0 (16 Dec): the Staff Handbook (page handbook): chapters from staff.md's {handbook} sections with a chapter list, search and tick boxes, admin-only parts marked (the forge sends them only to admins); the Commands page's staff part shows the command lists and links the handbook; numbered lists; 1.37.0 (16 Dec): link clicks in the Partner portal (by month, stream and where the link was posted), a line on them in About this portal; 1.36.0 (16 Dec): the Partner portal's YouTube half (lines, impressions, viewers, views), each stream's YouTube video and Twitch VOD (links in the table and the CSV), days on the site and with a banner, streams in the credits and with the link pinned; 1.35.0 (16 Dec): the members' page says how many visits are kept for a member who hasn't linked yet (paid as XP on the link); 1.34.0 (16 Dec): dates and a ticking time left on the Partners and Charity pages (deals, codes, the partner's own end), and each goes the moment it's over; 1.33.0 (13 Dec): the Partner portal's 'All together' for a key that sees several partnerships (a supplier like Player Found), your role in each deal, 'via' on the Partners page and the portal; 1.32.0 (13 Dec): the Black Pyramid: its guide page (page pyramid, pyramid.md) and its week on the Wall of the Fallen (it replaced the weekly trial); 1.31.0 (12 Dec): the Feats on the Codex page (who claimed each, or the three closest by how far along); where your XP came from and the supporter mark on the members' talent page; 1.30.0 (10 Dec): the Wall of the Fallen (page wall: epitaphs, the week's Delve trial, bounties); 1.29.0 (9 Dec, one release): the Rift page shows the week's Rift Omen (1.28.0 in its own PR); Your Delve (page mydelve, member.html?page=mydelve): your own bestiary and companions when signed in; the deepest board shows the three new ladders; 1.27.2 (9 Dec): bars fill up from 0 when a page opens; 1.27.1 (9 Dec): a staff key (/shard key) works on the members' page too, and is remembered there; 1.27.0 (5 Dec): a talent build or a pick from the site is in effect at once (the forge's pending picks): the page reloads your character straight away, says when the stream side still has to catch up, and shows a note when a change didn't take; 1.26.0 (4 Dec): the giveaway on the members' page (member.html?page=giveaway): enter, boost, withdraw and claim, the same giveaway as stream chat and Discord; 1.25.0 (3 Dec): the Rift page's 'Lately in the rift' (the forge's history, newest first) and a line on trading up shards; 1.24.0 (3 Dec): the Partner portal (page portal): a partner's own numbers with a /partnerkey key, CSV downloads (a cause's donations and amounts raised by month and stream); 1.23.0 (3 Dec): the Patrons page without "paid", a running deal on its partner's card; 1.22.2 (2 Dec): no Kick on the pages (the Codex intro, sounds, shards, the members' link line); 1.22.1 (2 Dec): the Fair page names every way to a ticket (Discord, the site), the Discord commands and all the fair-only goods; the Partners page's contact line in the blue-green; 1.22.0 (2 Dec): Rift effects that only work in some games say so, and turn red ("not in this game") outside them; 1.21.2 (2 Dec): the stall's Madness button; the rare goods aren't held back by the day's trades; 1.21.1 (2 Dec): the Fair's summary line names the daily Discord and site tickets; 1.21.0 (2 Dec): developers' notes on the patch notes in the blue-green; 1.20.1 (2 Dec): the Fair page says Discord chat and signing in here earn a ticket a day; 1.20.0 (29 Nov): two guide pages from the repo's markdown, deep (Into the Deep) and angling (the Angler's Guide); links to eldritzh.com open in the same tab; 1.19.0 (26 Nov): the Charity page (the running cause and the ones before), charities off the Patrons page, member.html ?page=lineages / occupations; 1.18.0 (26 Nov): the Miskatonic's Wanted on the Winners & Events page; 1.17.0 (25 Nov): Covenant pledge cards (what it opens, the next vote, Most pledged), the fair's standing and rare-goods shelf; 1.16.0: the Skills panel
 
   // ------------------------------------------------------------------ tiny helpers
   // 12 Nov: a lineage's or occupation's words carry its boons, then "Bane: ..." / "Banes: ...". Shown as two lines.
@@ -590,6 +590,100 @@
     '.eldr-site .tt-msg{color:#e0a15f;margin-top:4px}',
     '@media (max-width:860px){.eldr-site .tt-grid{grid-template-columns:1fr}}',
     '@media (prefers-reduced-motion:reduce){.eldr-site .tt-node.shake{animation:none}.eldr-site .tt-ring{transition:none}}',
+    /* 1.75.0 (29 Dec): the stream-manager layout (the Archive's dashboard and the Moderation page): a status bar, a rail of
+       sections, panels, tiles and stat tiles, in the Ledger's own black, gold and blue-green */
+    '.eldr-site .eldr-wrap:has(.mgr),.eldr-site .eldr-shell .eldr-wrap:has(.mgr){max-width:none}',
+    '.eldr-site .eldr-shell:has(.mgr){max-width:1680px}',
+    '.eldr-site .eldr-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}',
+    '.eldr-site .mgr-ico{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block}',
+    '.eldr-site .mgr-status{position:sticky;top:0;z-index:6;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;background:rgba(14,16,19,.96);border:1px solid var(--line);border-bottom:2px solid var(--gold-dim);border-radius:10px;padding:10px 14px;margin:0 0 14px;font-size:13.5px}',
+    '.eldr-site .mgr-title{font-family:Cinzel,Georgia,serif;font-weight:700;color:var(--gold);letter-spacing:.04em;font-size:15px}',
+    '.eldr-site .mgr-pill{display:inline-flex;align-items:center;gap:6px;padding:3px 11px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);font-weight:600;font-size:12.5px;color:var(--text);line-height:1.5}',
+    '.eldr-site .mgr-pill .mgr-ico{width:14px;height:14px}',
+    '.eldr-site button.mgr-pill{cursor:pointer}',
+    '.eldr-site .mgr-pill.on{border-color:rgba(82,183,136,.7);color:#8fe0b8;background:rgba(82,183,136,.12)}',
+    '.eldr-site .mgr-pill.on::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);animation:mgrPulse 2s infinite}',
+    '.eldr-site .mgr-pill.warn{border-color:rgba(224,161,95,.7);color:#f0c08a;background:rgba(224,161,95,.12)}',
+    '.eldr-site .mgr-pill.bad{border-color:rgba(200,80,70,.8);color:#f0a097;background:rgba(200,80,70,.14)}',
+    '.eldr-site .mgr-pill.gold{border-color:var(--gold-dim);color:var(--gold);background:rgba(212,175,55,.08)}',
+    '.eldr-site .mgr-info{display:inline-flex;gap:6px;align-items:center;color:var(--muted)}',
+    '.eldr-site .mgr-info b{color:#ece8dc;font-weight:600}',
+    '.eldr-site .mgr-info.bad,.eldr-site .mgr-info.bad b{color:#f0a097}',
+    '.eldr-site .mgr-end{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}',
+    '.eldr-site .mgr-end a{font-size:12.5px}',
+    '.eldr-site .mgr-body{display:grid;grid-template-columns:172px minmax(0,1fr);gap:14px;align-items:start}',
+    '.eldr-site .mgr-rail{position:sticky;top:66px;display:flex;flex-direction:column;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px}',
+    '.eldr-site .mgr-nav{display:flex;align-items:center;gap:10px;width:100%;padding:9px 10px;border-radius:7px;color:var(--muted);font:600 13.5px/1.3 Montserrat,system-ui,sans-serif;cursor:pointer;text-align:left}',
+    '.eldr-site .mgr-nav:hover{background:var(--panel2);color:var(--text)}',
+    '.eldr-site .mgr-nav:focus-visible,.eldr-site .mgr-tile:focus-visible{outline:2px solid var(--gold);outline-offset:1px}',
+    '.eldr-site .mgr-nav[aria-current="page"]{background:rgba(212,175,55,.12);color:var(--gold);box-shadow:inset 3px 0 0 var(--gold)}',
+    '.eldr-site .mgr-badge{margin-left:auto;min-width:20px;padding:0 6px;border-radius:999px;background:#c0703a;color:#1a0f08;font-size:11.5px;font-weight:700;text-align:center;line-height:18px}',
+    '.eldr-site .mgr-stage{min-width:0}',
+    '.eldr-site .mgr-stage>.eldr-note,.eldr-site .mgr-stage>.eldr-keymsg,.eldr-site .mgr-stage>.eldr-staffbar{margin:0 0 14px}',
+    '.eldr-site .mgr-grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(300px,1fr);gap:14px;align-items:start}',
+    '.eldr-site .mgr-cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px;align-items:start}',
+    '.eldr-site .mgr-col{display:flex;flex-direction:column;gap:14px;min-width:0}',
+    '.eldr-site .mgr-stage>div>.mgr-panel,.eldr-site .mgr-stage>div>.mgr-stats,.eldr-site .mgr-stage>div>.mgr-grid,.eldr-site .mgr-stage>div>.mgr-cols,.eldr-site .mgr-stage>div>.mgr-tools,.eldr-site .mgr-stage>div>.eldr-note{margin:0 0 14px}',
+    '.eldr-site .mgr-stage>div>:last-child{margin-bottom:0}',
+    '.eldr-site .mgr-panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-width:0}',
+    '.eldr-site .mgr-ph{display:flex;align-items:center;gap:8px;margin:0 0 10px;color:var(--gold)}',
+    '.eldr-site .mgr-ph h2{font:700 12.5px/1.3 Montserrat,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin:0;color:var(--gold)}',
+    '.eldr-site .mgr-meta{margin-left:auto;font-size:12px;color:var(--muted);font-weight:400;letter-spacing:0;text-transform:none}',
+    '.eldr-site .mgr-panel.warn{border-color:rgba(224,161,95,.55);box-shadow:inset 3px 0 0 #e0a15f}',
+    '.eldr-site .mgr-panel.staff{border-color:rgba(168,67,58,.6);box-shadow:inset 3px 0 0 #a8433a}',
+    '.eldr-site .mgr-panel.flush{padding:0;overflow:hidden}',
+    '.eldr-site .mgr-panel.flush>.mgr-ph{padding:10px 14px 0}',
+    '.eldr-site .mgr-panel h3{margin:14px 0 6px;font-size:14px}',
+    '.eldr-site .mgr-panel p:last-child,.eldr-site .mgr-panel table:last-child{margin-bottom:0}',
+    '.eldr-site .mgr-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}',
+    '.eldr-site .mgr-tile{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:12px;border-radius:9px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font:600 13.5px/1.3 Montserrat,system-ui,sans-serif;cursor:pointer;text-align:left;min-height:80px}',
+    '.eldr-site .mgr-tile .mgr-ico{width:22px;height:22px;color:var(--gold)}',
+    '.eldr-site .mgr-tile:hover{border-color:var(--gold-dim);background:#191d22}',
+    '.eldr-site .mgr-tile.on{border-color:rgba(82,183,136,.7);background:rgba(82,183,136,.08)}',
+    '.eldr-site .mgr-tile.on .mgr-ico{color:var(--green)}',
+    '.eldr-site .mgr-tile.danger .mgr-ico{color:#e08a7f}',
+    '.eldr-site .mgr-tile.danger:hover{border-color:#a8433a}',
+    '.eldr-site .mgr-tile small{font-weight:400;color:var(--muted);font-size:11.5px}',
+    '.eldr-site .mgr-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:10px}',
+    '.eldr-site .mgr-stat{background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:10px 12px;min-width:0}',
+    '.eldr-site .mgr-stat span{display:block;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}',
+    '.eldr-site .mgr-stat b{display:block;font-size:24px;font-weight:600;color:#ece8dc;line-height:1.3;overflow-wrap:anywhere}',
+    '.eldr-site .mgr-stat b.sm{font-size:15px;line-height:1.5}',
+    '.eldr-site .mgr-stat i{display:block;font-style:normal;font-size:12px;color:var(--muted)}',
+    '.eldr-site .mgr-stat.warn{border-color:rgba(224,161,95,.55)}',
+    '.eldr-site .mgr-prog{height:5px;background:#1b1f24;border-radius:3px;overflow:hidden;margin:6px 0 0}',
+    '.eldr-site .mgr-prog>i{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--teal));border-radius:3px}',
+    '.eldr-site .mgr-prog.gold>i{background:linear-gradient(90deg,var(--gold-dim),var(--gold))}',
+    '.eldr-site .mgr-row{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;min-width:0}',
+    '.eldr-site .mgr-row:last-child{border-bottom:none}',
+    '.eldr-site .mgr-row>.mgr-grow{flex:1 1 220px;min-width:0}',
+    '.eldr-site .mgr-row .mgr-r{margin-left:auto;display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}',
+    '.eldr-site .mgr-row .mgr-sub{display:block;font-size:12px;color:var(--muted)}',
+    '.eldr-site .mgr-row.done{opacity:.7}',
+    '.eldr-site .mgr-row.done .mgr-what{text-decoration:line-through}',
+    '.eldr-site .mgr-row .mgr-ico{color:var(--muted)}',
+    '.eldr-site .mgr-row.open .mgr-ico{color:#e0a15f}',
+    '.eldr-site .mgr-row.done .mgr-ico{color:var(--green)}',
+    '.eldr-site .mgr-tag{display:inline-block;font-size:11px;font-weight:600;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap;line-height:1.6}',
+    '.eldr-site .mgr-tag.ok{border-color:rgba(82,183,136,.6);color:#8fe0b8}',
+    '.eldr-site .mgr-tag.gold{border-color:var(--gold-dim);color:var(--gold)}',
+    '.eldr-site .mgr-tag.warn{border-color:rgba(224,161,95,.6);color:#f0c08a}',
+    '.eldr-site .mgr-tag.bad{border-color:rgba(200,80,70,.7);color:#f0a097}',
+    '.eldr-site .mgr-frame{display:block;width:100%;border:0;background:#000}',
+    '.eldr-site .mgr-video{aspect-ratio:16/9}',
+    '.eldr-site .mgr-chat{height:620px}',
+    '.eldr-site .mgr-np{padding:10px 14px 12px;border-top:1px solid var(--line)}',
+    '.eldr-site .mgr-np b{font-size:16px;color:#ece8dc;font-weight:600}',
+    '.eldr-site .mgr-vote{margin:0 0 10px}',
+    '.eldr-site .mgr-vote .mgr-row{border:none;padding:0}',
+    '.eldr-site .mgr-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}',
+    '.eldr-site .mgr-tools .eldr-search{margin:0;flex:1 1 220px;max-width:none}',
+    '.eldr-site .mgr-edit{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 2px;padding:8px;background:var(--panel2);border-radius:8px;width:100%}',
+    '.eldr-site .mgr-edit input{flex:1 1 160px;min-width:0}',
+    '.eldr-site .mgr-panel .eldr-bars{margin:0 0 8px}',
+    '@keyframes mgrPulse{0%,100%{opacity:1}50%{opacity:.3}}',
+    '@media (max-width:1180px){.eldr-site .mgr-grid{grid-template-columns:minmax(0,1fr)}.eldr-site .mgr-chat{height:480px}}',
+    '@media (max-width:760px){.eldr-site .mgr-body{grid-template-columns:minmax(0,1fr)}.eldr-site .mgr-rail{position:static;flex-direction:row;overflow-x:auto;padding:4px;scrollbar-width:thin}.eldr-site .mgr-nav{width:auto;white-space:nowrap;flex:none}.eldr-site .mgr-nav[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--gold)}.eldr-site .mgr-status{position:static}.eldr-site .mgr-chat{height:420px}.eldr-site .mgr-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.eldr-site .mgr-cols{grid-template-columns:minmax(0,1fr)}.eldr-site .mgr-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}',
     '@media (max-width:620px){',
     '  .eldr-site{padding:30px 12px 44px;border-radius:0}',
     '  .eldr-site section.eldr-card{padding:16px 14px 10px}',
@@ -2635,9 +2729,14 @@
     var api = ctx.site && ctx.site.staffApi;
     if (!api) { out.push(empty('The moderation page is closed right now.')); return out; }
     if (!staffCan()) { out.push(el('p', { class: 'eldr-note', text: 'Only for staff. Sign in at the top with your stream account (linked to your Discord), or run /modkey get in Discord and paste the key below.' }), staffSignIn()); return out; }
-    var base = api.replace(/\/+$/, ''), st = { tab: (location.hash || '').replace(/^#/, '') || 'now', q: '', key: '', days: 30 };
+    var VIEWS = [['now', 'Now', 'now'], ['people', 'People', 'people'], ['stats', 'Stats', 'stats'], ['archive', 'Archive', 'archive'], ['settings', 'Settings', 'settings']];
+    var base = api.replace(/\/+$/, ''), st = { tab: (location.hash || '').replace(/^#/, '') || 'now', q: '', key: '', days: 30, now: null, who: null, timer: null };
     if (['now', 'people', 'stats', 'archive', 'settings'].indexOf(st.tab) < 0) st.tab = 'now';
-    var bar = el('div', { class: 'eldr-staffbar' }), main = el('div'), msg = el('p', { class: 'eldr-keymsg', 'aria-live': 'polite' });
+    // 1.75.0 (29 Dec): the stream-manager layout (Dave: "should do the same for moderation"): the status bar (lockdown,
+    // links, test mode, who is timed out or permitted now) on every view, a rail of views, panels and tiles
+    var m = mgrShell({ title: 'Moderation', views: VIEWS, view: st.tab, onView: function (id) { st.tab = id; if (id !== 'people') st.key = ''; draw(); } });
+    var main = el('div'), msg = el('p', { class: 'eldr-keymsg', 'aria-live': 'polite' }), flags = el('div');
+    m.stage.appendChild(msg); m.stage.appendChild(flags); m.stage.appendChild(main);
     var me = { admin: false };
     function get(q) {
       return fetch(base + '/web/mod?' + new URLSearchParams(q).toString(), { headers: staffHdr(), cache: 'no-store', credentials: 'omit' })
@@ -2665,7 +2764,8 @@
     function target(e) { return (e.platform || 'twitch') + ':' + (e.user || (e.key || '').split(':').pop()); }
     function reasonOf(e) { return (e.rule && e.rule !== '-' ? 'Rule ' + e.rule + ': ' : '') + (e.reasonText || e.reason || ''); }
     function mins(s) { return s >= 3600 ? Math.round(s / 360) / 10 + ' h' : Math.max(1, Math.round(s / 60)) + ' min'; }
-    function card(title, kids) { return el('section', { class: 'eldr-card eldr-staff' }, [el('h2', { text: title })].concat(kids)); }
+    function card(title, kids, o) { return mgrPanel(title, kids, o); }
+    function chip(text, fn, o) { return el('button', Object.assign({ class: 'eldr-chip', type: 'button', text: text, onclick: fn }, o || {})); }
     function table(headr, rows) {
       if (!rows.length) return el('p', { class: 'eldr-muted', text: 'Nobody.' });
       var t = el('table', { class: 'stack' });
@@ -2673,66 +2773,100 @@
       t.appendChild(el('tbody', null, rows.map(function (r) { return el('tr', null, r.map(function (c, i) { return el('td', { 'data-label': headr[i] }, typeof c === 'string' || typeof c === 'number' ? String(c) : c); })); })));
       return t;
     }
-    function personLink(key, text) { return el('a', { href: '#people', text: text, onclick: function (ev) { ev.preventDefault(); st.key = key; st.tab = 'people'; tabRow.pick('people'); } }); }
+    function personLink(key, text) { return el('a', { href: '#people', text: text, onclick: function (ev) { ev.preventDefault(); st.key = key; m.pick('people'); } }); }
     function cmdBox() {
       var input = el('input', { class: 'eldr-search', type: 'text', placeholder: '!warn twitch:name 6 · !permit name 5m · !vouch name · !mod why <message> · !lockdown', 'aria-label': 'Command' });
-      return el('form', { class: 'eldr-keyrow', onsubmit: function (ev) { ev.preventDefault(); var v = input.value.trim(); if (v) op(v, draw); input.value = ''; } },
+      return el('form', { class: 'mgr-tools', onsubmit: function (ev) { ev.preventDefault(); var v = input.value.trim(); if (v) op(v, draw); input.value = ''; } },
         [input, el('button', { class: 'eldr-chip', type: 'submit', text: 'Send' })]);
+    }
+    function status() {
+      var n = st.now || {}, w = st.who || {};
+      m.setStatus([el('span', { class: 'mgr-title', text: 'Moderation' }),
+        n.lockdown ? mgrPill('Locked down', 'bad', 'lock') : mgrPill('No lockdown', '', 'unlock'),
+        n.linksOpen ? mgrPill('Links open ' + mins(n.linksOpen), 'warn', 'link') : mgrPill('Links need a permit', '', 'link'),
+        w.test ? mgrPill('Test mode', 'warn', 'test') : null, w.presets ? mgrPill('Format presets', 'gold', 'settings') : null,
+        mgrInfo('timer', 'Timed out now', (n.timeouts || []).length), mgrInfo('link', 'Link permits', (n.permits || []).length),
+        mgrInfo('warn', 'One step from a timeout', (n.near || []).length, (n.near || []).length > 0),
+        el('span', { class: 'mgr-end' }, [w.name ? el('span', { class: 'eldr-small eldr-muted', text: w.via === 'sign-in' ? 'signed in as ' + w.name : w.name }) : null,
+          w.admin ? mgrTag('Admin', 'gold') : null, el('a', { href: handbookUrl(ctx) + '#moderation', text: 'How it works' })])]);
+      m.badge('now', (n.near || []).length);
     }
     function drawNow(j) {
       var n = j.now || {};
-      var state = [n.lockdown ? '🛡 Chat is locked down (since ' + ago(n.lockdownSince) + ')' : '🛡 No lockdown', n.linksOpen ? '🔗 Links open for ' + mins(n.linksOpen) : '🔗 Links need a permit'];
-      main.appendChild(card('Right now', [el('p', { text: state.join(' · ') }),
-        el('div', { class: 'eldr-chips' }, [
-          el('button', { class: 'eldr-chip', type: 'button', text: n.lockdown ? 'End the lockdown' : 'Lock down', onclick: function () { op(n.lockdown ? '!lockdown off' : '!lockdown', draw); } }),
-          el('button', { class: 'eldr-chip', type: 'button', text: n.linksOpen ? 'Close links' : 'Open links 10 min', onclick: function () { op(n.linksOpen ? '!links close' : '!links open 10m', draw); } })]),
-        el('p', { class: 'eldr-small eldr-muted', text: j.summary ? 'The last 24 hours: ' + j.summary : 'Nothing in the last 24 hours.' }),
-        el('h3', { text: 'Send a command' }), el('p', { class: 'eldr-small eldr-muted', text: 'The same as in chat; it runs as you. Name people as platform:name (twitch:nyx, youtube:…) when they aren\'t in chat right now.' }), cmdBox()]));
-      main.appendChild(card('Timed out', [table(['Who', 'Left', 'Why', 'By'], (n.timeouts || []).map(function (e) { return [personLink(e.key, who(e)), mins(e.left), reasonOf(e) || e.note, e.by]; }))]));
-      main.appendChild(card('Link permits', [table(['Who', 'Left', 'Given by'], (n.permits || []).map(function (e) { return [personLink(e.key, who(e)), mins(e.left), e.by]; }))]));
-      main.appendChild(card('One step from a timeout', [table(['Who', 'Strikes', 'Last reason', 'Last'], (n.near || []).map(function (p) { return [personLink(p.key, p.display), p.strikes, p.lastReason, ago(p.last)]; }))]));
+      var grid = el('div', { class: 'mgr-grid' }), L = el('div', { class: 'mgr-col' }), R = el('div', { class: 'mgr-col' });
+      grid.appendChild(L); grid.appendChild(R); main.appendChild(grid);
+      L.appendChild(card('Quick actions', [el('div', { class: 'mgr-tiles' }, [
+        n.lockdown ? mgrTile('unlock', 'End the lockdown', function () { op('!lockdown off', draw); }, { cls: 'on', sub: 'since ' + ago(n.lockdownSince) }) : mgrTile('lock', 'Lock down', function () { op('!lockdown', draw); }, { cls: 'danger', sub: 'followers-only, slow mode, Shield' }),
+        n.linksOpen ? mgrTile('link', 'Close links', function () { op('!links close', draw); }, { cls: 'on', sub: 'open for ' + mins(n.linksOpen) }) : mgrTile('link', 'Open links 10 min', function () { op('!links open 10m', draw); }, { sub: 'for everyone' }),
+        mgrTile('people', 'Find a person', function () { m.pick('people'); }, { sub: 'their whole record' }),
+        mgrTile('stats', 'Stats', function () { m.pick('stats'); }, { sub: 'the last 30 days' })])], { icon: 'play' }));
+      L.appendChild(card('Send a command', [el('p', { class: 'eldr-small eldr-muted', text: 'The same as in chat; it runs as you. Name people as platform:name (twitch:nyx, youtube:…) when they aren\'t in chat right now.' }), cmdBox()], { icon: 'send' }));
+      L.appendChild(card('The last 24 hours', [el('p', { class: j.summary ? '' : 'eldr-muted', text: j.summary || 'Nothing in the last 24 hours.' })], { icon: 'history' }));
+      R.appendChild(card('Timed out', (n.timeouts || []).length ? n.timeouts.map(function (e) {
+        return mgrRow([el('span', { class: 'mgr-grow' }, [personLink(e.key, who(e)), el('span', { class: 'mgr-sub', text: [reasonOf(e) || e.note, 'by ' + e.by].filter(Boolean).join(' \u00b7 ') })]), el('span', { class: 'mgr-r' }, [mgrTag(mins(e.left) + ' left', 'warn')])]);
+      }) : [el('p', { class: 'eldr-muted', text: 'Nobody.' })], { icon: 'timer', meta: String((n.timeouts || []).length) }));
+      R.appendChild(card('Link permits', (n.permits || []).length ? n.permits.map(function (e) {
+        return mgrRow([el('span', { class: 'mgr-grow' }, [personLink(e.key, who(e)), el('span', { class: 'mgr-sub', text: 'given by ' + e.by })]), el('span', { class: 'mgr-r' }, [mgrTag(mins(e.left) + ' left', 'ok')])]);
+      }) : [el('p', { class: 'eldr-muted', text: 'Nobody.' })], { icon: 'link', meta: String((n.permits || []).length) }));
+      R.appendChild(card('One step from a timeout', (n.near || []).length ? n.near.map(function (p) {
+        return mgrRow([el('span', { class: 'mgr-grow' }, [personLink(p.key, p.display), el('span', { class: 'mgr-sub', text: [p.lastReason, ago(p.last)].filter(Boolean).join(' \u00b7 ') })]), el('span', { class: 'mgr-r' }, [mgrTag(p.strikes + ' strike' + (p.strikes === 1 ? '' : 's'), 'bad')])]);
+      }) : [el('p', { class: 'eldr-muted', text: 'Nobody.' })], { icon: 'warn', meta: String((n.near || []).length), cls: (n.near || []).length ? 'warn' : '' }));
     }
     function drawPeople(j) {
       var search = el('input', { class: 'eldr-search', type: 'search', placeholder: 'Find a name…', value: st.q, 'aria-label': 'Find a name' });
       search.addEventListener('change', function () { st.q = search.value; st.key = ''; draw(); });
-      main.appendChild(search);
+      main.appendChild(el('div', { class: 'mgr-tools' }, [search]));
       if (st.key) return get({ view: 'person', key: st.key }).then(function (r) {
         var p = (r.j && r.j.person) || { events: [] }, first = p.events[0] || {};
         var name = first.display || st.key, t = target(first);
+        var count = function (re) { return p.events.filter(function (e) { return re.test(e.kind); }).length; };
         var note = el('input', { class: 'eldr-search', type: 'text', placeholder: 'A note for the other mods', 'aria-label': 'Mod note' });
-        var acts = [el('button', { class: 'eldr-chip', type: 'button', text: '← Everyone', onclick: function () { st.key = ''; draw(); } }),
-          el('button', { class: 'eldr-chip', type: 'button', text: 'Undo a strike', onclick: function () { op('!unwarn ' + t, draw); } }),
-          el('button', { class: 'eldr-chip', type: 'button', text: 'Timeout 10 min', onclick: function () { op('!mod timeout ' + t + ' 600', draw); } }),
-          el('button', { class: 'eldr-chip', type: 'button', text: 'Permit links 5 min', onclick: function () { op('!permit ' + t + ' 5m', draw); } }),
-          el('button', { class: 'eldr-chip', type: 'button', text: 'Vouch (a regular)', onclick: function () { op('!vouch ' + t, draw); } }),
-          el('button', { class: 'eldr-chip', type: 'button', text: 'Clear strikes', onclick: function () { if (confirm('Clear ' + name + '\'s strikes and notes?')) op('!mod clear ' + t, draw); } })];
-        if (me.admin) acts.push(el('button', { class: 'eldr-chip', type: 'button', text: 'Forget this person', onclick: function () { if (confirm('Delete everything about ' + name + ' from the log? A ban that still stands keeps one line.')) op('forget ' + st.key, function () { st.key = ''; draw(); }); } }));
+        var acts = [mgrTile('history', '\u2190 Everyone', function () { st.key = ''; draw(); }),
+          mgrTile('history', 'Undo a strike', function () { op('!unwarn ' + t, draw); }),
+          mgrTile('timer', 'Timeout 10 min', function () { op('!mod timeout ' + t + ' 600', draw); }, { cls: 'danger' }),
+          mgrTile('link', 'Permit links 5 min', function () { op('!permit ' + t + ' 5m', draw); }),
+          mgrTile('check', 'Vouch (a regular)', function () { op('!vouch ' + t, draw); }),
+          mgrTile('clear', 'Clear strikes', function () { if (confirm('Clear ' + name + '\'s strikes and notes?')) op('!mod clear ' + t, draw); }, { cls: 'danger' })];
+        if (me.admin) acts.push(mgrTile('clear', 'Forget this person', function () { if (confirm('Delete everything about ' + name + ' from the log? A ban that still stands keeps one line.')) op('forget ' + st.key, function () { st.key = ''; draw(); }); }, { cls: 'danger', sub: 'Dave only' }));
+        main.appendChild(el('div', { class: 'mgr-stats', style: { marginBottom: '14px' } }, [mgrStat('Strikes', p.strikes, p.banned ? 'banned' : null, { cls: p.banned || p.strikes > 1 ? 'warn' : '' }),
+          mgrStat('Warnings', count(/^(warn|final|platformwarn)$/)), mgrStat('Timeouts', count(/^(timeout|platformtimeout)$/)), mgrStat('Notes', count(/^(note|modnote)$/))]));
         main.appendChild(card(name + ' · ' + p.strikes + (p.strikes === 1 ? ' strike' : ' strikes') + (p.banned ? ' · banned' : ''), [
-          el('div', { class: 'eldr-chips' }, acts),
-          el('form', { class: 'eldr-keyrow', onsubmit: function (ev) { ev.preventDefault(); if (note.value.trim()) op('!modnote ' + t + ' ' + note.value.trim(), draw); } }, [note, el('button', { class: 'eldr-chip', type: 'submit', text: 'Add note' })]),
+          el('div', { class: 'mgr-tiles' }, acts),
+          el('form', { class: 'mgr-tools', style: { marginTop: '12px' }, onsubmit: function (ev) { ev.preventDefault(); if (note.value.trim()) op('!modnote ' + t + ' ' + note.value.trim(), draw); } }, [note, el('button', { class: 'eldr-chip', type: 'submit', text: 'Add note' })]),
           table(['When', 'What', 'Why', 'By', 'Message'], p.events.map(function (e) {
             return [day(e.at) + ' ' + new Date(e.at * 1000).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }), (MOD_KIND[e.kind] || e.kind) + (e.seconds && /timeout|permit/.test(e.kind) ? ' ' + mins(e.seconds) : '') + (e.count && /warn|final|timeout/.test(e.kind) ? ' · strike ' + e.count : ''),
-              reasonOf(e) || e.note, e.by, e.text]; }))]));
+              reasonOf(e) || e.note, e.by, e.text]; }))], { icon: 'people', cls: p.banned ? 'staff' : '' }));
       });
-      main.appendChild(card('Everyone in the log', [el('p', { class: 'eldr-small eldr-muted', text: 'Kept six months after a person\'s last entry, then deleted (a ban that still stands keeps one line).' }),
-        table(['Who', 'Strikes', 'Warnings', 'Timeouts', 'Notes', 'Last reason', 'Last'], (j.people || []).map(function (p) {
-          return [personLink(p.key, p.display + (p.platform !== 'twitch' ? ' (' + p.platform + ')' : '') + (p.banned ? ' 🔨' : '')), p.strikes, p.warns, p.timeouts, p.notes, p.lastReason, ago(p.last)]; }))]));
+      var ppl = j.people || [];
+      main.appendChild(card('Everyone in the log', [el('p', { class: 'eldr-small eldr-muted', text: 'Kept six months after a person\'s last entry, then deleted (a ban that still stands keeps one line).' })].concat(ppl.length ? ppl.map(function (p) {
+        return mgrRow([el('span', { class: 'mgr-grow' }, [personLink(p.key, p.display + (p.platform !== 'twitch' ? ' (' + p.platform + ')' : '')), p.banned ? [' ', mgrTag('banned', 'bad')] : null,
+          el('span', { class: 'mgr-sub', text: [p.lastReason, ago(p.last)].filter(Boolean).join(' \u00b7 ') })]),
+          el('span', { class: 'mgr-r' }, [mgrTag(p.strikes + ' strike' + (p.strikes === 1 ? '' : 's'), p.strikes > 1 ? 'bad' : p.strikes ? 'warn' : ''), mgrTag(p.warns + ' warnings'), mgrTag(p.timeouts + ' timeouts'), mgrTag(p.notes + ' notes')])]);
+      }) : [el('p', { class: 'eldr-muted', text: 'Nobody.' })]), { icon: 'people', meta: ppl.length + ' people' }));
     }
     function drawStats(j) {
       var s = j.stats || {}, k = s.kinds || {};
-      var pick = el('div', { class: 'eldr-chips' }, [7, 30, 90].map(function (d) { return el('button', { class: 'eldr-chip', type: 'button', 'aria-pressed': String(st.days === d), text: d + ' days', onclick: function () { st.days = d; draw(); } }); }));
+      var pick = el('span', { class: 'mgr-r' }, [7, 30, 90].map(function (d) { return el('button', { class: 'eldr-chip', type: 'button', 'aria-pressed': String(st.days === d), text: d + ' days', onclick: function () { st.days = d; draw(); } }); }));
       var sum = function (a) { return a.reduce(function (t, x) { return t + (k[x] || 0); }, 0); };
-      main.appendChild(card('The last ' + s.days + ' days', [pick, el('p', { text: [sum(['warn', 'platformwarn']) + ' warnings', (k.final || 0) + ' final warnings', sum(['timeout', 'platformtimeout']) + ' timeouts', (k.ban || 0) + ' bans', (k.note || 0) + ' notes', (k['delete'] || 0) + ' removed quietly', (s.people || 0) + ' people with a strike'].join(' · ') })]));
+      main.appendChild(card('The last ' + s.days + ' days', [el('div', { class: 'mgr-stats' }, [
+        mgrStat('Warnings', sum(['warn', 'platformwarn'])), mgrStat('Final warnings', k.final || 0), mgrStat('Timeouts', sum(['timeout', 'platformtimeout'])), mgrStat('Bans', k.ban || 0),
+        mgrStat('Notes', k.note || 0), mgrStat('Removed', sum(['delete', 'deleted'])), mgrStat('Strikes taken back', k.unwarn || 0), mgrStat('Link permits', k.permit || 0)])], { icon: 'stats', meta: pick }));
       var mx = Math.max.apply(null, (s.byDay || []).map(function (d) { var x = d.kinds; return (x.warn || 0) + (x.final || 0) + (x.timeout || 0) + (x.note || 0) + (x.platformtimeout || 0); }).concat([1]));
-      main.appendChild(card('Day by day', (s.byDay || []).length ? (s.byDay || []).map(function (d) {
+      var grid = el('div', { class: 'mgr-grid' }), L = el('div', { class: 'mgr-col' }), R = el('div', { class: 'mgr-col' });
+      grid.appendChild(L); grid.appendChild(R); main.appendChild(grid);
+      L.appendChild(card('Day by day', (s.byDay || []).length ? (s.byDay || []).map(function (d) {
         var x = d.kinds, n = (x.warn || 0) + (x.final || 0) + (x.timeout || 0) + (x.note || 0) + (x.platformtimeout || 0);
-        return el('div', { class: 'eldr-row' }, [el('span', { class: 'eldr-small', text: d.day }), el('span', { class: 'mod-bar', style: { width: Math.max(2, Math.round(60 * n / mx)) + '%' } }), el('span', { class: 'eldr-small eldr-muted', text: n + ' (' + ((x.warn || 0) + (x.final || 0)) + ' warnings, ' + ((x.timeout || 0) + (x.platformtimeout || 0)) + ' timeouts, ' + (x.note || 0) + ' notes)' })]);
-      }) : [el('p', { class: 'eldr-muted', text: 'Nothing yet.' })]));
-      if ((s.misfires || []).length) main.appendChild(card('Misfires: the bot\'s strikes taken back within a day', [el('p', { class: 'eldr-small eldr-muted', text: 'A filter with many taken back is too strict: loosen it or switch it off.' }),
-        table(['Filter', 'Strikes', 'Taken back', ''], s.misfires.map(function (m) { return [m.name, m.strikes, m.undone, m.pct + '%']; }))]));
-      if ((s.tests || []).length) main.appendChild(card('Test mode: would have', [table(['Filter', 'Times'], s.tests.map(function (x) { return [x.name, x.n]; }))]));
-      [['Top reasons', s.reasons], ['Who acted', s.by], ['What the filters caught', s.filters]].forEach(function (c) {
-        main.appendChild(card(c[0], [table(['', 'Times'], (c[1] || []).map(function (x) { return [x.name, x.n]; }))]));
+        return el('div', { class: 'mgr-row' }, [el('span', { class: 'eldr-small', style: { width: '6.5em', flex: 'none' }, text: d.day }), el('span', { style: { flex: '1 1 auto', minWidth: '0' } }, [el('span', { class: 'mod-bar', style: { width: Math.max(2, Math.round(100 * n / mx)) + '%', margin: '0' } })]),
+          el('span', { class: 'eldr-small eldr-muted', text: n + ' (' + ((x.warn || 0) + (x.final || 0)) + ' warnings, ' + ((x.timeout || 0) + (x.platformtimeout || 0)) + ' timeouts)' })]);
+      }) : [el('p', { class: 'eldr-muted', text: 'Nothing yet.' })], { icon: 'stats' }));
+      if ((s.misfires || []).length) L.appendChild(card('Misfires: the bot\'s strikes taken back within a day', [el('p', { class: 'eldr-small eldr-muted', text: 'A filter with many taken back is too strict: loosen it or switch it off.' }),
+        table(['Filter', 'Strikes', 'Taken back', ''], s.misfires.map(function (mf) { return [mf.name, mf.strikes, mf.undone, mf.pct + '%']; }))], { icon: 'warn', cls: 'warn' }));
+      if ((s.tests || []).length) L.appendChild(card('Test mode: would have', [table(['Filter', 'Times'], s.tests.map(function (x) { return [x.name, x.n]; }))], { icon: 'test' }));
+      [['Top reasons', s.reasons, 'list'], ['Who acted', s.by, 'people'], ['What the filters caught', s.filters, 'mod']].forEach(function (c) {
+        var xs = c[1] || [], top = Math.max.apply(null, xs.map(function (x) { return x.n; }).concat([1]));
+        R.appendChild(card(c[0], xs.length ? xs.map(function (x) {
+          return el('div', { class: 'mgr-vote' }, [mgrRow([el('span', { class: 'mgr-grow', text: x.name }), el('span', { class: 'mgr-r eldr-small', text: String(x.n) })]), mgrBar(100 * x.n / top, true)]);
+        }) : [el('p', { class: 'eldr-muted', text: 'Nobody.' })], { icon: c[2] }));
       });
     }
     // 1.73.0 (28 Dec): the Archive (the 24/7 rerun channel): its weekly numbers and moderation, counts only
@@ -2742,9 +2876,11 @@
       var hh = function (xs) { return (xs || []).map(function (x) { return (x.hour < 10 ? '0' : '') + x.hour + ':00 (' + x.avg + ')'; }).join(', ') || 'not enough yet'; };
       main.appendChild(el('p', { class: 'eldr-note', text: 'The Archive\'s chat is moderated by the forge, strictly: no warnings, a timeout at once. Its timeouts, bans and removals are in Now and People too (marked Archive). A report of last week goes to the Discord mod log every Monday morning.' }));
       ws.forEach(function (w) {
-        var m = w.moderation || {};
+        var mo = w.moderation || {};
         var fol = w.followers == null ? 'not read yet' : w.followers + (w.newFollowers != null ? ' (' + (w.newFollowers >= 0 ? '+' : '') + w.newFollowers + ')' : '');
         main.appendChild(card('Week ' + w.week + (w.current ? ' (so far)' : ''), [
+          el('div', { class: 'mgr-stats', style: { marginBottom: '10px' } }, [mgrStat('Viewers', w.avgViewers, 'peak ' + w.peak), mgrStat('Hours watched', w.hoursWatched, 'over ' + w.hoursLive + ' live'),
+            mgrStat('Timeouts', mo.timeouts), mgrStat('Bans', mo.bans), mgrStat('Removed', mo.removed)]),
           table(['', ''], [
             ['Viewers', w.avgViewers + ' on average, peak ' + w.peak],
             ['Hours', w.hoursWatched + ' watched over ' + w.hoursLive + ' live'],
@@ -2753,9 +2889,9 @@
             ['Chat', w.messages + ' messages from ' + w.chatters + ' people (' + w.chatPerHour + ' an hour)'],
             ['Followers', fol],
             ['The library', w.unearths + ' unearthed, ' + w.votes + ' votes'],
-            ['Moderation', m.timeouts + ' timeouts, ' + m.bans + ' bans (' + m.bansCopied + ' from Eldritzh\'s ban list), ' + m.removed + ' removed (' + m.firstTimers + ' first messages), ' + m.held + ' held by AutoMod'],
-            ['Caught by', Object.keys(m.byFilter || {}).map(function (k) { return k + ' ' + m.byFilter[k]; }).join(', ') || 'nothing']]),
-          (w.topRecordings || []).length ? el('p', { class: 'eldr-small eldr-muted', text: 'Held viewers best: ' + w.topRecordings.map(function (r) { return r.title + ' [' + r.code + '] ' + r.avg; }).join(' · ') }) : null]));
+            ['Moderation', mo.timeouts + ' timeouts, ' + mo.bans + ' bans (' + mo.bansCopied + ' from Eldritzh\'s ban list), ' + mo.removed + ' removed (' + mo.firstTimers + ' first messages), ' + mo.held + ' held by AutoMod'],
+            ['Caught by', Object.keys(mo.byFilter || {}).map(function (x) { return x + ' ' + mo.byFilter[x]; }).join(', ') || 'nothing']]),
+          (w.topRecordings || []).length ? el('p', { class: 'eldr-small eldr-muted', text: 'Held viewers best: ' + w.topRecordings.map(function (r) { return r.title + ' [' + r.code + '] ' + r.avg; }).join(' · ') }) : null], { icon: 'archive' }));
       });
     }
     function drawSettings(j) {
@@ -2763,36 +2899,45 @@
       main.appendChild(el('p', { class: 'eldr-note', text: (j.editable ? 'You can change these; Streamer.bot saves them in a few seconds. ' : 'Only Dave can change these. ') + 'The same files as in Streamer.bot\'s moderation folder, and the same as !mod in chat.' + (j.updated ? ' Last sent ' + ago(j.updated) + '.' : ' Streamer.bot hasn\'t sent them yet.') }));
       var rows = Object.keys(set).sort().map(function (k) {
         var inp = el('input', { class: 'eldr-search', type: 'text', value: set[k] || '', 'aria-label': k, disabled: j.editable ? null : 'disabled' });
-        return [k, j.editable ? el('form', { class: 'eldr-keyrow', onsubmit: function (ev) { ev.preventDefault(); op('!mod set ' + k + ' ' + inp.value.trim(), draw); } }, [inp, el('button', { class: 'eldr-chip', type: 'submit', text: 'Save' })]) : (set[k] || '—')];
+        return [k, j.editable ? el('form', { class: 'eldr-keyrow', onsubmit: function (ev) { ev.preventDefault(); op('!mod set ' + k + ' ' + inp.value.trim(), draw); } }, [inp, el('button', { class: 'eldr-chip', type: 'submit', text: 'Save' })]) : (set[k] || '')];
       });
-      main.appendChild(card('Settings', [el('p', { class: 'eldr-small eldr-muted', text: 'steps: what each strike does (warn, final, or a timeout in seconds) · trustLevel: the Codex level from which people may post links · editors: broadcaster or mods.' }), table(['Setting', 'Value'], rows)]));
+      main.appendChild(card('Settings', [el('p', { class: 'eldr-small eldr-muted', text: 'steps: what each strike does (warn, final, or a timeout in seconds) · trustLevel: the Codex level from which people may post links · editors: broadcaster or mods.' }), table(['Setting', 'Value'], rows)], { icon: 'settings' }));
+      var cols = el('div', { class: 'mgr-cols' });
       MOD_FILES.forEach(function (f) {
         var ta = el('textarea', { class: 'mod-file', rows: Math.min(24, Math.max(6, (files[f[0]] || '').split('\n').length + 1)), spellcheck: 'false', 'aria-label': f[1] });
         ta.value = files[f[0]] || ''; if (!j.editable) ta.readOnly = true;
-        main.appendChild(card(f[1], [el('p', { class: 'eldr-small eldr-muted', text: f[2] }), ta].concat(j.editable ? [el('button', { class: 'eldr-chip', type: 'button', text: 'Save ' + f[1].toLowerCase(), onclick: function () { op('!mod file ' + f[0] + '\n' + ta.value, draw); } })] : [])));
+        cols.appendChild(card(f[1], [el('p', { class: 'eldr-small eldr-muted', text: f[2] }), ta].concat(j.editable ? [el('button', { class: 'eldr-chip', type: 'button', text: 'Save ' + f[1].toLowerCase(), onclick: function () { op('!mod file ' + f[0] + '\n' + ta.value, draw); } })] : []), { icon: 'list' }));
       });
+      main.appendChild(cols);
+    }
+    function refreshNow() {
+      return get({ view: 'now' }).then(function (r) { if (r.j && r.j.ok) { st.now = r.j.now || {}; st.who = r.j; status(); } }).catch(function () {});
     }
     function draw() {
       try { history.replaceState(null, '', '#' + st.tab); } catch (e) {}
-      main.innerHTML = '';
       var q = { view: st.tab };
       if (st.tab === 'people') q.q = st.q;
       if (st.tab === 'stats') q.days = st.days;
       return get(q).then(function (res) {
+        main.innerHTML = ''; flags.innerHTML = '';
         if (res.status === 401) { main.appendChild(el('div', { class: 'eldr-staffbar off', text: staffGone(res) })); main.appendChild(staffSignIn()); return; }
         if (!res.j || !res.j.ok) { main.appendChild(empty((res.j && res.j.error) || 'The moderation page could not be loaded.')); return; }
         me.admin = !!res.j.admin;
-        bar.innerHTML = '';
-        bar.appendChild(el('span', { html: 'Moderation · ' + esc(res.j.via === 'sign-in' ? 'signed in as ' + res.j.name : res.j.name) + (res.j.admin ? '<span class="hb-badge">Admin</span>' : '') }));
-        bar.appendChild(el('a', { class: 'eldr-chip', href: handbookUrl(ctx) + '#moderation', text: '📖 How it works' }));
-        if (res.j.test) main.appendChild(el('div', { class: 'eldr-staffbar off', text: '🧪 Test mode is on: the filters only log what they would have done. Nobody is noted, warned or removed by the bot.' }));
-        if (res.j.presets) main.appendChild(el('p', { class: 'eldr-small eldr-muted', text: 'Format presets are on: a running format may change the filters for the night.' }));
-        var r = st.tab === 'people' ? drawPeople(res.j) : st.tab === 'stats' ? drawStats(res.j) : st.tab === 'archive' ? drawArchive(res.j) : st.tab === 'settings' ? drawSettings(res.j) : drawNow(res.j);
-        return r;
-      }).catch(function () { main.appendChild(empty('The moderation page is out of reach right now (the forge may be offline).')); });
+        st.who = res.j;
+        if (st.tab === 'now') { st.now = res.j.now || {}; status(); } else { status(); refreshNow(); }
+        if (res.j.test) flags.appendChild(el('div', { class: 'eldr-staffbar off', text: '🧪 Test mode is on: the filters only log what they would have done. Nobody is noted, warned or removed by the bot.' }));
+        if (res.j.presets) flags.appendChild(el('p', { class: 'eldr-small eldr-muted', text: 'Format presets are on: a running format may change the filters for the night.' }));
+        return st.tab === 'people' ? drawPeople(res.j) : st.tab === 'stats' ? drawStats(res.j) : st.tab === 'archive' ? drawArchive(res.j) : st.tab === 'settings' ? drawSettings(res.j) : drawNow(res.j);
+      }).catch(function () { main.innerHTML = ''; main.appendChild(empty('The moderation page is out of reach right now (the forge may be offline).')); });
     }
-    var tabRow = tabs(st, [['now', 'Now'], ['people', 'People'], ['stats', 'Stats'], ['archive', 'Archive'], ['settings', 'Settings']], function () { st.key = st.tab === 'people' ? st.key : ''; draw(); });
-    out.push(bar, tabRow, msg, main);
+    status();
+    out.push(m.root);
+    // the status bar keeps itself up to date (a minute at a time, while the page is seen); the Now view too, unless someone is typing in it
+    st.timer = setInterval(function () {
+      if (document.visibilityState === 'hidden' || !document.body.contains(m.root)) return;
+      var typing = document.activeElement && main.contains(document.activeElement) && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
+      if (st.tab === 'now' && !typing) draw(); else refreshNow();
+    }, 60000);
     return draw().then(function () { return out; });
   }
 
@@ -5772,9 +5917,71 @@
   var theCongregation = merged(congregation, wall, 'The fallen', null, null, null);
   // 1.71.0 (28 Dec): the Archive, Eldritzh's 24/7 rerun channel (the forge's archive.py, /web/archive): what's playing,
   // the vote for what's next, and the whole library with each recording's code for !unearth.
+  // ================================================================== 1.75.0 (29 Dec): THE STREAM-MANAGER LAYOUT
+  // Dave: "make it a bit more like Twitch's creator dashboard, but with all the functionality we have", and the same for
+  // the Moderation page. A status bar that stays at the top, a rail of sections on the left (a row on phones), and panels,
+  // tiles and stat tiles in the Ledger's own colours.
+  var MGR_ICON = {
+    now: 'M3 5h18v12H3zM8 21h8M12 17v4', library: 'M4 4h4v16H4zM10 4h4v16h-4zM16.5 5.5l3.8 1-3.6 13.5-3.8-1z',
+    player: 'M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4', stats: 'M4 20V11M10 20V5M16 20v-7M21 20H3',
+    mod: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z', settings: 'M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1M15 4v4M9 10v4M17 16v4',
+    access: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-4 3-6 7-6s7 2 7 6M16 3.5a4 4 0 0 1 0 7.5M22 21c0-3-1.6-5-4-6',
+    people: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-4 3-6 7-6s7 2 7 6M16 3.5a4 4 0 0 1 0 7.5M22 21c0-3-1.6-5-4-6',
+    archive: 'M3 4h18v4H3zM5 8v12h14V8M10 12h4', skip: 'M5 5l10 7-10 7zM19 5v14', pause: 'M7 5h3v14H7zM14 5h3v14h-3z',
+    play: 'M7 5l12 7-12 7z', clear: 'M6 6l12 12M18 6L6 18', bell: 'M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4',
+    eye: 'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',
+    clock: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2', pulse: 'M3 12h4l2-6 4 12 2-6h6', lock: 'M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4',
+    unlock: 'M6 11h12v10H6zM8 11V7a4 4 0 0 1 7.5-2', link: 'M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1',
+    send: 'M3 11l18-8-8 18-2-8z', book: 'M4 5h6a2 2 0 0 1 2 2v13H6a2 2 0 0 1-2-2zM20 5h-6a2 2 0 0 0-2 2v13h6a2 2 0 0 0 2-2z',
+    download: 'M12 4v11M7 10l5 5 5-5M4 20h16', disk: 'M3 13h18v6H3zM5 13l3-8h8l3 8M17 16h.01', list: 'M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01',
+    chat: 'M4 5h16v11H9l-5 4z', check: 'M5 12l5 5 9-10', warn: 'M12 3l10 18H2zM12 10v4M12 17h.01', timer: 'M12 21a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM12 9v4M9 2h6',
+    vote: 'M4 13h4v7H4zM10 8h4v12h-4zM16 4h4v16h-4z', test: 'M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3', history: 'M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2'
+  };
+  function mgrIcon(n) { var s = el('span', { 'aria-hidden': 'true', style: { display: 'inline-flex' } }); s.innerHTML = '<svg class="mgr-ico" viewBox="0 0 24 24"><path d="' + (MGR_ICON[n] || '') + '"/></svg>'; return s; }
+  // o: { title, views: [[id, label, icon]], view, onView(id) }
+  function mgrShell(o) {
+    var status = el('div', { class: 'mgr-status', 'aria-label': o.title + ': status' });
+    var rail = el('nav', { class: 'mgr-rail', 'aria-label': o.title + ': sections' });
+    var stage = el('div', { class: 'mgr-stage' });
+    var m = { root: el('div', { class: 'mgr' }, [status, el('div', { class: 'mgr-body' }, [rail, stage])]), status: status, stage: stage, view: o.view, list: o.views, badges: {} };
+    function paint() {
+      rail.innerHTML = '';
+      m.list.forEach(function (v) {
+        var b = m.badges[v[0]];
+        rail.appendChild(el('button', { class: 'mgr-nav', type: 'button', 'aria-current': m.view === v[0] ? 'page' : null, 'aria-label': b ? v[1] + ' (' + b + ')' : null,
+          onclick: function () { m.pick(v[0]); } }, [mgrIcon(v[2]), el('span', { text: v[1] }), b ? el('span', { class: 'mgr-badge', 'aria-hidden': 'true', text: String(b) }) : null]));
+      });
+    }
+    m.views = function (list) { var a = JSON.stringify(list); if (a === m._list) return; m._list = a; m.list = list; paint(); };
+    m.pick = function (id) { m.view = id; try { history.replaceState(null, '', '#' + id); } catch (e) {} paint(); o.onView(id); };
+    m.badge = function (id, n) { n = n || 0; if ((m.badges[id] || 0) === n) return; m.badges[id] = n; paint(); };
+    m.setStatus = function (kids) { status.innerHTML = ''; kids.forEach(function (k) { if (k) status.appendChild(k); }); };
+    paint();
+    return m;
+  }
+  function mgrPanel(title, kids, o) {
+    o = o || {};
+    return el('section', { class: 'mgr-panel' + (o.cls ? ' ' + o.cls : ''), id: o.id || null }, [title ? el('div', { class: 'mgr-ph' }, [o.icon ? mgrIcon(o.icon) : null, el('h2', { text: title }),
+      o.meta != null && o.meta !== '' ? el('span', { class: 'mgr-meta' }, o.meta) : null]) : null].concat(kids || []));
+  }
+  function mgrTile(icon, label, fn, o) {
+    o = o || {};
+    return el('button', { class: 'mgr-tile' + (o.cls ? ' ' + o.cls : ''), type: 'button', onclick: fn }, [mgrIcon(icon), el('span', { text: label }), o.sub ? el('small', { text: o.sub }) : null]);
+  }
+  function mgrStat(label, value, sub, o) {
+    o = o || {};
+    return el('div', { class: 'mgr-stat' + (o.cls ? ' ' + o.cls : '') }, [el('span', { text: label }), el('b', { class: o.small ? 'sm' : null, text: value == null || value === '' ? '\u2013' : String(value) }), sub ? el('i', { text: sub }) : null]);
+  }
+  function mgrPill(text, cls, icon, fn) { return el(fn ? 'button' : 'span', { class: 'mgr-pill' + (cls ? ' ' + cls : ''), type: fn ? 'button' : null, onclick: fn || null }, [icon ? mgrIcon(icon) : null, text]); }
+  function mgrInfo(icon, label, value, bad) { return el('span', { class: 'mgr-info' + (bad ? ' bad' : ''), title: label }, [mgrIcon(icon), el('span', { class: 'eldr-sr', text: label + ': ' }), el('b', { text: String(value) })]); }
+  function mgrBar(pct, gold) { pct = Math.max(0, Math.min(100, Math.round(pct || 0))); return el('div', { class: 'mgr-prog' + (gold ? ' gold' : ''), role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-valuenow': String(pct) }, [el('i', { style: { width: pct + '%' } })]); }
+  function mgrTag(text, cls) { return el('span', { class: 'mgr-tag' + (cls ? ' ' + cls : ''), text: text }); }
+  function mgrRow(kids, cls) { return el('div', { class: 'mgr-row' + (cls ? ' ' + cls : '') }, kids); }
+
   // 1.74.0 (29 Dec): the Archive's dashboard (page archive-dash): Dave and the people he names (view or control),
   // by the site's sign-in. What's playing (with the channel's player and chat), the controls, the library, the player
   // (downloads, preparing, disk, alerts), the numbers, the settings, who gets in (Dave). From the forge's /web/archive/dash.
+  // 1.75.0 (29 Dec): in the stream-manager layout.
   function archiveDash(ctx) {
     var api = ctx.site && ctx.site.staffApi ? String(ctx.site.staffApi).replace(/\/+$/, '') : '';
     var out = [head(ctx.opts, 'The Archive', 'Behind the glass', 'Everything about the 24/7 channel: what plays, what\u2019s coming, how it\u2019s doing, and the switches.')];
@@ -5783,35 +5990,42 @@
     var key = stored(RIFT_KEY) || '';
     if (!api) { box.appendChild(empty('The forge can\u2019t be reached right now.')); return out; }
     if (key.indexOf('sas_') !== 0) { box.appendChild(empty('Sign in at the top first: the dashboard is for Eldritzh and the people he names.')); return out; }
-    var st = { tab: (location.hash || '').replace('#', '') || 'now', q: '', data: null, timer: null };
-    var note = el('p', { class: 'eldr-note', style: 'display:none' });
-    var tabsRow = el('div', { class: 'eldr-tabs', role: 'tablist' });
-    var main = el('div');
+    var TABS = [['now', 'Now', 'now'], ['library', 'Library', 'library'], ['player', 'Player', 'player'], ['stats', 'Numbers', 'stats'], ['mod', 'Moderation', 'mod'], ['settings', 'Settings', 'settings'], ['access', 'Who gets in', 'access']];
+    var first = (location.hash || '').replace('#', '');
+    var st = { tab: TABS.some(function (t) { return t[0] === first; }) ? first : 'now', q: '', open: '', data: null, timer: null };
+    var m = mgrShell({ title: 'The Archive', views: TABS.slice(0, 6), view: st.tab, onView: function (id) { st.tab = id; say(''); draw(); } });
+    var note = el('p', { class: 'eldr-note', style: 'display:none', 'aria-live': 'polite' });
     // 1.74.1 (29 Dec): the channel's player and chat live outside the part that's redrawn, made once: redrawing them
-    // every 30 s reloaded both from Twitch (Dave: "I see the channel on the dashboard refresh a lot").
-    var chan = el('div', { style: { display: 'none' } });
-    box.appendChild(tabsRow); box.appendChild(note); box.appendChild(main); box.appendChild(chan);
+    // every 30 s reloaded both from Twitch (Dave: "I see the channel on the dashboard refresh a lot"). 1.75.0: the Now
+    // view is a grid whose player and chat panels stay put; only the panels around them are redrawn.
+    var npBox = el('div', { class: 'mgr-np' });
+    var playerPanel = el('section', { class: 'mgr-panel flush' }, [npBox]);
+    var chatPanel = el('section', { class: 'mgr-panel flush', style: { display: 'none' } });
+    var nowL = el('div', { class: 'mgr-col' }), nowR = el('div', { class: 'mgr-col' });
+    var nowWrap = el('div', { class: 'mgr-grid' }, [el('div', { class: 'mgr-col' }, [playerPanel, nowL]), el('div', { class: 'mgr-col' }, [chatPanel, nowR])]);
+    var main = el('div');
+    m.stage.appendChild(note); m.stage.appendChild(nowWrap); m.stage.appendChild(main);
+    box.appendChild(m.root);
     function channel(d) {
-      if (chan.firstChild || !d.channel) return;
+      if (chatPanel.firstChild || !d.channel) return;
       var host = location.hostname || 'eldritzh.com';
-      chan.appendChild(sec('The channel', [
-        el('div', { style: { display: 'grid', gridTemplateColumns: 'minmax(0,2fr) minmax(0,1fr)', gap: '10px' } }, [
-          el('iframe', { src: 'https://player.twitch.tv/?channel=' + encodeURIComponent(d.channel) + '&parent=' + encodeURIComponent(host) + '&muted=true&autoplay=false', title: 'The Archive on Twitch', allowfullscreen: 'true', style: { width: '100%', aspectRatio: '16/9', border: '0' } }),
-          el('iframe', { src: 'https://www.twitch.tv/embed/' + encodeURIComponent(d.channel) + '/chat?parent=' + encodeURIComponent(host) + '&darkpopout', title: 'The Archive\u2019s chat', style: { width: '100%', height: '100%', minHeight: '320px', border: '0' } })]),
-        el('p', { class: 'eldr-small eldr-muted', text: 'twitch.tv/' + d.channel })]));
+      playerPanel.insertBefore(el('iframe', { class: 'mgr-frame mgr-video', src: 'https://player.twitch.tv/?channel=' + encodeURIComponent(d.channel) + '&parent=' + encodeURIComponent(host) + '&muted=true&autoplay=false', title: 'The Archive on Twitch', allowfullscreen: 'true' }), npBox);
+      chatPanel.appendChild(el('div', { class: 'mgr-ph' }, [mgrIcon('chat'), el('h2', { text: 'Chat' }), el('span', { class: 'mgr-meta' }, [el('a', { href: 'https://www.twitch.tv/' + encodeURIComponent(d.channel), text: 'twitch.tv/' + d.channel })])]));
+      chatPanel.appendChild(el('iframe', { class: 'mgr-frame mgr-chat', src: 'https://www.twitch.tv/embed/' + encodeURIComponent(d.channel) + '/chat?parent=' + encodeURIComponent(host) + '&darkpopout', title: 'The Archive\u2019s chat' }));
+      chatPanel.style.display = '';
     }
     function say(t, bad) { note.textContent = t || ''; note.style.display = t ? '' : 'none'; note.style.borderColor = bad ? 'rgba(200,80,70,.7)' : ''; }
     function ago(t) { if (!t) return 'never'; var s = Math.max(0, Math.round(Date.now() / 1000 - t)); return s < 90 ? s + ' s ago' : s < 5400 ? Math.round(s / 60) + ' min ago' : s < 172800 ? Math.round(s / 3600) + ' h ago' : Math.round(s / 86400) + ' days ago'; }
     function day(t) { return t ? new Date(t * 1000).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : ''; }
     function mins(s) { s = Math.round((s || 0) / 60); return s >= 60 ? Math.floor(s / 60) + ' h ' + (s % 60) + ' min' : s + ' min'; }
-    function sec(title, kids) { return el('section', { class: 'eldr-card' }, [el('h2', { text: title })].concat(kids || [])); }
+    function sec(title, kids, o) { return mgrPanel(title, kids, o); }
     function grid(rows) { return el('table', { class: 'eldr-table' }, rows.map(function (r) { return el('tr', null, r.map(function (c, i) { return el(i ? 'td' : 'th', { scope: i ? null : 'row' }, [typeof c === 'object' && c ? c : document.createTextNode(c == null ? '' : String(c))]); })); })); }
     function bars(items, label) {   // [{k, v}] as plain bars
       var max = Math.max.apply(null, items.map(function (x) { return x.v || 0; }).concat([1]));
       return el('div', { class: 'eldr-bars', role: 'img', 'aria-label': label }, items.map(function (x) {
-        return el('div', { style: { display: 'flex', alignItems: 'center', gap: '8px', margin: '2px 0' } }, [
-          el('span', { class: 'eldr-small', style: { width: '4.5em', textAlign: 'right' }, text: x.k }),
-          el('span', { style: { height: '12px', width: Math.max(2, Math.round(100 * (x.v || 0) / max)) + '%', background: 'var(--eldr-accent, #5fb3a1)', borderRadius: '3px', maxWidth: '70%' } }),
+        return el('div', { style: { display: 'flex', alignItems: 'center', gap: '8px', margin: '3px 0' } }, [
+          el('span', { class: 'eldr-small', style: { width: '4.5em', textAlign: 'right', flex: 'none' }, text: x.k }),
+          el('span', { style: { height: '12px', width: Math.max(2, Math.round(100 * (x.v || 0) / max)) + '%', background: 'linear-gradient(90deg,var(--green),var(--teal))', borderRadius: '3px', maxWidth: '70%' } }),
           el('span', { class: 'eldr-small eldr-muted', text: String(x.v == null ? '' : x.v) })]);
       }));
     }
@@ -5827,167 +6041,213 @@
     }
     function btn(text, fn, quiet) { return el('button', { class: 'eldr-chip', type: 'button', text: text, onclick: fn, style: quiet ? { opacity: '.85' } : null }); }
     function can() { return st.data && (st.data.level === 'owner' || st.data.level === 'control'); }
-    var TABS = [['now', 'Now'], ['library', 'Library'], ['player', 'Player'], ['stats', 'Numbers'], ['mod', 'Moderation'], ['settings', 'Settings'], ['access', 'Who gets in']];
-    function drawTabs() {
-      tabsRow.innerHTML = '';
-      TABS.forEach(function (t) {
-        if (t[0] === 'access' && !(st.data && st.data.level === 'owner')) return;
-        tabsRow.appendChild(el('button', { class: 'eldr-chip', type: 'button', role: 'tab', 'aria-pressed': String(st.tab === t[0]), text: t[1],
-          onclick: function () { st.tab = t[0]; try { history.replaceState(null, '', '#' + t[0]); } catch (e) {} say(''); draw(); } }));
-      });
-    }
+    function alertsOf(d) { return d.alertLog || (d.alerts || []).map(function (a) { return Object.assign({ fixed: false }, a); }); }
     // 1.74.2 (29 Dec): the alerts newest first, with the ones fixed this week ticked (Dave: "should show latest at the
-    // top, and also which is fixed with a checkmark")
+    // top, and also which is fixed with a checkmark"); 1.74.3: Mark done
     function alertList(d, title) {
-      var log = d.alertLog || (d.alerts || []).map(function (a) { return Object.assign({ fixed: false }, a); });
-      if (!log.length) return sec(title, [el('p', { class: 'eldr-muted', text: 'Nothing: all is well. Problems also reach Eldritzh by Discord DM.' })]);
+      var log = alertsOf(d);
       var open = log.filter(function (a) { return !a.fixed; }).length;
-      return sec(title + (open ? ' (' + open + ' open)' : ''), [el('ul', { style: { listStyle: 'none', paddingLeft: '0' } }, log.map(function (a) {
-        return el('li', { style: { padding: '4px 0', opacity: a.fixed ? '.7' : '1' } }, [
-          el('span', { 'aria-label': a.fixed ? 'Fixed' : 'Open', text: a.fixed ? '\u2705 ' : '\u26a0\ufe0f ' }),
-          el('span', { text: a.text, style: a.fixed ? { textDecoration: 'line-through' } : null }),
-          el('span', { class: 'eldr-small eldr-muted', text: a.fixed ? (a.done_by ? ' \u00b7 marked done by ' + a.done_by + ' ' + ago(a.cleared) : ' \u00b7 fixed ' + ago(a.cleared)) : ' \u00b7 since ' + ago(a.first) }),
-          !a.fixed && can() ? el('span', null, [' ', btn('Mark done', function () { act({ act: 'alert-done', key: a.key }); }, true)]) : null]);
-      }))]);
+      if (!log.length) return sec(title, [el('p', { class: 'eldr-muted', text: 'Nothing: all is well. Problems also reach Eldritzh by Discord DM.' })], { icon: 'bell', id: 'mgr-alerts' });
+      return sec(title + (open ? ' (' + open + ' open)' : ''), log.map(function (a) {
+        return mgrRow([mgrIcon(a.fixed ? 'check' : 'warn'), el('span', { class: 'eldr-sr', text: a.fixed ? 'Fixed: ' : 'Open: ' }),
+          el('span', { class: 'mgr-grow' }, [el('span', { class: 'mgr-what', text: a.text }),
+            el('span', { class: 'mgr-sub', text: a.fixed ? (a.done_by ? 'marked done by ' + a.done_by + ' ' + ago(a.cleared) : 'fixed ' + ago(a.cleared)) : 'since ' + ago(a.first) })]),
+          !a.fixed && can() ? el('span', { class: 'mgr-r' }, [btn('Mark done', function () { act({ act: 'alert-done', key: a.key }); }, true)]) : null], a.fixed ? 'done' : 'open');
+      }), { icon: 'bell', cls: open ? 'warn' : '', id: 'mgr-alerts' });
+    }
+    function status(d) {
+      var s = d.state || {}, n = s.now, p = d.player || {};
+      var open = alertsOf(d).filter(function (a) { return !a.fixed; }).length;
+      var left = n ? Math.max(0, n.ends - Date.now() / 1000) : 0;
+      var pill = s.resting === 'off' ? mgrPill('Switched off', '', 'clear') : s.resting === 'live' ? mgrPill('Resting: Eldritzh is live', 'gold', 'pause')
+        : s.resting === 'paused' || d.paused ? mgrPill('Paused', 'warn', 'pause') : n ? mgrPill('On air', 'on') : mgrPill('Idle', '');
+      var quiet = d.playerAgo == null || d.playerAgo > 300;
+      m.setStatus([el('span', { class: 'mgr-title', text: 'The Archive' }), pill, p.dry ? mgrPill('Dry run', 'warn', 'test') : null,
+        mgrInfo('eye', 'Watching now', d.viewersNow == null ? '\u2013' : d.viewersNow),
+        n ? mgrInfo('clock', 'Time left', mins(left)) : null,
+        mgrInfo('pulse', 'The player last heard from', d.playerAgo == null ? 'not yet' : ago(Date.now() / 1000 - d.playerAgo), quiet),
+        el('span', { class: 'mgr-end' }, [open ? mgrPill(open + ' need' + (open === 1 ? 's' : '') + ' you', 'warn', 'bell', function () { if (st.tab !== 'now') m.pick('now'); var a = document.getElementById('mgr-alerts'); if (a) a.scrollIntoView({ block: 'center' }); })
+          : mgrPill('All is well', 'on'), d.channel ? el('a', { href: 'https://www.twitch.tv/' + encodeURIComponent(d.channel), text: 'twitch.tv/' + d.channel }) : null])]);
+      m.badge('now', open);
     }
     function drawNow(d) {
-      var s = d.state || {}, n = s.now;
+      var s = d.state || {}, n = s.now, p = d.player || {}, pnow = p.now || {}, disk = p.disk || {};
       var why = { live: 'Resting: Eldritzh is live.', paused: 'Paused from here.', off: 'Switched off (!sys off archive).' }[s.resting] || '';
       var left = n ? Math.max(0, n.ends - Date.now() / 1000) : 0;
-      main.appendChild(sec('Playing now', [
-        why ? el('p', { class: 'eldr-note', text: why }) : null,
-        n ? el('p', null, [el('strong', { text: n.title }), ' ', el('code', { text: n.code }), el('span', { class: 'eldr-muted', text: (n.game ? ' \u00b7 ' + n.game : '') + ' \u00b7 ' + mins(left) + ' left' })])
-          : el('p', { class: 'eldr-muted', text: 'Nothing is playing.' }),
-        el('p', { class: 'eldr-small eldr-muted', text: 'Watching now: ' + (d.viewersNow == null ? '\u2013' : d.viewersNow) + (d.next ? ' \u00b7 Next (picked here): ' + d.next : '') }),
-        can() ? el('p', null, [btn('Skip to the next', function () { act({ act: 'skip' }); }), ' ',
-          d.paused ? btn('Resume', function () { act({ act: 'resume' }); }) : btn('Pause the Archive', function () { act({ act: 'pause' }); }),
-          d.next ? btn('Forget the picked next', function () { act({ act: 'clear-next' }); }, true) : null]) : null]));
-      var v = s.vote;
-      main.appendChild(sec('The vote', v && v.choices && v.choices.length ? [el('ol', null, v.choices.map(function (c) {
-        return el('li', null, [el('strong', { text: c.title }), ' ', el('code', { text: c.code }), el('span', { class: 'eldr-muted', text: ' \u00b7 ' + c.votes + ' vote' + (c.votes === 1 ? '' : 's') + (c.by ? ' \u00b7 unearthed by ' + c.by : '') })]);
-      })), (s.waiting || []).length ? el('p', { class: 'eldr-small eldr-muted', text: 'Unearthed, waiting: ' + s.waiting.map(function (w) { return w.code + (w.by ? ' (' + w.by + ')' : ''); }).join(', ') }) : null]
-        : [el('p', { class: 'eldr-muted', text: 'No vote running.' })]));
-      if ((d.alertLog || d.alerts || []).length) main.appendChild(alertList(d, 'Needs you'));
-      if ((d.log || []).length) main.appendChild(sec('Lately on this dashboard', [el('ul', { class: 'eldr-small' }, d.log.slice(0, 10).map(function (l) { return el('li', { text: day(l.at) + ' \u00b7 ' + l.who + ': ' + l.what }); }))]));
+      npBox.innerHTML = '';
+      if (n) {
+        var len = Math.max(1, (n.ends || 0) - (n.started || n.ends || 0));
+        npBox.appendChild(el('div', null, [el('b', { text: n.title }), ' ', el('code', { text: n.code })]));
+        npBox.appendChild(el('div', { class: 'eldr-small eldr-muted', text: [n.game, mins(left) + ' left', 'Watching now: ' + (d.viewersNow == null ? '\u2013' : d.viewersNow)].filter(Boolean).join(' \u00b7 ') }));
+        if (n.started) npBox.appendChild(mgrBar(100 * (1 - left / len)));
+      } else npBox.appendChild(el('p', { class: 'eldr-muted', text: why || 'Nothing is playing.' }));
+      if (why && n) npBox.appendChild(el('p', { class: 'eldr-small', style: { margin: '6px 0 0', color: 'var(--gold)' }, text: why }));
+      if (d.next) npBox.appendChild(el('p', { class: 'eldr-small eldr-muted', style: { margin: '6px 0 0' }, text: 'Next (picked here): ' + d.next }));
+      nowL.innerHTML = ''; nowR.innerHTML = '';
+      nowL.appendChild(sec('Quick actions', can() ? [el('div', { class: 'mgr-tiles' }, [
+        mgrTile('skip', 'Skip to the next', function () { act({ act: 'skip' }); }),
+        d.paused ? mgrTile('play', 'Resume', function () { act({ act: 'resume' }); }, { cls: 'on' }) : mgrTile('pause', 'Pause the Archive', function () { act({ act: 'pause' }); }),
+        mgrTile('list', 'Pick what\u2019s next', function () { m.pick('library'); }, { sub: 'from the library' }),
+        d.next ? mgrTile('clear', 'Forget the picked next', function () { act({ act: 'clear-next' }); }, { sub: d.next }) : null])]
+        : [el('p', { class: 'eldr-muted', text: 'You can see everything here; Eldritzh can give you control.' })], { icon: 'play' }));
+      var v = s.vote, total = v && v.choices ? v.choices.reduce(function (t, c) { return t + (c.votes || 0); }, 0) : 0;
+      nowL.appendChild(sec('The vote', v && v.choices && v.choices.length ? v.choices.map(function (c, i) {
+        return el('div', { class: 'mgr-vote' }, [mgrRow([el('span', { class: 'mgr-grow' }, [(i + 1) + '. ', el('strong', { text: c.title }), ' ', el('code', { text: c.code }),
+          c.by ? el('span', { class: 'mgr-sub', text: 'unearthed by ' + c.by }) : null]), el('span', { class: 'mgr-r', text: c.votes + ' vote' + (c.votes === 1 ? '' : 's') })]),
+          mgrBar(total ? 100 * c.votes / total : 0, i > 0)]);
+      }).concat([(s.waiting || []).length ? el('p', { class: 'eldr-small eldr-muted', text: 'Unearthed, waiting: ' + s.waiting.map(function (w) { return w.code + (w.by ? ' (' + w.by + ')' : ''); }).join(', ') }) : null])
+        : [el('p', { class: 'eldr-muted', text: 'No vote running.' })], { icon: 'vote', meta: v && v.closes ? 'closes in ' + mins(Math.max(0, v.closes - Date.now() / 1000)) : '' }));
+      var lib = d.library || [], ready = lib.filter(function (x) { return x.ready && !x.hidden; });
+      var readyS = ready.reduce(function (t, x) { return t + (x.seconds || 0); }, 0);
+      nowL.appendChild(sec('Pipeline', [el('div', { class: 'mgr-stats' }, [
+        mgrStat('Ready to air', ready.length, mins(readyS)),
+        mgrStat('Not ready yet', lib.filter(function (x) { return !x.ready; }).length, 'saved, waiting'),
+        mgrStat('Downloading', pnow.downloading || 'nothing', null, { small: true }),
+        mgrStat('Preparing', pnow.preparing || 'nothing', null, { small: true }),
+        mgrStat('Free space', disk.readyFreeGb == null ? '?' : disk.readyFreeGb + ' GB', 'downloads ' + (disk.vodsFreeGb == null ? '?' : disk.vodsFreeGb) + ' GB', { cls: disk.floorGb && (disk.vodsFreeGb < disk.floorGb || disk.readyFreeGb < disk.floorGb) ? 'warn' : '' })])],
+        { icon: 'download', meta: el('a', { href: '#player', text: 'The player', onclick: function (ev) { ev.preventDefault(); m.pick('player'); } }) }));
+      nowR.appendChild(alertList(d, 'Needs you'));
+      nowR.appendChild(sec('Activity', (d.log || []).length ? d.log.slice(0, 10).map(function (l) {
+        return mgrRow([el('span', { class: 'mgr-grow', text: l.who + ': ' + l.what }), el('span', { class: 'mgr-r eldr-small eldr-muted', text: ago(l.at) })]);
+      }) : [el('p', { class: 'eldr-muted', text: 'Nothing done here yet.' })], { icon: 'history' }));
     }
     function drawLibrary(d) {
       var search = el('input', { class: 'eldr-search', type: 'search', placeholder: 'Find a recording, a game or a code\u2026', value: st.q, 'aria-label': 'Find a recording' });
       var body = el('div');
-      main.appendChild(sec('The library (' + (d.library || []).length + ')', [search, body]));
+      var lib = d.library || [];
+      main.appendChild(el('div', { class: 'mgr-stats', style: { marginBottom: '14px' } }, [
+        mgrStat('Recordings', lib.length), mgrStat('Ready', lib.filter(function (v) { return v.ready && !v.hidden; }).length),
+        mgrStat('Not ready yet', lib.filter(function (v) { return !v.ready; }).length), mgrStat('Hidden', lib.filter(function (v) { return v.hidden; }).length)]));
+      main.appendChild(sec('The library (' + lib.length + ')', [el('div', { class: 'mgr-tools' }, [search]), body], { icon: 'library' }));
       function rows() {
         st.q = search.value;
         var q = (search.value || '').trim().toLowerCase();
         body.innerHTML = '';
-        (d.library || []).filter(function (v) { return !q || (v.title + ' ' + v.game + ' ' + v.code + ' ' + v.path).toLowerCase().indexOf(q) >= 0; }).forEach(function (v) {
-          var state = !v.ready ? 'not ready yet' : v.hidden ? 'hidden' : v.cooling ? 'resting' : 'ready';
-          var bits = [el('strong', { text: v.title }), ' ', el('code', { text: v.code }),
-            el('div', { class: 'eldr-small eldr-muted', text: [v.game, mins(v.seconds), state, v.plays + ' play' + (v.plays === 1 ? '' : 's'), 'last ' + ago(v.lastPlayed), v.avgViewers != null ? v.avgViewers + ' watching on average' : null, day(v.recorded)].filter(Boolean).join(' \u00b7 ') })];
-          if (can()) {
-            var tIn = el('input', { type: 'text', value: v.title, 'aria-label': 'Title', style: { width: '18em' } });
-            var gIn = el('input', { type: 'text', value: v.game, 'aria-label': 'Game', style: { width: '12em' } });
-            bits.push(el('div', { class: 'eldr-small', style: { marginTop: '4px' } }, [tIn, ' ', gIn, ' ',
-              btn('Save', function () { act({ act: 'info', code: v.code, title: tIn.value, game: gIn.value }, function () { return 'Saved.'; }); }), ' ',
-              v.ready && !v.hidden ? btn('Play next', function () { act({ act: 'next', code: v.code }); }) : null, ' ',
+        lib.filter(function (v) { return !q || (v.title + ' ' + v.game + ' ' + v.code + ' ' + v.path).toLowerCase().indexOf(q) >= 0; }).forEach(function (v) {
+          var state = !v.ready ? ['not ready yet', 'warn'] : v.hidden ? ['hidden', 'bad'] : v.cooling ? ['resting', 'gold'] : ['ready', 'ok'];
+          var acts = can() ? el('span', { class: 'mgr-r' }, [
+            v.ready && !v.hidden ? btn('Play next', function () { act({ act: 'next', code: v.code }); }) : null,
+            btn(st.open === v.code ? 'Close' : 'Edit', function () { st.open = st.open === v.code ? '' : v.code; rows(); }, true)]) : null;
+          var kids = [el('span', { class: 'mgr-grow' }, [el('strong', { text: v.title }), ' ', el('code', { text: v.code }), ' ', mgrTag(state[0], state[1]),
+            el('span', { class: 'mgr-sub', text: [v.game, mins(v.seconds), v.plays + ' play' + (v.plays === 1 ? '' : 's'), 'last ' + ago(v.lastPlayed), v.avgViewers != null ? v.avgViewers + ' watching on average' : null, day(v.recorded)].filter(Boolean).join(' \u00b7 ') })]), acts];
+          if (can() && st.open === v.code) {
+            var tIn = el('input', { type: 'text', value: v.title, 'aria-label': 'Title' });
+            var gIn = el('input', { type: 'text', value: v.game, 'aria-label': 'Game' });
+            kids.push(el('div', { class: 'mgr-edit eldr-small' }, [tIn, gIn,
+              btn('Save', function () { act({ act: 'info', code: v.code, title: tIn.value, game: gIn.value }, function () { return 'Saved.'; }); }),
               btn(v.hidden ? 'Show' : 'Hide', function () { act({ act: 'info', code: v.code, hidden: !v.hidden }, function () { return v.hidden ? 'Shown again.' : 'Hidden: it won\u2019t play or be offered.'; }); }, true)]));
           }
-          body.appendChild(el('div', { style: { padding: '6px 0', borderBottom: '1px solid rgba(255,255,255,.08)' } }, bits));
+          body.appendChild(mgrRow(kids));
         });
-        if (!body.childNodes.length) body.appendChild(empty((d.library || []).length ? 'Nothing matches.' : 'The library is empty so far: recordings appear once they\u2019re saved and prepared.'));
+        if (!body.childNodes.length) body.appendChild(empty(lib.length ? 'Nothing matches.' : 'The library is empty so far: recordings appear once they\u2019re saved and prepared.'));
       }
       search.oninput = rows; rows();
     }
     function drawPlayer(d) {
       var p = d.player || {}, now = p.now || {}, disk = p.disk || {}, set = p.settings || {};
-      main.appendChild(sec('The player', [grid([
-        ['Last heard from', d.playerAgo == null ? 'not yet' : d.playerAgo + ' s ago'],
-        ['Mode', p.dry ? 'Dry run (prepares and saves, sends nothing)' : 'Live to Twitch' + (p.youtube ? ' and YouTube' : '')],
-        ['Sources', (p.sources || []).join(', ')],
-        ['Playing', now.playing ? now.title + ' (' + now.playing + ')' : '\u2013'],
-        ['Downloading', now.downloading || '\u2013'],
-        ['Preparing', now.preparing || '\u2013'],
-        ['Prepared copies', (disk.readyUsedGb == null ? '?' : disk.readyUsedGb) + ' GB' + (disk.capGb ? ' of ' + disk.capGb + ' GB allowed' : '')],
-        ['Free space', 'ready ' + (disk.readyFreeGb == null ? '?' : disk.readyFreeGb) + ' GB \u00b7 downloads ' + (disk.vodsFreeGb == null ? '?' : disk.vodsFreeGb) + ' GB (alert under ' + disk.floorGb + ' GB)'],
-        ['Quality', set.quality || ''],
-        ['Twitch VODs', 'checked every ' + set.vodEveryH + ' h' + (set.vodSince ? ' \u00b7 from ' + day(set.vodSince).split(',')[0] : '') + ((set.highlightDays || []).length ? ' \u00b7 highlights from ' + set.highlightDays.join(', ') + (set.highlightGame ? ' (' + set.highlightGame + ')' : '') : '') + ' \u00b7 Twitch keeps ' + set.twitchDays + ' days']]),
-        el('p', { class: 'eldr-small eldr-muted', text: 'These are the player\u2019s own settings (.env on komodo); change them there and run update.sh --force.' })]));
+      main.appendChild(el('div', { class: 'mgr-stats', style: { marginBottom: '14px' } }, [
+        mgrStat('Last heard from', d.playerAgo == null ? 'not yet' : d.playerAgo + ' s ago', null, { cls: d.playerAgo == null || d.playerAgo > 300 ? 'warn' : '' }),
+        mgrStat('Mode', p.dry ? 'Dry run' : 'Live', p.dry ? 'prepares and saves, sends nothing' : 'to Twitch' + (p.youtube ? ' and YouTube' : '')),
+        mgrStat('Prepared copies', (disk.readyUsedGb == null ? '?' : disk.readyUsedGb) + ' GB', disk.capGb ? 'of ' + disk.capGb + ' GB allowed' : null),
+        mgrStat('Free (copies)', (disk.readyFreeGb == null ? '?' : disk.readyFreeGb) + ' GB', null, { cls: disk.floorGb && disk.readyFreeGb < disk.floorGb ? 'warn' : '' }),
+        mgrStat('Free (downloads)', (disk.vodsFreeGb == null ? '?' : disk.vodsFreeGb) + ' GB', 'alert under ' + disk.floorGb + ' GB', { cls: disk.floorGb && disk.vodsFreeGb < disk.floorGb ? 'warn' : '' })]));
       var counts = p.vodCounts || {};
-      main.appendChild(sec('Twitch videos', [
-        el('p', { class: 'eldr-small', text: Object.keys(counts).map(function (k) { return counts[k] + ' ' + k; }).join(' \u00b7 ') || 'None looked at yet.' }),
-        el('ul', { class: 'eldr-small' }, (p.vods || []).map(function (v) {
-          return el('li', null, [el('strong', { text: v.title || v.id }), el('span', { class: 'eldr-muted', text: ' \u00b7 ' + (v.kind === 'highlight' ? 'highlight \u00b7 ' : '') + day(v.start) + ' \u00b7 ' + v.status + (v.err ? ' \u00b7 ' + v.err : '') })]);
-        }))]));
-      main.appendChild(alertList(d, 'Needs you'));
+      var VOD = { prepared: 'ok', downloaded: 'gold', failed: 'bad', held: 'warn', recording: 'gold' };
+      var left = el('div', { class: 'mgr-col' }, [
+        sec('The player', [grid([
+          ['Mode', p.dry ? 'Dry run (prepares and saves, sends nothing)' : 'Live to Twitch' + (p.youtube ? ' and YouTube' : '')],
+          ['Sources', (p.sources || []).join(', ')],
+          ['Playing', now.playing ? now.title + ' (' + now.playing + ')' : '\u2013'],
+          ['Downloading', now.downloading || '\u2013'],
+          ['Preparing', now.preparing || '\u2013'],
+          ['Quality', set.quality || ''],
+          ['Twitch VODs', 'checked every ' + set.vodEveryH + ' h' + (set.vodSince ? ' \u00b7 from ' + day(set.vodSince).split(',')[0] : '') + ((set.highlightDays || []).length ? ' \u00b7 highlights from ' + set.highlightDays.join(', ') + (set.highlightGame ? ' (' + set.highlightGame + ')' : '') : '') + ' \u00b7 Twitch keeps ' + set.twitchDays + ' days']]),
+          el('p', { class: 'eldr-small eldr-muted', text: 'These are the player\u2019s own settings (.env on komodo); change them there and run update.sh --force.' })], { icon: 'player' }),
+        sec('Twitch videos', [el('p', { class: 'eldr-small', text: Object.keys(counts).map(function (k) { return counts[k] + ' ' + k; }).join(' \u00b7 ') || 'None looked at yet.' })].concat((p.vods || []).map(function (v) {
+          return mgrRow([el('span', { class: 'mgr-grow' }, [el('strong', { text: v.title || v.id }), el('span', { class: 'mgr-sub', text: (v.kind === 'highlight' ? 'highlight \u00b7 ' : '') + day(v.start) + (v.err ? ' \u00b7 ' + v.err : '') })]),
+            el('span', { class: 'mgr-r' }, [mgrTag(v.status, VOD[v.status] || '')])]);
+        })), { icon: 'download' })]);
+      main.appendChild(el('div', { class: 'mgr-grid' }, [left, el('div', { class: 'mgr-col' }, [alertList(d, 'Needs you')])]));
     }
     function drawStats(d) {
       var ws = d.weeks || [], t = d.today || {}, cur = ws[0] || {}, last = ws[1] || {};
-      main.appendChild(sec('The last 24 hours', [grid([
-        ['Viewers', t.avgViewers + ' on average, peak ' + t.peak], ['Hours watched', t.hoursWatched + ' over ' + t.hoursLive + ' live'],
-        ['Chat', t.messages + ' messages from ' + t.chatters + ' people'], ['Unearthed / votes', t.unearths + ' / ' + t.votes]])]));
+      main.appendChild(mgrPanel('The last 24 hours', [el('div', { class: 'mgr-stats' }, [
+        mgrStat('Viewers', t.avgViewers, 'on average'), mgrStat('Peak', t.peak), mgrStat('Hours watched', t.hoursWatched, 'over ' + t.hoursLive + ' live'),
+        mgrStat('Chat', t.messages, 'messages from ' + t.chatters + ' people'), mgrStat('Unearthed', t.unearths), mgrStat('Votes', t.votes)])], { icon: 'stats' }));
       var hours = (last.byHour && last.byHour.length ? last : cur).byHour || [];
-      main.appendChild(sec('Viewers by hour (Stockholm, ' + ((last.byHour && last.byHour.length) ? 'last week' : 'this week') + ')',
-        [hours.length ? bars(hours.map(function (h) { return { k: (h.hour < 10 ? '0' : '') + h.hour + ':00', v: h.avg }; }), 'Average viewers by hour') : empty('Not enough yet.')]));
-      main.appendChild(sec('Week by week', [bars(ws.slice().reverse().map(function (w) { return { k: w.week.replace(/^\d{4}-/, ''), v: w.avgViewers }; }), 'Average viewers per week'),
-        grid([['Week', 'Viewers', 'Hours watched', 'Chat', 'Followers', 'Unearthed']].concat(ws.map(function (w) {
-          return [w.week + (w.current ? ' (so far)' : ''), w.avgViewers + ' (peak ' + w.peak + ')', String(w.hoursWatched), w.messages + ' / ' + w.chatters + ' people', w.followers == null ? '\u2013' : w.followers + (w.newFollowers != null ? ' (' + (w.newFollowers >= 0 ? '+' : '') + w.newFollowers + ')' : ''), String(w.unearths)];
-        })))]));
       var top = (d.library || []).filter(function (v) { return v.avgViewers != null && v.watchedHours >= 0.25; }).sort(function (a, b) { return b.avgViewers - a.avgViewers; }).slice(0, 10);
-      main.appendChild(sec('What holds viewers', top.length ? [bars(top.map(function (v) { return { k: v.code, v: v.avgViewers }; }), 'Average viewers per recording'),
-        el('ul', { class: 'eldr-small' }, top.map(function (v) { return el('li', { text: v.code + ': ' + v.title + ' (' + v.watchedHours + ' h aired)' }); }))] : [empty('Not enough yet.')]));
+      main.appendChild(el('div', { class: 'mgr-grid' }, [el('div', { class: 'mgr-col' }, [
+        sec('Viewers by hour (Stockholm, ' + ((last.byHour && last.byHour.length) ? 'last week' : 'this week') + ')',
+          [hours.length ? bars(hours.map(function (h) { return { k: (h.hour < 10 ? '0' : '') + h.hour + ':00', v: h.avg }; }), 'Average viewers by hour') : empty('Not enough yet.')], { icon: 'clock' }),
+        sec('Week by week', [bars(ws.slice().reverse().map(function (w) { return { k: w.week.replace(/^\d{4}-/, ''), v: w.avgViewers }; }), 'Average viewers per week'),
+          grid([['Week', 'Viewers', 'Hours watched', 'Chat', 'Followers', 'Unearthed']].concat(ws.map(function (w) {
+            return [w.week + (w.current ? ' (so far)' : ''), w.avgViewers + ' (peak ' + w.peak + ')', String(w.hoursWatched), w.messages + ' / ' + w.chatters + ' people', w.followers == null ? '\u2013' : w.followers + (w.newFollowers != null ? ' (' + (w.newFollowers >= 0 ? '+' : '') + w.newFollowers + ')' : ''), String(w.unearths)];
+          })))], { icon: 'stats' })]),
+        el('div', { class: 'mgr-col' }, [sec('What holds viewers', top.length ? [bars(top.map(function (v) { return { k: v.code, v: v.avgViewers }; }), 'Average viewers per recording')].concat(top.map(function (v) {
+          return mgrRow([el('code', { text: v.code }), el('span', { class: 'mgr-grow', text: v.title }), el('span', { class: 'mgr-r eldr-small eldr-muted', text: v.watchedHours + ' h aired' })]);
+        })) : [empty('Not enough yet.')], { icon: 'eye' })])]));
     }
     function drawMod(d) {
-      var w = (d.weeks || [])[0] || {}, m = w.moderation || {};
-      main.appendChild(sec('This week', [el('p', { text: m.timeouts + ' timeouts, ' + m.bans + ' bans (' + m.bansCopied + ' from Eldritzh\u2019s ban list), ' + m.removed + ' removed (' + m.firstTimers + ' first messages), ' + m.held + ' held by AutoMod.' }),
-        el('p', { class: 'eldr-small eldr-muted', html: 'Undo, timeouts and AutoMod\u2019s Allow/Deny are on the Discord mod log\u2019s posts and the <a href="/pages/moderation">Moderation page</a>.' })]));
-      main.appendChild(sec('Lately in the Archive\u2019s chat', (d.mod || []).length ? [el('ul', { class: 'eldr-small' }, d.mod.map(function (e) {
-        return el('li', null, [day(e.at) + ' \u00b7 ', el('strong', { text: e.kind }), ' ' + (e.user || '') + ' \u00b7 ' + (e.by_ || '') + (e.reason_text ? ' \u00b7 ' + e.reason_text : '') + (e.text ? ' \u00b7 \u201c' + e.text + '\u201d' : '')]);
-      }))] : [empty('Nothing yet.')]));
+      var w = (d.weeks || [])[0] || {}, mo = w.moderation || {};
+      main.appendChild(mgrPanel('This week', [el('div', { class: 'mgr-stats' }, [
+        mgrStat('Timeouts', mo.timeouts), mgrStat('Bans', mo.bans, mo.bansCopied + ' from Eldritzh\u2019s ban list'), mgrStat('Removed', mo.removed, mo.firstTimers + ' first messages'), mgrStat('Held by AutoMod', mo.held)]),
+        el('p', { class: 'eldr-small eldr-muted', style: { marginTop: '10px' }, html: 'Undo, timeouts and AutoMod\u2019s Allow/Deny are on the Discord mod log\u2019s posts and the <a href="/pages/moderation">Moderation page</a>.' })], { icon: 'mod' }));
+      main.appendChild(sec('Lately in the Archive\u2019s chat', (d.mod || []).length ? d.mod.map(function (e) {
+        return mgrRow([el('span', { class: 'mgr-grow' }, [mgrTag(e.kind, /ban/.test(e.kind) ? 'bad' : 'warn'), ' ', el('strong', { text: e.user || '' }), ' \u00b7 ' + (e.by_ || '') + (e.reason_text ? ' \u00b7 ' + e.reason_text : ''),
+          e.text ? el('span', { class: 'mgr-sub', text: '\u201c' + e.text + '\u201d' }) : null]), el('span', { class: 'mgr-r eldr-small eldr-muted', text: day(e.at) })]);
+      }) : [empty('Nothing yet.')], { icon: 'history' }));
     }
     function drawSettings(d) {
-      var groups = {};
+      var groups = {}, cols = el('div', { class: 'mgr-cols' });
       (d.settings || []).forEach(function (x) { (groups[x.group] = groups[x.group] || []).push(x); });
       Object.keys(groups).forEach(function (g) {
-        main.appendChild(sec(g, groups[g].map(function (x) {
+        cols.appendChild(sec(g, groups[g].map(function (x) {
           var input;
           if (x.kind === 'bool') input = el('input', { type: 'checkbox', checked: x.value ? 'checked' : null, 'aria-label': x.label, disabled: can() ? null : 'disabled' });
           else if (x.choices) input = el('select', { 'aria-label': x.label, disabled: can() ? null : 'disabled' }, x.choices.map(function (c) { return el('option', { value: String(c), text: String(c), selected: c === x.value ? 'selected' : null }); }));
           else input = el('input', { type: 'number', value: String(x.value), min: String(x.min), max: String(x.max), step: x.kind === 'hours' ? '0.5' : '1', 'aria-label': x.label, style: { width: '7em' }, disabled: can() ? null : 'disabled' });
           var changed = x.value !== x.default;
-          return el('div', { style: { padding: '5px 0', borderBottom: '1px solid rgba(255,255,255,.06)' } }, [
-            el('label', null, [el('span', { text: x.label + ' ' }), input]), ' ',
-            can() ? btn('Save', function () { act({ act: 'set', key: x.key, value: x.kind === 'bool' ? input.checked : input.value }, function () { return x.label + ': saved.'; }); }) : null, ' ',
-            can() && changed ? btn('Back to ' + x.default, function () { act({ act: 'reset', key: x.key }, function () { return x.label + ': back to the .env value.'; }); }, true) : null,
-            el('div', { class: 'eldr-small eldr-muted', text: changed ? 'Changed here' + (x.changedBy ? ' by ' + x.changedBy : '') + (x.changedAt ? ', ' + day(x.changedAt) : '') + ' (.env says ' + x.default + ')' : 'As in .env' })]);
-        })));
+          return mgrRow([el('label', { class: 'mgr-grow' }, [el('span', { text: x.label + ' ' }),
+            el('span', { class: 'mgr-sub', text: changed ? 'Changed here' + (x.changedBy ? ' by ' + x.changedBy : '') + (x.changedAt ? ', ' + day(x.changedAt) : '') + ' (.env says ' + x.default + ')' : 'As in .env' })]),
+            el('span', { class: 'mgr-r' }, [input,
+              can() ? btn('Save', function () { act({ act: 'set', key: x.key, value: x.kind === 'bool' ? input.checked : input.value }, function () { return x.label + ': saved.'; }); }) : null,
+              can() && changed ? btn('Back to ' + x.default, function () { act({ act: 'reset', key: x.key }, function () { return x.label + ': back to the .env value.'; }); }, true) : null])], changed ? '' : '');
+        }), { icon: 'settings', meta: groups[g].some(function (x) { return x.value !== x.default; }) ? mgrTag('changed here', 'gold') : '' }));
       });
-      main.appendChild(el('p', { class: 'eldr-small eldr-muted', text: 'Changes work at once and are kept across restarts. Followers-only, the chat delay and AutoMod are set on Twitch within a minute.' }));
+      main.appendChild(cols);
+      main.appendChild(el('p', { class: 'eldr-small eldr-muted', style: { marginTop: '14px' }, text: 'Changes work at once and are kept across restarts. Followers-only, the chat delay and AutoMod are set on Twitch within a minute.' }));
     }
     function drawAccess(d) {
       var login = el('input', { type: 'text', placeholder: 'Twitch name', 'aria-label': 'Twitch name' });
       var lvl = el('select', { 'aria-label': 'What they can do' }, [el('option', { value: 'view', text: 'View: sees everything' }), el('option', { value: 'control', text: 'Control: also skips, pauses, edits and changes settings' })]);
       main.appendChild(sec('Who gets in', [
-        el('p', { class: 'eldr-small eldr-muted', text: 'You always have everything. Others sign in on the site with their Twitch (or an account linked to it).' }),
-        (d.access || []).length ? grid((d.access || []).map(function (a) {
-          return [a.login, a.level === 'control' ? 'Control' : 'View', el('span', null, [
-            btn(a.level === 'control' ? 'Make view only' : 'Give control', function () { act({ act: 'access', login: a.login, level: a.level === 'control' ? 'view' : 'control' }, function () { return 'Changed.'; }); }, true), ' ',
-            btn('Remove', function () { act({ act: 'access', login: a.login, level: 'none' }, function () { return a.login + ' removed.'; }); }, true)])];
-        })) : el('p', { class: 'eldr-muted', text: 'Only you, so far.' }),
-        el('p', null, [login, ' ', lvl, ' ', btn('Add', function () { act({ act: 'access', login: login.value, level: lvl.value }, function () { return login.value + ' added.'; }); })])]));
+        el('p', { class: 'eldr-small eldr-muted', text: 'You always have everything. Others sign in on the site with their Twitch (or an account linked to it).' })].concat(
+        (d.access || []).length ? (d.access || []).map(function (a) {
+          return mgrRow([el('strong', { class: 'mgr-grow', text: a.login }), mgrTag(a.level === 'control' ? 'Control' : 'View', a.level === 'control' ? 'gold' : ''), el('span', { class: 'mgr-r' }, [
+            btn(a.level === 'control' ? 'Make view only' : 'Give control', function () { act({ act: 'access', login: a.login, level: a.level === 'control' ? 'view' : 'control' }, function () { return 'Changed.'; }); }, true),
+            btn('Remove', function () { act({ act: 'access', login: a.login, level: 'none' }, function () { return a.login + ' removed.'; }); }, true)])]);
+        }) : [el('p', { class: 'eldr-muted', text: 'Only you, so far.' })]).concat([
+        el('div', { class: 'mgr-edit' }, [login, lvl, btn('Add', function () { act({ act: 'access', login: login.value, level: lvl.value }, function () { return login.value + ' added.'; }); })])]), { icon: 'access' }));
     }
     function draw() {
-      drawTabs();
-      main.innerHTML = '';
       var d = st.data;
       if (!d) return;
-      ({ now: drawNow, library: drawLibrary, player: drawPlayer, stats: drawStats, mod: drawMod, settings: drawSettings, access: drawAccess }[st.tab] || drawNow)(d);
-      if (st.tab === 'now') channel(d);
-      chan.style.display = st.tab === 'now' ? '' : 'none';
+      m.views(d.level === 'owner' ? TABS : TABS.slice(0, 6));
+      if (st.tab === 'access' && d.level !== 'owner') { st.tab = 'now'; m.view = 'now'; m.views(TABS.slice(0, 6)); }
+      status(d);
+      main.innerHTML = '';
+      var isNow = st.tab === 'now';
+      nowWrap.style.display = isNow ? '' : 'none';
+      main.style.display = isNow ? 'none' : '';
+      if (isNow) { channel(d); drawNow(d); return; }
+      ({ library: drawLibrary, player: drawPlayer, stats: drawStats, mod: drawMod, settings: drawSettings, access: drawAccess }[st.tab] || drawLibrary)(d);
     }
     function load() {
       return call('GET', '/web/archive/dash').then(function (res) {
         if (!res.j.ok) { box.innerHTML = ''; box.appendChild(empty(res.j.error || 'The dashboard can\u2019t be read right now.')); return; }
-        var keep = st.tab === 'library' && document.activeElement && main.contains(document.activeElement);
+        var keep = st.tab !== 'now' && document.activeElement && main.contains(document.activeElement) && /INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName);
         st.data = res.j;
-        if (!keep) draw();
+        if (keep) status(res.j); else draw();
       }).catch(function () { say('The forge can\u2019t be reached right now.', true); });
     }
     load();
