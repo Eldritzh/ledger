@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-30T19:47:51Z",
+  "updated": "2026-12-30T20:09:53Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -743,6 +743,16 @@
     },
     {
       "name": "realyummm",
+      "platform": "twitch",
+      "rank": 1,
+      "rankName": "Seeker",
+      "circle": 1,
+      "days": 1,
+      "rep": 100,
+      "astray": false
+    },
+    {
+      "name": "Silviechan",
       "platform": "twitch",
       "rank": 1,
       "rankName": "Seeker",
