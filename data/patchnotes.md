@@ -2,6 +2,23 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.115: Watch Here
+
+*29 December 2026.* The live player on eldritzh.com now waits for you.
+
+### The site
+- While Eldritzh is live, the player on eldritzh.com starts when you press **Watch here**, not by itself.
+- Twitch's player and chat load only once you press it, since they bring Twitch's cookies. Your choice is kept on this browser.
+- On a phone or a narrow window you get a **Watch on Twitch** link instead of a player too small to use.
+
+## Patch 0.114: The Rite Begins
+
+*11 December 2026.* The Starting Soon screen counts down to the stream.
+
+### The stream
+- A countdown on the Starting Soon screen shows when the stream really begins. When Eldritzh adds time, it rolls up to the new time instead of jumping.
+- Under it, the mottos take turns, the letters racing through the alphabet into the next one.
+
 ## Patch 0.113: Signed In Everywhere
 
 *28 December 2026.* Signing in on eldritzh.com is easier to find on a phone, and members can sign in from the members' page.
