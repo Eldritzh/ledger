@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:25:53.8793150Z",
+  "updated": "2026-12-30T21:42:38.6286209Z",
   "unlocked": [
     "toad",
     "margins",
@@ -16,7 +16,7 @@
     "goblins"
   ],
   "counters": {
-    "checkins": 199,
+    "checkins": 200,
     "fed": 1774297,
     "tsath_fills": 30,
     "messages": 3300,
@@ -34,16 +34,16 @@
     "great_ones": 0,
     "tomes": 0,
     "warchiefs": 0,
-    "stream:checkins": 6,
+    "stream:checkins": 7,
     "sum:merchant_buys": 16,
     "@leng": 100,
-    "sum:goblins_grabbed": 32,
+    "sum:goblins_grabbed": 33,
     "sum:hg_challenges_held": 0,
-    "count:streams_attended": 56,
+    "count:streams_attended": 58,
     "stream:messages": 175,
     "sum:circle_top": 0,
     "stream:banishes": 5,
-    "@moon": 87,
+    "@moon": 93,
     "kinds:beings_seen": 15,
     "pacts": 0,
     "sunwait_unseen": 0,
@@ -57,7 +57,7 @@
     "kinds:legend_weapons": 9,
     "episodes": 0,
     "max:streak": 55,
-    "@hand": 14,
+    "@hand": 15,
     "stream:chants": 0
   },
   "progress": {
@@ -161,11 +161,11 @@
       "wait": ""
     },
     "census": {
-      "pct": 56.0,
+      "pct": 58.0,
       "parts": [
         {
           "label": "One hundred different souls sign the Ledger",
-          "have": 56,
+          "have": 58,
           "need": 100
         }
       ],
@@ -183,11 +183,11 @@
       "wait": ""
     },
     "moon": {
-      "pct": 87.5,
+      "pct": 93.8,
       "parts": [
         {
           "label": "Souls signed tonight",
-          "have": 6,
+          "have": 7,
           "need": 8
         },
         {
@@ -352,11 +352,11 @@
       "wait": ""
     },
     "hand": {
-      "pct": 14.9,
+      "pct": 15.2,
       "parts": [
         {
           "label": "Signatures",
-          "have": 199,
+          "have": 200,
           "need": 2500
         },
         {
@@ -371,7 +371,7 @@
         },
         {
           "label": "Souls",
-          "have": 56,
+          "have": 58,
           "need": 200
         }
       ],
