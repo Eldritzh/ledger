@@ -2,6 +2,16 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.116: Gilded Bait
+
+*30 December 2026.* New bait now comes in qualities, and the better ones last longer.
+
+### Night Fishing
+- Every new bait you find, craft or get from a coffer rolls a quality: Common, Fine, Rare, Legendary or Eldritch.
+- Fine bait lasts a quarter longer, Rare half again, Legendary twice and Eldritch three times as long.
+- Eldritch bait sometimes stays on the hook after a cast. The odds are on the Angler's Guide; higher angler ranks get better ones.
+- `!bait` shows the bonus casts, and they're used first. Trading bait doesn't roll it again.
+
 ## Patch 0.115: Watch Here
 
 *29 December 2026.* The live player on eldritzh.com now waits for you.

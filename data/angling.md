@@ -50,6 +50,18 @@ The **Glimmering Trinket** is always on your line and never runs out, but it onl
 
 Bait turns up while fishing, in the Wreckage and in coffers, and comes as a thank-you when you support the stream (bits, subs, gifts, tips). You can also forge it from what the Delve brings up: `!fish craft` on stream or `/forge craft` in Discord.
 
+**Bait quality.** Every new piece of bait, found, crafted, from a coffer or a thank-you, has a quality, and a better one lasts longer. The extra casts are kept apart from your bait and used first (`!bait` shows them as bonus casts). Bait that only changes hands, in a trade or at the market, keeps what it had and rolls nothing.
+
+| Quality | Chance | Casts |
+|---|---|---|
+| Common | 70% | as usual |
+| Fine | 18% | a quarter more |
+| Rare | 8% | half as many again |
+| Legendary | 3.5% | twice as many |
+| Eldritch | 0.5% | three times as many, and 1 cast in 100 with it doesn't use it up |
+
+Each angler rank moves 1% of the Common chance up the table, most of it to Rare and Legendary.
+
 | Bait | Tier | Lasts | Opens | Where it comes from |
 |---|---|---|---|---|
 | **Glimmering Trinket** | 0 | never runs out | the starting waters | always on your line when nothing else is (`!bait trinket`) |
