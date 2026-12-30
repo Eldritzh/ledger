@@ -1,7 +1,7 @@
 {
   "type": "order",
   "version": 1,
-  "updated": "2026-12-30T19:26:58Z",
+  "updated": "2026-12-30T19:33:15Z",
   "name": "The Esoteric Order of the Tentacle",
   "rules": {
     "standingDays": 3,
@@ -264,11 +264,11 @@
     {
       "name": "datduckhs",
       "platform": "twitch",
-      "rank": 5,
-      "rankName": "Novice of the Veil",
-      "circle": 1,
-      "days": 19,
-      "rep": 3903,
+      "rank": 6,
+      "rankName": "Acolyte",
+      "circle": 2,
+      "days": 20,
+      "rep": 4052,
       "astray": false
     },
     {
@@ -312,8 +312,8 @@
       "astray": false
     },
     {
-      "name": "eldritzh",
-      "platform": "youtube",
+      "name": "Eldritzh",
+      "platform": "twitch",
       "rank": 4,
       "rankName": "Initiate",
       "circle": 1,
