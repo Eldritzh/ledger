@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30T18:57:33Z",
+  "updated": "2026-12-30T19:01:15Z",
   "version": "1.8.1",
-  "reason": "routine",
+  "reason": "!web push",
   "files": {
     "story_chapters.json": "2026-11-04T19:52:27Z",
     "story_state.json": "2026-12-27T21:00:37Z",
@@ -13,7 +13,7 @@
     "guide.md": "2026-12-29T09:08:05Z",
     "sounds.json": "2026-12-02T21:07:59Z",
     "bestiary.json": "2026-12-21T20:04:22Z",
-    "congregation.json": "2026-12-30T18:57:33Z",
+    "congregation.json": "2026-12-30T19:01:15Z",
     "order.json": "2026-12-27T21:35:32Z",
     "remembrance.json": "2026-12-03T20:03:51Z",
     "investigator.json": "2026-12-29T12:43:23Z",
@@ -22,7 +22,7 @@
     "about.md": "2026-12-22T22:26:44Z",
     "nav.json": "2026-12-29T09:08:05Z",
     "covenant.json": "2026-12-29T12:43:23Z",
-    "people.json": "2026-12-30T18:57:33Z",
+    "people.json": "2026-12-30T19:01:15Z",
     "fx.json": "2026-12-30T18:57:33Z",
     "winners.json": "2026-12-27T20:15:31Z",
     "events.json": "2026-12-30T08:42:58Z",
