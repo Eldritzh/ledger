@@ -2,12 +2,34 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.118: The Old Feasts
+
+*24 December 2026.* Five Norse feasts join the stream's year, each with its own contest. Þorrablót is the first, from 22 January to 18 February.
+
+### The seasons
+- **Þorrablót:** Salves heal two wounds, feast food on the Onyx Fair's shelf, and Tsathoggua blesses twice when full. He also wants half again as much to get there.
+- **Dísablót** (around February's first full moon): Wards give back more, an `!aid` counts double, and a delver can take one more wound.
+- **Sigrblót** (14 to 20 April): the underdog in a duel, the Black Pyramid and the Delve's branch bosses all pay more.
+- **Winter Nights** (three nights in October): the fallen leave more behind, and the Pyramid's ghosts can haunt and guard twice as often.
+- **Álfablót** (the first full moon after them): Dreaming comes twice as fast and brings more back. No need to say a word.
+- A *Survivor of* achievement for each.
+
+### Contests
+- **Þorri's Ice-Hole:** the fattest fish for its kind, in the Sea of Ghosts and the lake beneath the Mountains of Madness. Anyone may fish there while it runs.
+- **The Long Descent:** everyone's depth in the Delve adds up. At the bottom a Lord rises, and you bring it down together.
+- **The Victory Climb:** a blessing after every level of the Black Pyramid, and no key needed. The best climber earns an Honour for that year.
+- **The Draugar Wake** and **The Ghost Climb:** put the fallen back to rest in the Delve, or help their ghosts in the Pyramid. Helping a ghost scores for both of you.
+- **Ægir's Brewing:** fill his cauldron with fish together, and everyone who fished takes home Madness and bait.
+- **The Silent Vigil:** on Álfablót, watching lights candles. Fill the stand and everyone who lit one is paid.
+
+**Developers' notes:** the dates of the old blóts varied and are partly guesswork, so these are our own versions, set between the seasons we already had. The first stream of each feast with a contest in the Delve, the Pyramid or the water always brings it.
+
 ## Patch 0.117: The Long Vigil
 
-*22 October 2026.* The stream can now hold a subathon, with one clock for Twitch, YouTube and Kick.
+*22 October 2026.* The stream can now hold a subathon, with one clock for Twitch and YouTube.
 
 ### The subathon
-- While one runs, subs, gifts, members, bits, KICKs, Super Chats, tips, shop orders and raids all add time, on every platform.
+- While one runs, subs, gifts, members, bits, Super Chats, tips, shop orders and raids all add time, on every platform.
 - A Tier 1 sub adds 5 minutes, Tier 2 adds 10 and Tier 3 adds 25. 350 bits add 5. Shop orders count at half their value.
 - `!subathon give 2` pours in Pacts (2 minutes each), `!subathon give madness 5000` Madness (500 a minute), up to 30 minutes a person.
 - Everything paid also counts toward shared goals that wake something. `!subathon goals` lists them.

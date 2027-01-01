@@ -90,7 +90,7 @@ A run into the dark that lasts: push deeper five depths at a time, carry your ha
 | `!delve portent` | This week's portent, the rule that bends the Delve until Monday (subs and members see next week's on Sunday) *(new)* |
 | `!delve cast` | A **black lake** in K'n-yan or the Nameless City: cast your rod into it (−1 Nerve) for a blind cave fish no daylight water holds. `!delve leave` (or a plain `!push`) walks on. Needs a rod in your gear *(new)* |
 | `!pyramid` | **The Black Pyramid** *(new)*: one life, a new pyramid every Monday, the same doors for everyone. `!pyramid` shows the gate (the week's height, rule and three weapons) or your climb. `!pyramid take <1-3>` picks a weapon and steps in, `!pyramid door <1-3>` (or `!pyramid 1`) opens a door, `!pyramid pick <1-3>` takes a blessing, `!pyramid fight` at the top. Your first run each week is free, more take a Black Key (`!pyramid keys`; `!pyramid forge` makes one from a Silver Key). `!pyramid board`: the week's best. On the way: `!pyramid accept` / `refuse` (the Faceless Herald's bargain), `!pyramid sign <1-3>` (a sealed door; the right sign is carved on an earlier level), `!pyramid choose <1-3>` (a strange door: what you do), `!pyramid loot` (what a fallen climber dropped, once a level), and at the top `!pyramid crown`, `smash` or `gamble`. Fell this week? `!pyramid haunt @name` / `guard @name` (3 a week). Once a week: `!pyramid save @name` (a find or a Black Key for their life). `!pyramid vote <1-3>`: next week's rule, when a vote is open. `!pyramid bet climber <Madness>` / `!pyramid bet champion <Madness>`: bet on a pit fight while it's open (on stream). Discord `/pyramid climb` |
-| `!pyramid event` | A Pyramid contest running on stream *(new)*: the Pyramid Sprint, the first Monday of the month: climb as often as you like (no Black Key, not counted against your week), the highest level cleared wins |
+| `!pyramid event` | A Pyramid contest running on stream *(new)*: the Pyramid Sprint, the first Monday of the month: climb as often as you like (no Black Key, not counted against your week), the highest level cleared wins. Sigrblót brings the Victory Climb (a blessing after every level) and Winter Nights the Ghost Climb (kneel by a fallen climber's bones with `!pyramid loot` and you both score; if you fell, `!pyramid guard @user`) |
 | `!delve trial` | The weekly trial has become the Black Pyramid: it points you there |
 | `!delve bounties` | The **bounties** on nemeses born in the Delve: they hunt you on every ladder, each death they deal (and each delver who flees them) raises the price, and whoever beats one collects. They climb deeper into their own ladder the more they win, and the worst stand at the lord's side *(new)* |
 | `!aid <name>` / `!hinder <name>` (or `!delve aid`) | Before someone's Gatekeeper, Bottom or legendary fight, or when they sit catatonic, 75 s to take a side: ±1 in their fight (subs ±2; around someone catatonic each person is 30 min sooner or later) for 100 Madness (subs 50). The winning side gets it back and a share *(new)* |
@@ -110,7 +110,7 @@ A run into the dark that lasts: push deeper five depths at a time, carry your ha
 | `!delve deep 2000 from 40` | Start at a waystone you've reached (one every 10 depths, yours forever) |
 | `!delve shallow 500 lure:grave` | Bring a lure: mostly that enemy type, more of its materials, and its lord waits at the bottom |
 | `!deepest` | The deepest delvers, and who has broken the Bottom |
-| `!delve event` | A Delve contest running on stream *(new)*: the Deepest Hour (deepest wins) or the Bone Count (most fights won). Its rules, the minutes left, the top three and your score. Discord play counts too |
+| `!delve event` | A Delve contest running on stream *(new)*: the Deepest Hour (deepest wins) or the Bone Count (most fights won). Its rules, the minutes left, the top three and your score. Discord play counts too. Dísablót brings the Long Descent (everyone's depth adds up, then a Lord to bring down together) and Winter Nights the Draugar Wake (fights won; the fallen walk again with grave-goods on them) |
 | `!delve rank` | Your **Delver Rank**: XP, the next rank, your fight edge and perks |
 | `!delve perk` / `!delve perk lamplighter` / `!delve perk about <name>` | List the perks you can pick, pick one (a pick every 4 ranks, each perk once, 25 to choose from), or see what one does. `!delve respec` gives them all back for 1 Eldritch Pact |
 | `!delve feed 500` | Feed your XP to Tsathoggua (only progress toward your next rank; your rank never drops). 100 XP fills him by 1 Madness |
@@ -310,7 +310,7 @@ If Dave holds a challenge to the end, the Pact Wheel pool grows. If he breaks it
 | `!subathon give 2` | Pour in Pacts: 2 minutes each |
 | `!subathon give madness 5000` | The same with Madness: 500 a minute |
 
-While a subathon runs, subs, gifts, members, bits, KICKs, Super Chats, tips, shop orders and raids add time on every platform. Pacts and Madness can add up to 30 minutes a person. The clock stands still while the stream is offline.
+While a subathon runs, subs, gifts, members, bits, Super Chats, tips, shop orders and raids add time on every platform. Pacts and Madness can add up to 30 minutes a person. The clock stands still while the stream is offline.
 
 ## 💰 Treasure Goblins *(new)*
 | Command | What it does |
@@ -396,6 +396,8 @@ One door a day, opened by you alone: opening yours never opens it for anyone els
 | `!sunwait` | The Sunwait candles before Yule: how many are lit and which rune is awake this week |
 
 Some nights are different. On a **Moon Night** (around every full moon) the omens run wild, Beings stir sooner and Madness flows a little thicker; during **the Sunwait**, the six weeks before the winter solstice, the first stream of each week lights a candle whose rune blesses everyone for two hours. Some pages of the Ledger only open in these seasons.
+
+Five Norse feasts stand between the others. **Þorrablót** (from the Friday around 19–25 January to 18 February): Salves heal two wounds, a full Tsathoggua blesses twice, and the Onyx Fair's shelf carries feast food. **Dísablót** (the week around February's first full moon): Wards give back more, an `!aid` counts double, and a delver can take one more wound. **Sigrblót** (14–20 April): duels, the Black Pyramid and the Delve's branch bosses pay more. **Winter Nights** (three nights in the middle of October): the fallen leave more behind and the Pyramid's ghosts are restless. **Álfablót** (around the first full moon after them): the quiet one, for those who only watch. Each has its own contest, and the first stream of most of them always brings it. The dates of the old blóts are partly guesswork, so these are our own versions.
 
 ## 🔊 Sounds
 | Command | What it does |
@@ -566,7 +568,7 @@ On Twitch, prophecies also appear as a **Twitch prediction** (bet Sanity there) 
 | `!fish creel` · `!fish sell` · `!fish feed` | What you've caught; sell it all to the Merchant from Leng; or tip it into Tsathoggua's pool |
 | `!fish wrack [n]` | **The Wrack Pile**: trade 5 Sea-Wrack for Delve materials, sometimes bait, very rarely a piece of gear (up to 10 trades at once). Discord `/fish wrack` *(new)* |
 | `!fish shoal` | A **shoal**: when three or more people cast the same water within five minutes, everyone fishing there gets a small rare boost for ten minutes. `!fish shoal` shows the ones running *(new)* |
-| `!fish derby` | The fishing derby running on stream: its rules, the minutes left, the top three and your score. Booty Bay's Extravaganza runs every Saturday stream |
+| `!fish derby` | The fishing derby running on stream: its rules, the minutes left, the top three and your score. Booty Bay's Extravaganza runs every Saturday stream. Þorrablót brings Þorri's Ice-Hole (the fattest fish for its kind; anyone may fish the two frozen waters) and Winter Nights Ægir's Brewing (fill his cauldron together) |
 | `/fish` (Discord) | The same in the forge bot: `cast`, `water`, `bait`, `info`, `creel`, `sell`, `feed` (a few casts a day, rare fish bite less while we're offline) |
 
 Over a hundred fish in 25 waters, some straight from Booty Bay, Skyrim, the Lost River or the Devil's Roar. Every fish has a quality (Fine, Choice, Prime) and a weight, from a 20 g sprat to things that don't fit the boat. Supporting the stream (bits, subs, gifts, tips) comes with free bait. Some come up **Aberrant**. Each water has a Legendary. When **the Wreckage** drifts in from the fog, every cast hauls up something from the *Alert* as well.
