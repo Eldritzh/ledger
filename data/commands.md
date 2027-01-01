@@ -300,6 +300,18 @@ Real money counts most: put `circle3` in the message of a cheer, Super Chat, Ko-
 
 If Dave holds a challenge to the end, the Pact Wheel pool grows. If he breaks it, everyone who paid for it gets their price back plus some Madness. The sand stops while he's on a break screen or offline, so you never lose time you paid for.
 
+## 🕯 The subathon
+| Command | What it does |
+|---|---|
+| `!subathon` | How long is left, and the next goal |
+| `!subathon rates` | What adds time |
+| `!subathon goals` | The goals and how far we are |
+| `!subathon top` | Who added the most time |
+| `!subathon give 2` | Pour in Pacts: 2 minutes each |
+| `!subathon give madness 5000` | The same with Madness: 500 a minute |
+
+While a subathon runs, subs, gifts, members, bits, KICKs, Super Chats, tips, shop orders and raids add time on every platform. Pacts and Madness can add up to 30 minutes a person. The clock stands still while the stream is offline.
+
 ## 💰 Treasure Goblins *(new)*
 | Command | What it does |
 |---|---|

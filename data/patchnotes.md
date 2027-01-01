@@ -2,6 +2,18 @@
 
 *What's new on the stream, in Discord and on this site. Newest first.*
 
+## Patch 0.117: The Long Vigil
+
+*22 October 2026.* The stream can now hold a subathon, with one clock for Twitch, YouTube and Kick.
+
+### The subathon
+- While one runs, subs, gifts, members, bits, KICKs, Super Chats, tips, shop orders and raids all add time, on every platform.
+- A Tier 1 sub adds 5 minutes, Tier 2 adds 10 and Tier 3 adds 25. 350 bits add 5. Shop orders count at half their value.
+- `!subathon give 2` pours in Pacts (2 minutes each), `!subathon give madness 5000` Madness (500 a minute), up to 30 minutes a person.
+- Everything paid also counts toward shared goals that wake something. `!subathon goals` lists them.
+- A subathon lasts 24 hours at most, and past 12 hours time comes at half rate. The clock stops while the stream is offline.
+- The clock is on stream with the next goal and who added the most; `!subathon top` shows it in chat.
+
 ## Patch 0.116: Gilded Bait
 
 *30 December 2026.* New bait now comes in qualities, and the better ones last longer.
