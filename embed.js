@@ -6989,7 +6989,9 @@
           ['Sources', (p.sources || []).join(', ')],
           ['Playing', now.playing ? now.title + ' (' + now.playing + ')' : '\u2013'],
           ['Downloading', now.downloading || '\u2013'],
-          ['Preparing', now.preparing || '\u2013'],
+          // 1.87.0: the helper's encode too (komodo's own field was empty while the helper did the work)
+          ['Preparing', p.work ? ((p.work.encoding || []).map(function (e) { return (e.title || e.rel) + ' (' + (e.by === 'helper' ? 'the helper' : 'komodo') + ', ' + Math.round(e.pct || 0) + ' %)'; }).join(' \u00b7 ') || 'nothing')
+            : now.preparing || ((p.helper || {}).preparing ? p.helper.preparing + ' (the helper)' : '\u2013')],
           ['Quality', set.quality || ''],
           ['Twitch VODs', 'checked every ' + set.vodEveryH + ' h' + (set.vodSince ? ' \u00b7 from ' + day(set.vodSince).split(',')[0] : '') + ((set.highlightDays || []).length ? ' \u00b7 highlights from ' + set.highlightDays.join(', ') + (set.highlightGame ? ' (' + set.highlightGame + ')' : '') : '') + ' \u00b7 Twitch keeps ' + set.twitchDays + ' days']]),
           el('p', { class: 'eldr-small eldr-muted', text: 'These are the player\u2019s own settings (.env on komodo); change them there and run update.sh --force.' })], { icon: 'player' }),
